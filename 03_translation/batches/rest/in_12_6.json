@@ -1,0 +1,331 @@
+[
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_BootsMissing::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_BootsMissing::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_BootsMissing::FriendlyName#0",
+"source": "Where Are The Boots?",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_Chase::Entry#0",
+"source": "<agitated> What is this you wait for? Go and get this idiot...",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_Chase::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_Chase::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_Chase::FriendlyName#0",
+"source": "Get Fontaine!",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_DrainFontaine::Entry#0",
+"source": "There, you must use the needle of the Little Sister to drain Fontaine of his Adam...it is the only way to defeat him. ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_DrainFontaine::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_DrainFontaine::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_DrainFontaine::FriendlyName#0",
+"source": "Draining Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_EnoughSamples::Entry#0",
+"source": "<pleased> Gut, gut. Now you must go to the Autopsy Room and inject yourself.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_EnoughSamples::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_EnoughSamples::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_EnoughSamples::FriendlyName#0",
+"source": "NEEDS FRIENDLY NAME!",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_EnteringGathererLabs::Entry#0",
+"source": "We bred Little Ones to imprint to certain smells, the pheromones. But this is not like putting on aftershave...you'll need three industrial applications of this stuff...and then the Little Ones will be drawn to you like a bee to honey... You will have to gather three pheromones here, so that you smell disgusting, just like a Big Daddy.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_EnteringGathererLabs::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_EnteringGathererLabs::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_EnteringGathererLabs::FriendlyName#0",
+"source": "Need Pheromones",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_EnteringPlasmidLabs::Entry#0",
+"source": "Here is where you be finding the voicebox to have sound like one of those Big Daddies. Repulsive creatures...",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_EnteringPlasmidLabs::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_EnteringPlasmidLabs::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_EnteringPlasmidLabs::FriendlyName#0",
+"source": "Voicebox In Plasmid Labs",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_EnteringProtectorLabs::Entry#0",
+"source": "After Ryan takes this place, here is where they build their filthy golems, their Frankensteins. <dark> Find the pieces of the suit. Guide the Little Ones.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_EnteringProtectorLabs::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_EnteringProtectorLabs::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_EnteringProtectorLabs::FriendlyName#0",
+"source": "Protector Labs",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_ExplainNoScavengingSui::Entry#0",
+"source": "<sharp> No. Always trying the simple way, but it is not so simple is it? The Big Daddy, the suit, is, ah, it is- it's 'fused'. Once you become Big Daddy, you are always Big Daddy.. So.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_ExplainNoScavengingSui::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_ExplainNoScavengingSui::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_ExplainNoScavengingSui::FriendlyName#0",
+"source": "NEEDS FRIENDLY NAME!",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_FirstPheromoneSplash::Entry#0",
+"source": "I can only be glad I am nowhere near you and that awful stink...why the Little Ones are drawn to the smell of those pheromones is beyond anything I can understand.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_FirstPheromoneSplash::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_FirstPheromoneSplash::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_FirstPheromoneSplash::FriendlyName#0",
+"source": "Awful Stink",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GathererFlavorText::Entry#0",
+"source": "Better for the girls to be with you, better with you than alone, alone in the crawling darkness.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GathererFlavorText::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GathererFlavorText::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GathererFlavorText::FriendlyName#0",
+"source": "Better To Be With You",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GathererFlavorText2a::Entry#0",
+"source": "Und bitte. It would mean very much to me if you will be gentle with the girls. Mein kleines maedchen.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GathererFlavorText2a::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GathererFlavorText2a::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GathererFlavorText2a::FriendlyName#0",
+"source": "Mein Kleines Maedchen",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntDoor::Entry#0",
+"source": "Only the Little Ones can open these doors. You must protect them. ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntDoor::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntDoor::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntDoor::FriendlyName#0",
+"source": "Opening The Doors",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+}
+]

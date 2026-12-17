@@ -1,0 +1,80 @@
+{
+  "std": "1.0",
+  "created": "2026-12-12",
+  "game": {
+    "name": "BioShock Remastered (Steam 409710)",
+    "slug": "BioshockRemasteredSteam409710",
+    "engine": "other",
+    "engine_version": "",
+    "version": "build 27327739",
+    "store": "",
+    "notes": ""
+  },
+  "langs": {
+    "source": "en",
+    "target": "ar"
+  },
+  "render": {
+    "mode": "visual",
+    "harakat": "keep",
+    "digits": "western",
+    "decision": "D-013 (لقطة t03): visual + خط Fonts.swf؛ اللف قبل القلب إلزامي"
+  },
+  "roles": [
+    "tech",
+    "translation",
+    "operator"
+  ],
+  "tables": [
+    {
+      "file": "03_translation/tables/int_strings.csv",
+      "from": "01_original/steam-27327739/ContentBaked/pc/Localizedint.lbf",
+      "tool": "tools/lbf_tool.py",
+      "key": "key"
+    },
+    {
+      "file": "03_translation/tables/world_strings.csv",
+      "from": "01_original/steam-27327739/ContentBaked/pc/Localizedint.lbf",
+      "tool": "tools/build_text.py",
+      "key": "key"
+    }
+  ],
+  "fonts": [],
+  "vars": {},
+  "pipeline": [
+    {
+      "name": "audit",
+      "run": "{py} {scripts}/l10n_audit.py {table} --glossary 03_translation/glossary.csv --report 08_qa/audit/audit.md --issues 08_qa/audit/issues.csv",
+      "note": "لازم 0 ERROR قبل أي حقن"
+    },
+    {
+      "name": "shape",
+      "modes": [
+        "visual",
+        "forms",
+        "reorder",
+        "wrap"
+      ],
+      "run": "{py} {scripts}/ar_shape.py --mode {mode} --csv {table} --column target -o 06_build/text/build.csv",
+      "note": "للمحركات اللي ما تشكل (قرار المرحلة C). أضف --wrap-px/--font/--size إذا تلف بنفسك"
+    },
+    {
+      "name": "pass_logical",
+      "modes": [
+        "logical"
+      ],
+      "run": "@copy {table} 06_build/text/build.csv",
+      "note": "المحرك يشكل بنفسه: النص يبقى منطقي"
+    },
+    {
+      "name": "inject",
+      "enabled": false,
+      "run": "<أداة الحقن الخاصة بالمحرك: تقرأ 06_build/text/build.csv وتكتب في 07_patch/>"
+    }
+  ],
+  "paths": {
+    "game_dir": "/home/kaito/.local/share/Steam/steamapps/common/BioShock Remastered",
+    "scripts": "tools/vendor/game-arabization"
+  },
+  "releases": []
+}

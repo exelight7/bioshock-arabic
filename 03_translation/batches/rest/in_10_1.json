@@ -1,0 +1,422 @@
+[
+{
+"key": "ShockDesignerClasses.int::Hyd_Ry_FlavorE::Entry#0",
+"source": "Gregory, don't come whining to me about market forces. And don't expect me to punish citizens for showing a little initiative. If you don't like what Fontaine is doing, well, I suggest you find a way to offer a better product. ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Ry_FlavorE::RelevantLevel#0",
+"source": "Arcadia -- Farmer's Market",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Ry_FlavorE::CreatorFriendlyName#0",
+"source": "Andrew Ryan",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Ry_FlavorE::FriendlyName#0",
+"source": "Offer A Better Product",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Ry_FlavorG::Entry#0",
+"source": "All citizens are reminded that public gatherings of more than four people now require a permit. Gathering Permits can be obtained from 9-10 AM at the Permitting counter in Central Administration.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Ry_FlavorG::RelevantLevel#0",
+"source": "Arcadia -- Farmer's Market",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Ry_FlavorG::CreatorFriendlyName#0",
+"source": "Andrew Ryan",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Ry_FlavorG::FriendlyName#0",
+"source": "Gathering Permits",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Ry_MindControlBadGood::Entry#0",
+"source": "Doctor Suchong, frankly, I'm shocked by your proposal. If we were to modify the structure of our commercial plasmid line as you propose, to have them make the user vulnerable to mental suggestion through pheromones, would we not be able to effectively control the actions of the citizens of Rapture? Free will is the cornerstone of this city. The thought of sacrificing it is abhorrent. However...we are indeed in a time of war. If Atlas and his bandits have their way, will they not turn us into slaves? And what will become of free will then? Desperate times call for desperate measures. ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Ry_MindControlBadGood::RelevantLevel#0",
+"source": "Arcadia -- Farmer's Market",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Ry_MindControlBadGood::CreatorFriendlyName#0",
+"source": "Andrew Ryan",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Ry_MindControlBadGood::FriendlyName#0",
+"source": "Desperate Times",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Ry_StartAmbush::Entry#0",
+"source": "It seems Julie's death didn't provide a clear enough lesson to you. Perhaps this will suffice.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Ry_StartAmbush::RelevantLevel#0",
+"source": "Arcadia -- Farmer's Market",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Ry_StartAmbush::CreatorFriendlyName#0",
+"source": "Andrew Ryan",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Ry_StartAmbush::FriendlyName#0",
+"source": "A Lesson",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Ry_TauntA::Entry#0",
+"source": "Don't fight the inevitable. You'll run out of oxygen soon, and then you'll just go to sleep. ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Ry_TauntA::RelevantLevel#0",
+"source": "Arcadia -- Farmer's Market",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Ry_TauntA::CreatorFriendlyName#0",
+"source": "Andrew Ryan",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Ry_TauntA::FriendlyName#0",
+"source": "Go To Sleep",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Td_RecipeHintB::Entry#0",
+"source": "Julie, my dear, I am trying to run a business here. You wanna spend time with my honey bees, well, I'm gonna have to start charging you for the pleasure. If I come out one more time and find you lolling out there amongst my hives, I'm grabbing my shotgun. As to your question, yes, my days in beekeeping school are a blur, but I do seem to remember something about that enzyme you keep blabbing on about.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Td_RecipeHintB::RelevantLevel#0",
+"source": "Arcadia -- Farmer's Market",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Td_RecipeHintB::CreatorFriendlyName#0",
+"source": "Tasha Denu",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Td_RecipeHintB::FriendlyName#0",
+"source": "Bee Enzyme",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Tn_AdamExplanation::Entry#0",
+"source": "Adam acts like a benign cancer, destroying native cells and replacing them with unstable stem versions. While this very instability is what gives it its amazing properties, it is also what causes the cosmetic and mental damage. You need more and more Adam just to keep back the tide. From a medical standpoint, this is catastrophic. From a business standpoint, well...Fontaine sees the possibilities...",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Tn_AdamExplanation::RelevantLevel#0",
+"source": "Arcadia -- Farmer's Market",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Tn_AdamExplanation::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Tn_AdamExplanation::FriendlyName#0",
+"source": "Adam Explained",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Tn_TenStoryA::Entry#0",
+"source": "The augmentation procedure is a success. The slugs alone could not provide enough Adam for serious work. But combined with the host...now we have something. The slug is embedded in the lining of the host's stomach and after the host feeds we induce regurgitation, and then we have twenty, thirty times yield of usable Adam. The problem now is the shortage of hosts. Fontaine says, 'Patience, Tenenbaum. Soon the first home for Little Sisters will open, and that problem will be solved... ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Tn_TenStoryA::RelevantLevel#0",
+"source": "Arcadia -- Farmer's Market",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Tn_TenStoryA::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Tn_TenStoryA::FriendlyName#0",
+"source": "Mass Producing Adam",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Tn_TenStoryB::Entry#0",
+"source": "What makes something like me? I look at genes all day long, and never do I see the blueprint of sin. I could blame the Germans, but in truth, I did not find tormentors in the Prison Camp, but kindred spirits. These children I brutalized have awoken something inside that for most is beautiful and natural, but in me, is an abomination...my maternal instinct.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Tn_TenStoryB::RelevantLevel#0",
+"source": "Arcadia -- Farmer's Market",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Tn_TenStoryB::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Tn_TenStoryB::FriendlyName#0",
+"source": "Maternal Instinct",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Tn_TenStoryC::Entry#0",
+"source": "One of the children came and sat in my lap. I push her off, I shout, 'Get away from me!' I can see the Adam oozing out of the corner of her mouth, thick and green. Her filthy hair hanging in her face, dirty clothes, and that dead glow in her eye... I feel ...hatred, like I never felt before, in my chest. Bitter, burning, fury. I can barely breathe. And suddenly, I know, it is not this child I hate.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Tn_TenStoryC::RelevantLevel#0",
+"source": "Arcadia -- Farmer's Market",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Tn_TenStoryC::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Tn_TenStoryC::FriendlyName#0",
+"source": "Hatred",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Tn_TenStoryD::Entry#0",
+"source": "The children must remain functional to be effective producers of Adam. I had hoped we place them into vegetative state, so they would be more pliable. I find being around them very uncomfortable. Even with those things implanted in their bellies, they are still children. They play, and sing. Sometimes they look at me, and they don't stop. Sometimes they smile.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Tn_TenStoryD::RelevantLevel#0",
+"source": "Arcadia -- Farmer's Market",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Tn_TenStoryD::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Tn_TenStoryD::FriendlyName#0",
+"source": "Functional Children",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::IcicleAssaultThree::FlavorDescription#0",
+"source": "Freeze even the toughest foe in his tracks with Winter Blast 3, the ultimate in stopping power!",
+"file": "ShockDesignerClasses.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::IcicleAssaultThree::Description#0",
+"source": "The ultimate in FREEZING attacks.\\nLasts longer than any other.",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::IcicleAssaultThree::FriendlyName#0",
+"source": "Winter Blast 3",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::IcicleAssaultTwo::FlavorDescription#0",
+"source": "Foes coming out of deep freeze? Make sure they stay on ice with Winter Blast 2!",
+"file": "ShockDesignerClasses.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::IcicleAssaultTwo::Description#0",
+"source": "FREEZES for longer.\\nGives more time to shatter the frozen enemy.",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::IcicleAssaultTwo::FriendlyName#0",
+"source": "Winter Blast 2",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::IncinerationThree::FlavorDescription#0",
+"source": "Incineration 3: The hottest plasmid of the year!",
+"file": "ShockDesignerClasses.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::IncinerationThree::Description#0",
+"source": "The HOTTEST incinerate of all.  Repeated use increases heat. \\nSpicy!",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::IncinerationThree::FriendlyName#0",
+"source": "Incinerate! 3",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::IncinerationTwo::FlavorDescription#0",
+"source": "Incineration 2: Make your hotfoot even hotter!",
+"file": "ShockDesignerClasses.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::IncinerationTwo::Description#0",
+"source": "Sets objects and creatures ON FIRE.  Repeated use increases heat.\\nEXTRA HOT!",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::IncinerationTwo::FriendlyName#0",
+"source": "Incinerate! 2",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::IncinerationZero::Description#0",
+"source": "<b>Use: </b>Sets objects and creatures on fire, and does 60 points of heat damage.\\n<b>EVE cost:</b> 12\\n\\nIncineration: when it absolutely positively has to erupt in flames, don't wait -- Incinerate!",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::IncinerationZero::FriendlyName#0",
+"source": "Temporary Incinerate!",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::IncineratorSwitch::FriendlyName#0",
+"source": "Furnace Control",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::InsectSwarmPlasmidThree::FlavorDescription#0",
+"source": "Insect Swarm 3-It stings! (Warning: not recommended for users with allergies, asthma, or heart conditions.)",
+"file": "ShockDesignerClasses.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+}
+]

@@ -1,0 +1,2879 @@
+[
+{
+"key": "0-lighthouse.int::LevelInfo0::Title#0",
+"source": "The Crash Site",
+"file": "0-lighthouse.int",
+"name": "Title",
+"kind": "quoted"
+},
+{
+"key": "0-lighthouse.int::LevelInfo0::LabelFictionalMapName#0",
+"source": "The Crash Site",
+"file": "0-lighthouse.int",
+"name": "LabelFictionalMapName",
+"kind": "quoted"
+},
+{
+"key": "0-lighthouse.int::LevelSummary::Title#0",
+"source": "The Crash Site",
+"file": "0-lighthouse.int",
+"name": "Title",
+"kind": "quoted"
+},
+{
+"key": "1-Medical.int::ActionDisplayMapHUDRegion1::MapHUDRegionDescription#0",
+"source": "        Get Message Value",
+"file": "1-Medical.int",
+"name": "MapHUDRegionDescription",
+"kind": "quoted"
+},
+{
+"key": "1-Medical.int::DoorSwitch3::FriendlyName#0",
+"source": "Door Control",
+"file": "1-Medical.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "1-Medical.int::LevelInfo0::Title#0",
+"source": "Medical Pavilion",
+"file": "1-Medical.int",
+"name": "Title",
+"kind": "quoted"
+},
+{
+"key": "1-Medical.int::LevelInfo0::MapHUDRegions#0",
+"source": "Medical Pavilion Foyer",
+"file": "1-Medical.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "1-Medical.int::LevelInfo0::MapHUDRegions#1",
+"source": "Surgical Foyer",
+"file": "1-Medical.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "1-Medical.int::LevelInfo0::MapHUDRegions#2",
+"source": "Emergency Access",
+"file": "1-Medical.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "1-Medical.int::LevelInfo0::MapHUDRegions#3",
+"source": "Dandy Dental",
+"file": "1-Medical.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "1-Medical.int::LevelInfo0::MapHUDRegions#4",
+"source": "Painless Dental",
+"file": "1-Medical.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "1-Medical.int::LevelInfo0::MapHUDRegions#5",
+"source": "Chompers Dental",
+"file": "1-Medical.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "1-Medical.int::LevelInfo0::MapHUDRegions#6",
+"source": "Surgical Savings",
+"file": "1-Medical.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "1-Medical.int::LevelInfo0::MapHUDRegions#7",
+"source": "Aesthetic Ideals",
+"file": "1-Medical.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "1-Medical.int::LevelInfo0::MapHUDRegions#8",
+"source": "Twilight Fields",
+"file": "1-Medical.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "1-Medical.int::LevelInfo0::MapHUDRegions#9",
+"source": "Kure All",
+"file": "1-Medical.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "1-Medical.int::LevelInfo0::MapHUDRegions#10",
+"source": "Eternal Flame",
+"file": "1-Medical.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "1-Medical.int::LevelInfo0::LabelFictionalMapName#0",
+"source": "Medical Pavilion",
+"file": "1-Medical.int",
+"name": "LabelFictionalMapName",
+"kind": "quoted"
+},
+{
+"key": "1-Medical.int::LevelSummary::Title#0",
+"source": "Medical Pavilion",
+"file": "1-Medical.int",
+"name": "Title",
+"kind": "quoted"
+},
+{
+"key": "1-Medical.int::Med_MedicalGateSwitch1::FriendlyName#0",
+"source": "Emergency Access Control",
+"file": "1-Medical.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "1-Medical.int::Med_MedicalGateSwitch1::UseVerbText#0",
+"source": "USE",
+"file": "1-Medical.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "1-Medical.int::Switch0::FriendlyName#0",
+"source": "Ball Launcher Switch",
+"file": "1-Medical.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "1-Medical.int::Switch0::UseVerbText#0",
+"source": "USE",
+"file": "1-Medical.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "1-Medical.int::TenenbaumPresent0::FriendlyName#0",
+"source": "Gift",
+"file": "1-Medical.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "1-Medical.int::TenenbaumPresent0::UseVerbText#0",
+"source": "SEARCH",
+"file": "1-Medical.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "1-Medical.int::DoctorSteinman::friendlyname#0",
+"source": "Dr. Steinman",
+"file": "1-Medical.int",
+"name": "friendlyname",
+"kind": "quoted"
+},
+{
+"key": "1-welcome.int::ActionDisplayMapHUDRegion0::MapHUDRegionDescription#0",
+"source": "        Get Message Value",
+"file": "1-welcome.int",
+"name": "MapHUDRegionDescription",
+"kind": "quoted"
+},
+{
+"key": "1-welcome.int::Balloons1::FriendlyName#0",
+"source": "Unknown Item",
+"file": "1-welcome.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "1-welcome.int::Balloons1::UseVerbText#0",
+"source": "USE",
+"file": "1-welcome.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "1-welcome.int::Balloons2::FriendlyName#0",
+"source": "Unknown Item",
+"file": "1-welcome.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "1-welcome.int::Balloons2::UseVerbText#0",
+"source": "USE",
+"file": "1-welcome.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "1-welcome.int::Balloons3::FriendlyName#0",
+"source": "Unknown Item",
+"file": "1-welcome.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "1-welcome.int::Balloons3::UseVerbText#0",
+"source": "USE",
+"file": "1-welcome.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "1-welcome.int::DeadCatContainer0::FriendlyName#0",
+"source": "Unknown Item",
+"file": "1-welcome.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "1-welcome.int::DeadCatContainer0::UseVerbText#0",
+"source": "USE",
+"file": "1-welcome.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "1-welcome.int::DoorSwitch1::FriendlyName#0",
+"source": "Door Control",
+"file": "1-welcome.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "1-welcome.int::LevelInfo0::Title#0",
+"source": "Welcome to Rapture",
+"file": "1-welcome.int",
+"name": "Title",
+"kind": "quoted"
+},
+{
+"key": "1-welcome.int::LevelInfo0::MapHUDRegions#0",
+"source": "Kashmir Restaurant",
+"file": "1-welcome.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "1-welcome.int::LevelInfo0::MapHUDRegions#1",
+"source": "Footlight Theater",
+"file": "1-welcome.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "1-welcome.int::LevelInfo0::LabelFictionalMapName#0",
+"source": "Welcome to Rapture",
+"file": "1-welcome.int",
+"name": "LabelFictionalMapName",
+"kind": "quoted"
+},
+{
+"key": "1-welcome.int::LevelSummary::Title#0",
+"source": "Welcome to Rapture",
+"file": "1-welcome.int",
+"name": "Title",
+"kind": "quoted"
+},
+{
+"key": "1-welcome.int::LoadRoomDoor1::FriendlyName#0",
+"source": "To Medical Pavilion",
+"file": "1-welcome.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "1-welcome.int::LoadRoomDoor1::UseVerbText#0",
+"source": "USE",
+"file": "1-welcome.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "1-welcome.int::Wel_RadioPickup0::FriendlyName#0",
+"source": "Radio",
+"file": "1-welcome.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "1-welcome.int::Wel_RadioPickup0::UseVerbText#0",
+"source": "Pick Up",
+"file": "1-welcome.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "2-Fisheries.int::ActionDisplayMapHUDRegion39::MapHUDRegionDescription#0",
+"source": "        Get Message Value",
+"file": "2-Fisheries.int",
+"name": "MapHUDRegionDescription",
+"kind": "quoted"
+},
+{
+"key": "2-Fisheries.int::DoorSwitch2::FriendlyName#0",
+"source": "Door Control",
+"file": "2-Fisheries.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "2-Fisheries.int::DoorSwitch3::FriendlyName#0",
+"source": "Door Control",
+"file": "2-Fisheries.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "2-Fisheries.int::DoorSwitch4::FriendlyName#0",
+"source": "Door Control",
+"file": "2-Fisheries.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "2-Fisheries.int::LevelInfo0::Title#0",
+"source": "Neptune's Bounty",
+"file": "2-Fisheries.int",
+"name": "Title",
+"kind": "quoted"
+},
+{
+"key": "2-Fisheries.int::LevelInfo0::MapHUDRegions#0",
+"source": "Lower Wharf",
+"file": "2-Fisheries.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "2-Fisheries.int::LevelInfo0::MapHUDRegions#1",
+"source": "Upper Wharf",
+"file": "2-Fisheries.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "2-Fisheries.int::LevelInfo0::MapHUDRegions#2",
+"source": "The Fighting Mcdonagh's Tavern",
+"file": "2-Fisheries.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "2-Fisheries.int::LevelInfo0::MapHUDRegions#3",
+"source": "Jet Postal",
+"file": "2-Fisheries.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "2-Fisheries.int::LevelInfo0::MapHUDRegions#4",
+"source": "WharfMaster's Office",
+"file": "2-Fisheries.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "2-Fisheries.int::LevelInfo0::MapHUDRegions#5",
+"source": "Fontaine Fisheries",
+"file": "2-Fisheries.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "2-Fisheries.int::LevelInfo0::MapHUDRegions#6",
+"source": "Rapture Metro, Neptune's Bounty",
+"file": "2-Fisheries.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "2-Fisheries.int::LevelInfo0::LabelFictionalMapName#0",
+"source": "Neptune's Bounty",
+"file": "2-Fisheries.int",
+"name": "LabelFictionalMapName",
+"kind": "quoted"
+},
+{
+"key": "2-Fisheries.int::LevelSummary::Title#0",
+"source": "Neptune's Bounty",
+"file": "2-Fisheries.int",
+"name": "Title",
+"kind": "quoted"
+},
+{
+"key": "2-Fisheries.int::TenenbaumPresent0::FriendlyName#0",
+"source": "Gift",
+"file": "2-Fisheries.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "2-Fisheries.int::TenenbaumPresent0::UseVerbText#0",
+"source": "SEARCH",
+"file": "2-Fisheries.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "2-Fisheries.int::TurnstileCoinslot1::FriendlyName#0",
+"source": "A Bathroom Stall",
+"file": "2-Fisheries.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "2-Fisheries.int::TurnstileCoinslot1::UseVerbText#0",
+"source": "Insert 5 Credits",
+"file": "2-Fisheries.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "2-Fisheries.int::TurnstileCoinslot2::FriendlyName#0",
+"source": "A Bathroom Stall",
+"file": "2-Fisheries.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "2-Fisheries.int::TurnstileCoinslot2::UseVerbText#0",
+"source": "Insert 5 Credits",
+"file": "2-Fisheries.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "2-Fisheries.int::dyn_Beer_Crate11::FriendlyName#0",
+"source": "Smuggler's Crate",
+"file": "2-Fisheries.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "2-Fisheries.int::dyn_Beer_Crate11::UseVerbText#0",
+"source": "SEARCH",
+"file": "2-Fisheries.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "2-Fisheries.int::dyn_Beer_Crate12::FriendlyName#0",
+"source": "Smuggler's Crate",
+"file": "2-Fisheries.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "2-Fisheries.int::dyn_Beer_Crate12::UseVerbText#0",
+"source": "SEARCH",
+"file": "2-Fisheries.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "2-Fisheries.int::dyn_Beer_Crate13::FriendlyName#0",
+"source": "Smuggler's Crate",
+"file": "2-Fisheries.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "2-Fisheries.int::dyn_Beer_Crate13::UseVerbText#0",
+"source": "SEARCH",
+"file": "2-Fisheries.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "2-Fisheries.int::dyn_Beer_Crate14::FriendlyName#0",
+"source": "Smuggler's Crate",
+"file": "2-Fisheries.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "2-Fisheries.int::dyn_Beer_Crate14::UseVerbText#0",
+"source": "SEARCH",
+"file": "2-Fisheries.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "2-Fisheries.int::dyn_Beer_Crate15::FriendlyName#0",
+"source": "Smuggler's Crate",
+"file": "2-Fisheries.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "2-Fisheries.int::dyn_Beer_Crate15::UseVerbText#0",
+"source": "SEARCH",
+"file": "2-Fisheries.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "2-Fisheries.int::dyn_Beer_Crate16::FriendlyName#0",
+"source": "Smuggler's Crate",
+"file": "2-Fisheries.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "2-Fisheries.int::dyn_Beer_Crate16::UseVerbText#0",
+"source": "SEARCH",
+"file": "2-Fisheries.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "2-Fisheries.int::dyn_Beer_Crate17::FriendlyName#0",
+"source": "Smuggler's Crate",
+"file": "2-Fisheries.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "2-Fisheries.int::dyn_Beer_Crate17::UseVerbText#0",
+"source": "SEARCH",
+"file": "2-Fisheries.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "2-Fisheries.int::dyn_Beer_Crate18::FriendlyName#0",
+"source": "Smuggler's Crate",
+"file": "2-Fisheries.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "2-Fisheries.int::dyn_Beer_Crate18::UseVerbText#0",
+"source": "SEARCH",
+"file": "2-Fisheries.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "2-Fisheries.int::dyn_Beer_Crate19::FriendlyName#0",
+"source": "Smuggler's Crate",
+"file": "2-Fisheries.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "2-Fisheries.int::dyn_Beer_Crate19::UseVerbText#0",
+"source": "SEARCH",
+"file": "2-Fisheries.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "2-Fisheries.int::dyn_Beer_Crate20::FriendlyName#0",
+"source": "Smuggler's Crate",
+"file": "2-Fisheries.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "2-Fisheries.int::dyn_Beer_Crate20::UseVerbText#0",
+"source": "SEARCH",
+"file": "2-Fisheries.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "2-Subbay.int::ActionDisplayMapHUDRegion26::MapHUDRegionDescription#0",
+"source": "        Get Message Value",
+"file": "2-Subbay.int",
+"name": "MapHUDRegionDescription",
+"kind": "quoted"
+},
+{
+"key": "2-Subbay.int::LevelInfo0::Title#0",
+"source": "Smugglers' Hideout",
+"file": "2-Subbay.int",
+"name": "Title",
+"kind": "quoted"
+},
+{
+"key": "2-Subbay.int::LevelInfo0::MapHUDRegions#0",
+"source": "Submarine Bay",
+"file": "2-Subbay.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "2-Subbay.int::LevelInfo0::LabelFictionalMapName#0",
+"source": "Smugglers' Hideout",
+"file": "2-Subbay.int",
+"name": "LabelFictionalMapName",
+"kind": "quoted"
+},
+{
+"key": "2-Subbay.int::LevelSummary::Title#0",
+"source": "Smugglers' Hideout",
+"file": "2-Subbay.int",
+"name": "Title",
+"kind": "quoted"
+},
+{
+"key": "3-arcadia.int::ActionDisplayMapHUDRegion0::MapHUDRegionDescription#0",
+"source": "        Get Message Value",
+"file": "3-arcadia.int",
+"name": "MapHUDRegionDescription",
+"kind": "quoted"
+},
+{
+"key": "3-arcadia.int::LevelInfo0::Title#0",
+"source": "Arcadia",
+"file": "3-arcadia.int",
+"name": "Title",
+"kind": "quoted"
+},
+{
+"key": "3-arcadia.int::LevelInfo0::MapHUDRegions#0",
+"source": "Langford Labs",
+"file": "3-arcadia.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "3-arcadia.int::LevelInfo0::MapHUDRegions#1",
+"source": "Tea Garden",
+"file": "3-arcadia.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "3-arcadia.int::LevelInfo0::MapHUDRegions#2",
+"source": "Arcadia Glens",
+"file": "3-arcadia.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "3-arcadia.int::LevelInfo0::MapHUDRegions#3",
+"source": "Tree Farm",
+"file": "3-arcadia.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "3-arcadia.int::LevelInfo0::MapHUDRegions#4",
+"source": "Waterfall Grottos",
+"file": "3-arcadia.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "3-arcadia.int::LevelInfo0::MapHUDRegions#5",
+"source": "Rolling Hills",
+"file": "3-arcadia.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "3-arcadia.int::LevelInfo0::MapHUDRegions#6",
+"source": "Rapture Metro, Arcadia",
+"file": "3-arcadia.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "3-arcadia.int::LevelInfo0::LabelFictionalMapName#0",
+"source": "Arcadia",
+"file": "3-arcadia.int",
+"name": "LabelFictionalMapName",
+"kind": "quoted"
+},
+{
+"key": "3-arcadia.int::LevelSummary::Title#0",
+"source": "Arcadia",
+"file": "3-arcadia.int",
+"name": "Title",
+"kind": "quoted"
+},
+{
+"key": "3-arcadia.int::cohens_collection_ad_unlit_shader::Subtitle#0",
+"source": "Cohen's Collection",
+"file": "3-arcadia.int",
+"name": "Subtitle",
+"kind": "quoted"
+},
+{
+"key": "3-arcadia.int::TenenbaumPresent0::FriendlyName#0",
+"source": "Gift",
+"file": "3-arcadia.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "3-arcadia.int::TenenbaumPresent0::UseVerbText#0",
+"source": "SEARCH",
+"file": "3-arcadia.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "3-market.int::ActionDisplayMapHUDRegion6::MapHUDRegionDescription#0",
+"source": "        Get Message Value",
+"file": "3-market.int",
+"name": "MapHUDRegionDescription",
+"kind": "quoted"
+},
+{
+"key": "3-market.int::DeadCatContainer0::FriendlyName#0",
+"source": "Unknown Item",
+"file": "3-market.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "3-market.int::DeadCatContainer0::UseVerbText#0",
+"source": "USE",
+"file": "3-market.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "3-market.int::LevelInfo0::Title#0",
+"source": "Farmer's Market",
+"file": "3-market.int",
+"name": "Title",
+"kind": "quoted"
+},
+{
+"key": "3-market.int::LevelInfo0::MapHUDRegions#0",
+"source": "Farmer's Market",
+"file": "3-market.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "3-market.int::LevelInfo0::MapHUDRegions#1",
+"source": "Silverwing Apiary",
+"file": "3-market.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "3-market.int::LevelInfo0::MapHUDRegions#2",
+"source": "Worley Winery",
+"file": "3-market.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "3-market.int::LevelInfo0::LabelFictionalMapName#0",
+"source": "Farmer's Market",
+"file": "3-market.int",
+"name": "LabelFictionalMapName",
+"kind": "quoted"
+},
+{
+"key": "3-market.int::LevelSummary::Title#0",
+"source": "Farmer's Market",
+"file": "3-market.int",
+"name": "Title",
+"kind": "quoted"
+},
+{
+"key": "3-market.int::TenenbaumPresent0::FriendlyName#0",
+"source": "Gift",
+"file": "3-market.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "3-market.int::TenenbaumPresent0::UseVerbText#0",
+"source": "SEARCH",
+"file": "3-market.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::ActionDisplayMapHUDRegion0::MapHUDRegionDescription#0",
+"source": "        Get Message Value",
+"file": "4-recreation.int",
+"name": "MapHUDRegionDescription",
+"kind": "unquoted"
+},
+{
+"key": "4-recreation.int::ActionPrintClientMessage0::MessageText#0",
+"source": "You have no ADAM.",
+"file": "4-recreation.int",
+"name": "MessageText",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Desk0::FriendlyName#0",
+"source": "Container",
+"file": "4-recreation.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Desk0::UseVerbText#0",
+"source": "SEARCH",
+"file": "4-recreation.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Desk1::FriendlyName#0",
+"source": "Container",
+"file": "4-recreation.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Desk1::UseVerbText#0",
+"source": "SEARCH",
+"file": "4-recreation.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::LevelInfo0::Title#0",
+"source": "Fort Frolic",
+"file": "4-recreation.int",
+"name": "Title",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::LevelInfo0::MapHUDRegions#0",
+"source": "Rapture Metro, Fort Frolic",
+"file": "4-recreation.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::LevelInfo0::MapHUDRegions#1",
+"source": "The Atrium",
+"file": "4-recreation.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::LevelInfo0::MapHUDRegions#2",
+"source": "Cohen's Collection",
+"file": "4-recreation.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::LevelInfo0::MapHUDRegions#3",
+"source": "Southern Mall",
+"file": "4-recreation.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::LevelInfo0::MapHUDRegions#4",
+"source": "Sophia Salon",
+"file": "4-recreation.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::LevelInfo0::MapHUDRegions#5",
+"source": "Cocktail Lounge",
+"file": "4-recreation.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::LevelInfo0::MapHUDRegions#6",
+"source": "Le Marquis D'Epoque Tobacco",
+"file": "4-recreation.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::LevelInfo0::MapHUDRegions#7",
+"source": "Fleet Hall Theater",
+"file": "4-recreation.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::LevelInfo0::MapHUDRegions#8",
+"source": "Frozen Tunnel",
+"file": "4-recreation.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::LevelInfo0::MapHUDRegions#9",
+"source": "Poseidon Plaza",
+"file": "4-recreation.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::LevelInfo0::MapHUDRegions#10",
+"source": "Sinclair Spirits",
+"file": "4-recreation.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::LevelInfo0::MapHUDRegions#11",
+"source": "Robertson's Tobaccoria",
+"file": "4-recreation.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::LevelInfo0::MapHUDRegions#12",
+"source": "Eve's Garden",
+"file": "4-recreation.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::LevelInfo0::MapHUDRegions#13",
+"source": "Pharaoh's Fortune Casino",
+"file": "4-recreation.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::LevelInfo0::MapHUDRegions#14",
+"source": "Rapture Records",
+"file": "4-recreation.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::LevelInfo0::MapHUDRegions#15",
+"source": "Sir-Prize",
+"file": "4-recreation.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::LevelInfo0::LabelFictionalMapName#0",
+"source": "Fort Frolic",
+"file": "4-recreation.int",
+"name": "LabelFictionalMapName",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::LevelSummary::Title#0",
+"source": "Fort Frolic",
+"file": "4-recreation.int",
+"name": "Title",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Rec_BabyJaneCrawler10::FriendlyName#0",
+"source": "Corpse",
+"file": "4-recreation.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Rec_BabyJaneCrawler10::UseVerbText#0",
+"source": "SEARCH",
+"file": "4-recreation.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Rec_BabyJaneCrawler13::FriendlyName#0",
+"source": "Corpse",
+"file": "4-recreation.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Rec_BabyJaneCrawler13::UseVerbText#0",
+"source": "SEARCH",
+"file": "4-recreation.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Rec_BabyJaneCrawler16::FriendlyName#0",
+"source": "Corpse",
+"file": "4-recreation.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Rec_BabyJaneCrawler16::UseVerbText#0",
+"source": "SEARCH",
+"file": "4-recreation.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Rec_BabyJaneCrawler18::FriendlyName#0",
+"source": "Corpse",
+"file": "4-recreation.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Rec_BabyJaneCrawler18::UseVerbText#0",
+"source": "SEARCH",
+"file": "4-recreation.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Rec_BabyJaneCrawler2::FriendlyName#0",
+"source": "Corpse",
+"file": "4-recreation.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Rec_BabyJaneCrawler2::UseVerbText#0",
+"source": "SEARCH",
+"file": "4-recreation.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Rec_BabyJaneCrawler22::FriendlyName#0",
+"source": "Corpse",
+"file": "4-recreation.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Rec_BabyJaneCrawler22::UseVerbText#0",
+"source": "SEARCH",
+"file": "4-recreation.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Rec_BabyJaneCrawler27::FriendlyName#0",
+"source": "Corpse",
+"file": "4-recreation.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Rec_BabyJaneCrawler27::UseVerbText#0",
+"source": "SEARCH",
+"file": "4-recreation.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Rec_BabyJaneCrawler28::FriendlyName#0",
+"source": "Corpse",
+"file": "4-recreation.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Rec_BabyJaneCrawler28::UseVerbText#0",
+"source": "SEARCH",
+"file": "4-recreation.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Rec_BabyJaneCrawler29::FriendlyName#0",
+"source": "Corpse",
+"file": "4-recreation.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Rec_BabyJaneCrawler29::UseVerbText#0",
+"source": "SEARCH",
+"file": "4-recreation.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Rec_BabyJaneCrawler3::FriendlyName#0",
+"source": "Corpse",
+"file": "4-recreation.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Rec_BabyJaneCrawler3::UseVerbText#0",
+"source": "SEARCH",
+"file": "4-recreation.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Rec_BabyJaneCrawler30::FriendlyName#0",
+"source": "Corpse",
+"file": "4-recreation.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Rec_BabyJaneCrawler30::UseVerbText#0",
+"source": "SEARCH",
+"file": "4-recreation.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Rec_BabyJaneCrawler31::FriendlyName#0",
+"source": "Corpse",
+"file": "4-recreation.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Rec_BabyJaneCrawler31::UseVerbText#0",
+"source": "SEARCH",
+"file": "4-recreation.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Rec_BabyJaneCrawler32::FriendlyName#0",
+"source": "Corpse",
+"file": "4-recreation.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Rec_BabyJaneCrawler32::UseVerbText#0",
+"source": "SEARCH",
+"file": "4-recreation.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Rec_BabyJaneCrawler33::FriendlyName#0",
+"source": "Corpse",
+"file": "4-recreation.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Rec_BabyJaneCrawler33::UseVerbText#0",
+"source": "SEARCH",
+"file": "4-recreation.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Rec_BabyJaneCrawler34::FriendlyName#0",
+"source": "Corpse",
+"file": "4-recreation.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Rec_BabyJaneCrawler34::UseVerbText#0",
+"source": "SEARCH",
+"file": "4-recreation.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Rec_BabyJaneCrawler35::FriendlyName#0",
+"source": "Corpse",
+"file": "4-recreation.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Rec_BabyJaneCrawler35::UseVerbText#0",
+"source": "SEARCH",
+"file": "4-recreation.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Rec_BabyJaneCrawler36::FriendlyName#0",
+"source": "Corpse",
+"file": "4-recreation.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Rec_BabyJaneCrawler36::UseVerbText#0",
+"source": "SEARCH",
+"file": "4-recreation.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Rec_BabyJaneCrawler37::FriendlyName#0",
+"source": "Corpse",
+"file": "4-recreation.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Rec_BabyJaneCrawler37::UseVerbText#0",
+"source": "SEARCH",
+"file": "4-recreation.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Rec_BabyJaneCrawler4::FriendlyName#0",
+"source": "Corpse",
+"file": "4-recreation.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Rec_BabyJaneCrawler4::UseVerbText#0",
+"source": "SEARCH",
+"file": "4-recreation.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Rec_BabyJaneCrawler45::FriendlyName#0",
+"source": "Corpse",
+"file": "4-recreation.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Rec_BabyJaneCrawler45::UseVerbText#0",
+"source": "SEARCH",
+"file": "4-recreation.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Rec_BabyJaneCrawler46::FriendlyName#0",
+"source": "Corpse",
+"file": "4-recreation.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Rec_BabyJaneCrawler46::UseVerbText#0",
+"source": "SEARCH",
+"file": "4-recreation.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Rec_BabyJaneCrawler48::FriendlyName#0",
+"source": "Corpse",
+"file": "4-recreation.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Rec_BabyJaneCrawler48::UseVerbText#0",
+"source": "SEARCH",
+"file": "4-recreation.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Rec_BabyJaneCrawler49::FriendlyName#0",
+"source": "Corpse",
+"file": "4-recreation.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Rec_BabyJaneCrawler49::UseVerbText#0",
+"source": "SEARCH",
+"file": "4-recreation.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Rec_BabyJaneCrawler5::FriendlyName#0",
+"source": "Corpse",
+"file": "4-recreation.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Rec_BabyJaneCrawler5::UseVerbText#0",
+"source": "SEARCH",
+"file": "4-recreation.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Rec_BabyJaneCrawler50::FriendlyName#0",
+"source": "Corpse",
+"file": "4-recreation.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Rec_BabyJaneCrawler50::UseVerbText#0",
+"source": "SEARCH",
+"file": "4-recreation.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Rec_BabyJaneCrawler51::FriendlyName#0",
+"source": "Corpse",
+"file": "4-recreation.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Rec_BabyJaneCrawler51::UseVerbText#0",
+"source": "SEARCH",
+"file": "4-recreation.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Rec_BabyJaneCrawler52::FriendlyName#0",
+"source": "Corpse",
+"file": "4-recreation.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Rec_BabyJaneCrawler52::UseVerbText#0",
+"source": "SEARCH",
+"file": "4-recreation.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Rec_BabyJaneCrawler53::FriendlyName#0",
+"source": "Corpse",
+"file": "4-recreation.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Rec_BabyJaneCrawler53::UseVerbText#0",
+"source": "SEARCH",
+"file": "4-recreation.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Rec_BabyJaneCrawler54::FriendlyName#0",
+"source": "Corpse",
+"file": "4-recreation.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Rec_BabyJaneCrawler54::UseVerbText#0",
+"source": "SEARCH",
+"file": "4-recreation.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Rec_BabyJaneCrawler55::FriendlyName#0",
+"source": "Corpse",
+"file": "4-recreation.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Rec_BabyJaneCrawler55::UseVerbText#0",
+"source": "SEARCH",
+"file": "4-recreation.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Rec_BabyJaneCrawler56::FriendlyName#0",
+"source": "Corpse",
+"file": "4-recreation.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Rec_BabyJaneCrawler56::UseVerbText#0",
+"source": "SEARCH",
+"file": "4-recreation.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Rec_BabyJaneCrawler6::FriendlyName#0",
+"source": "Corpse",
+"file": "4-recreation.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Rec_BabyJaneCrawler6::UseVerbText#0",
+"source": "SEARCH",
+"file": "4-recreation.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Rec_BabyJaneCrawler7::FriendlyName#0",
+"source": "Corpse",
+"file": "4-recreation.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Rec_BabyJaneCrawler7::UseVerbText#0",
+"source": "SEARCH",
+"file": "4-recreation.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Rec_BabyJaneCrawler8::FriendlyName#0",
+"source": "Corpse",
+"file": "4-recreation.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Rec_BabyJaneCrawler8::UseVerbText#0",
+"source": "SEARCH",
+"file": "4-recreation.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::SecurityCrate_Safe3::HackingSuccessFeedbackText#0",
+"source": "RESULT OF SUCCESSFUL HACK: Safe becomes unlocked.",
+"file": "4-recreation.int",
+"name": "HackingSuccessFeedbackText",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::SecurityCrate_Safe3::FriendlyName#0",
+"source": "Security Crate",
+"file": "4-recreation.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::SecurityCrate_Safe3::UseVerbText#0",
+"source": "SEARCH",
+"file": "4-recreation.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Eve_hypo_lit_local_shader::Subtitle#0",
+"source": "Running on Empy? Fill Up With EVE!",
+"file": "4-recreation.int",
+"name": "Subtitle",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Speedboost_Plasmid_Lit_Shader::Subtitle#0",
+"source": "Quick Like A Fox - Speedbooster",
+"file": "4-recreation.int",
+"name": "Subtitle",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::health_station_ad_lit_shader::Subtitle#0",
+"source": "Prime Health Unit",
+"file": "4-recreation.int",
+"name": "Subtitle",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::TenenbaumPresent0::FriendlyName#0",
+"source": "Gift",
+"file": "4-recreation.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::TenenbaumPresent0::UseVerbText#0",
+"source": "SEARCH",
+"file": "4-recreation.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::dyn_GUItar0::FriendlyName#0",
+"source": "Guitar",
+"file": "4-recreation.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::dyn_GUItar0::UseVerbText#0",
+"source": "USE",
+"file": "4-recreation.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::ActionDisplayMapHUDRegion1::MapHUDRegionDescription#0",
+"source": "        Get Message Value",
+"file": "4-recreation.int",
+"name": "MapHUDRegionDescription",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::Cohen::friendlyname#0",
+"source": "Sander Cohen",
+"file": "4-recreation.int",
+"name": "friendlyname",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::CohenFriend1::friendlyname#0",
+"source": "Silas Cobb",
+"file": "4-recreation.int",
+"name": "friendlyname",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::CohenFriend2::friendlyname#0",
+"source": "Kyle Fitzpatrick",
+"file": "4-recreation.int",
+"name": "friendlyname",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::CohenFriend3::friendlyname#0",
+"source": "Martin Finnegan",
+"file": "4-recreation.int",
+"name": "friendlyname",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::CohenFriend4::friendlyname#0",
+"source": "Hector Rodriguez",
+"file": "4-recreation.int",
+"name": "friendlyname",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::CohenResidential::friendlyname#0",
+"source": "Sander Cohen",
+"file": "4-recreation.int",
+"name": "friendlyname",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::ToastyPiano::friendlyname#0",
+"source": "Kyle Fitzpatrick",
+"file": "4-recreation.int",
+"name": "friendlyname",
+"kind": "quoted"
+},
+{
+"key": "4-recreation.int::UltimateCohen::friendlyname#0",
+"source": "Sander Cohen",
+"file": "4-recreation.int",
+"name": "friendlyname",
+"kind": "quoted"
+},
+{
+"key": "5-hephaestus.int::ActionDisplayMapHUDRegion18::MapHUDRegionDescription#0",
+"source": "        Get Message Value",
+"file": "5-hephaestus.int",
+"name": "MapHUDRegionDescription",
+"kind": "quoted"
+},
+{
+"key": "5-hephaestus.int::LevelInfo0::Title#0",
+"source": "Hephaestus",
+"file": "5-hephaestus.int",
+"name": "Title",
+"kind": "quoted"
+},
+{
+"key": "5-hephaestus.int::LevelInfo0::MapHUDRegions#0",
+"source": "Rapture Metro, Hephaestus",
+"file": "5-hephaestus.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "5-hephaestus.int::LevelInfo0::MapHUDRegions#1",
+"source": "Hephaestus",
+"file": "5-hephaestus.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "5-hephaestus.int::LevelInfo0::MapHUDRegions#2",
+"source": "Hephaestus Core",
+"file": "5-hephaestus.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "5-hephaestus.int::LevelInfo0::MapHUDRegions#3",
+"source": "Heat Loss Monitoring",
+"file": "5-hephaestus.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "5-hephaestus.int::LevelInfo0::MapHUDRegions#4",
+"source": "The Workshops",
+"file": "5-hephaestus.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "5-hephaestus.int::LevelInfo0::MapHUDRegions#5",
+"source": "Geothermal Control",
+"file": "5-hephaestus.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "5-hephaestus.int::LevelInfo0::LabelFictionalMapName#0",
+"source": "Hephaestus",
+"file": "5-hephaestus.int",
+"name": "LabelFictionalMapName",
+"kind": "quoted"
+},
+{
+"key": "5-hephaestus.int::LevelSummary::Title#0",
+"source": "Hephaestus",
+"file": "5-hephaestus.int",
+"name": "Title",
+"kind": "quoted"
+},
+{
+"key": "5-hephaestus.int::TenenbaumPresent0::FriendlyName#0",
+"source": "Gift",
+"file": "5-hephaestus.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "5-hephaestus.int::TenenbaumPresent0::UseVerbText#0",
+"source": "SEARCH",
+"file": "5-hephaestus.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "5-ryan.int::ActionDisplayMapHUDRegion4::MapHUDRegionDescription#0",
+"source": "        Get Message Value",
+"file": "5-ryan.int",
+"name": "MapHUDRegionDescription",
+"kind": "quoted"
+},
+{
+"key": "5-ryan.int::LevelInfo0::Title#0",
+"source": "Rapture Central Control",
+"file": "5-ryan.int",
+"name": "Title",
+"kind": "quoted"
+},
+{
+"key": "5-ryan.int::LevelInfo0::MapHUDRegions#0",
+"source": "Rapture Central Control",
+"file": "5-ryan.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "5-ryan.int::LevelInfo0::MapHUDRegions#1",
+"source": "Office of Andrew Ryan",
+"file": "5-ryan.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "5-ryan.int::LevelInfo0::LabelFictionalMapName#0",
+"source": "Rapture Central Control",
+"file": "5-ryan.int",
+"name": "LabelFictionalMapName",
+"kind": "quoted"
+},
+{
+"key": "5-ryan.int::LevelSummary::Title#0",
+"source": "Rapture Central Control",
+"file": "5-ryan.int",
+"name": "Title",
+"kind": "quoted"
+},
+{
+"key": "6-resi.int::ActionDisplayMapHUDRegion16::MapHUDRegionDescription#0",
+"source": "        Get Message Value",
+"file": "6-resi.int",
+"name": "MapHUDRegionDescription",
+"kind": "quoted"
+},
+{
+"key": "6-resi.int::DeadCatContainer0::FriendlyName#0",
+"source": "Unknown Item",
+"file": "6-resi.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "6-resi.int::DeadCatContainer0::UseVerbText#0",
+"source": "USE",
+"file": "6-resi.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "6-resi.int::DeadCatContainer1::FriendlyName#0",
+"source": "Unknown Item",
+"file": "6-resi.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "6-resi.int::DeadCatContainer1::UseVerbText#0",
+"source": "USE",
+"file": "6-resi.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "6-resi.int::LevelInfo0::Title#0",
+"source": "Olympus Heights",
+"file": "6-resi.int",
+"name": "Title",
+"kind": "quoted"
+},
+{
+"key": "6-resi.int::LevelInfo0::MapHUDRegions#0",
+"source": "Tenenbaum's Safehouse",
+"file": "6-resi.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "6-resi.int::LevelInfo0::MapHUDRegions#1",
+"source": "Olympus Heights: Sewers",
+"file": "6-resi.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "6-resi.int::LevelInfo0::MapHUDRegions#2",
+"source": "Olympus Heights",
+"file": "6-resi.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "6-resi.int::LevelInfo0::MapHUDRegions#3",
+"source": "Mercury Suites",
+"file": "6-resi.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "6-resi.int::LevelInfo0::MapHUDRegions#4",
+"source": "Home of Dr. Yi Suchong",
+"file": "6-resi.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "6-resi.int::LevelInfo0::MapHUDRegions#5",
+"source": "Home of Sander Cohen",
+"file": "6-resi.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "6-resi.int::LevelInfo0::MapHUDRegions#6",
+"source": "Home of Anna Culpepper",
+"file": "6-resi.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "6-resi.int::LevelInfo0::MapHUDRegions#7",
+"source": "Home of Bridgette Tenenbaum",
+"file": "6-resi.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "6-resi.int::LevelInfo0::MapHUDRegions#8",
+"source": "Home of Frank Fontaine",
+"file": "6-resi.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "6-resi.int::LevelInfo0::MapHUDRegions#9",
+"source": "Abandoned Apartment",
+"file": "6-resi.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "6-resi.int::LevelInfo0::MapHUDRegions#10",
+"source": "Abandoned Apartment",
+"file": "6-resi.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "6-resi.int::LevelInfo0::LabelFictionalMapName#0",
+"source": "Olympus Heights",
+"file": "6-resi.int",
+"name": "LabelFictionalMapName",
+"kind": "quoted"
+},
+{
+"key": "6-resi.int::LevelSummary::Title#0",
+"source": "Olympus Heights",
+"file": "6-resi.int",
+"name": "Title",
+"kind": "quoted"
+},
+{
+"key": "6-resi.int::TenenbaumPresent1::FriendlyName#0",
+"source": "Gift",
+"file": "6-resi.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "6-resi.int::TenenbaumPresent1::UseVerbText#0",
+"source": "SEARCH",
+"file": "6-resi.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "6-resi.int::Cohen::friendlyname#0",
+"source": "Sander Cohen",
+"file": "6-resi.int",
+"name": "friendlyname",
+"kind": "quoted"
+},
+{
+"key": "6-resi.int::UltimateCohen::friendlyname#0",
+"source": "Sander Cohen",
+"file": "6-resi.int",
+"name": "friendlyname",
+"kind": "quoted"
+},
+{
+"key": "6-slums.int::ActionDisplayMapHUDRegion4::MapHUDRegionDescription#0",
+"source": "        Get Message Value",
+"file": "6-slums.int",
+"name": "MapHUDRegionDescription",
+"kind": "quoted"
+},
+{
+"key": "6-slums.int::LevelInfo0::Title#0",
+"source": "Apollo Square",
+"file": "6-slums.int",
+"name": "Title",
+"kind": "quoted"
+},
+{
+"key": "6-slums.int::LevelInfo0::MapHUDRegions#0",
+"source": "Apollo Square",
+"file": "6-slums.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "6-slums.int::LevelInfo0::MapHUDRegions#1",
+"source": "Artemis Suites",
+"file": "6-slums.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "6-slums.int::LevelInfo0::MapHUDRegions#2",
+"source": "Clinic of Dr. Yi Suchong",
+"file": "6-slums.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "6-slums.int::LevelInfo0::MapHUDRegions#3",
+"source": "Fontaine's Home for the Poor",
+"file": "6-slums.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "6-slums.int::LevelInfo0::MapHUDRegions#4",
+"source": "Atlas' Headquarters",
+"file": "6-slums.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "6-slums.int::LevelInfo0::LabelFictionalMapName#0",
+"source": "Apollo Square",
+"file": "6-slums.int",
+"name": "LabelFictionalMapName",
+"kind": "quoted"
+},
+{
+"key": "6-slums.int::LevelSummary::Title#0",
+"source": "Apollo Square",
+"file": "6-slums.int",
+"name": "Title",
+"kind": "quoted"
+},
+{
+"key": "6-slums.int::TenenbaumPresent0::FriendlyName#0",
+"source": "Gift",
+"file": "6-slums.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "6-slums.int::TenenbaumPresent0::UseVerbText#0",
+"source": "SEARCH",
+"file": "6-slums.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "7-bossfight.int::LevelInfo0::Title#0",
+"source": "Fontaine",
+"file": "7-bossfight.int",
+"name": "Title",
+"kind": "quoted"
+},
+{
+"key": "7-bossfight.int::LevelInfo0::LabelFictionalMapName#0",
+"source": "Fontaine",
+"file": "7-bossfight.int",
+"name": "LabelFictionalMapName",
+"kind": "quoted"
+},
+{
+"key": "7-bossfight.int::LevelSummary::Title#0",
+"source": "Fontaine",
+"file": "7-bossfight.int",
+"name": "Title",
+"kind": "quoted"
+},
+{
+"key": "7-Gauntlet.int::ActionDisplayMapHUDRegion0::MapHUDRegionDescription#0",
+"source": "        Get Message Value",
+"file": "7-Gauntlet.int",
+"name": "MapHUDRegionDescription",
+"kind": "quoted"
+},
+{
+"key": "7-Gauntlet.int::DeadCatContainer0::FriendlyName#0",
+"source": "Unknown Item",
+"file": "7-Gauntlet.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "7-Gauntlet.int::DeadCatContainer0::UseVerbText#0",
+"source": "USE",
+"file": "7-Gauntlet.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "7-Gauntlet.int::DeadCatContainer1::FriendlyName#0",
+"source": "Unknown Item",
+"file": "7-Gauntlet.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "7-Gauntlet.int::DeadCatContainer1::UseVerbText#0",
+"source": "USE",
+"file": "7-Gauntlet.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "7-Gauntlet.int::LevelInfo0::Title#0",
+"source": "Proving Grounds",
+"file": "7-Gauntlet.int",
+"name": "Title",
+"kind": "quoted"
+},
+{
+"key": "7-Gauntlet.int::LevelInfo0::MapHUDRegions#0",
+"source": "Museum Lobby",
+"file": "7-Gauntlet.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "7-Gauntlet.int::LevelInfo0::MapHUDRegions#1",
+"source": "Gift Shop",
+"file": "7-Gauntlet.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "7-Gauntlet.int::LevelInfo0::MapHUDRegions#2",
+"source": "Central Atrium",
+"file": "7-Gauntlet.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "7-Gauntlet.int::LevelInfo0::MapHUDRegions#3",
+"source": "South Exhibit Halls",
+"file": "7-Gauntlet.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "7-Gauntlet.int::LevelInfo0::MapHUDRegions#4",
+"source": "North Exhibit Halls",
+"file": "7-Gauntlet.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "7-Gauntlet.int::LevelInfo0::MapHUDRegions#5",
+"source": "Special Exhibit Entry",
+"file": "7-Gauntlet.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "7-Gauntlet.int::LevelInfo0::LabelFictionalMapName#0",
+"source": "Proving Grounds",
+"file": "7-Gauntlet.int",
+"name": "LabelFictionalMapName",
+"kind": "quoted"
+},
+{
+"key": "7-Gauntlet.int::LevelSummary::Title#0",
+"source": "Proving Grounds",
+"file": "7-Gauntlet.int",
+"name": "Title",
+"kind": "quoted"
+},
+{
+"key": "7-Gauntlet.int::TenenbaumPresent0::FriendlyName#0",
+"source": "Gift",
+"file": "7-Gauntlet.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "7-Gauntlet.int::TenenbaumPresent0::UseVerbText#0",
+"source": "SEARCH",
+"file": "7-Gauntlet.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "7-science.int::ActionDisplayMapHUDRegion1::MapHUDRegionDescription#0",
+"source": "        Get Message Value",
+"file": "7-science.int",
+"name": "MapHUDRegionDescription",
+"kind": "quoted"
+},
+{
+"key": "7-science.int::ActionPrintClientMessage0::MessageText#0",
+"source": "Insufficient Pheremone Samples.",
+"file": "7-science.int",
+"name": "MessageText",
+"kind": "quoted"
+},
+{
+"key": "7-science.int::ActionPrintClientMessage86::MessageText#0",
+"source": "Equipping Boots",
+"file": "7-science.int",
+"name": "MessageText",
+"kind": "quoted"
+},
+{
+"key": "7-science.int::DeadCatContainer1::FriendlyName#0",
+"source": "Unknown Item",
+"file": "7-science.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "7-science.int::DeadCatContainer1::UseVerbText#0",
+"source": "USE",
+"file": "7-science.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "7-science.int::DeadCatContainer2::FriendlyName#0",
+"source": "Unknown Item",
+"file": "7-science.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "7-science.int::DeadCatContainer2::UseVerbText#0",
+"source": "USE",
+"file": "7-science.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "7-science.int::LevelInfo0::Title#0",
+"source": "Point Prometheus",
+"file": "7-science.int",
+"name": "Title",
+"kind": "quoted"
+},
+{
+"key": "7-science.int::LevelInfo0::MapHUDRegions#0",
+"source": "Main Hall",
+"file": "7-science.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "7-science.int::LevelInfo0::MapHUDRegions#1",
+"source": "Rapture Metro, Point Prometheus",
+"file": "7-science.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "7-science.int::LevelInfo0::MapHUDRegions#2",
+"source": "Mendel Memorial Research Library",
+"file": "7-science.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "7-science.int::LevelInfo0::MapHUDRegions#3",
+"source": "Optimized Eugenics",
+"file": "7-science.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "7-science.int::LevelInfo0::MapHUDRegions#4",
+"source": "Live Subject Testing",
+"file": "7-science.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "7-science.int::LevelInfo0::MapHUDRegions#5",
+"source": "Failsafe Armored Escorts",
+"file": "7-science.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "7-science.int::LevelInfo0::MapHUDRegions#6",
+"source": "Little Wonders Educational Facility",
+"file": "7-science.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "7-science.int::LevelInfo0::MapHUDRegions#7",
+"source": "Plasmid Prototyping",
+"file": "7-science.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "7-science.int::LevelInfo0::MapHUDRegions#8",
+"source": "Eugenic Analysis",
+"file": "7-science.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "7-science.int::LevelInfo0::MapHUDRegions#9",
+"source": "Test Subject Storage",
+"file": "7-science.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "7-science.int::LevelInfo0::MapHUDRegions#10",
+"source": "Backup Generator",
+"file": "7-science.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "7-science.int::LevelInfo0::MapHUDRegions#11",
+"source": "Candidate Induction",
+"file": "7-science.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "7-science.int::LevelInfo0::MapHUDRegions#12",
+"source": "Candidate Conversion",
+"file": "7-science.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "7-science.int::LevelInfo0::MapHUDRegions#13",
+"source": "Autopsy",
+"file": "7-science.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "7-science.int::LevelInfo0::LabelFictionalMapName#0",
+"source": "Point Prometheus",
+"file": "7-science.int",
+"name": "LabelFictionalMapName",
+"kind": "quoted"
+},
+{
+"key": "7-science.int::LevelSummary::Title#0",
+"source": "Point Prometheus",
+"file": "7-science.int",
+"name": "Title",
+"kind": "quoted"
+},
+{
+"key": "7-science.int::TenenbaumPresent0::FriendlyName#0",
+"source": "Gift",
+"file": "7-science.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "7-science.int::TenenbaumPresent0::UseVerbText#0",
+"source": "SEARCH",
+"file": "7-science.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "Bioshock.int::General::Start#0",
+"source": "BioShock: Legacy Edition (Starting)",
+"file": "Bioshock.int",
+"name": "Start",
+"kind": "unquoted"
+},
+{
+"key": "Bioshock.int::General::Exit#0",
+"source": "BioShock: Legacy Edition (Exiting)",
+"file": "Bioshock.int",
+"name": "Exit",
+"kind": "unquoted"
+},
+{
+"key": "Bioshock.int::General::Run#0",
+"source": "BioShock: Legacy Edition (Running)",
+"file": "Bioshock.int",
+"name": "Run",
+"kind": "unquoted"
+},
+{
+"key": "Bioshock.int::General::Product#0",
+"source": "BioShock: Legacy Edition",
+"file": "Bioshock.int",
+"name": "Product",
+"kind": "unquoted"
+},
+{
+"key": "challengeroomcombat.int::ActionDisplayMapHUDRegion0::MapHUDRegionDescription#0",
+"source": "        Get Message Value",
+"file": "challengeroomcombat.int",
+"name": "MapHUDRegionDescription",
+"kind": "quoted"
+},
+{
+"key": "challengeroomcombat.int::Gauntlet_Gatherer0::FriendlyName#0",
+"source": "A Gift",
+"file": "challengeroomcombat.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "challengeroomcombat.int::Gauntlet_Gatherer0::UseVerbText#0",
+"source": "Take",
+"file": "challengeroomcombat.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "challengeroomcombat.int::Gauntlet_Gatherer1::FriendlyName#0",
+"source": "A Gift",
+"file": "challengeroomcombat.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "challengeroomcombat.int::Gauntlet_Gatherer1::UseVerbText#0",
+"source": "Take",
+"file": "challengeroomcombat.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "challengeroomcombat.int::Gauntlet_Gatherer2::FriendlyName#0",
+"source": "A Gift",
+"file": "challengeroomcombat.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "challengeroomcombat.int::Gauntlet_Gatherer2::UseVerbText#0",
+"source": "Take",
+"file": "challengeroomcombat.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "challengeroomcombat.int::Gauntlet_Gatherer3::FriendlyName#0",
+"source": "A Gift",
+"file": "challengeroomcombat.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "challengeroomcombat.int::Gauntlet_Gatherer3::UseVerbText#0",
+"source": "Take",
+"file": "challengeroomcombat.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "challengeroomcombat.int::Gauntlet_Gatherer4::FriendlyName#0",
+"source": "A Gift",
+"file": "challengeroomcombat.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "challengeroomcombat.int::Gauntlet_Gatherer4::UseVerbText#0",
+"source": "Take",
+"file": "challengeroomcombat.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "challengeroomcombat.int::Gauntlet_Gatherer5::FriendlyName#0",
+"source": "A Gift",
+"file": "challengeroomcombat.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "challengeroomcombat.int::Gauntlet_Gatherer5::UseVerbText#0",
+"source": "Take",
+"file": "challengeroomcombat.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "challengeroomcombat.int::Gauntlet_Gatherer6::FriendlyName#0",
+"source": "A Gift",
+"file": "challengeroomcombat.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "challengeroomcombat.int::Gauntlet_Gatherer6::UseVerbText#0",
+"source": "Take",
+"file": "challengeroomcombat.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "challengeroomcombat.int::Gauntlet_Gatherer7::FriendlyName#0",
+"source": "A Gift",
+"file": "challengeroomcombat.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "challengeroomcombat.int::Gauntlet_Gatherer7::UseVerbText#0",
+"source": "Take",
+"file": "challengeroomcombat.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "challengeroomcombat.int::LevelInfo0::Title#0",
+"source": "Worlds of Hurt",
+"file": "challengeroomcombat.int",
+"name": "Title",
+"kind": "quoted"
+},
+{
+"key": "challengeroomcombat.int::LevelInfo0::MapHUDRegions#0",
+"source": "Central Hub",
+"file": "challengeroomcombat.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "challengeroomcombat.int::LevelInfo0::MapHUDRegions#1",
+"source": "A Single Splicer",
+"file": "challengeroomcombat.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "challengeroomcombat.int::LevelInfo0::MapHUDRegions#2",
+"source": "A Single Big Daddy",
+"file": "challengeroomcombat.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "challengeroomcombat.int::LevelInfo0::MapHUDRegions#3",
+"source": "Security Turret Maze",
+"file": "challengeroomcombat.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "challengeroomcombat.int::LevelInfo0::MapHUDRegions#4",
+"source": "Spider Splicers",
+"file": "challengeroomcombat.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "challengeroomcombat.int::LevelInfo0::MapHUDRegions#5",
+"source": "Houdini Splicers",
+"file": "challengeroomcombat.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "challengeroomcombat.int::LevelInfo0::MapHUDRegions#6",
+"source": "Security Bots",
+"file": "challengeroomcombat.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "challengeroomcombat.int::LevelInfo0::MapHUDRegions#7",
+"source": "All Kinds of Enemies",
+"file": "challengeroomcombat.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "challengeroomcombat.int::LevelInfo0::MapHUDRegions#8",
+"source": "All Kinds of Big Daddies",
+"file": "challengeroomcombat.int",
+"name": "MapHUDRegions",
+"kind": "quoted"
+},
+{
+"key": "challengeroomcombat.int::LevelInfo0::LabelFictionalMapName#0",
+"source": "Worlds of Hurt",
+"file": "challengeroomcombat.int",
+"name": "LabelFictionalMapName",
+"kind": "quoted"
+},
+{
+"key": "challengeroomcombat.int::LevelSummary::Title#0",
+"source": "Worlds of Hurt",
+"file": "challengeroomcombat.int",
+"name": "Title",
+"kind": "quoted"
+},
+{
+"key": "challengeroomdecoy.int::DeadBodyContainer1::FriendlyName#0",
+"source": "Frozen Big Daddy",
+"file": "challengeroomdecoy.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "challengeroomdecoy.int::DeadBodyContainer1::UseVerbText#0",
+"source": "SEARCH",
+"file": "challengeroomdecoy.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "challengeroomdecoy.int::DecoyHackableMachine0::HackingSuccessFeedbackText#0",
+"source": "RESULT OF SUCCESSFUL HACK: Side access door will open.",
+"file": "challengeroomdecoy.int",
+"name": "HackingSuccessFeedbackText",
+"kind": "quoted"
+},
+{
+"key": "challengeroomdecoy.int::DecoyHackableMachine0::FriendlyName#0",
+"source": "Right Side Door Control",
+"file": "challengeroomdecoy.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "challengeroomdecoy.int::DecoyHackableMachine0::UsedFeedbackTextDormant#0",
+"source": "You have already used this machine. It cannot be used again.",
+"file": "challengeroomdecoy.int",
+"name": "UsedFeedbackTextDormant",
+"kind": "quoted"
+},
+{
+"key": "challengeroomdecoy.int::DecoyHackableMachine0::UsedFeedbackTextInsufficientCredits#0",
+"source": "Not enough money",
+"file": "challengeroomdecoy.int",
+"name": "UsedFeedbackTextInsufficientCredits",
+"kind": "quoted"
+},
+{
+"key": "challengeroomdecoy.int::DoorSwitch1::FriendlyName#0",
+"source": "Left Side Door Control",
+"file": "challengeroomdecoy.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "challengeroomdecoy.int::DoorSwitch1::UseVerbText#0",
+"source": "USE",
+"file": "challengeroomdecoy.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "challengeroomdecoy.int::LevelInfo0::Title#0",
+"source": "The 'I' in Team",
+"file": "challengeroomdecoy.int",
+"name": "Title",
+"kind": "quoted"
+},
+{
+"key": "challengeroomdecoy.int::LevelInfo0::LabelFictionalMapName#0",
+"source": "The 'I' in Team",
+"file": "challengeroomdecoy.int",
+"name": "LabelFictionalMapName",
+"kind": "quoted"
+},
+{
+"key": "challengeroomdecoy.int::LevelSummary::Title#0",
+"source": "The 'I' in Team",
+"file": "challengeroomdecoy.int",
+"name": "Title",
+"kind": "quoted"
+},
+{
+"key": "challengeroomdecoy.int::StorageCrate0::FriendlyName#0",
+"source": "Inventing Supplies",
+"file": "challengeroomdecoy.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "challengeroomdecoy.int::StorageCrate0::UseVerbText#0",
+"source": "SEARCH",
+"file": "challengeroomdecoy.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "challengeroomdecoy.int::StorageCrate1::FriendlyName#0",
+"source": "Inventing Supplies",
+"file": "challengeroomdecoy.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "challengeroomdecoy.int::StorageCrate1::UseVerbText#0",
+"source": "SEARCH",
+"file": "challengeroomdecoy.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "challengeroomdecoy.int::StorageCrate2::FriendlyName#0",
+"source": "Inventing Supplies",
+"file": "challengeroomdecoy.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "challengeroomdecoy.int::StorageCrate2::UseVerbText#0",
+"source": "SEARCH",
+"file": "challengeroomdecoy.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "challengeroomdecoy.int::StorageCrate4::FriendlyName#0",
+"source": "Inventing Supplies",
+"file": "challengeroomdecoy.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "challengeroomdecoy.int::StorageCrate4::UseVerbText#0",
+"source": "SEARCH",
+"file": "challengeroomdecoy.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "challengeroomdecoy.int::StorageCrate5::FriendlyName#0",
+"source": "Inventing Supplies",
+"file": "challengeroomdecoy.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "challengeroomdecoy.int::StorageCrate5::UseVerbText#0",
+"source": "SEARCH",
+"file": "challengeroomdecoy.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "challengeroomdecoy.int::StorageCrate6::FriendlyName#0",
+"source": "Inventing Supplies",
+"file": "challengeroomdecoy.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "challengeroomdecoy.int::StorageCrate6::UseVerbText#0",
+"source": "SEARCH",
+"file": "challengeroomdecoy.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "challengeroomdecoy.int::StorageCrate7::FriendlyName#0",
+"source": "Inventing Supplies",
+"file": "challengeroomdecoy.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "challengeroomdecoy.int::StorageCrate7::UseVerbText#0",
+"source": "SEARCH",
+"file": "challengeroomdecoy.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "challengeroomdecoy.int::StorageCrate8::FriendlyName#0",
+"source": "Inventing Supplies",
+"file": "challengeroomdecoy.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "challengeroomdecoy.int::StorageCrate8::UseVerbText#0",
+"source": "SEARCH",
+"file": "challengeroomdecoy.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "challengeroomdecoy.int::StorageCrate9::FriendlyName#0",
+"source": "Inventing Supplies",
+"file": "challengeroomdecoy.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "challengeroomdecoy.int::StorageCrate9::UseVerbText#0",
+"source": "SEARCH",
+"file": "challengeroomdecoy.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "challengeroomdecoy.int::Switch0::FriendlyName#0",
+"source": "Winter Blast",
+"file": "challengeroomdecoy.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "challengeroomdecoy.int::Switch0::UseVerbText#0",
+"source": "Power Up",
+"file": "challengeroomdecoy.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "challengeroomelectric.int::ActionPrintClientMessage0::MessageText#0",
+"source": "You have no ADAM.",
+"file": "challengeroomelectric.int",
+"name": "MessageText",
+"kind": "unquoted"
+},
+{
+"key": "challengeroomelectric.int::BathysphereSwitch0::FriendlyName#0",
+"source": "Broken Bathysphere Lever",
+"file": "challengeroomelectric.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "challengeroomelectric.int::BathysphereSwitch0::UseVerbText#0",
+"source": "PULL",
+"file": "challengeroomelectric.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "challengeroomelectric.int::DelaySwitch0::FriendlyName#0",
+"source": "Ferris Wheel Switch",
+"file": "challengeroomelectric.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "challengeroomelectric.int::DelaySwitch0::UseVerbText#0",
+"source": "NEEDS ELECTRICITY",
+"file": "challengeroomelectric.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "challengeroomelectric.int::DelaySwitch1::FriendlyName#0",
+"source": "Ferris Wheel Switch",
+"file": "challengeroomelectric.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "challengeroomelectric.int::DelaySwitch1::UseVerbText#0",
+"source": "USE",
+"file": "challengeroomelectric.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "challengeroomelectric.int::DoorSwitch1::FriendlyName#0",
+"source": "Busted Door Control",
+"file": "challengeroomelectric.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "challengeroomelectric.int::DoorSwitch1::UseVerbText#0",
+"source": "USE",
+"file": "challengeroomelectric.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "challengeroomelectric.int::DoorSwitch2::FriendlyName#0",
+"source": "Broken Electric Safe",
+"file": "challengeroomelectric.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "challengeroomelectric.int::DoorSwitch2::UseVerbText#0",
+"source": "TURN LATCH",
+"file": "challengeroomelectric.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "challengeroomelectric.int::DoorSwitch3::FriendlyName#0",
+"source": "Viewscope",
+"file": "challengeroomelectric.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "challengeroomelectric.int::DoorSwitch3::UseVerbText#0",
+"source": "Look",
+"file": "challengeroomelectric.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "challengeroomelectric.int::DoorSwitch5::FriendlyName#0",
+"source": "Viewscope",
+"file": "challengeroomelectric.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "challengeroomelectric.int::DoorSwitch5::UseVerbText#0",
+"source": "Look",
+"file": "challengeroomelectric.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "challengeroomelectric.int::FortuneTeller0::FriendlyName#0",
+"source": "Fortune Teller",
+"file": "challengeroomelectric.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "challengeroomelectric.int::FortuneTeller0::UseVerbText#0",
+"source": "USE",
+"file": "challengeroomelectric.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "challengeroomelectric.int::LevelInfo0::Title#0",
+"source": "A Shocking Turn of Events",
+"file": "challengeroomelectric.int",
+"name": "Title",
+"kind": "quoted"
+},
+{
+"key": "challengeroomelectric.int::LevelInfo0::LabelFictionalMapName#0",
+"source": "A Shocking Turn of Events",
+"file": "challengeroomelectric.int",
+"name": "LabelFictionalMapName",
+"kind": "quoted"
+},
+{
+"key": "challengeroomelectric.int::LevelSummary::Title#0",
+"source": "A Shocking Turn of Events",
+"file": "challengeroomelectric.int",
+"name": "Title",
+"kind": "quoted"
+},
+{
+"key": "challengeroomelectric.int::LightSwitch0::FriendlyName#0",
+"source": "Light Switch",
+"file": "challengeroomelectric.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "challengeroomelectric.int::LightSwitch0::UseVerbText#0",
+"source": "USE",
+"file": "challengeroomelectric.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "challengeroomelectric.int::PanicButton0::FriendlyName#0",
+"source": "Elevator Control",
+"file": "challengeroomelectric.int",
+"name": "FriendlyName",
+"kind": "quoted"
+}
+]

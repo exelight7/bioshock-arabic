@@ -1,0 +1,2879 @@
+[
+{
+"key": "Gui.int::pausePC::ButtonContinue#0",
+"source": "CONTINUE",
+"file": "Gui.int",
+"name": "ButtonContinue",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::ButtonSignIn#0",
+"source": "SIGN IN",
+"file": "Gui.int",
+"name": "ButtonSignIn",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::ButtonSubmit#0",
+"source": "SUBMIT",
+"file": "Gui.int",
+"name": "ButtonSubmit",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::PageUpDown#0",
+"source": "PAGE UP/DOWN",
+"file": "Gui.int",
+"name": "PageUpDown",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::LeftRight#0",
+"source": "LEFT/RIGHT",
+"file": "Gui.int",
+"name": "LeftRight",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::FormEmail#0",
+"source": "EMAIL ADDRESS",
+"file": "Gui.int",
+"name": "FormEmail",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::FormPassword#0",
+"source": "PASSWORD",
+"file": "Gui.int",
+"name": "FormPassword",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::LegalPageTitle#0",
+"source": "2K GAMES ONLINE POLICIES, AGREEMENTS AND TERMS",
+"file": "Gui.int",
+"name": "LegalPageTitle",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::LegalPageBody#0",
+"source": "Your use of this software is subject to the following policies, agreements and terms, including transfer of your data to countries that may have different levels of privacy protection than your own.",
+"file": "Gui.int",
+"name": "LegalPageBody",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::LegalDocumentTitle#0",
+"source": "SELECT AN ITEM TO READ",
+"file": "Gui.int",
+"name": "LegalDocumentTitle",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::LegalDocumentAgree#0",
+"source": "I AGREE TO ALL",
+"file": "Gui.int",
+"name": "LegalDocumentAgree",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::LegalDocumentDisagree#0",
+"source": "EXIT TO DESKTOP",
+"file": "Gui.int",
+"name": "LegalDocumentDisagree",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::CreateLinkAccountTitle#0",
+"source": "CREATE OR LINK A 2K ACCOUNT",
+"file": "Gui.int",
+"name": "CreateLinkAccountTitle",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::CreateAccountBody#0",
+"source": "Unlock the potential for exclusive rewards and special offers by linking your 2K Account below. Don't have a 2K Account? Choose 'CREATE AN ACCOUNT' to create one today!",
+"file": "Gui.int",
+"name": "CreateAccountBody",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::SignInTitle#0",
+"source": "SIGN IN TO YOUR EXISTING 2K ACCOUNT",
+"file": "Gui.int",
+"name": "SignInTitle",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::CreateAccountButton#0",
+"source": "CREATE AN ACCOUNT",
+"file": "Gui.int",
+"name": "CreateAccountButton",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::SignInErrorTitle#0",
+"source": "SIGN IN ERROR",
+"file": "Gui.int",
+"name": "SignInErrorTitle",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::SignInErrorBody#0",
+"source": "The information entered is incorrect. Please try again. If you are experiencing continued difficulties signing in, you may reset your password by visiting accounts.2k.com or contact 2K Support at support.2k.com.",
+"file": "Gui.int",
+"name": "SignInErrorBody",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::LinkErrorTitle#0",
+"source": "LINKING ERROR",
+"file": "Gui.int",
+"name": "LinkErrorTitle",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::AccountAlreadyLinkedBodyNX#0",
+"source": "The 2K Account you are attempting to link is already linked to another Nintendo account. Please visit accounts.2k.com and unlink that account, then try again.",
+"file": "Gui.int",
+"name": "AccountAlreadyLinkedBodyNX",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::AccountAlreadyLinkedBodyPS#0",
+"source": "The 2K Account you are attempting to link is already linked to another Account on PlayStation™Network. Please visit accounts.2k.com and unlink that account, then try again.",
+"file": "Gui.int",
+"name": "AccountAlreadyLinkedBodyPS",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::AccountAlreadyLinkedBodyXBOX#0",
+"source": "The 2K Account you are attempting to link is already linked to another Xbox Live Profile. Please visit accounts.2k.com and unlink that account, then try again.",
+"file": "Gui.int",
+"name": "AccountAlreadyLinkedBodyXBOX",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::AccountAlreadyLinkedBodySTEAM#0",
+"source": "The 2K Account you are attempting to link is already linked to another Steam account. Please visit accounts.2k.com and unlink that account, then try again.",
+"file": "Gui.int",
+"name": "AccountAlreadyLinkedBodySTEAM",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::AccountAlreadyLinkedBodyEPIC#0",
+"source": "The 2K Account you are attempting to link is already linked to another Epic account. Please visit accounts.2k.com and unlink that account, then try again.",
+"file": "Gui.int",
+"name": "AccountAlreadyLinkedBodyEPIC",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::NotVerifiedBody#0",
+"source": "The 2K Account you are attempting to link has not been verified. If you have lost your registration email, resetting your password will send another one. Please visit accounts.2k.com/forgot-password.",
+"file": "Gui.int",
+"name": "NotVerifiedBody",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::CreateAccountTitle#0",
+"source": "CREATE A 2K ACCOUNT",
+"file": "Gui.int",
+"name": "CreateAccountTitle",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::ProvideValidEmailTitle#0",
+"source": "PROVIDE A VALID EMAIL ADDRESS",
+"file": "Gui.int",
+"name": "ProvideValidEmailTitle",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::CreateErrorTitle#0",
+"source": "ACCOUNT CREATION ERROR",
+"file": "Gui.int",
+"name": "CreateErrorTitle",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::EmailAlreadyLinkedBody#0",
+"source": "The email address provided is already associated with a 2K Account. Please return to the previous screen and sign in using that email address. If you are unable to sign in, you may reset your password by visiting accounts.2k.com or contact 2K Support at support.2k.com.",
+"file": "Gui.int",
+"name": "EmailAlreadyLinkedBody",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::ProvideValidEmailBody#0",
+"source": "Please provide a valid email address. ",
+"file": "Gui.int",
+"name": "ProvideValidEmailBody",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::AccountLockedBody#0",
+"source": "This account has been locked because of too many failed authentication attempts. Please try again in approximately 5 minutes.",
+"file": "Gui.int",
+"name": "AccountLockedBody",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::ChildNotAllowedBody#0",
+"source": "We have determined you are not old enough to perform this action. If you believe you are receiving this message in error, please contact 2K Support at support.2k.com.",
+"file": "Gui.int",
+"name": "ChildNotAllowedBody",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::NewUpsell#0",
+"source": "NEW",
+"file": "Gui.int",
+"name": "NewUpsell",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::ThankYouTitle#0",
+"source": "THANK YOU!",
+"file": "Gui.int",
+"name": "ThankYouTitle",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::ThankYouBody#0",
+"source": "Thank you for linking your 2K Account. Please visit accounts.2k.com to manage your account and review legal agreements.",
+"file": "Gui.int",
+"name": "ThankYouBody",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::OneMoreStepTitle#0",
+"source": "ONE MORE STEP!",
+"file": "Gui.int",
+"name": "OneMoreStepTitle",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::OneMoreStepBody#0",
+"source": "Thank you for creating a 2K Account. A verification email will be sent to the email address provided. Please follow the instructions within to complete your account registration. Complete registration may be required for certain rewards and special offers. ",
+"file": "Gui.int",
+"name": "OneMoreStepBody",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::LegalAgreementTitle#0",
+"source": "LEGAL AGREEMENT ACCEPTANCE REQUIRED",
+"file": "Gui.int",
+"name": "LegalAgreementTitle",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::LegalAgreementBody#0",
+"source": "In order to proceed, you must accept all 2K Games online policies, agreements and terms.",
+"file": "Gui.int",
+"name": "LegalAgreementBody",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::UnlinkAccountButton#0",
+"source": "UNLINK ACCOUNT",
+"file": "Gui.int",
+"name": "UnlinkAccountButton",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::UnlinkAccountTitle#0",
+"source": "UNLINK 2K ACCOUNT",
+"file": "Gui.int",
+"name": "UnlinkAccountTitle",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::UnlinkAccountBody#0",
+"source": "Are you sure you want to unlink your 2K Account? Unlinking your account may impact game functionality and eligibility for 2K rewards and special offers. You can manage your account or review the legal and privacy policies online at www.2k.com.",
+"file": "Gui.int",
+"name": "UnlinkAccountBody",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::ConfirmLinkButton#0",
+"source": "CONFIRM UNLINK",
+"file": "Gui.int",
+"name": "ConfirmLinkButton",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::UnlinkedTitle#0",
+"source": "2K ACCOUNT UNLINKED",
+"file": "Gui.int",
+"name": "UnlinkedTitle",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::UnlinkedBody#0",
+"source": "Your 2K Account has been successfully unlinked. ",
+"file": "Gui.int",
+"name": "UnlinkedBody",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::DateOfBirthTitle#0",
+"source": "DATE OF BIRTH REQUIRED",
+"file": "Gui.int",
+"name": "DateOfBirthTitle",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::DateOfBirthBody#0",
+"source": "In order to proceed, you must provide your date of birth.",
+"file": "Gui.int",
+"name": "DateOfBirthBody",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::ShortCut1#0",
+"source": "Select",
+"file": "Gui.int",
+"name": "ShortCut1",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::ShortCut2#0",
+"source": "Back",
+"file": "Gui.int",
+"name": "ShortCut2",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::ShortCut3#0",
+"source": "(Hold) Never show this again",
+"file": "Gui.int",
+"name": "ShortCut3",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::ShortCut4#0",
+"source": "Skip",
+"file": "Gui.int",
+"name": "ShortCut4",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::LockedBody#0",
+"source": "This account has been locked due to repeated failed authentication attempts. Please wait at least 5 minutes and try again. If you continue experiencing issues, please contact 2K Support at support.2k.com.",
+"file": "Gui.int",
+"name": "LockedBody",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::EpicRequired#0",
+"source": "Please launch the game from Epic Store.",
+"file": "Gui.int",
+"name": "EpicRequired",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PCWeaponSelection::myTextBox#0",
+"source": "mein Textkasten",
+"file": "Gui.int",
+"name": "myTextBox",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PCWeaponSelection::AreaNameText#0",
+"source": "TEST STRING",
+"file": "Gui.int",
+"name": "AreaNameText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PCWeaponSelection::HUDHack#0",
+"source": "HACK",
+"file": "Gui.int",
+"name": "HUDHack",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PCWeaponSelection::actionText#0",
+"source": "HACK",
+"file": "Gui.int",
+"name": "actionText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PCWeaponSelection::focusText#0",
+"source": "Container",
+"file": "Gui.int",
+"name": "focusText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PCWeaponSelection::focusNoUseText#0",
+"source": "Container",
+"file": "Gui.int",
+"name": "focusNoUseText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PCWeaponSelection::HelpText#0",
+"source": "WHAT IS THIS?",
+"file": "Gui.int",
+"name": "HelpText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PCWeaponSelection::HUDTake#0",
+"source": "TAKE/CLOSE",
+"file": "Gui.int",
+"name": "HUDTake",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PCWeaponSelection::HUDSearchAgain#0",
+"source": "SEARCH AGAIN",
+"file": "Gui.int",
+"name": "HUDSearchAgain",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PCWeaponSelection::HUDSave#0",
+"source": "Save",
+"file": "Gui.int",
+"name": "HUDSave",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PCWeaponSelection::HUDMurder#0",
+"source": "HARVEST",
+"file": "Gui.int",
+"name": "HUDMurder",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PCWeaponSelection::SecurityAlert#0",
+"source": "Security Alert\\r",
+"file": "Gui.int",
+"name": "SecurityAlert",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PCWeaponSelection::Enemy Triggered#0",
+"source": "Enemy Triggered \\r",
+"file": "Gui.int",
+"name": "Enemy Triggered",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PCWeaponSelection::SecurityShutdown#0",
+"source": "Security Shutdown\\r",
+"file": "Gui.int",
+"name": "SecurityShutdown",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PCWeaponSelection::abilityName#0",
+"source": "Do Not Translate",
+"file": "Gui.int",
+"name": "abilityName",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PlasmidEquipStation::PlasmidName#0",
+"source": "Organic Camouflage",
+"file": "Gui.int",
+"name": "PlasmidName",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PlasmidEquipStation::GeneBankBackLabel#0",
+"source": "Back",
+"file": "Gui.int",
+"name": "GeneBankBackLabel",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PlasmidEquipStation::DescriptionPlasmidsController#0",
+"source": "Plasmids give you the power to change the world\\r\\rPress <img src=Button_A> to review the ones you have currently equipped.",
+"file": "Gui.int",
+"name": "DescriptionPlasmidsController",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PlasmidEquipStation::DescriptionPlasmidsPC#0",
+"source": "Plasmids give you the power to change the world\\r\\rClick <img src=Key_LeftMouse> to review the ones you have currently equipped.",
+"file": "Gui.int",
+"name": "DescriptionPlasmidsPC",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PlasmidEquipStation::HeaderPlasmids#0",
+"source": "Plasmids",
+"file": "Gui.int",
+"name": "HeaderPlasmids",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PlasmidEquipStation::SelectedTrack#0",
+"source": "Selected Track:",
+"file": "Gui.int",
+"name": "SelectedTrack",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PlasmidEquipStation::HeaderPhysical#0",
+"source": "Physical\\rTonics",
+"file": "Gui.int",
+"name": "HeaderPhysical",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PlasmidEquipStation::DescriptionPhysicalController#0",
+"source": "Physical Tonics make you stronger and more powerful.\\r\\rPress <img src=Button_A> to review the ones you have currently equipped.",
+"file": "Gui.int",
+"name": "DescriptionPhysicalController",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PlasmidEquipStation::DescriptionPhysicalPC#0",
+"source": "Physical Tonics make you stronger and more powerful.\\r\\rClick <img src=Key_LeftMouse> to review the ones you have currently equipped.",
+"file": "Gui.int",
+"name": "DescriptionPhysicalPC",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PlasmidEquipStation::HeaderEngineering#0",
+"source": "Engineering\\rTonics",
+"file": "Gui.int",
+"name": "HeaderEngineering",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PlasmidEquipStation::DescriptionEngineeringController#0",
+"source": "Engineering Tonics improve your ability to interact with machines.\\r\\rPress <img src=Button_A> to review the ones you have currently equipped.",
+"file": "Gui.int",
+"name": "DescriptionEngineeringController",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PlasmidEquipStation::DescriptionEngineeringPC#0",
+"source": "Engineering Tonics improve your ability to interact with machines.\\r\\rClick <img src=Key_LeftMouse> to review the ones you have currently equipped.",
+"file": "Gui.int",
+"name": "DescriptionEngineeringPC",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PlasmidEquipStation::HeaderCombat#0",
+"source": "Combat\\rTonics",
+"file": "Gui.int",
+"name": "HeaderCombat",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PlasmidEquipStation::DescriptionCombatController#0",
+"source": "Combat Tonics improve your ability to deal and resist damage.\\r\\rPress <img src=Button_A> to review the ones you have currently equipped.",
+"file": "Gui.int",
+"name": "DescriptionCombatController",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PlasmidEquipStation::DescriptionCombatPC#0",
+"source": "Combat Tonics improve your ability to deal and resist damage.\\r\\rClick <img src=Key_LeftMouse> to review the ones you have currently equipped.",
+"file": "Gui.int",
+"name": "DescriptionCombatPC",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PlasmidEquipStation::HeaderPlasmids1#0",
+"source": "Plasmids",
+"file": "Gui.int",
+"name": "HeaderPlasmids1",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PlasmidEquipStation::DescriptionPlasmids1Controller#0",
+"source": "These are your installed Plasmids. \\r\\rPress <img src=Button_A> to view your Gene Bank and make a swap.",
+"file": "Gui.int",
+"name": "DescriptionPlasmids1Controller",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PlasmidEquipStation::DescriptionPlasmids1PC#0",
+"source": "These are your installed Plasmids. \\r\\rClick <img src=Key_LeftMouse> to view your Gene Bank and make a swap.",
+"file": "Gui.int",
+"name": "DescriptionPlasmids1PC",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PlasmidEquipStation::HeaderPhysical2#0",
+"source": "Physical\\rTonics",
+"file": "Gui.int",
+"name": "HeaderPhysical2",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PlasmidEquipStation::DescriptionPhysical2Controller#0",
+"source": "These are your installed Physical Tonics.\\r\\rPress <img src=Button_A> to view your Gene Bank and make a swap.",
+"file": "Gui.int",
+"name": "DescriptionPhysical2Controller",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PlasmidEquipStation::DescriptionPhysical2PC#0",
+"source": "These are your installed Physical Tonics.\\r\\rClick <img src=Key_LeftMouse> to view your Gene Bank and make a swap.",
+"file": "Gui.int",
+"name": "DescriptionPhysical2PC",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PlasmidEquipStation::HeaderEngineering2#0",
+"source": "Engineering\\rTonics",
+"file": "Gui.int",
+"name": "HeaderEngineering2",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PlasmidEquipStation::DescriptionEngineering2Controller#0",
+"source": "These are your installed Engineering Tonics. \\r\\rPress <img src=Button_A> to view your Gene Bank and make a swap.",
+"file": "Gui.int",
+"name": "DescriptionEngineering2Controller",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PlasmidEquipStation::DescriptionEngineering2PC#0",
+"source": "These are your installed Engineering Tonics. \\r\\rClick <img src=Key_LeftMouse> to view your Gene Bank and make a swap.",
+"file": "Gui.int",
+"name": "DescriptionEngineering2PC",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PlasmidEquipStation::HeaderCombat2#0",
+"source": "Combat\\rTonics",
+"file": "Gui.int",
+"name": "HeaderCombat2",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PlasmidEquipStation::DescriptionCombat2Controller#0",
+"source": "These are your installed Combat Tonics.\\r\\rPress <img src=Button_A> to view your Gene Bank and make a swap.",
+"file": "Gui.int",
+"name": "DescriptionCombat2Controller",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PlasmidEquipStation::DescriptionCombat2PC#0",
+"source": "These are your installed Combat Tonics.\\r\\rClick <img src=Key_LeftMouse> to view your Gene Bank and make a swap.",
+"file": "Gui.int",
+"name": "DescriptionCombat2PC",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PlasmidEquipStation::EmptyText#0",
+"source": "Empty Slot",
+"file": "Gui.int",
+"name": "EmptyText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PlasmidEquipStation::LockedText#0",
+"source": "Locked Slot",
+"file": "Gui.int",
+"name": "LockedText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PlasmidEquipStation::Step1#0",
+"source": "Step 1 - Select Track",
+"file": "Gui.int",
+"name": "Step1",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PlasmidEquipStation::Step2#0",
+"source": "Step 2 - Select Slot",
+"file": "Gui.int",
+"name": "Step2",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PlasmidEquipStation::Step3#0",
+"source": "Step 3 - Replace",
+"file": "Gui.int",
+"name": "Step3",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PlasmidEquipStation::windowMessage#0",
+"source": "You do not have enough GUPS to purchase",
+"file": "Gui.int",
+"name": "windowMessage",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PlasmiNow::selectedName#0",
+"source": "Empty Slot",
+"file": "Gui.int",
+"name": "selectedName",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PlasmiNow::description#0",
+"source": "No Plasmids To Use In New Slot",
+"file": "Gui.int",
+"name": "description",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PlasmiNow::PlasmidName#0",
+"source": "Aggressor Irritant",
+"file": "Gui.int",
+"name": "PlasmidName",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PlasmiNow::PlasmiNowConfirm#0",
+"source": "PLACE IN SLOT",
+"file": "Gui.int",
+"name": "PlasmiNowConfirm",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PlasmiNow::PlasmiNowCancel#0",
+"source": "STORE IN GENE BANK",
+"file": "Gui.int",
+"name": "PlasmiNowCancel",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PlasmiNow::EmptyText#0",
+"source": "Empty Slot",
+"file": "Gui.int",
+"name": "EmptyText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PlasmiNow::LockedText#0",
+"source": "Locked Slot",
+"file": "Gui.int",
+"name": "LockedText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PlasmiNow::mydescription#0",
+"source": "This slot is empty.",
+"file": "Gui.int",
+"name": "mydescription",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PlasmiNow::PlasmiNowDescriptionShow#0",
+"source": "DESCRIPTION",
+"file": "Gui.int",
+"name": "PlasmiNowDescriptionShow",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PlasmiNow::PlasmiNowDescriptionHide#0",
+"source": "HIDE",
+"file": "Gui.int",
+"name": "PlasmiNowDescriptionHide",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PlasmiNow::windowMessage#0",
+"source": "You do not have enough GUPS to purchase",
+"file": "Gui.int",
+"name": "windowMessage",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PlasmiNowPC::selectedName#0",
+"source": "Empty Slot",
+"file": "Gui.int",
+"name": "selectedName",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PlasmiNowPC::description#0",
+"source": "No Plasmids To Use In New Slot",
+"file": "Gui.int",
+"name": "description",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PlasmiNowPC::PlasmidName#0",
+"source": "Aggressor Irritant",
+"file": "Gui.int",
+"name": "PlasmidName",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PlasmiNowPC::PlasmiNowConfirm#0",
+"source": "PLACE IN SLOT",
+"file": "Gui.int",
+"name": "PlasmiNowConfirm",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PlasmiNowPC::PlasmiNowCancel#0",
+"source": "STORE IN GENE BANK",
+"file": "Gui.int",
+"name": "PlasmiNowCancel",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PlasmiNowPC::EmptyText#0",
+"source": "Empty Slot",
+"file": "Gui.int",
+"name": "EmptyText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PlasmiNowPC::LockedText#0",
+"source": "Locked Slot",
+"file": "Gui.int",
+"name": "LockedText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PlasmiNowPC::mydescription#0",
+"source": "This slot is empty.",
+"file": "Gui.int",
+"name": "mydescription",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PlasmiNowPC::PlasmiNowDescriptionShow#0",
+"source": "DESCRIPTION",
+"file": "Gui.int",
+"name": "PlasmiNowDescriptionShow",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PlasmiNowPC::PlasmiNowDescriptionHide#0",
+"source": "HIDE",
+"file": "Gui.int",
+"name": "PlasmiNowDescriptionHide",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PlasmiNowPC::windowMessage#0",
+"source": "You do not have enough GUPS to purchase",
+"file": "Gui.int",
+"name": "windowMessage",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ProgressBar::InfoText#0",
+"source": "PS3 Controller 2",
+"file": "Gui.int",
+"name": "InfoText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ProgressBar::1-Welcome#0",
+"source": "WELCOME TO RAPTURE",
+"file": "Gui.int",
+"name": "1-Welcome",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ProgressBar::1-Medical#0",
+"source": "MEDICAL PAVILION",
+"file": "Gui.int",
+"name": "1-Medical",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ProgressBar::2-Fisheries#0",
+"source": "NEPTUNE'S BOUNTY",
+"file": "Gui.int",
+"name": "2-Fisheries",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ProgressBar::2-Subbay#0",
+"source": "SMUGGLERS' HIDEOUT",
+"file": "Gui.int",
+"name": "2-Subbay",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ProgressBar::3-Arcadia#0",
+"source": "ARCADIA",
+"file": "Gui.int",
+"name": "3-Arcadia",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ProgressBar::3-Markey#0",
+"source": "FARMER'S MARKET",
+"file": "Gui.int",
+"name": "3-Markey",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ProgressBar::4-Recreation#0",
+"source": "FORT FROLIC",
+"file": "Gui.int",
+"name": "4-Recreation",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ProgressBar::5-Hephaestus#0",
+"source": "HEPHAESTUS",
+"file": "Gui.int",
+"name": "5-Hephaestus",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ProgressBar::5-Ryan#0",
+"source": "RAPTURE CENTRAL CONTROL",
+"file": "Gui.int",
+"name": "5-Ryan",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ProgressBar::6-Resi#0",
+"source": "OLYMPUS HEIGHTS",
+"file": "Gui.int",
+"name": "6-Resi",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ProgressBar::6-Slums#0",
+"source": "APOLLO SQUARE",
+"file": "Gui.int",
+"name": "6-Slums",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ProgressBar::7-Science#0",
+"source": "POINT PROMETHEUS",
+"file": "Gui.int",
+"name": "7-Science",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ProgressBar::7-Gauntlet#0",
+"source": "PROVING GROUNDS",
+"file": "Gui.int",
+"name": "7-Gauntlet",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ProgressBar::7-Bossfight#0",
+"source": "FONTAINE",
+"file": "Gui.int",
+"name": "7-Bossfight",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ProgressBar::0-Lighthouse#0",
+"source": "BIOSHOCK",
+"file": "Gui.int",
+"name": "0-Lighthouse",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ProgressBar::ChallengeRoomDecoy#0",
+"source": "The 'I' In Team",
+"file": "Gui.int",
+"name": "ChallengeRoomDecoy",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ProgressBar::ChallengeRoomElectric#0",
+"source": "A Shocking Turn of Events",
+"file": "Gui.int",
+"name": "ChallengeRoomElectric",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ProgressBar::ChallengeRoomCombat#0",
+"source": "Worlds of Hurt",
+"file": "Gui.int",
+"name": "ChallengeRoomCombat",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ProgressBar::ImportingNGP#0",
+"source": "Importing New Game Plus Data",
+"file": "Gui.int",
+"name": "ImportingNGP",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ProgressBar::Museum#0",
+"source": "Museum",
+"file": "Gui.int",
+"name": "Museum",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ProgressBar::Fire#0",
+"source": "FIRE WEAPON",
+"file": "Gui.int",
+"name": "Fire",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ProgressBar::SwitchTo#0",
+"source": "SWITCH WEAPON\\r(HOLD TO ACTIVATE SELECTION RADIAL)",
+"file": "Gui.int",
+"name": "SwitchTo",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ProgressBar::UsePlasmid#0",
+"source": "FIRE PLASMID",
+"file": "Gui.int",
+"name": "UsePlasmid",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ProgressBar::SwitchToPlasmid#0",
+"source": "SWITCH PLASMID\\r(HOLD TO ACTIVATE SELECTION RADIAL)",
+"file": "Gui.int",
+"name": "SwitchToPlasmid",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ProgressBar::Jump#0",
+"source": "JUMP",
+"file": "Gui.int",
+"name": "Jump",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ProgressBar::FirstAid#0",
+"source": "USE FIRST AID",
+"file": "Gui.int",
+"name": "FirstAid",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ProgressBar::Ammo#0",
+"source": "AMMO SELECTION",
+"file": "Gui.int",
+"name": "Ammo",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ProgressBar::Interact#0",
+"source": "INTERACT",
+"file": "Gui.int",
+"name": "Interact",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ProgressBar::Reload#0",
+"source": "RELOAD",
+"file": "Gui.int",
+"name": "Reload",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ProgressBar::Player#0",
+"source": "MAP / GOALS / MESSAGES / HELP",
+"file": "Gui.int",
+"name": "Player",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PS4ControlsContainer::Fire#0",
+"source": "FIRE WEAPON",
+"file": "Gui.int",
+"name": "Fire",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PS4ControlsContainer::SwitchTo#0",
+"source": "SWITCH WEAPON\\r(HOLD TO ACTIVATE SELECTION RADIAL)",
+"file": "Gui.int",
+"name": "SwitchTo",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PS4ControlsContainer::UsePlasmid#0",
+"source": "FIRE PLASMID",
+"file": "Gui.int",
+"name": "UsePlasmid",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PS4ControlsContainer::SwitchToPlasmid#0",
+"source": "SWITCH PLASMID\\r(HOLD TO ACTIVATE SELECTION RADIAL)",
+"file": "Gui.int",
+"name": "SwitchToPlasmid",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PS4ControlsContainer::Player#0",
+"source": "MAP / GOALS / MESSAGES / HELP",
+"file": "Gui.int",
+"name": "Player",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PS4ControlsContainer::Jump#0",
+"source": "JUMP",
+"file": "Gui.int",
+"name": "Jump",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PS4ControlsContainer::FirstAid#0",
+"source": "USE FIRST AID",
+"file": "Gui.int",
+"name": "FirstAid",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PS4ControlsContainer::Ammo#0",
+"source": "CHANGE AMMO",
+"file": "Gui.int",
+"name": "Ammo",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PS4ControlsContainer::Interact#0",
+"source": "INTERACT",
+"file": "Gui.int",
+"name": "Interact",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PS4ControlsContainer::Reload#0",
+"source": "RELOAD",
+"file": "Gui.int",
+"name": "Reload",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PS4ControlsContainer::ExitAdjustment#0",
+"source": "Exit Screen",
+"file": "Gui.int",
+"name": "ExitAdjustment",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PS4ControlsContainer::Pause#0",
+"source": "PAUSE",
+"file": "Gui.int",
+"name": "Pause",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::sharedlibrary::UnreadLogsText#0",
+"source": "New Diary",
+"file": "Gui.int",
+"name": "UnreadLogsText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::sharedlibrary::HoldText#0",
+"source": "Press\\r(Default)",
+"file": "Gui.int",
+"name": "HoldText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::sharedlibrary::HoldText_Console#0",
+"source": "Hold",
+"file": "Gui.int",
+"name": "HoldText_Console",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::sharedlibrary::ButtonUpLevelClose#0",
+"source": "Close",
+"file": "Gui.int",
+"name": "ButtonUpLevelClose",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::sharedlibrary::ButtonShowParent#0",
+"source": "Back",
+"file": "Gui.int",
+"name": "ButtonShowParent",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::sharedlibrary::UnlockText#0",
+"source": "Unlock",
+"file": "Gui.int",
+"name": "UnlockText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::sharedlibrary::SwapText#0",
+"source": "SWAP",
+"file": "Gui.int",
+"name": "SwapText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::sharedlibrary::Button_StartHackText#0",
+"source": "START HACK",
+"file": "Gui.int",
+"name": "Button_StartHackText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::sharedlibrary::SelectText#0",
+"source": "Select",
+"file": "Gui.int",
+"name": "SelectText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::sharedlibrary::SpeedFlowText#0",
+"source": "FINISHED",
+"file": "Gui.int",
+"name": "SpeedFlowText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::sharedlibrary::HackText#0",
+"source": "Hack",
+"file": "Gui.int",
+"name": "HackText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::sharedlibrary::Button_DoNotHackText#0",
+"source": "DO NOT HACK",
+"file": "Gui.int",
+"name": "Button_DoNotHackText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::sharedlibrary::ButtonSelect#0",
+"source": "Select",
+"file": "Gui.int",
+"name": "ButtonSelect",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::sharedlibrary::ButtonShowDirectional#0",
+"source": "Make Active",
+"file": "Gui.int",
+"name": "ButtonShowDirectional",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::sharedlibrary::ButtonHideDirectional#0",
+"source": "Hide Directional Arrow",
+"file": "Gui.int",
+"name": "ButtonHideDirectional",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::sharedlibrary::CraftText#0",
+"source": "Craft",
+"file": "Gui.int",
+"name": "CraftText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::sharedlibrary::ButtonCloseInfo#0",
+"source": "Close",
+"file": "Gui.int",
+"name": "ButtonCloseInfo",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::sharedlibrary::Button_AutoHackText#0",
+"source": "AUTOHACK",
+"file": "Gui.int",
+"name": "Button_AutoHackText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::sharedlibrary::OverrideText#0",
+"source": "ADAM OVERRIDE",
+"file": "Gui.int",
+"name": "OverrideText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::sharedlibrary::KeyENTER#0",
+"source": "ENTER",
+"file": "Gui.int",
+"name": "KeyENTER",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::sharedlibrary::KeyNum#0",
+"source": "NUM",
+"file": "Gui.int",
+"name": "KeyNum",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::sharedlibrary::KeyLock#0",
+"source": "LOCK",
+"file": "Gui.int",
+"name": "KeyLock",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::sharedlibrary::KeyTab#0",
+"source": "TAB",
+"file": "Gui.int",
+"name": "KeyTab",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::sharedlibrary::KeySpace#0",
+"source": "SPACE",
+"file": "Gui.int",
+"name": "KeySpace",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::sharedlibrary::KeyShift#0",
+"source": "SHIFT",
+"file": "Gui.int",
+"name": "KeyShift",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::sharedlibrary::KeyPage#0",
+"source": "PAGE",
+"file": "Gui.int",
+"name": "KeyPage",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::sharedlibrary::KeyDown#0",
+"source": "DOWN",
+"file": "Gui.int",
+"name": "KeyDown",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::sharedlibrary::KeyInsert#0",
+"source": "INS",
+"file": "Gui.int",
+"name": "KeyInsert",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::sharedlibrary::KeyHome#0",
+"source": "HOME",
+"file": "Gui.int",
+"name": "KeyHome",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::sharedlibrary::KeyEscape#0",
+"source": "ESC",
+"file": "Gui.int",
+"name": "KeyEscape",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::sharedlibrary::KeyEND#0",
+"source": "END",
+"file": "Gui.int",
+"name": "KeyEND",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::sharedlibrary::KeyDelete#0",
+"source": "DELETE",
+"file": "Gui.int",
+"name": "KeyDelete",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::sharedlibrary::KeyCTRL#0",
+"source": "CTRL",
+"file": "Gui.int",
+"name": "KeyCTRL",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::sharedlibrary::KeyCaps#0",
+"source": "CAPS ",
+"file": "Gui.int",
+"name": "KeyCaps",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::sharedlibrary::KeyBackspace#0",
+"source": "BACKSPACE",
+"file": "Gui.int",
+"name": "KeyBackspace",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::sharedlibrary::KeyALT#0",
+"source": "ALT",
+"file": "Gui.int",
+"name": "KeyALT",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::Warning::NewResearch#0",
+"source": "NEW RESEARCH \\rLEVEL REACHED!",
+"file": "Gui.int",
+"name": "NewResearch",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::Warning::PlasmidReplacement#0",
+"source": "NEW AND IMPROVED!",
+"file": "Gui.int",
+"name": "PlasmidReplacement",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::Warning::NewPlasmid#0",
+"source": "NEW PLASMID - ",
+"file": "Gui.int",
+"name": "NewPlasmid",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::Warning::NewPhysicalTonic#0",
+"source": "NEW PHYSICAL TONIC - ",
+"file": "Gui.int",
+"name": "NewPhysicalTonic",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::Warning::NewEngineeringTonic#0",
+"source": "NEW ENGINEERING \\rTONIC -",
+"file": "Gui.int",
+"name": "NewEngineeringTonic",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::Warning::NewCombatTonic#0",
+"source": "NEW COMBAT TONIC - ",
+"file": "Gui.int",
+"name": "NewCombatTonic",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::Warning::TextBoxNewSlot#0",
+"source": "Use your newly purchased slot to equip something you previously had to keep in storage!",
+"file": "Gui.int",
+"name": "TextBoxNewSlot",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::Warning::NewActive#0",
+"source": "NEW PLASMID SLOT UNLOCKED!",
+"file": "Gui.int",
+"name": "NewActive",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::Warning::NewPhysicalTonicSlot#0",
+"source": "NEW PHYSICAL TONIC SLOT UNLOCKED!",
+"file": "Gui.int",
+"name": "NewPhysicalTonicSlot",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::Warning::NewEngineeringSlot#0",
+"source": "NEW ENGINEERING TONIC SLOT UNLOCKED!",
+"file": "Gui.int",
+"name": "NewEngineeringSlot",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::Warning::NewCombatSlot#0",
+"source": "NEW COMBAT TONIC SLOT UNLOCKED!",
+"file": "Gui.int",
+"name": "NewCombatSlot",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::Warning::HealthTextBox#0",
+"source": "Your maximum health has been increased, allowing you to take more hits without being sent to a Resurrection Station.",
+"file": "Gui.int",
+"name": "HealthTextBox",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::Warning::HealthUpgrade#0",
+"source": "HEALTH UPGRADED!",
+"file": "Gui.int",
+"name": "HealthUpgrade",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::Warning::EveTextBox#0",
+"source": "You can now carry more Eve in your body, allowing you to use more Plasmids before having to reload with an Eve Hypo.",
+"file": "Gui.int",
+"name": "EveTextBox",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::Warning::EveUpgraded#0",
+"source": "EVE UPGRADED!",
+"file": "Gui.int",
+"name": "EveUpgraded",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::Warning::HackSuccessful#0",
+"source": "HACK SUCCESSFUL!",
+"file": "Gui.int",
+"name": "HackSuccessful",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::Warning::Warning_Close#0",
+"source": "Close",
+"file": "Gui.int",
+"name": "Warning_Close",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::Warning::PlasmidsCollected#0",
+"source": "PLASMIDS COLLECTED",
+"file": "Gui.int",
+"name": "PlasmidsCollected",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::Warning::PhysicalCollected#0",
+"source": "PHYSICAL TONICS COLLECTED",
+"file": "Gui.int",
+"name": "PhysicalCollected",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::Warning::EngineeringCollected#0",
+"source": "ENGINEERING TONICS COLLECTED",
+"file": "Gui.int",
+"name": "EngineeringCollected",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::Warning::CombatCollected#0",
+"source": "COMBAT TONICS COLLECTED",
+"file": "Gui.int",
+"name": "CombatCollected",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::Warning::SavesMaxed#0",
+"source": "WARNING: You've reached the maximum number of save files for BioShock and BioShock 2.\\nPlease delete some older save files to ensure that you don't lose any progress.",
+"file": "Gui.int",
+"name": "SavesMaxed",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::WarningPC::NewResearch#0",
+"source": "NEW RESEARCH \\rLEVEL REACHED!",
+"file": "Gui.int",
+"name": "NewResearch",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::WarningPC::PlasmidReplacement#0",
+"source": "NEW AND IMPROVED!",
+"file": "Gui.int",
+"name": "PlasmidReplacement",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::WarningPC::NewPlasmid#0",
+"source": "NEW PLASMID - ",
+"file": "Gui.int",
+"name": "NewPlasmid",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::WarningPC::NewPhysicalTonic#0",
+"source": "NEW PHYSICAL TONIC - ",
+"file": "Gui.int",
+"name": "NewPhysicalTonic",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::WarningPC::NewEngineeringTonic#0",
+"source": "NEW ENGINEERING \\rTONIC -",
+"file": "Gui.int",
+"name": "NewEngineeringTonic",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::WarningPC::NewCombatTonic#0",
+"source": "NEW COMBAT TONIC - ",
+"file": "Gui.int",
+"name": "NewCombatTonic",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::WarningPC::TextBoxNewSlot#0",
+"source": "Use your newly purchased slot to equip something you previously had to keep in storage!",
+"file": "Gui.int",
+"name": "TextBoxNewSlot",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::WarningPC::NewActive#0",
+"source": "NEW PLASMID SLOT UNLOCKED!",
+"file": "Gui.int",
+"name": "NewActive",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::WarningPC::NewPhysicalTonicSlot#0",
+"source": "NEW PHYSICAL TONIC SLOT UNLOCKED!",
+"file": "Gui.int",
+"name": "NewPhysicalTonicSlot",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::WarningPC::NewEngineeringSlot#0",
+"source": "NEW ENGINEERING TONIC SLOT UNLOCKED!",
+"file": "Gui.int",
+"name": "NewEngineeringSlot",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::WarningPC::NewCombatSlot#0",
+"source": "NEW COMBAT TONIC SLOT UNLOCKED!",
+"file": "Gui.int",
+"name": "NewCombatSlot",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::WarningPC::HealthTextBox#0",
+"source": "Your maximum health has been increased, allowing you to take more hits without being sent to a Resurrection Station.",
+"file": "Gui.int",
+"name": "HealthTextBox",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::WarningPC::HealthUpgrade#0",
+"source": "HEALTH UPGRADED!",
+"file": "Gui.int",
+"name": "HealthUpgrade",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::WarningPC::EveTextBox#0",
+"source": "You can now carry more Eve in your body, allowing you to use more Plasmids before having to reload with an Eve Hypo.",
+"file": "Gui.int",
+"name": "EveTextBox",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::WarningPC::EveUpgraded#0",
+"source": "EVE UPGRADED!",
+"file": "Gui.int",
+"name": "EveUpgraded",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::WarningPC::HackSuccessful#0",
+"source": "HACK SUCCESSFUL!",
+"file": "Gui.int",
+"name": "HackSuccessful",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::WarningPC::PlasmidsCollected#0",
+"source": "PLASMIDS COLLECTED",
+"file": "Gui.int",
+"name": "PlasmidsCollected",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::WarningPC::PhysicalCollected#0",
+"source": "PHYSICAL TONICS COLLECTED",
+"file": "Gui.int",
+"name": "PhysicalCollected",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::WarningPC::EngineeringCollected#0",
+"source": "ENGINEERING TONICS COLLECTED",
+"file": "Gui.int",
+"name": "EngineeringCollected",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::WarningPC::CombatCollected#0",
+"source": "COMBAT TONICS COLLECTED",
+"file": "Gui.int",
+"name": "CombatCollected",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::WarningPC::SavesMaxed#0",
+"source": "WARNING: You've reached the maximum number of save files for BioShock and BioShock 2.\\nPlease delete some older save files to ensure that you don't lose any progress.",
+"file": "Gui.int",
+"name": "SavesMaxed",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::WarningPC::PressAnyKey#0",
+"source": "Press Any Key To Close",
+"file": "Gui.int",
+"name": "PressAnyKey",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PromoPanel::PromoPanelTitle#0",
+"source": "NEWS",
+"file": "Gui.int",
+"name": "PromoPanelTitle",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PromoPanel::PromoPanelButton#0",
+"source": "OPEN",
+"file": "Gui.int",
+"name": "PromoPanelButton",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::AccountLink::AccountLinkTitle#0",
+"source": "2K Account Link",
+"file": "Gui.int",
+"name": "AccountLinkTitle",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::AccountLink::AccountLinkBody#0",
+"source": "We need some additional information to complete your account.\\nThis QR code and link will only be valid for the next 15 minutes.",
+"file": "Gui.int",
+"name": "AccountLinkBody",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::AccountLink::AccountScanQRCode#0",
+"source": "SCAN THIS QR CODE:",
+"file": "Gui.int",
+"name": "AccountScanQRCode",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::AccountLink::AccountEnterActivationCode#0",
+"source": "ENTER ACTIVATION CODE:",
+"file": "Gui.int",
+"name": "AccountEnterActivationCode",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::AccountLink::AccountLinkEnter#0",
+"source": "ENTER",
+"file": "Gui.int",
+"name": "AccountLinkEnter",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::AccountLink::AccountLinkManualSetup#0",
+"source": "MANUAL SETUP",
+"file": "Gui.int",
+"name": "AccountLinkManualSetup",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::AccountLink::AccountOpenLink#0",
+"source": "OPEN LINK",
+"file": "Gui.int",
+"name": "AccountOpenLink",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::AccountLink::UserConfirmationBody#0",
+"source": "Is this you?",
+"file": "Gui.int",
+"name": "UserConfirmationBody",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::AccountLink::RewardsGet#0",
+"source": "Thanks for linking your account! You received following reward:",
+"file": "Gui.int",
+"name": "RewardsGet",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::AccountLink::RewardsAvailable#0",
+"source": "The following weapon is now available in game:",
+"file": "Gui.int",
+"name": "RewardsAvailable",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::AccountLink::AccountRewardsTitle#0",
+"source": "2K ACCOUNT REWARDS",
+"file": "Gui.int",
+"name": "AccountRewardsTitle",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::AccountLink::RewardClaimedTitle#0",
+"source": "REWARD CLAIMED",
+"file": "Gui.int",
+"name": "RewardClaimedTitle",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::AccountLink::RewardTitle#0",
+"source": "REWARD",
+"file": "Gui.int",
+"name": "RewardTitle",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::Collectibles::ManualCollectiblesText#0",
+"source": "Lore Items",
+"file": "Gui.int",
+"name": "ManualCollectiblesText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::Collectibles::ItemCollectibleLabel#0",
+"source": "Lore Item",
+"file": "Gui.int",
+"name": "ItemCollectibleLabel",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::Collectibles::AcquireCollectiblesPopupTitle#0",
+"source": "LORE ITEMS",
+"file": "Gui.int",
+"name": "AcquireCollectiblesPopupTitle",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::Collectibles::AcquireCollectiblesPopupSubtitle#0",
+"source": "You’ve collected a new lore item!",
+"file": "Gui.int",
+"name": "AcquireCollectiblesPopupSubtitle",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::Collectibles::AcquireCollectiblesPopupBody#0",
+"source": "Journals and Newspaper articles can be read in the Lore Items section of your menu.",
+"file": "Gui.int",
+"name": "AcquireCollectiblesPopupBody",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::Collectibles::CollectibleGroup1#0",
+"source": "Newspapers",
+"file": "Gui.int",
+"name": "CollectibleGroup1",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::Collectibles::CollectibleGroup2#0",
+"source": "Journals",
+"file": "Gui.int",
+"name": "CollectibleGroup2",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::Collectibles::ButtonInvestigate#0",
+"source": "Investigate",
+"file": "Gui.int",
+"name": "ButtonInvestigate",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::DLCSkins::PauseScreenDLCSkins#0",
+"source": "2K ACCOUNT REWARDS",
+"file": "Gui.int",
+"name": "PauseScreenDLCSkins",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::DLCSkins::PauseScreenDLCSkinsBody#0",
+"source": "Striking Gold",
+"file": "Gui.int",
+"name": "PauseScreenDLCSkinsBody",
+"kind": "quoted"
+},
+{
+"key": "Gui.int::DLCSkins::PauseScreenDLCSkinsBody#1",
+"source": "Timeless Munitions",
+"file": "Gui.int",
+"name": "PauseScreenDLCSkinsBody",
+"kind": "quoted"
+},
+{
+"key": "Gui.int::DLCSkins::DLCWeaponSkin0#0",
+"source": "Default",
+"file": "Gui.int",
+"name": "DLCWeaponSkin0",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::DLCSkins::DLCWeaponSkin1#0",
+"source": "Striking Gold",
+"file": "Gui.int",
+"name": "DLCWeaponSkin1",
+"kind": "quoted"
+},
+{
+"key": "Gui.int::DLCSkins::DLCWeaponSkin2#0",
+"source": "Sunken Six-Shooter",
+"file": "Gui.int",
+"name": "DLCWeaponSkin2",
+"kind": "quoted"
+},
+{
+"key": "Gui.int::DLCSkins::DLCWeaponSkin3#0",
+"source": "Secession Day",
+"file": "Gui.int",
+"name": "DLCWeaponSkin3",
+"kind": "quoted"
+},
+{
+"key": "Gui.int::GraphicOptions::WindowMode0#0",
+"source": "Borderless",
+"file": "Gui.int",
+"name": "WindowMode0",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::GraphicOptions::WindowMode1#0",
+"source": "Fullscreen",
+"file": "Gui.int",
+"name": "WindowMode1",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::GraphicOptions::WindowMode2#0",
+"source": "Windowed",
+"file": "Gui.int",
+"name": "WindowMode2",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PromoPopup::AccountLinkingTitle#0",
+"source": "Account Linking Reward",
+"file": "Gui.int",
+"name": "AccountLinkingTitle",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PromoPopup::AccountLinkingBody#0",
+"source": "By logging in with your 2K Account, you've unlocked the following Weapon Skin for BioShock:",
+"file": "Gui.int",
+"name": "AccountLinkingBody",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PromoPopup::NewsLetterSignupTitle#0",
+"source": "Newsletter Signup Reward",
+"file": "Gui.int",
+"name": "NewsLetterSignupTitle",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PromoPopup::NewsLetterSignupBody#0",
+"source": "By opting in to receive newsletters and promotional messages related to the BioShock franchise from 2K and its affiliates, you've unlocked the following Weapon Skins for BioShock:",
+"file": "Gui.int",
+"name": "NewsLetterSignupBody",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PromoPopup::DLCSkinsInstruction#0",
+"source": "You can toggle this weapon skin on or off during gameplay via the pause menu.",
+"file": "Gui.int",
+"name": "DLCSkinsInstruction",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PromoPopup::PromoPopupButtonLater#0",
+"source": "MAYBE LATER",
+"file": "Gui.int",
+"name": "PromoPopupButtonLater",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PromoPopup::PromoPopupButtonGoTo#0",
+"source": "GO TO",
+"file": "Gui.int",
+"name": "PromoPopupButtonGoTo",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::PromoPopup::PromoPopupButtonDismiss#0",
+"source": "DISMISS",
+"file": "Gui.int",
+"name": "PromoPopupButtonDismiss",
+"kind": "unquoted"
+},
+{
+"key": "Manual.int::ADAM::TopicType#0",
+"source": "World of Rapture",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::ADAM::FriendlyName#0",
+"source": "ADAM",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::ADAM::Entry#0",
+"source": "ADAM is the miracle-working genetic elixir of Rapture.  It is used at Gatherer's Gardens to acquire improvements to your character, like more slots for your Plasmids, and increases to your health and EVE bars.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::ADAM::Entry#1",
+"source": "\\nADAM can only be acquired from Little Sisters.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Absinthe::TopicType#0",
+"source": "Snacks and Medicinals",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Absinthe::FriendlyName#0",
+"source": "Absinthe",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Absinthe::Entry#0",
+"source": "A bottle of absinthe will restore a small amount of Health, but drain a small amount of EVE.  Like all food and drink, it is consumed immediately when picked up.  Absinthe makes the brain go yonder!",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::ActivePlasmidOverview::TopicType#0",
+"source": "World of Rapture",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::ActivePlasmidOverview::FriendlyName#0",
+"source": "Plasmids",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::ActivePlasmidOverview::Entry#0",
+"source": "Plasmids alter your genes to give you powers.  These powers include setting creatures and objects on fire, causing security systems to attack your enemies, shocking your foes with electricity ... and more.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::ActivePlasmidOverview::Entry#1",
+"source": "\\nTo use your Plasmid powers, go into Plasmid Mode by pressing <img src=Button_LB>.  Once in Plasmid Mode, press <img src=Button_LT> to use your currently-active power.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::ActivePlasmidOverview::Entry#2",
+"source": "\\nYou can change your currently-active power by holding down <img src=Button_LB> to bring up a radial menu, and selecting a power with <img src=Button_RS>.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::ActivePlasmidOverview::Entry#3",
+"source": "\\nYou can increase the number of Plasmids available to you at once, by buying Plasmid Slots at a Gatherer's Garden using ADAM from LITTLE SISTERS.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::ActivePlasmidOverview::Entry#4",
+"source": "\\nAll Plasmids require EVE to use.  As you use Plasmids, your blue EVE bar in the upper left of the screen will grow shorter.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::ActivePlasmidOverview::Entry#5",
+"source": "\\nYou will automatically use your next EVE hypo when your EVE bar runs out, but you can always 'manually reload' by pressing <img src=Button_X> while in Plasmid Mode.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::ActivePlasmidOverview::EntryPC#0",
+"source": "Plasmids alter your genes to give you powers, such as setting creatures on fire or causing security systems to attack your enemies.",
+"file": "Manual.int",
+"name": "EntryPC",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::ActivePlasmidOverview::EntryPC#1",
+"source": "\\nEnter Plasmid Mode by pressing <Mapping=SwitchWeaponsOrPlasmids>.  Press <Mapping=Fire> to use your currently-active power.",
+"file": "Manual.int",
+"name": "EntryPC",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::ActivePlasmidOverview::EntryPC#2",
+"source": "\\nChange your currently-active power by pressing <Mapping=LaunchPCWeaponSelection> and selecting a power with the MOUSE.",
+"file": "Manual.int",
+"name": "EntryPC",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::ActivePlasmidOverview::EntryPC#3",
+"source": "\\nYou can increase the number of Plasmids you can equip by buying Plasmid Slots at a Gatherer's Garden.",
+"file": "Manual.int",
+"name": "EntryPC",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::ActivePlasmidOverview::EntryPC#4",
+"source": "\\nAll Plasmids require EVE to use.  You will automatically use an EVE hypo when your EVE bar runs out, but you can 'manually reload' by pressing <Mapping=Reload>.",
+"file": "Manual.int",
+"name": "EntryPC",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::AmmoVending::TopicType#0",
+"source": "World of Rapture",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::AmmoVending::FriendlyName#0",
+"source": "Ammo Vending Machines",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::AmmoVending::Entry#0",
+"source": "An Ammo Vending Machine offers a variety of ammunition for sale.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::AmmoVending::Entry#1",
+"source": "\\nMost Ammo Vending Machines have a limited selection of rare advanced ammo types.  A successful hack will reduce the prices of all available ammunition.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::AntiPersonnelBullet::TopicType#0",
+"source": "Ammo",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::AntiPersonnelBullet::FriendlyName#0",
+"source": "Anitpersonnel Pistol Rounds",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::AntiPersonnelBullet::Entry#0",
+"source": ".38 caliber antipersonnel rounds are the Inventable ammunition for the pistol.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::AntiPersonnelBullet::Entry#1",
+"source": "\\nThese bullets are specially designed to neutralize non-armored targets -- like Splicers.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::ArmorPiercingBullet::TopicType#0",
+"source": "Ammo",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::ArmorPiercingBullet::FriendlyName#0",
+"source": "Armor-piercing Pistol Rounds",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::ArmorPiercingBullet::Entry#0",
+"source": ".38 caliber armor-piercing rounds are the advanced ammunition for the pistol.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::ArmorPiercingBullet::Entry#1",
+"source": "\\nThese bullets are particularly effective against metal or armored targets, like turrets, security bots and Big Daddies.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Assassin::TopicType#0",
+"source": "Enemies",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Assassin::FriendlyName#0",
+"source": "Houdini Splicer",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Assassin::Entry#0",
+"source": "Houdini Splicers have the ability to teleport from place to place in the middle of combat.  Keep an eye out for the cloud of mist that forms where they're about to appear.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Assassin::Entry#1",
+"source": "\\n",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Assassin::Entry#2",
+"source": " is a term for the inhabitants of Rapture who lost their humanity from using too many Plasmids.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::AutoHackDevice::TopicType#0",
+"source": "World of Rapture",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::AutoHackDevice::FriendlyName#0",
+"source": "Auto-Hack Device",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::AutoHackDevice::Entry#0",
+"source": "When used at any hackable machine or device, an Auto-Hack Device results in an automatically successful hack.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Beer::TopicType#0",
+"source": "Snacks and Medicinals",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Beer::FriendlyName#0",
+"source": "Beer",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Beer::Entry#0",
+"source": "A bottle of beer will restore a small amount of Health, but drain a small amount of EVE.  Like all food and drink, it is consumed immediately when picked up.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::CeilingCrawler::TopicType#0",
+"source": "Enemies",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::CeilingCrawler::FriendlyName#0",
+"source": "Spider Splicer",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::CeilingCrawler::Entry#0",
+"source": "Spider Splicers have the ability to cling to and crawl on ceilings, so beware of their attacks from above!",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::CeilingCrawler::Entry#1",
+"source": "\\n",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::CeilingCrawler::Entry#2",
+"source": " is a term for the inhabitants of Rapture who lost their humanity from using too many Plasmids.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::ChangingAbilities::TopicType#0",
+"source": "Notes",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::ChangingAbilities::FriendlyName#0",
+"source": "Changing Your Plasmid Abilities.",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::ChangingAbilities::Entry#0",
+"source": "Press <img src=Button_LB> to change your current ability. This will switch you to Plasmid Mode if you weren't already in it.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::ChangingAbilities::Entry#1",
+"source": "\\nHolding down <img src=Button_LB> will temporarily pause the game and bring up a radial menu, allowing you to choose your Plasmid with <img src=Button_RS>.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::ChangingAbilities::EntryPC#0",
+"source": "Use <Mapping=NextWeaponOrPlasmid> and <Mapping=PreviousWeaponOrPlasmid> to change your current ability.",
+"file": "Manual.int",
+"name": "EntryPC",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::ChangingAbilities::EntryPC#1",
+"source": "\\nPress <Mapping=LaunchPCWeaponSelection> to temporarily pause the game and bring up a menu where you can select from all of your plasmids.",
+"file": "Manual.int",
+"name": "EntryPC",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::ChangingWeapons::TopicType#0",
+"source": "Notes",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::ChangingWeapons::FriendlyName#0",
+"source": "Changing Your Weapon.",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::ChangingWeapons::Entry#0",
+"source": "Tap <img src=Button_RB> to change your current weapon. This will switch you to Weapon Mode if you aren't already in it.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::ChangingWeapons::Entry#1",
+"source": " Holding down <img src=Button_RB> will temporarily pause the game and bring up a radial menu, allowing you to choose your weapon with <img src=Button_RS>.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::ChangingWeapons::EntryPC#0",
+"source": "Use <Mapping=NextWeaponOrPlasmid> and <Mapping=PreviousWeaponOrPlasmid> to change your current weapon.",
+"file": "Manual.int",
+"name": "EntryPC",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::ChangingWeapons::EntryPC#1",
+"source": "\\nPress <Mapping=LaunchPCWeaponSelection> to temporarily pause the game and bring up a menu where you can select from all of your weapons and ammunition.",
+"file": "Manual.int",
+"name": "EntryPC",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::ChemicalThrower::TopicType#0",
+"source": "Weapons",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::ChemicalThrower::FriendlyName#0",
+"source": "Chemical Thrower",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::ChemicalThrower::Entry#0",
+"source": "Press and hold <img src=Button_RT> to fire.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::ChemicalThrower::Entry#1",
+"source": "\\nSprays a stream of chemicals at short range.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::ChemicalThrower::Entry#2",
+"source": "\\nBase ammo: Napalm -- Moderate amount of heat damage, plus a chance of setting opponent on fire.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::ChemicalThrower::Entry#3",
+"source": "\\nAdvanced ammo: Liquid Nitrogen -- Moderate amount of cold damage, plus a chance of freezing opponent.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::ChemicalThrower::Entry#4",
+"source": "\\nInventable ammo: Electric Gel -- Moderate amount of electrical damage, plus a chance of shocking opponent.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::ChemicalThrower::EntryPC#0",
+"source": "Press <Mapping=Fire> to fire.",
+"file": "Manual.int",
+"name": "EntryPC",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::ChemicalThrower::EntryPC#1",
+"source": "\\nSprays a stream of chemicals at short range.",
+"file": "Manual.int",
+"name": "EntryPC",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::ChemicalThrower::EntryPC#2",
+"source": "\\nBase ammo: Napalm -- Moderate amount of heat damage, plus a chance of setting opponent on fire.",
+"file": "Manual.int",
+"name": "EntryPC",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::ChemicalThrower::EntryPC#3",
+"source": "\\nAdvanced ammo: Liquid Nitrogen -- Moderate amount of cold damage, plus a chance of freezing opponent.",
+"file": "Manual.int",
+"name": "EntryPC",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::ChemicalThrower::EntryPC#4",
+"source": "\\nInventable ammo: Electric Gel -- Moderate amount of electrical damage, plus a chance of shocking opponent.",
+"file": "Manual.int",
+"name": "EntryPC",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Coffee::TopicType#0",
+"source": "Snacks and Medicinals",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Coffee::FriendlyName#0",
+"source": "Coffee",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Coffee::Entry#0",
+"source": "The burst of caffeine from a thermos of coffee will restore a small amount of EVE.  Like all food and drink, it is consumed immediately when picked up.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Container::TopicType#0",
+"source": "World of Rapture",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Container::FriendlyName#0",
+"source": "Containers",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Container::Entry#0",
+"source": "Containers are objects like desks, cabinets and shipping crates.  Press <img src=Button_A> to open a container.  Once open, press <img src=Button_A> again to take the contents.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Container::Entry#1",
+"source": "\\nIf you have already searched and emptied a container, the name of the container will be gray and there will be no prompt to open it.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Container::EntryPC#0",
+"source": "Containers are objects like desks, cabinets and shipping crates.  Press <Mapping=Use> to open a container.  Once open, press <Mapping=Use> again to take the contents.",
+"file": "Manual.int",
+"name": "EntryPC",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Container::EntryPC#1",
+"source": "\\nIf you have already searched and emptied a container, the name of the container will be gray and there will be no prompt to open it.",
+"file": "Manual.int",
+"name": "EntryPC",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::CraftingMachine::TopicType#0",
+"source": "World of Rapture",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::CraftingMachine::FriendlyName#0",
+"source": "Invention Machine",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::CraftingMachine::Entry#0",
+"source": "The U-Invent Machine allows you to take some of Rapture's random garbage (rubber hoses, steel screws, etc.) and turn it into useful items.  Most items you create are only rarely -- if ever -- found elsewhere in Rapture.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::CraftingMachine::Entry#1",
+"source": "\\nSuccessfully hacking a U-Invent reduces how many of each component you need in order to make an item.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Crossbow::TopicType#0",
+"source": "Weapons",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Crossbow::FriendlyName#0",
+"source": "Crossbow",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Crossbow::Entry#0",
+"source": "Press <img src=Button_RT> to fire.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Crossbow::Entry#1",
+"source": "\\nFires highly accurate crossbow bolts.  Its accuracy and higher head-shot bonus makes it an excellent sniper weapon.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Crossbow::Entry#2",
+"source": "\\nBase ammo: Standard Bolt -- Large amount of piercing damage.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Crossbow::Entry#3",
+"source": "\\nAdvanced ammo: Incendiary Bolt -- Large amount of heat damage.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Crossbow::Entry#4",
+"source": "\\nInventable ammo: Trap Bolt -- Creates an electric wire which, when triggered, does a large amount of electric damage.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Crossbow::EntryPC#0",
+"source": "Press <Mapping=Fire> to fire.",
+"file": "Manual.int",
+"name": "EntryPC",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Crossbow::EntryPC#1",
+"source": "\\nFires highly accurate crossbow bolts.  Its accuracy and higher head-shot bonus makes it an excellent sniper weapon.",
+"file": "Manual.int",
+"name": "EntryPC",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Crossbow::EntryPC#2",
+"source": "\\nBase ammo: Standard Bolt -- Large amount of piercing damage.",
+"file": "Manual.int",
+"name": "EntryPC",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Crossbow::EntryPC#3",
+"source": "\\nAdvanced ammo: Incendiary Bolt -- Large amount of heat damage.",
+"file": "Manual.int",
+"name": "EntryPC",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Crossbow::EntryPC#4",
+"source": "\\nInventable ammo: Trap Bolt -- Creates a electric wire which, when triggered, does a large amount of electric damage.",
+"file": "Manual.int",
+"name": "EntryPC",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::DLC1::TopicType#0",
+"source": "Welcome to the BioShock Challenge Rooms!",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::DLC1::FriendlyName#0",
+"source": "(Downloaded Content)",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::DLC1::Entry#0",
+"source": "\\nPlease note that while this is a BioShock product, it is NOT meant to extend the BioShock story, or connect to the narrative events of the main game.  This is a separate product, intended to be enjoyed on its own merits.  We do recommend that you play BioShock first, to gain familiarity with the game's interface and systems. ",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::DLC1::Entry#1",
+"source": "\\nThese challenges require a mixture of puzzle solving, exploration, combat and experimentation, and each provides a different kind of experience.  We hope you enjoy them!",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::DLC1::Entry#2",
+"source": "\\n- The BioShock Challenge Room Team",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::DamageTypes::TopicType#0",
+"source": "Notes",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::DamageTypes::FriendlyName#0",
+"source": "Damage Types",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::DamageTypes::Entry#0",
+"source": "Different types of ammunition are effective against different opponents.  Using the correct ammo for an enemy will kill them faster, and will leave you with more ammunition at the end of the fight.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::DamageTypes::Entry#1",
+"source": "\\nFor example, Armor-Piercing bullets do more damage to metal opponents like Security Cameras and Turrets.  ",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::EngineeringPlasmidOverview::TopicType#0",
+"source": "World of Rapture",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::EngineeringPlasmidOverview::FriendlyName#0",
+"source": "Engineering Gene Tonics",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::EngineeringPlasmidOverview::Entry#0",
+"source": "Engineering Tonics alter your genes to improve your affinity with electronic systems.  Like all Gene Tonics, Engineering Tonics are PASSIVE, meaning they have their effect automatically when installed.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::EngineeringPlasmidOverview::Entry#1",
+"source": "\\nYou can increase the number of Engineering Tonics available to you at once, by buying Engineering Tonic Slots at a Gatherer's Garden using ADAM from LITTLE SISTERS.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::EngineeringPlasmidOverview::Entry#2",
+"source": "\\nIf you install multiple versions of a Engineering Tonic, their effects will be cumulative.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::EveHypo::TopicType#0",
+"source": "World of Rapture",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::EveHypo::FriendlyName#0",
+"source": "EVE Hypo",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::EveHypo::Entry#0",
+"source": "An EVE Hypo fully fills your EVE bar (no matter what its current level), so that you can use your Active Plasmids.  ",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::EveHypo::Entry#1",
+"source": "\\nThe number of EVE hypos you have remaining is displayed along with the blue bar at the top of the screen.  Press <img src=Button_X> while in Plasmid Mode to use an EVE Hypo.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::EveHypo::EntryPC#0",
+"source": "An EVE Hypo fully fills your EVE bar (no matter what its current level), so that you can use your Active Plasmids.  ",
+"file": "Manual.int",
+"name": "EntryPC",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::EveHypo::EntryPC#1",
+"source": "\\nThe number of EVE hypos you have remaining is displayed along with the blue bar at the top of the screen.\\nPress <Mapping=Reload> while in Plasmid Mode to use an EVE Hypo.",
+"file": "Manual.int",
+"name": "EntryPC",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Film::TopicType#0",
+"source": "Ammo",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Film::FriendlyName#0",
+"source": "Film",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Film::Entry#0",
+"source": "Film is ammunition for your Research Camera.  One unit of film allows you to take one research photo.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Firing::TopicType#0",
+"source": "Notes",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Firing::FriendlyName#0",
+"source": "Firing Your Weapon.",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Firing::Entry#0",
+"source": "Press <img src=Button_RT> to fire your current weapon. This will also automatically reload your weapon if it's empty and you have more ammo of the current type.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Firing::EntryPC#0",
+"source": "Press <Mapping=Fire> to fire your current weapon. This will also automatically reload your weapon if it's empty and you have more ammo of the current type.",
+"file": "Manual.int",
+"name": "EntryPC",
+"kind": "quoted"
+}
+]

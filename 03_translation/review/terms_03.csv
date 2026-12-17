@@ -1,0 +1,46 @@
+key,source,proposed,note
+Gui.int::GeneBankPC::PlasmidName#0,Organic Camouflage,أورغانيك كاموفلاج,اسم قدرة (بلازميد) مُعرَّب بالحروف حسب D-003
+Gui.int::HUDPC::AtlasAdam#0,Fontaine's Adam,آدم فونتين,مركّب من ADAM وفونتين؛ راجع ترتيب الكلمتين
+Gui.int::DecoyComicContainer::DecoyText1#0,Sander Cohen's Chamber Of Thrills!,غرفة الإثارة لساندر كوهين,عنوان مشهد كوميكس؛ الاسم من المسرد والباقي بالمعنى
+Gui.int::maps::7-Science_ScienceSouthLibrary#0,MENDEL FAMILY LIBRARY,مكتبة عائلة مندل,اسم علم جديد: Mendel
+Gui.int::maps::7-Science_SScienceGathererObservation#0,LITTLE WONDERS,عجائب صغيرة,اسم منطقة؛ ترجمة معنى
+Gui.int::maps::7-Science_ScienceNorthHalls#0,OPTIMIZED EUGENICS,تحسين النسل الأمثل,اسم منطقة؛ ترجمة معنى
+Gui.int::maps::6-Slums_ArtemisLevel3#0,ARTEMIS,أرتميس,اسم علم جديد (مبنى)
+Gui.int::maps::5-Hephaestus_GeothermalOuter#0,GEOTHERMAL CONTROL,التحكم الجيوحراري,مصطلح تقني جديد
+Gui.int::maps::4-Recreation_RecTheater#0,FLEET HALL THEATER,مسرح قاعة الأسطول,اسم منطقة؛ ترجمة معنى
+Gui.int::maps::4-Recreation_RecSirPrizeMainUpper#0,SIR PRIZE,سير برايز,اسم علم جديد
+Gui.int::maps::4-Recreation_RecStephensons#0,POSEIDON,بوسيدون,اسم علم جديد
+Gui.int::maps::4-Recreation_RecLeMarque#0,LE MARQUIS D'EPOQUE,لو ماركيز دو إيبوك,اسم علم جديد (ملهى)
+Gui.int::maps::4-Recreation_RecRecordStoeBig#0,RAPTURE RECORDS,تسجيلات رابتشر,اسم متجر؛ ترجمة معنى مع رابتشر من المسرد
+Gui.int::maps::4-Recreation_RecFrozenLair#0,FROZEN TUNNEL,النفق المتجمد,ترجمة معنى
+Gui.int::maps::4-Recreation_RecCasionoLower#0,PHARAOH'S FORTUNE,حظ الفرعون,اسم منطقة؛ ترجمة معنى
+Gui.int::maps::2-Fisheries_McDonagh#0,MCDONAGH,ماكدوناغ,اسم علم جديد (شخصية)
+Gui.int::maps::2-Fisheries_JetPostal#0,JET POSTAL,جيت بوستال,اسم علم جديد (مكان)
+Gui.int::maps::2-Fisheries_Harbormaster#0,WHARFMASTER,مدير الرصيف,مسمى وظيفي
+Gui.int::maps::1-Welcome_Footlight#0,FOOTLIGHT THEATER,مسرح فوتلايت,اسم علم جديد (مسرح)
+Gui.int::maps::1-Welcome_KashmirRes#0,KASHMIR,كشمير,اسم علم جديد (مطعم)
+Gui.int::maps::1-Medical_KureAll#0,KURE-ALL,كيور-أول,اسم علامة تجارية جديد
+Gui.int::maps::1-Medical_PainlessDental#0,PAINLESS DENTAL,طب أسنان بلا ألم,اسم محل؛ ترجمة معنى
+Gui.int::maps::1-Medical_TwilightFields#0,TWILIGHT FIELDS,حقول الشفق,اسم منطقة؛ ترجمة معنى
+Gui.int::maps::5-Hephaestus_Bathysphere#0,BATHYSPHERE,الغواصة الكروية,مصطلح جديد يتكرر في أسماء المحطات
+Gui.int::maps::7-Science_ScienceAtrium#0,ATRIUM,الردهة,مصطلح معماري؛ يقابله البهو (LOBBY) في Gauntlet_Lobby
+Gui.int::GeneBankPC::windowMessage#0,GUPS,GUPS,وحدة داخل اللعبة لم أتأكد من معناها؛ أُبقي الاختصار كما هو
+Gui.int::HUDRadial::NewPhysicalTonic#0,PHYSICAL TONIC,مقوٍّ جسدي,على نمط مقوٍّ جيني في المسرد؛ الجمع مقويات
+Gui.int::HUDRadial::NewEngineeringTonic#0,ENGINEERING TONIC,مقوٍّ هندسي,على نمط مقوٍّ جيني في المسرد
+Gui.int::HUDRadial::NewCombatTonic#0,COMBAT TONIC,مقوٍّ قتالي,على نمط مقوٍّ جيني في المسرد
+Gui.int::HUDRadial::EveTextBox#0,EVE HYPO,حقنة إيف,مصطلح جديد؛ إيف من المسرد
+Gui.int::HUDRadial::HealthTextBox#0,Resurrection Station,حجرة الإحياء,يطابق Vita-Chamber في المسرد وليس مصطلحاً جديداً
+Gui.int::hacking::Button_AutoHText#0,AUTOHACK,اختراق تلقائي,مصطلح لعبة جديد
+Gui.int::hacking::BaseHeader#0,HACK,اختراق,مصطلح لعبة الاختراق
+Gui.int::hacking::BaseText#0,TILE,بلاطة,مصطلح لعبة الاختراق
+Gui.int::hacking::BaseText#0,PIPE,أنبوب,مصطلح لعبة الاختراق
+Gui.int::hacking::OverloadHeader#0,OVERLOAD,التحميل الزائد,مصطلح لعبة الاختراق
+Gui.int::hacking::BaseText#0,SHORT CIRCUIT,ماس كهربائي,مصطلح تقني جديد
+Gui.int::HUDPC::HUDMurder#0,HARVEST,حصاد,مصطلح لعبة: جمع ADAM من الأخوات الصغيرات
+Gui.int::HUDPC::HUDCredits#0,DOLLARS,دولار,عملة اللعبة؛ الجمع دولارات
+Gui.int::HUDPC::UnreadLogsText#0,New Diary,يوميات جديدة,مصطلح واجهة جديد
+Gui.int::HUDPC::myTextBox#0,mein Textkasten,صندوق نصي,نص تطوير ألماني؛ قد لا يظهر للاعب
+Gui.int::HUDPC::AreaNameText#0,TEST STRING,نص تجريبي,نص تطوير؛ الترجمة لا تُعرض عادة للاعب
+Gui.int::ingamemanual::ManualDescription#0,TEXT,نص,نص تطوير (placeholder)
+Gui.int::ingamemanual::logName#0,TEXT TEXT ...,نص نص ...,نص تطوير (placeholder)
+Gui.int::ingamemanualPC::ManualDescription#0,Descipription. Words words ... (placeholder),وصف. كلمات ...,نص تطوير؛ حُذف محرف الرجوع للخلف (backspace) من Desci-bription لأنه يُخفي حرفاً عند العرض

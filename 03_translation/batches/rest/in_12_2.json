@@ -1,0 +1,422 @@
+[
+{
+"key": "ShockDesignerClasses.int::Res_Ft_Ransack::Entry#0",
+"source": "What you take me for, some kind of mental incompetent? We tossed Mother Goose's roost the moment she decided to grow a conscience. You won't find nothing here, kid, 'cept maybe her memories. And trust me on this: you don't want 'em.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_Ransack::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_Ransack::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_Ransack::FriendlyName#0",
+"source": "Tossed Tenenbaum's Roost",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_Reveal::Entry#0",
+"source": "That Tenenbaum ain't what you think. Florence Nightengale, huh? That'll all come crashing down 'fore you can say canned tomatoes. I've seen good bunco, and I've seen great bunco, but when you waltz through Rapture and World War Two without even a scratch? You got more than leprechauns watching over you.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_Reveal::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_Reveal::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_Reveal::FriendlyName#0",
+"source": "More Than Leprechauns",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_SadSaps::Entry#0",
+"source": "These sad saps. They come to Rapture, thinking they're gonna be captains of industry. But they all forget that somebody's gotta scrub the toilets. What an angle they gave me- I hand these mugs a cot and a bowl of soup, and they give me their lives. Who needs an army when I got Fontaine's Home for the Poor?",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_SadSaps::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_SadSaps::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_SadSaps::FriendlyName#0",
+"source": "Sad Saps",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Pd_ArtistWoman::Entry#0",
+"source": "When it was done with Culpepper, I left her as she was in the bathroom. I seen she had a blanket half-knitted by her bed. It was nice, you know, black and red, real pretty. So I took it, so I could, you know, have somebody finish it. So it could be of use to someone. It just didn't seem right to leave it lying there, lying there all by itself.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Pd_ArtistWoman::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Pd_ArtistWoman::CreatorFriendlyName#0",
+"source": "Sullivan",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Pd_ArtistWoman::FriendlyName#0",
+"source": "Artist Woman",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Sg_AboutChild::Entry#0",
+"source": "All those years we thought we were making progress: with our Skinner boxes and our electric shocks... what a waste of time. Until Adam, you could no more domesticate a child than a boa constrictor... Fontaine gives Suchong history for child that he wants to imprint into child head. Kid not a person, he jukebox, ready to play whatever tune Fontaine wants to hear.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Sg_AboutChild::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Sg_AboutChild::CreatorFriendlyName#0",
+"source": "Suchong",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Sg_AboutChild::FriendlyName#0",
+"source": "Fontaine's Human Jukebox",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Sg_AboutTenenbaum::Entry#0",
+"source": "That's quite a little monster Fontaine's dug up. When she does speak, which is almost never, her accent is thick and grating. Her hair is filthy and she seems to wear the same mustard-stained jumper day after day. But I've got to hand it to Frank: Tenenbaum is the all-time diamond in the rough. No formal training, no experience... but put her in front of a gene sequence, and she's Mozart at the harpsichord. ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Sg_AboutTenenbaum::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Sg_AboutTenenbaum::CreatorFriendlyName#0",
+"source": "Suchong",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Sg_AboutTenenbaum::FriendlyName#0",
+"source": "Mozart Of Genetics",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Sg_FirstQuestTarget::Entry#0",
+"source": "Fontaine's become some kind of boogeyman in Rapture, that myth gives him power. But peel back flim-flam and the humbug, he's just another con man. And like all con men, he worries he'll end up on the wrong side of grift. That's why he commissioned Lot 192 - the antidote to the mental control plasmid. Fontaine said I better not tell anybody about the antidote, not even Tenenbaum. And Suchong is inclined to listen. ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Sg_FirstQuestTarget::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Sg_FirstQuestTarget::CreatorFriendlyName#0",
+"source": "Suchong",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Sg_FirstQuestTarget::FriendlyName#0",
+"source": "Mind Control Antidote",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Sg_ProtectionBond::Entry#0",
+"source": "Suchong: Clinical Trial Protector System Plasmid Lot 255 Dr. Suchong/Client Ryan Industries. Very frustrating day. I can't seem to get the damn Big Daddies to imprint on the little brats. The protection bond is just not forming...<p>    Gatherer: Papa Suchong!<p>    Suchong: Get away...maybe if I modify the genetic sequence to...<p>    Gatherer: Papa Suchong!<p>    Suchong: Shoo...sequence to allow for...<p>    Gatherer: Papa Suchong! Papa Suchong!<p>    Suchong: Get away, you filthy little shit! ...What? What are you doing? Get back...get back!!! Argh!<p>",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Sg_ProtectionBond::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Sg_ProtectionBond::CreatorFriendlyName#0",
+"source": "Suchong",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Sg_ProtectionBond::FriendlyName#0",
+"source": "Protection Bond",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_FindPlasmiQuik::Entry#0",
+"source": "Yes! The compound is taking hold. The effects of the mental suggestion are now gone, but there will certainly be side effects.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_FindPlasmiQuik::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_FindPlasmiQuik::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_FindPlasmiQuik::FriendlyName#0",
+"source": "Survey The Damage",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_FindSome::Entry#0",
+"source": "Now hold there for a moment...there is that drug again. Did we not see that at Fontaine's flat? We'll find some at Suchong's lab as well.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_FindSome::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_FindSome::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_FindSome::FriendlyName#0",
+"source": "Drug At Suchong's Flat",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_FirstQuest::Entry#0",
+"source": "We made your mind with many locks and keys. Fontaine has most of those keys, but not all. Suchong designed your mind, taught Fontaine to control you. You might find answers in Suchong's flat in Mercury Suites. ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_FirstQuest::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_FirstQuest::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_FirstQuest::FriendlyName#0",
+"source": "Go To Suchong's Flat",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_FirstQuestB::Entry#0",
+"source": "Once you are free of Fontaine's control, then you can have your revenge...and we can keep my Little Ones out of his filthy hands.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_FirstQuestB::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_FirstQuestB::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_FirstQuestB::FriendlyName#0",
+"source": "Out Of His Hands",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_IntroA::Entry#0",
+"source": "Welcome back, child. Welcome to the city where you were born.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_IntroA::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_IntroA::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_IntroA::FriendlyName#0",
+"source": "Welcome Back",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_IntroB::Entry#0",
+"source": "You are angry at Fontaine, yes? Now you know the truth. You are his tool. Brought back to Rapture to save him.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_IntroB::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_IntroB::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_IntroB::FriendlyName#0",
+"source": "Angry At Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_IntroCEvil::Entry#0",
+"source": "So many innocents, and their blood is on your hands. I too know this shame. How will we ever account for our sins? But we must now set all of this aside, there is work to be done.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_IntroCEvil::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_IntroCEvil::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_IntroCEvil::FriendlyName#0",
+"source": "Blood On Your Hands",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+}
+]

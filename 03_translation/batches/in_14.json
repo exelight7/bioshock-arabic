@@ -1,0 +1,2879 @@
+[
+{
+"key": "ShockGame.int::ActionUnCompleteQuestObjective::ObjectiveMessage#0",
+"source": "Objective Un-Completed",
+"file": "ShockGame.int",
+"name": "ObjectiveMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ActiveGeneticSlotUpgrade::Description#0",
+"source": "Unlock a PLASMID SLOT.\\n\\nPlasmids give you incredible powers, and more slots allow you to use more of them.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ActiveGeneticSlotUpgrade::FriendlyName#0",
+"source": "Plasmid Slot",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::AirBlast::FlavorDescription#0",
+"source": "When just yelling GET BACK isn't working, it's nice to have some repelling force to back up your request. Sonic Boom -- when push comes to shove.",
+"file": "ShockGame.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::AirBlast::Description#0",
+"source": "Hurls creatures and objects BACK with a BLAST of force.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::AirBlast::FriendlyName#0",
+"source": "Sonic Boom",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::AirBlastAbility::FriendlyName#0",
+"source": "Sonic Boom",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::AlarmExpert::FlavorDescription#0",
+"source": "A staple in the HackSmart line of gene tonics, Alarm Expert uses your body's electrochemical composition to defuse circuitry alarms in secure systems. Try it today!",
+"file": "ShockGame.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::AlarmExpert::Description#0",
+"source": "2 fewer ALARM tiles when HACKING.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::AlarmExpert::FriendlyName#0",
+"source": "Alarm Expert",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Ammunition::Description#0",
+"source": "Item Description Not Yet Configured In Weapons.ini for this Ammunition",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Ammunition::FriendlyName#0",
+"source": "The 'FriendlyName' field needs to be configured in Weapons.ini for this Ammunition",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::AnimatedContainer::FriendlyName#0",
+"source": "Container",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::AnimatedContainer::UseVerbText#0",
+"source": "SEARCH",
+"file": "ShockGame.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ArmoredBody::FlavorDescription#0",
+"source": "Useful in any hazardous situation, Armored Shell offers fantastic protection against life's bumps and bruises. Don't be a softie -- use Armored Shell now!",
+"file": "ShockGame.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ArmoredBody::Description#0",
+"source": "Reduces all physical damage.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ArmoredBody::FriendlyName#0",
+"source": "Armored Shell ",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::AutoHack::Description#0",
+"source": "Inventable Item: 4 Rubber Hose, 4 Battery, 1 Brass Tube\\n\\n Automatic Hack Tools allow anyone, no matter how unskilled, to hack electronic devices.  Unfortunately they short out after only a single use.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::AutoHack::FriendlyName#0",
+"source": "Automatic Hack Tool",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::BaseResurrectionStation::FriendlyName#0",
+"source": "Vita-Chamber (Deactivated)",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::BaseResurrectionStation::ActivatedFriendlyName#0",
+"source": "Vita-Chamber",
+"file": "ShockGame.int",
+"name": "ActivatedFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::BaseResurrectionStation::UnavailableFriendlyName#0",
+"source": "Vita-Chamber (Broken)",
+"file": "ShockGame.int",
+"name": "UnavailableFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::BaseResurrectionStation::UseVerbText#0",
+"source": "activate",
+"file": "ShockGame.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::BaseResurrectionStation::ActivatedUseVerbText#0",
+"source": "Open Doors",
+"file": "ShockGame.int",
+"name": "ActivatedUseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::BaseResurrectionStation::ResurrectionMessage#0",
+"source": "%credits% dollars consumed in resurrection.",
+"file": "ShockGame.int",
+"name": "ResurrectionMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::BerserkRage::FlavorDescription#0",
+"source": "Developed for use in today's uncertain environment, ENRAGE! will make your victim forget what side he's on, and attack anyone nearby. Just make sure 'anyone' isn't you!",
+"file": "ShockGame.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::BerserkRage::Description#0",
+"source": "ENRAGES target, causing it to attack someone other than you.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::BerserkRage::FriendlyName#0",
+"source": "Enrage!",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::BerserkRageAbility::FriendlyName#0",
+"source": "Enrage",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::BioAmmoEfficiency::FlavorDescription#0",
+"source": "In today's genetic wonderland, you probably feel like there's never enough EVE at hand. With EVE Saver, your EVE will go farther than ever before!",
+"file": "ShockGame.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::BioAmmoEfficiency::Description#0",
+"source": "Plasmids use less EVE.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::BioAmmoEfficiency::FriendlyName#0",
+"source": "EVE Saver",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::BioAmmoHypoBase::AtFullEveMessage#0",
+"source": "Eve Already Full",
+"file": "ShockGame.int",
+"name": "AtFullEveMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::BioAmmoUpgrade::Description#0",
+"source": "Increase your Maximum EVE",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::BioAmmoUpgrade::FriendlyName#0",
+"source": "EVE Upgrade",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::BloodLust::FlavorDescription#0",
+"source": "Bloodlust heals your body and your mind as you swing! Be red in tooth and claw -- with Bloodlust!",
+"file": "ShockGame.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::BloodLust::Description#0",
+"source": "You gain small amounts of HEALTH and EVE when inflicting damage with the WRENCH.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::BloodLust::FriendlyName#0",
+"source": "Bloodlust",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::BoozeHound::FlavorDescription#0",
+"source": "Take full advantage of Rapture's distilleries and vintners. Drink to your health, with Booze Hound!",
+"file": "ShockGame.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::BoozeHound::Description#0",
+"source": "Drinking ALCOHOL restores a small amount of EVE, rather than draining it.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::BoozeHound::FriendlyName#0",
+"source": "Booze Hound",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::CeilingCrawlerOrgan::Description#0",
+"source": "This organ is mysterious in its function.  Perhaps if you research the Spider Splicer, you'll learn more about it.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::CeilingCrawlerOrgan::FriendlyName#0",
+"source": "Spider Splicer Organ",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ChameleonBlood::FlavorDescription#0",
+"source": "Need some peace and quiet? Splice in Natural Camouflage, stop moving, and just fade away. Remember, not seeing is believing!",
+"file": "ShockGame.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ChameleonBlood::Description#0",
+"source": "When STANDING STILL, you become INVISIBLE.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ChameleonBlood::FriendlyName#0",
+"source": "Natural Camouflage ",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ChargedBursts::FlavorDescription#0",
+"source": "Ryan Industries introduces the latest in wartime deterrent genetics. Static Discharge makes you a walking Tesla Coil, zapping anything and everything foolish enough to strike you. Feel safe, be safe with Static Discharge.",
+"file": "ShockGame.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ChargedBursts::Description#0",
+"source": "You emit a burst of ELECTRICITY when struck, damaging all around you.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ChargedBursts::FriendlyName#0",
+"source": "Static Discharge ",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ChemicalThrower::FriendlyName#0",
+"source": "Chemical Thrower",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ChemicalThrower_IonicGel::Description#0",
+"source": "Inventable Item: 3 Distilled Water, 2 Battery, 1 Alcohol\\n\\nElectric Gel for the chemical thrower.\\n\\nElectric Gel deals electric damage to targets, and may send them into shocked convulsions.  Also good for temporarily disabling machines.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ChemicalThrower_IonicGel::FriendlyName#0",
+"source": "Electric Gel",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ChemicalThrower_Kerosene::Description#0",
+"source": "Napalm for the chemical thrower.\\n\\nNapalm is particularly effective against targets vulnerable to fire, and will set things on fire if continuously applied.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ChemicalThrower_Kerosene::FriendlyName#0",
+"source": "Napalm",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ChemicalThrower_LiquidNitrogen::Description#0",
+"source": "Liquid nitrogen for the chemical thrower.\\n\\nLiquid Nitrogen is particularly effective against targets vulnerable to cold, and will freeze creatures if continuously applied.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ChemicalThrower_LiquidNitrogen::FriendlyName#0",
+"source": "Liquid Nitrogen",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Consumable::AtFullHealthMessage#0",
+"source": "Health Already Full",
+"file": "ShockGame.int",
+"name": "AtFullHealthMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Consumable::AtFullBioAmmoMessage#0",
+"source": "EVE Already Full",
+"file": "ShockGame.int",
+"name": "AtFullBioAmmoMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Consumable::JustFilledHealthMessage#0",
+"source": "Health Filled To Full",
+"file": "ShockGame.int",
+"name": "JustFilledHealthMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Consumable::JustFilledBioAmmoMessage#0",
+"source": "EVE Filled To Full",
+"file": "ShockGame.int",
+"name": "JustFilledBioAmmoMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Container::EmptyString#0",
+"source": "Empty",
+"file": "ShockGame.int",
+"name": "EmptyString",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Container::SearchedString#0",
+"source": "Searched",
+"file": "ShockGame.int",
+"name": "SearchedString",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::CraftingStation::EfficientCrafterMessage#0",
+"source": "Efficient Crafter: 50% Fewer Components Required",
+"file": "ShockGame.int",
+"name": "EfficientCrafterMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::CraftingStation::ProlificCrafterMessage#0",
+"source": "Prolific Crafter: Crafted Items Doubled",
+"file": "ShockGame.int",
+"name": "ProlificCrafterMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::CraftingStation::HackingSuccessFeedbackText#0",
+"source": "RESULT OF SUCCESSFUL HACK:  Inventions require fewer components.",
+"file": "ShockGame.int",
+"name": "HackingSuccessFeedbackText",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::CraftingStation::FriendlyName#0",
+"source": "Crafting Station",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Credits::AtFullCreditsMessage#0",
+"source": "Wallet Already Full",
+"file": "ShockGame.int",
+"name": "AtFullCreditsMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Credits::JustFilledCreditsMessage#0",
+"source": "Wallet Filled To Full",
+"file": "ShockGame.int",
+"name": "JustFilledCreditsMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Credits::FriendlyName#0",
+"source": "Dollars",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Crossbow::FriendlyName#0",
+"source": "Crossbow",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::CrossbowProjectile::UseVerbText#0",
+"source": "PICK UP",
+"file": "ShockGame.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Crossbow_Bolt::Description#0",
+"source": "Steel-Tip Bolts for the crossbow.\\n\\nThese bolts fly true even at long ranges.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Crossbow_Bolt::FriendlyName#0",
+"source": "Steel-Tip Bolt",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Crossbow_SuperHeatedBolt::Description#0",
+"source": "Incendiary Bolts for the crossbow.\\n\\nThese bolts are particularly effective against targets vulnerable to fire.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Crossbow_SuperHeatedBolt::FriendlyName#0",
+"source": "Incendiary Bolt",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Crossbow_TrapBolt::Description#0",
+"source": "Inventable Item: 2 Battery, 3 Glue, 1 Alcohol\\n\\nTripwire bolts for the crossbow.\\n\\nThese ingenious bolts shoot out an electrified tripwire when fired into a wall.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Crossbow_TrapBolt::FriendlyName#0",
+"source": "Trap Bolt",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::DeadBodyContainer::FriendlyName#0",
+"source": "Corpse",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::DecoyHuman::FlavorDescription#0",
+"source": "Enemies on your back? Distract their attention with a helpful decoy. They take the heat...so you don't have to!",
+"file": "ShockGame.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::DecoyHuman::Description#0",
+"source": "Creates a DECOY that draws attacks away from you.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::DecoyHuman::FriendlyName#0",
+"source": "Target Dummy",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::DecoyHumanAbility::FriendlyName#0",
+"source": "Target Dummy",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::DeepResearcher::FlavorDescription#0",
+"source": "Get more bang for your Research buck with Damage Research. Carry your analysis further than you ever thought possible!",
+"file": "ShockGame.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::DeepResearcher::Description#0",
+"source": "Increases DAMAGE bonuses gained from RESEARCH.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::DeepResearcher::FriendlyName#0",
+"source": "Damage Research",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::DoorButtonControl::FriendlyName#0",
+"source": "Button",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::DoorButtonControl::UseVerbText#0",
+"source": "PRESS",
+"file": "ShockGame.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::DoorKeypadControl::HackingSuccessFeedbackText#0",
+"source": "Successfully hacking this door will unlock it.",
+"file": "ShockGame.int",
+"name": "HackingSuccessFeedbackText",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::DoorKeypadControl::FriendlyName#0",
+"source": "Keypad",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::DoorKeypadControl::UseVerbText#0",
+"source": "ENTER CODE",
+"file": "ShockGame.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::DoorKeypadControl::KeypadFailureText#0",
+"source": "Incorrect code entered.",
+"file": "ShockGame.int",
+"name": "KeypadFailureText",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::EfficientCrafter::FlavorDescription#0",
+"source": "U-Invent Stations truly are a marvel of modern engineering, and now you'll need fewer raw materials to make what you want. It's not witchcraft -- it's Clever Inventor!",
+"file": "ShockGame.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::EfficientCrafter::Description#0",
+"source": "INVENTING items requires 1 fewer of each COMPONENT (minimum of 1).",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::EfficientCrafter::FriendlyName#0",
+"source": "Clever Inventor",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ElectricBody::FlavorDescription#0",
+"source": "Supercharge your body with Electric Flesh, the ultimate in electricity enhancements. Insulate yourself from harm with new EF!",
+"file": "ShockGame.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ElectricBody::Description#0",
+"source": "You take less DAMAGE from ELECTRICITY.\\nYou deal more DAMAGE when you use ELECTRICAL attacks.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ElectricBody::FriendlyName#0",
+"source": "Electric Flesh",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ElectricBolt::FlavorDescription#0",
+"source": "Don't be a dolt -- use Electro Bolt!",
+"file": "ShockGame.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ElectricBolt::Description#0",
+"source": "A bolt of ELECTRICITY that STUNS both man and machine.\\nDEVASTATING against enemies in WATER.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ElectricBolt::FriendlyName#0",
+"source": "Electro Bolt",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ElectricBoltAbility::FriendlyName#0",
+"source": "Electro Bolt",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ElectronicsExpert::FlavorDescription#0",
+"source": "Another favorite in the HackSmart line of gene tonics, Focused Hacker defuses overload traps in secure systems. Fewer fried circuits guaranteed or your money back!",
+"file": "ShockGame.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ElectronicsExpert::Description#0",
+"source": "2 fewer OVERLOAD tiles when HACKING.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ElectronicsExpert::FriendlyName#0",
+"source": "Focused Hacker",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::EngineeringGeneticSlotUpgrade::Description#0",
+"source": "Unlock an ENGINEERING TONIC SLOT.\\n\\nEngineering Tonics improve your ability to HACK or use machines, and more Slots allow you to use more of them.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::EngineeringGeneticSlotUpgrade::FriendlyName#0",
+"source": "Engineering Tonic Slot",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ExtendedShutdown::FlavorDescription#0",
+"source": "Shutdown Expert gives you more freedom from odious security systems, once you've hacked into their controls.  Now you see them, now they don't!",
+"file": "ShockGame.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ExtendedShutdown::Description#0",
+"source": "HACKED TURRETS and CAMERAS remain hacked for an additional minute.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ExtendedShutdown::FriendlyName#0",
+"source": "Shutdown Expert",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::EyeForDetail::FlavorDescription#0",
+"source": "Every research photographer wants an edge, and Photographer's Eye is yours. Once you've spliced this invaluable gene tonic, you'll get the picture!",
+"file": "ShockGame.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::EyeForDetail::Description#0",
+"source": "Increases RESEARCH scores from taking pictures.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::EyeForDetail::FriendlyName#0",
+"source": "Photographer's Eye",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FastTwitch::FlavorDescription#0",
+"source": "In today's dangerous times, it never hurts to be a little faster, a little quicker on the draw. Remember, you don't have to outrun the crazed Splicer -- just your neighbor!",
+"file": "ShockGame.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FastTwitch::Description#0",
+"source": "You MOVE and swing the WRENCH FASTER.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FastTwitch::FriendlyName#0",
+"source": "SportBoost",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Film::Description#0",
+"source": "Film for the research camera.\\n\\nEach unit of film is good for a single research photograph.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Film::FriendlyName#0",
+"source": "Film",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::OnText#0",
+"source": "On",
+"file": "ShockGame.int",
+"name": "OnText",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::OffText#0",
+"source": "Off",
+"file": "ShockGame.int",
+"name": "OffText",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::Low#0",
+"source": "Easy",
+"file": "ShockGame.int",
+"name": "Low",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::Normal#0",
+"source": "Medium",
+"file": "ShockGame.int",
+"name": "Normal",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::High#0",
+"source": "Hard",
+"file": "ShockGame.int",
+"name": "High",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::Extreme#0",
+"source": "Survivor",
+"file": "ShockGame.int",
+"name": "Extreme",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::Difficulty#0",
+"source": "Difficulty",
+"file": "ShockGame.int",
+"name": "Difficulty",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::AutoAim#0",
+"source": "Auto-Aim",
+"file": "ShockGame.int",
+"name": "AutoAim",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::Vibration#0",
+"source": "Vibration",
+"file": "ShockGame.int",
+"name": "Vibration",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::Controller#0",
+"source": "Use Controller",
+"file": "ShockGame.int",
+"name": "Controller",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::YAxis#0",
+"source": "Invert Y-Axis",
+"file": "ShockGame.int",
+"name": "YAxis",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::MasterVolume#0",
+"source": "Master Volume",
+"file": "ShockGame.int",
+"name": "MasterVolume",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::SFXVolume#0",
+"source": "Sound Effects Volume",
+"file": "ShockGame.int",
+"name": "SFXVolume",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::MusicVolume#0",
+"source": "Music Volume",
+"file": "ShockGame.int",
+"name": "MusicVolume",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::SpeechVolume#0",
+"source": "Speech Volume",
+"file": "ShockGame.int",
+"name": "SpeechVolume",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::ArtSubtitles#0",
+"source": "Art Subtitles",
+"file": "ShockGame.int",
+"name": "ArtSubtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::NoVitaChamber#0",
+"source": "Disable Vita-Chamber",
+"file": "ShockGame.int",
+"name": "NoVitaChamber",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::DialogSubtitles#0",
+"source": "Dialog Subtitles",
+"file": "ShockGame.int",
+"name": "DialogSubtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::Contrast#0",
+"source": "Contrast",
+"file": "ShockGame.int",
+"name": "Contrast",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::Brightness#0",
+"source": "Brightness",
+"file": "ShockGame.int",
+"name": "Brightness",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::Gamma#0",
+"source": "Gamma",
+"file": "ShockGame.int",
+"name": "Gamma",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::UnlockFramerate#0",
+"source": "Unlock Framerate",
+"file": "ShockGame.int",
+"name": "UnlockFramerate",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::AdaptiveTraining#0",
+"source": "Adaptive Training",
+"file": "ShockGame.int",
+"name": "AdaptiveTraining",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::ControllerSensitivity#0",
+"source": "Sensitivity",
+"file": "ShockGame.int",
+"name": "ControllerSensitivity",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::QuestArrow#0",
+"source": "Quest Arrow",
+"file": "ShockGame.int",
+"name": "QuestArrow",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::Center#0",
+"source": "Center",
+"file": "ShockGame.int",
+"name": "Center",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::Size#0",
+"source": "Size",
+"file": "ShockGame.int",
+"name": "Size",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::Bonus#0",
+"source": "BONUS",
+"file": "ShockGame.int",
+"name": "Bonus",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::Track#0",
+"source": "Track",
+"file": "ShockGame.int",
+"name": "Track",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::Subjects#0",
+"source": "MULTIPLE SUBJECTS",
+"file": "ShockGame.int",
+"name": "Subjects",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::PlasmidBonus#0",
+"source": "Photographer's Eye",
+"file": "ShockGame.int",
+"name": "PlasmidBonus",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::Grade#0",
+"source": "Grade",
+"file": "ShockGame.int",
+"name": "Grade",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::Points#0",
+"source": "Points",
+"file": "ShockGame.int",
+"name": "Points",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::DeadPenalty#0",
+"source": "PENALTY",
+"file": "ShockGame.int",
+"name": "DeadPenalty",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::RepeatPenalty#0",
+"source": "PENALTY",
+"file": "ShockGame.int",
+"name": "RepeatPenalty",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::DeadPenaltyMessage#0",
+"source": "SUBJECT IS DEAD",
+"file": "ShockGame.int",
+"name": "DeadPenaltyMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::RepeatPenaltyMessage#0",
+"source": " SUBJECT ALREADY PHOTOGRAPHED",
+"file": "ShockGame.int",
+"name": "RepeatPenaltyMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::ActionBonusMessage#0",
+"source": " ACTION SHOT!",
+"file": "ShockGame.int",
+"name": "ActionBonusMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::Collected#0",
+"source": "Collected",
+"file": "ShockGame.int",
+"name": "Collected",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::CollectedQuestLog#0",
+"source": "Picked up a Diary",
+"file": "ShockGame.int",
+"name": "CollectedQuestLog",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::ActiveQuestText#0",
+"source": "ACTIVE: ",
+"file": "ShockGame.int",
+"name": "ActiveQuestText",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::RadiosString#0",
+"source": "Radio Messages",
+"file": "ShockGame.int",
+"name": "RadiosString",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::NewJournalEntry#0",
+"source": "New Journal Entry",
+"file": "ShockGame.int",
+"name": "NewJournalEntry",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::CreditsString#0",
+"source": " Dollars",
+"file": "ShockGame.int",
+"name": "CreditsString",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::HackOnlyVendingItemDescription#0",
+"source": "(The machine must be hacked to access this item)",
+"file": "ShockGame.int",
+"name": "HackOnlyVendingItemDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::StackSizeVendingItemDescription#0",
+"source": "(You cannot carry any more of this item)",
+"file": "ShockGame.int",
+"name": "StackSizeVendingItemDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::InsufficientCreditsVendingItemDescription#0",
+"source": "(Insufficient funds to purchase this item)",
+"file": "ShockGame.int",
+"name": "InsufficientCreditsVendingItemDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::VendingPlayerAmount#0",
+"source": "You currently have ",
+"file": "ShockGame.int",
+"name": "VendingPlayerAmount",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::VendingPlayerAmount2#0",
+"source": " out of a maximum of ",
+"file": "ShockGame.int",
+"name": "VendingPlayerAmount2",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::ExorcisedGatherer#0",
+"source": "Exorcised %1/%2 Gatherers",
+"file": "ShockGame.int",
+"name": "ExorcisedGatherer",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FreezingNimbus::FlavorDescription#0",
+"source": "Leave your foes out in the cold with Frozen Field!",
+"file": "ShockGame.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FreezingNimbus::Description#0",
+"source": "You take less DAMAGE from COLD and can FREEZE enemies when you hit them with the WRENCH.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FreezingNimbus::FriendlyName#0",
+"source": "Frozen Field ",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FuseBox::FriendlyName#0",
+"source": "Fuse Box",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FuseBox::UseVerbText#0",
+"source": "REPLACE FUSE",
+"file": "ShockGame.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::GeneticHacker::FlavorDescription#0",
+"source": "With Hacker's Delight, your body converts the altered current from a hacked machine into a powerful healing agent. Hack and heal!",
+"file": "ShockGame.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::GeneticHacker::Description#0",
+"source": "Every time you HACK something, you gain a little HEALTH and EVE.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::GeneticHacker::FriendlyName#0",
+"source": "Hacker's Delight",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::GrenadeLauncher::FriendlyName#0",
+"source": "Grenade Launcher",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::GrenadeLauncher_FragGrenade::Description#0",
+"source": "Fragmentation grenades for the grenade launcher.\\n\\nThese basic frag grenades are massively damaging, and have a significant blast radius.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::GrenadeLauncher_FragGrenade::FriendlyName#0",
+"source": "Frag Grenade",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::GrenadeLauncher_RPG::Description#0",
+"source": "Inventable Item: 3 Distilled Water, 2 Kerosene, 1 Brass Tube\\n\\nHeat-seeking RPGs for the grenade launcher.\\n\\nThese homing missiles are the perfect solution for moving targets, delivering a devastating payload even around corners!",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::GrenadeLauncher_RPG::FriendlyName#0",
+"source": "Heat-seeking RPG",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::GrenadeLauncher_StickyGrenade::Description#0",
+"source": "Proximity mines for the grenade launcher.\\n\\nThese are effectively used as land-mines, staying primed and ready until an unwitting victim walks too close.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::GrenadeLauncher_StickyGrenade::FriendlyName#0",
+"source": "Proximity Mine",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::GrowthStation::FriendlyName#0",
+"source": "Growth Station",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::HackInfo::AlarmBotType#0",
+"source": "ShockAIClasses.SpawnedMediumSecurityBotA",
+"file": "ShockGame.int",
+"name": "AlarmBotType",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::HackingExpert::FlavorDescription#0",
+"source": "The original HackSmart gene tonic, Hacking Expert defuses alarms and helps avoid overloads. It's the must-have Plasmid of the HackSmart line.",
+"file": "ShockGame.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::HackingExpert::Description#0",
+"source": "1 fewer ALARM tile and 1 fewer OVERLOAD tile when HACKING.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::HackingExpert::FriendlyName#0",
+"source": "Hacking Expert",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::HealthStation::UsedFeedbackTextFullHealth#0",
+"source": "Already at full health.",
+"file": "ShockGame.int",
+"name": "UsedFeedbackTextFullHealth",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::HealthStation::BrokenString#0",
+"source": "Broken",
+"file": "ShockGame.int",
+"name": "BrokenString",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::HealthStation::HackingSuccessFeedbackText#0",
+"source": "RESULT OF SUCCESSFUL HACK:  Cost reduced, and enemies who use it will take damage.",
+"file": "ShockGame.int",
+"name": "HackingSuccessFeedbackText",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::HealthStation::FriendlyName#0",
+"source": "Health Station",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::HealthUpgrade::Description#0",
+"source": "Increase your Maximum Health",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::HealthUpgrade::FriendlyName#0",
+"source": "Health Upgrade",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::HealthyConsumer::FlavorDescription#0",
+"source": "Extra Nutrition boosts your body's natural ability to turn food into renewed vitality.",
+"file": "ShockGame.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::HealthyConsumer::Description#0",
+"source": "You gain a little extra HEALTH from SNACKS and BANDAGES.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::HealthyConsumer::FriendlyName#0",
+"source": "Extra Nutrition",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::IcicleAssault::FlavorDescription#0",
+"source": "Don't get caught without this powerful self-defense tool at the ready. Give your foes the cold shoulder with Winter Blast!",
+"file": "ShockGame.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::IcicleAssault::Description#0",
+"source": "Freeze your foes in place. Shatter them into a thousand pieces! What's not to like?",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::IcicleAssault::FriendlyName#0",
+"source": "Winter Blast",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::IcicleAssaultAbility::FriendlyName#0",
+"source": "Winter Blast",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Incineration::FlavorDescription#0",
+"source": "Incineration: when it absolutely positively has to erupt in flames, don't wait -- Incinerate!",
+"file": "ShockGame.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Incineration::Description#0",
+"source": "Sets objects and creatures ON FIRE.  Repeated use to increase the pain! Ages 12 and up.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Incineration::FriendlyName#0",
+"source": "Incinerate!",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::IncinerationAbility::FriendlyName#0",
+"source": "Incinerate!",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::InsectSwarmAbility::FriendlyName#0",
+"source": "Insect Swarm",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::InsectSwarmPlasmid::FlavorDescription#0",
+"source": "Nothing clears a room like swarms of stinging hornets. (Warning: not recommended for users with allergies.)",
+"file": "ShockGame.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::InsectSwarmPlasmid::Description#0",
+"source": "Releases a swarm of stinging INSECTS that ATTACK multiple enemies.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::InsectSwarmPlasmid::FriendlyName#0",
+"source": "Insect Swarm ",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::InventoryManager::InventoryStackFullMessage#0",
+"source": "You cannot carry any more of item: %s.",
+"file": "ShockGame.int",
+"name": "InventoryStackFullMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Item::Description#0",
+"source": "Item Description Not Yet Configured In Inventory.ini for this Item",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Item::FriendlyName#0",
+"source": "The 'FriendlyName' field needs to be configured in Inventory.ini for this Item",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::KeypadContainer::KeypadFailureText#0",
+"source": "Incorrect code entered.",
+"file": "ShockGame.int",
+"name": "KeypadFailureText",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::MachineBully::FlavorDescription#0",
+"source": "In today's automated environment, you may find yourself up against hostiles not made of flesh and blood. Machine Buster gives you the edge you've been looking for against metal-plated antagonists.",
+"file": "ShockGame.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::MachineBully::Description#0",
+"source": "Increases DAMAGE you deal to CAMERAS, BOTS and TURRETS.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::MachineBully::FriendlyName#0",
+"source": "Machine Buster",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::MachineGun::FriendlyName#0",
+"source": "Machine Gun",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::MachineGun_ArmorPiercingBullet::Description#0",
+"source": "Inventable Item: 2 Kerosene, 3 Shell Casing, 1 Brass Tube\\n\\n.45 caliber armor-piercing rounds for the machine gun.\\n\\nThese bullets are particularly effective against metal or armored targets, like turrets, security bots and Big Daddies.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::MachineGun_ArmorPiercingBullet::FriendlyName#0",
+"source": "Armor-piercing Auto Rounds ",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::MachineGun_Bullet::Description#0",
+"source": ".45 caliber rounds for the machine gun.\\n\\nThese bullets will do the job you want, if the job is spraying death at your opponents.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::MachineGun_Bullet::FriendlyName#0",
+"source": "Machine Gun Rounds",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::MachineGun_FrozenBullet::Description#0",
+"source": ".45 caliber antipersonnel rounds for the machine gun.  These bullets are specially designed to neutralize non-armored targets -- like Splicers.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::MachineGun_FrozenBullet::FriendlyName#0",
+"source": "Antipersonnel Auto Rounds ",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::MedHypoBase::AtFullHealthMessage#0",
+"source": "Health Already Full",
+"file": "ShockGame.int",
+"name": "AtFullHealthMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::MedHypoOmnisynthesis::FlavorDescription#0",
+"source": "Get more out of your First Aid Kits with EVE Link. This revolutionary new gene tonic causes your body to produce EVE whenever you use First Aid Kits.",
+"file": "ShockGame.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::MedHypoOmnisynthesis::Description#0",
+"source": "FIRST AID Kits also give you EVE.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::MedHypoOmnisynthesis::FriendlyName#0",
+"source": "EVE Link",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::MedicineFriendly::FlavorDescription#0",
+"source": "With Medical Expert, your First Aid Kits will go farther, healing sickness and injury at a rate you're sure to find astonishing. Don't use a First Aid Kit without your best friend, Medical Expert!",
+"file": "ShockGame.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::MedicineFriendly::Description#0",
+"source": "FIRST AID Kits give you slightly more HEALTH.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::MedicineFriendly::FriendlyName#0",
+"source": "Medical Expert",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::MeleeMaster::FlavorDescription#0",
+"source": "Wrench Jockey bulks up your upper body, allowing you to wield club-like weapons with unprecedented skill and power!",
+"file": "ShockGame.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::MeleeMaster::Description#0",
+"source": "Increases WRENCH damage.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::MeleeMaster::FriendlyName#0",
+"source": "Wrench Jockey",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::NearSightedCameras::FlavorDescription#0",
+"source": "Has a rival faction set up Security Cameras and Turrets where you need to go? Security Evasion adjusts the thermal signature of your epidermal layer, confusing cameras and turrets and delaying their response.",
+"file": "ShockGame.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::NearSightedCameras::Description#0",
+"source": "SECURITY CAMERAS and TURRETS take longer to SEE you.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::NearSightedCameras::FriendlyName#0",
+"source": "Security Evasion ",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::OrganicPockets::FlavorDescription#0",
+"source": "There's a lot to carry around in this world, and we're here to help!  Organic Pockets literally creates stretchy folds in your epidermis capable of storing almost anything you can think of.  Carry the day with Organic Pockets!",
+"file": "ShockGame.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::OrganicPockets::Description#0",
+"source": "Lets you carry more ammo, hypos, first aid kits and other stuff.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::OrganicPockets::FriendlyName#0",
+"source": "Organic Pockets",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::PhysicalGeneticSlotUpgrade::Description#0",
+"source": "Unlock a PHYSICAL TONIC SLOT.\\n\\nPhysical Tonics make you stronger and more powerful and more Slots allow you to use more of them.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::PhysicalGeneticSlotUpgrade::FriendlyName#0",
+"source": "Physical Tonic Slot",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Pickup::UseVerbText#0",
+"source": "PICK UP",
+"file": "ShockGame.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Pistol::FriendlyName#0",
+"source": "Pistol",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Pistol_AntiPersonnel::Description#0",
+"source": "Inventable Item: 2 Rubber Hose, 3 Shell Casing, 1 Steel Screw\\n\\n .38 caliber antipersonnel rounds for the pistol.\\n\\nThese bullets are specially designed to neutralize non-armored targets -- like Splicers.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Pistol_AntiPersonnel::FriendlyName#0",
+"source": "Antipersonnel Pistol Rounds",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Pistol_ArmorPiercing::Description#0",
+"source": ".38 cailber armor-piercing rounds for the pistol.\\n\\nThese bullets are particularly effective against metal or armored targets, like turrets, security bots and Big Daddies.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Pistol_ArmorPiercing::FriendlyName#0",
+"source": "Armor-piercing Pistol Rounds",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Pistol_Bullet::Description#0",
+"source": "These .38 caliber rounds for the pistol are a reliable way to deal damage to almost anything.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Pistol_Bullet::FriendlyName#0",
+"source": "Pistol Rounds",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::PlasmidEquipStation::FriendlyName#0",
+"source": "Gene Bank",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ProlificCrafter::FlavorDescription#0",
+"source": "Inventing is already a valuable pastime in the resource-strapped halls of Rapture. Make yourself a Prolific Inventor and you'll be the envy of your peers, as you turn worthless junk into valuable commodities.",
+"file": "ShockGame.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ProlificCrafter::Description#0",
+"source": "Whenever you INVENT an item you get TWICE AS MANY as normal.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ProlificCrafter::FriendlyName#0",
+"source": "Prolific Inventor",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Quest::LevelFriendlyName#0",
+"source": "LevelFriendlyName missing",
+"file": "ShockGame.int",
+"name": "LevelFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Quest::CompleteMessage#0",
+"source": "Goal Completed",
+"file": "ShockGame.int",
+"name": "CompleteMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Quest::ObjectiveMessage#0",
+"source": "Objective Completed",
+"file": "ShockGame.int",
+"name": "ObjectiveMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::QuestLog::CreatorFriendlyName#0",
+"source": "CreatorFriendlyName Missing",
+"file": "ShockGame.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ResearchCamera::FriendlyName#0",
+"source": "Research Camera",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ResearchStation::FriendlyName#0",
+"source": "Research Station",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SeaSlugPickup::UseVerbText#0",
+"source": "HARVEST",
+"file": "ShockGame.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SecurityBeacon::FlavorDescription#0",
+"source": "Are those pesky security cameras getting you down? Simply tag your enemies with our photoelectric insects and those cameras and turrets become your best friend. Splice Security Bullseye today!",
+"file": "ShockGame.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SecurityBeacon::Description#0",
+"source": "Creatures hit by this will be attacked by CAMERAS and TURRETS.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SecurityBeacon::FriendlyName#0",
+"source": "Security Bullseye",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SecurityBeaconAbility::FriendlyName#0",
+"source": "Security Bullseye",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SecurityCrate::HackingSuccessFeedbackText#0",
+"source": "RESULT OF SUCCESSFUL HACK: Safe becomes unlocked.",
+"file": "ShockGame.int",
+"name": "HackingSuccessFeedbackText",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SecurityCrate::FriendlyName#0",
+"source": "Security Crate",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SecurityStation::UsedFeedbackTextNoAlarmActive#0",
+"source": "Alarm is already off.",
+"file": "ShockGame.int",
+"name": "UsedFeedbackTextNoAlarmActive",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SecurityStation::HackingSuccessFeedbackText#0",
+"source": "RESULT OF SUCCESSFUL HACK: Security systems temporarily disabled.",
+"file": "ShockGame.int",
+"name": "HackingSuccessFeedbackText",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SecurityStation::FriendlyName#0",
+"source": "Security Station",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SecuritySystemsExpert::FlavorDescription#0",
+"source": "A new offering in the HackSmart line, Security Expert was designed for the Hacker specializing in disabling electronic security measures. You won't be secure without Security Expert!",
+"file": "ShockGame.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SecuritySystemsExpert::Description#0",
+"source": "Reduces DIFFICULTY when HACKING turrets, bots and cameras.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SecuritySystemsExpert::FriendlyName#0",
+"source": "Security Expert",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockMachine::HackingSuccessFeedbackText#0",
+"source": "Hack successful",
+"file": "ShockGame.int",
+"name": "HackingSuccessFeedbackText",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockMachine::FriendlyName#0",
+"source": "machine",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockMachine::UseVerbText#0",
+"source": "ACTIVATE",
+"file": "ShockGame.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockMachine::UsedFeedbackTextDormant#0",
+"source": "You have already used this machine. It cannot be used again.",
+"file": "ShockGame.int",
+"name": "UsedFeedbackTextDormant",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockMachine::UsedFeedbackTextInsufficientCredits#0",
+"source": "Not enough money",
+"file": "ShockGame.int",
+"name": "UsedFeedbackTextInsufficientCredits",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::GPSDestinationArrivedMessage#0",
+"source": "Arrived at goal destination.",
+"file": "ShockGame.int",
+"name": "GPSDestinationArrivedMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::GPSNoDestinationMessage#0",
+"source": "No location information is available for this goal.",
+"file": "ShockGame.int",
+"name": "GPSNoDestinationMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::GPSNotInLevelMessage#0",
+"source": "This goal's location is on a different level.",
+"file": "ShockGame.int",
+"name": "GPSNotInLevelMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::NewPlasmidActiveTrackMessage#0",
+"source": "You have run out of SLOTS and will have to replace a PLASMID.\\n\\nYou can buy more slots at a GATHERER'S GARDEN.\\n\\nReplaced plasmids can be re-equipped at a GENE BANK.",
+"file": "ShockGame.int",
+"name": "NewPlasmidActiveTrackMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::NewPlasmidPhysicalTrackMessage#0",
+"source": "You have picked up your first PHYSICAL TONIC!\\n\\nPhysical tonics make you stronger or more powerful. They are equipped separately from Plasmids and other types of Tonics.",
+"file": "ShockGame.int",
+"name": "NewPlasmidPhysicalTrackMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::NewPlasmidEngineeringTrackMessage#0",
+"source": "You have picked up your first ENGINEERING TONIC!\\n\\nEngineering tonics make you better at hacking or using machines. They are equipped separately from Plasmids and other types of Tonics.",
+"file": "ShockGame.int",
+"name": "NewPlasmidEngineeringTrackMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::NewPlasmidCombatTrackMessage#0",
+"source": "You have picked up a COMBAT TONIC!\\n\\nCombat tonics make you better at dealing and resisting damage. They are equipped separately from Plasmids and other types of Tonics.",
+"file": "ShockGame.int",
+"name": "NewPlasmidCombatTrackMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::NewSlotActiveTrackMessage#0",
+"source": "Select a Plasmid to place in your new unlocked slot.",
+"file": "ShockGame.int",
+"name": "NewSlotActiveTrackMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::NewSlotPhysicalTrackMessage#0",
+"source": "Select a Physical Tonic to place in your new unlocked slot.",
+"file": "ShockGame.int",
+"name": "NewSlotPhysicalTrackMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::NewSlotEngineeringTrackMessage#0",
+"source": "Select an Engineering Tonic to place in your new unlocked slot.",
+"file": "ShockGame.int",
+"name": "NewSlotEngineeringTrackMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::NewSlotCombatTrackMessage#0",
+"source": "Select a Combat Tonic to place in your new unlocked slot.",
+"file": "ShockGame.int",
+"name": "NewSlotCombatTrackMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ComfirmActionNewPlasmidMessage#0",
+"source": "REPLACE",
+"file": "ShockGame.int",
+"name": "ComfirmActionNewPlasmidMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ComfirmActionEmptySlotMessage#0",
+"source": "PLACE IN SLOT",
+"file": "ShockGame.int",
+"name": "ComfirmActionEmptySlotMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ComfirmActionNoPlasmidsMessage#0",
+"source": "OK",
+"file": "ShockGame.int",
+"name": "ComfirmActionNoPlasmidsMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::PlasmiNowUIHighlightNewPlasmidMessage#0",
+"source": "SELECT PLASMID TO REPLACE",
+"file": "ShockGame.int",
+"name": "PlasmiNowUIHighlightNewPlasmidMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::PlasmiNowUIHighlightNewSlotMessage#0",
+"source": "SELECT PLASMID FROM GENE BANK",
+"file": "ShockGame.int",
+"name": "PlasmiNowUIHighlightNewSlotMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::PlasmiNowUIHighlightNewTonicMessage#0",
+"source": "SELECT TONIC TO REPLACE",
+"file": "ShockGame.int",
+"name": "PlasmiNowUIHighlightNewTonicMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::PlasmiNowUIHighlightNewTonicSlotMessage#0",
+"source": "SELECT TONIC FROM GENE BANK",
+"file": "ShockGame.int",
+"name": "PlasmiNowUIHighlightNewTonicSlotMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ReplacedActivePlasmidMessage#0",
+"source": "Replaced %s with %s.",
+"file": "ShockGame.int",
+"name": "ReplacedActivePlasmidMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::HackingResultOverloadedText#0",
+"source": "The machine has OVERLOADED.",
+"file": "ShockGame.int",
+"name": "HackingResultOverloadedText",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::HackingResultShortCircuitText#0",
+"source": "The machine has short circuited.",
+"file": "ShockGame.int",
+"name": "HackingResultShortCircuitText",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::HackingResultAlarmText#0",
+"source": " Bots released due to security alarm being activated.",
+"file": "ShockGame.int",
+"name": "HackingResultAlarmText",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::HackingResultNoHackAttemptedText#0",
+"source": "No hack attempted.",
+"file": "ShockGame.int",
+"name": "HackingResultNoHackAttemptedText",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::HackingResultSuccessText#0",
+"source": "Hack successful!",
+"file": "ShockGame.int",
+"name": "HackingResultSuccessText",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::GoldMedalInChallengeRoomSuccessText#0",
+"source": "Your speed is bioShocking! CHANGE MY TEXT in ShockPawn.ini",
+"file": "ShockGame.int",
+"name": "GoldMedalInChallengeRoomSuccessText",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::GoldMedalInChallengeRoomFailureText#0",
+"source": "A little sister can go faster than you! CHANGE MY TEXT in ShockPawn.ini",
+"file": "ShockGame.int",
+"name": "GoldMedalInChallengeRoomFailureText",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::NoPhotoSubjectOnScreenMessage#0",
+"source": "No Subject in view. Photo not taken.",
+"file": "ShockGame.int",
+"name": "NoPhotoSubjectOnScreenMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::NoPhotoSubjectInFrameMessage#0",
+"source": "Subject was mostly out of frame. Photo not taken.",
+"file": "ShockGame.int",
+"name": "NoPhotoSubjectInFrameMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::NoEnemyPhotoSubjectMessage#0",
+"source": "Subject is friendly. Photo not taken.",
+"file": "ShockGame.int",
+"name": "NoEnemyPhotoSubjectMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::LowScoreMessage#0",
+"source": "Score too low. Photo not taken.",
+"file": "ShockGame.int",
+"name": "LowScoreMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchCompleteMessage#0",
+"source": "Subject research complete. Photo not taken",
+"file": "ShockGame.int",
+"name": "ResearchCompleteMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchTrackData#0",
+"source": "Thuggish Splicer",
+"file": "ShockGame.int",
+"name": "ResearchTrackData",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchTrackData#1",
+"source": "Leadhead Splicer",
+"file": "ShockGame.int",
+"name": "ResearchTrackData",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchTrackData#2",
+"source": "Nitro Splicer",
+"file": "ShockGame.int",
+"name": "ResearchTrackData",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchTrackData#3",
+"source": "Spider Splicer",
+"file": "ShockGame.int",
+"name": "ResearchTrackData",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchTrackData#4",
+"source": "Houdini Splicer",
+"file": "ShockGame.int",
+"name": "ResearchTrackData",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchTrackData#5",
+"source": "Bouncer",
+"file": "ShockGame.int",
+"name": "ResearchTrackData",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchTrackData#6",
+"source": "Rosie",
+"file": "ShockGame.int",
+"name": "ResearchTrackData",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchTrackData#7",
+"source": "Security Bot",
+"file": "ShockGame.int",
+"name": "ResearchTrackData",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchTrackData#8",
+"source": "Little Sister",
+"file": "ShockGame.int",
+"name": "ResearchTrackData",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchTrackData#9",
+"source": "Turret",
+"file": "ShockGame.int",
+"name": "ResearchTrackData",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchTrackData#10",
+"source": "Security Camera",
+"file": "ShockGame.int",
+"name": "ResearchTrackData",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#0",
+"source": "THUGGISH SPLICER Research Bonus:\\n\\nIncreased Damage +\\n\\nThuggish Splicers vulnerable to antipersonnel rounds.",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#1",
+"source": "Melee Aggressor ExtendedText for Level 1",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#2",
+"source": "THUGGISH SPLICER Research Bonus:\\n\\nAcquired Combat Tonic: SportBoost.",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#3",
+"source": "Melee Aggressor ExtendedText for Level 2",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#4",
+"source": "THUGGISH SPLICER Research Bonus:\\n\\nIncreased Damage ++",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#5",
+"source": "Melee Aggressor ExtendedText for Level 3",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#6",
+"source": "THUGGISH SPLICER Research Bonus:\\n\\nAcquired Combat Tonic: SportBoost 2.",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#7",
+"source": "Melee Aggressor ExtendedText for Level 4",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#8",
+"source": "THUGGISH SPLICER Research Bonus:\\n\\nIncreased Damage +++",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#9",
+"source": "Melee Aggressor ExtendedText for Level 5",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#10",
+"source": "LEADHEAD SPLICER Research Bonus\\n\\nIncreased Damage +\\n\\nLeadhead Splicers are vulnerable to antipersonnel rounds.",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#11",
+"source": "Machine Gun Mutant ExtendedText for Level 1",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#12",
+"source": "LEADHEAD SPLICER Research Bonus:\\n\\n¬quired Physical Tonic: Scrounger",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#13",
+"source": "Melee Aggressor ExtendedText for Level 2",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#14",
+"source": "LEADHEAD SPLICER Research Bonus\\n\\nIncreased Damage ++",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#15",
+"source": "Machine Gun Mutant ExtendedText for Level 3",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#16",
+"source": "LEADHEAD SPLICER Research Bonus:\\n\\nAcquired Combat Tonic: Charged Bursts 2",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#17",
+"source": "Machine Gun Mutant ExtendedText for Level 4",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#18",
+"source": "LEADHEAD SPLICER Research Bonus:\\n\\nIncreased Damage +++",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#19",
+"source": "Machine Gun Mutant ExtendedText for Level 5",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#20",
+"source": "NITRO SPLICER Research Bonus:\\n\\nIncreased Damage +\\n\\nNitro Splicers are vulnerable to antipersonnel rounds.",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#21",
+"source": "Grenadier ExtendedText for Level 1",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#22",
+"source": "NITRO SPLICER Research Bonus:\\n\\nPermanent 15% chance that any enemy grenade will be a dud.",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#23",
+"source": "Grenadier ExtendedText for Level 2",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#24",
+"source": "NITRO SPLICER Research Bonus:\\n\\nIncreased Damage ++",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#25",
+"source": "Grenadier ExtendedText for Level 3",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#26",
+"source": "NITRO SPLICER Research Bonus:\\n\\nPermanent 35% chance that any enemy grenade will be a dud.",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#27",
+"source": "Grenadier ExtendedText for Level 4",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#28",
+"source": "NITRO SPLICER Research Bonus:\\n\\nIncreased Damage +++",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#29",
+"source": "Grenadier ExtendedText for Level 5",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#30",
+"source": "SPIDER SPLICER Research Bonus:\\n\\nIncreased Damage +\\n\\nSpider Splicers are vulnerable to antipersonnel rounds.",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#31",
+"source": "Ceiling Crawler ExtendedText for Level 1",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#32",
+"source": "SPIDER SPLICER Research Bonus:\\n\\nSpider Splicer Organs can be used like first aid kits",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#33",
+"source": "Ceiling Crawler ExtendedText for Level 2",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#34",
+"source": "SPIDER SPLICER Research Bonus:\\n\\nIncreased Damage ++",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#35",
+"source": "Ceiling Crawler ExtendedText for Level 3",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#36",
+"source": "SPIDER SPLICER Research Bonus:\\n\\nAcquired Plasmid: Extra Nutrition 3",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#37",
+"source": "Ceiling Crawler ExtendedText for Level 4",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#38",
+"source": "SPIDER SPLICER Research Bonus:\\n\\nIncreased Damage +++",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#39",
+"source": "Ceiling Crawler ExtendedText for Level 5",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#40",
+"source": "HOUDINI SPLICER Research Bonus:\\n\\nIncreased Damage +\\n\\nHoudini Splicers are vulnerable to antipersonnel rounds",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#41",
+"source": "Assassin ExtendedText for Level 1",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#42",
+"source": "HOUDINI SPLICER Research Bonus:\\n\\nAcquired Physical Tonic: Natural Camouflage",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#43",
+"source": "Assassin ExtendedText for Level 2",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#44",
+"source": "HOUDINI SPLICER Research Bonus:\\n\\nIncreased Damage ++",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#45",
+"source": "Assassin ExtendedText for Level 3",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#46",
+"source": "HOUDINI SPLICER Research Bonus:\\n\\nEasier to predict Houdini Splicers' teleportation destination.",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#47",
+"source": "Assassin ExtendedText for Level 4",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#48",
+"source": "HOUDINI SPLICER Research Bonus:\\n\\nIncreased Damage +++",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#49",
+"source": "Assassin ExtendedText for Level 5",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#50",
+"source": "BOUNCER Research Bonus:\\n\\nIncreased Damage +\\n\\nBouncers are vulnerable to armor-piercing rounds",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#51",
+"source": "Bouncer ExtendedText for Level 1",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#52",
+"source": "BOUNCER Research Bonus:\\n\\nAcquired Combat Tonic: Wrench Jockey 2",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#53",
+"source": "Bouncer ExtendedText for Level 2",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#54",
+"source": "BOUNCER Research Bonus:\\n\\nIncreased Damage ++",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#55",
+"source": "Bouncer ExtendedText for Level 3",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#56",
+"source": "BOUNCER Research Bonus:\\n\\nPermanent 50% increase to all wrench damage",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#57",
+"source": "Bouncer ExtendedText for Level 4",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#58",
+"source": "BOUNCER Research Bonus:\\n\\nIncreased Damage +++",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#59",
+"source": "Bouncer ExtendedText for Level 5",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#60",
+"source": "ROSIE Research Bonus:\\n\\nIncreased Damage +\\n\\nRosies are vulnerable to armor-piercing rounds",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#61",
+"source": "Rosie ExtendedText for Level 1",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#62",
+"source": "ROSIE Research Bonus:\\n\\nAcquired Combat Tonic: Photographer's Eye 2",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#63",
+"source": "Rosie ExtendedText for Level 2",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#64",
+"source": "ROSIE Research Bonus:\\n\\nIncreased Damage ++",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#65",
+"source": "Rosie ExtendedText for Level 3",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#66",
+"source": "ROSIE Research Bonus:\\n\\nRosie Loot almost always contains rare Invention materials",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#67",
+"source": "Rosie ExtendedText for Level 4",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#68",
+"source": "ROSIE Research Bonus:\\n\\nIncreased Damage +++",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#69",
+"source": "Rosie ExtendedText for Level 5",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#70",
+"source": "SECURITY BOT Research Bonus:\\n\\nIncreased Damage +\\n\\nSecurity Bots are vulnerable to armor-piercing rounds and electricity",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#71",
+"source": "SecurityBot ExtendedText for Level 1",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#72",
+"source": "SECURITY BOT Research Bonus:\\n\\nAcquired Engineering Tonic: Security Expert 2",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#73",
+"source": "SecurityBot ExtendedText for Level 2",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#74",
+"source": "SECURITY BOT Research Bonus:\\n\\nIncreased Damage ++",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#75",
+"source": "SecurityBot ExtendedText for Level 3",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#76",
+"source": "SECURITY BOT Research Bonus:\\n\\nHacking Security Bots automatically succeeds",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#77",
+"source": "SecurityBot ExtendedText for Level 4",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#78",
+"source": "SECURITY BOT Research Bonus:\\n\\nIncreased Damage +++",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#79",
+"source": "SecurityBot ExtendedText for Level 5",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#80",
+"source": "LITTLE SISTER Research Bonus:\\n\\nSmall increases to max Health and EVE",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#81",
+"source": "Gatherer ExtendedText for Level 1",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#82",
+"source": "LITTLE SISTER Research Bonus:\\n\\nSmall increases to max Health and EVE",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#83",
+"source": "Gatherer ExtendedText for Level 2",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#84",
+"source": "LITTLE SISTER Research Bonus:\\n\\nSmall increases to max Health and EVE",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#85",
+"source": "Gatherer ExtendedText for Level 3",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#86",
+"source": "LITTLE SISTER Research Bonus:\\n\\nSmall increases to max Health and EVE",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#87",
+"source": "Gatherer ExtendedText for Level 4",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#88",
+"source": "LITTLE SISTER Research Bonus:\\n\\nSmall increases to max Health and EVE",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#89",
+"source": "Gatherer ExtendedText for Level 5",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#90",
+"source": "TURRET Research Bonus:\\n\\nIncreased Damage +\\n\\nTurrets are vulnerable to armor-piercing rounds and electricity",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#91",
+"source": "Turret ExtendedText for Level 1",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#92",
+"source": "TURRET Research Bonus:\\n\\nYou find twice the ammunition on destroyed Turrets",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+}
+]

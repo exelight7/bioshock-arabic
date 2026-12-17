@@ -1,0 +1,422 @@
+[
+{
+"key": "ShockGame.int::Pickup::UseVerbText#0",
+"source": "PICK UP",
+"file": "ShockGame.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Pistol::FriendlyName#0",
+"source": "Pistol",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Pistol_AntiPersonnel::Description#0",
+"source": "Inventable Item: 2 Rubber Hose, 3 Shell Casing, 1 Steel Screw\\n\\n .38 caliber antipersonnel rounds for the pistol.\\n\\nThese bullets are specially designed to neutralize non-armored targets -- like Splicers.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Pistol_AntiPersonnel::FriendlyName#0",
+"source": "Antipersonnel Pistol Rounds",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Pistol_ArmorPiercing::Description#0",
+"source": ".38 cailber armor-piercing rounds for the pistol.\\n\\nThese bullets are particularly effective against metal or armored targets, like turrets, security bots and Big Daddies.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Pistol_ArmorPiercing::FriendlyName#0",
+"source": "Armor-piercing Pistol Rounds",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Pistol_Bullet::Description#0",
+"source": "These .38 caliber rounds for the pistol are a reliable way to deal damage to almost anything.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Pistol_Bullet::FriendlyName#0",
+"source": "Pistol Rounds",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::PlasmidEquipStation::FriendlyName#0",
+"source": "Gene Bank",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ProlificCrafter::FlavorDescription#0",
+"source": "Inventing is already a valuable pastime in the resource-strapped halls of Rapture. Make yourself a Prolific Inventor and you'll be the envy of your peers, as you turn worthless junk into valuable commodities.",
+"file": "ShockGame.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ProlificCrafter::Description#0",
+"source": "Whenever you INVENT an item you get TWICE AS MANY as normal.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ProlificCrafter::FriendlyName#0",
+"source": "Prolific Inventor",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Quest::LevelFriendlyName#0",
+"source": "LevelFriendlyName missing",
+"file": "ShockGame.int",
+"name": "LevelFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Quest::CompleteMessage#0",
+"source": "Goal Completed",
+"file": "ShockGame.int",
+"name": "CompleteMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Quest::ObjectiveMessage#0",
+"source": "Objective Completed",
+"file": "ShockGame.int",
+"name": "ObjectiveMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::QuestLog::CreatorFriendlyName#0",
+"source": "CreatorFriendlyName Missing",
+"file": "ShockGame.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ResearchCamera::FriendlyName#0",
+"source": "Research Camera",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ResearchStation::FriendlyName#0",
+"source": "Research Station",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SeaSlugPickup::UseVerbText#0",
+"source": "HARVEST",
+"file": "ShockGame.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SecurityBeacon::FlavorDescription#0",
+"source": "Are those pesky security cameras getting you down? Simply tag your enemies with our photoelectric insects and those cameras and turrets become your best friend. Splice Security Bullseye today!",
+"file": "ShockGame.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SecurityBeacon::Description#0",
+"source": "Creatures hit by this will be attacked by CAMERAS and TURRETS.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SecurityBeacon::FriendlyName#0",
+"source": "Security Bullseye",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SecurityBeaconAbility::FriendlyName#0",
+"source": "Security Bullseye",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SecurityCrate::HackingSuccessFeedbackText#0",
+"source": "RESULT OF SUCCESSFUL HACK: Safe becomes unlocked.",
+"file": "ShockGame.int",
+"name": "HackingSuccessFeedbackText",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SecurityCrate::FriendlyName#0",
+"source": "Security Crate",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SecurityStation::UsedFeedbackTextNoAlarmActive#0",
+"source": "Alarm is already off.",
+"file": "ShockGame.int",
+"name": "UsedFeedbackTextNoAlarmActive",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SecurityStation::HackingSuccessFeedbackText#0",
+"source": "RESULT OF SUCCESSFUL HACK: Security systems temporarily disabled.",
+"file": "ShockGame.int",
+"name": "HackingSuccessFeedbackText",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SecurityStation::FriendlyName#0",
+"source": "Security Station",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SecuritySystemsExpert::FlavorDescription#0",
+"source": "A new offering in the HackSmart line, Security Expert was designed for the Hacker specializing in disabling electronic security measures. You won't be secure without Security Expert!",
+"file": "ShockGame.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SecuritySystemsExpert::Description#0",
+"source": "Reduces DIFFICULTY when HACKING turrets, bots and cameras.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SecuritySystemsExpert::FriendlyName#0",
+"source": "Security Expert",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockMachine::HackingSuccessFeedbackText#0",
+"source": "Hack successful",
+"file": "ShockGame.int",
+"name": "HackingSuccessFeedbackText",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockMachine::FriendlyName#0",
+"source": "machine",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockMachine::UseVerbText#0",
+"source": "ACTIVATE",
+"file": "ShockGame.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockMachine::UsedFeedbackTextDormant#0",
+"source": "You have already used this machine. It cannot be used again.",
+"file": "ShockGame.int",
+"name": "UsedFeedbackTextDormant",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockMachine::UsedFeedbackTextInsufficientCredits#0",
+"source": "Not enough money",
+"file": "ShockGame.int",
+"name": "UsedFeedbackTextInsufficientCredits",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::GPSDestinationArrivedMessage#0",
+"source": "Arrived at goal destination.",
+"file": "ShockGame.int",
+"name": "GPSDestinationArrivedMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::GPSNoDestinationMessage#0",
+"source": "No location information is available for this goal.",
+"file": "ShockGame.int",
+"name": "GPSNoDestinationMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::GPSNotInLevelMessage#0",
+"source": "This goal's location is on a different level.",
+"file": "ShockGame.int",
+"name": "GPSNotInLevelMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::NewPlasmidActiveTrackMessage#0",
+"source": "You have run out of SLOTS and will have to replace a PLASMID.\\n\\nYou can buy more slots at a GATHERER'S GARDEN.\\n\\nReplaced plasmids can be re-equipped at a GENE BANK.",
+"file": "ShockGame.int",
+"name": "NewPlasmidActiveTrackMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::NewPlasmidPhysicalTrackMessage#0",
+"source": "You have picked up your first PHYSICAL TONIC!\\n\\nPhysical tonics make you stronger or more powerful. They are equipped separately from Plasmids and other types of Tonics.",
+"file": "ShockGame.int",
+"name": "NewPlasmidPhysicalTrackMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::NewPlasmidEngineeringTrackMessage#0",
+"source": "You have picked up your first ENGINEERING TONIC!\\n\\nEngineering tonics make you better at hacking or using machines. They are equipped separately from Plasmids and other types of Tonics.",
+"file": "ShockGame.int",
+"name": "NewPlasmidEngineeringTrackMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::NewPlasmidCombatTrackMessage#0",
+"source": "You have picked up a COMBAT TONIC!\\n\\nCombat tonics make you better at dealing and resisting damage. They are equipped separately from Plasmids and other types of Tonics.",
+"file": "ShockGame.int",
+"name": "NewPlasmidCombatTrackMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::NewSlotActiveTrackMessage#0",
+"source": "Select a Plasmid to place in your new unlocked slot.",
+"file": "ShockGame.int",
+"name": "NewSlotActiveTrackMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::NewSlotPhysicalTrackMessage#0",
+"source": "Select a Physical Tonic to place in your new unlocked slot.",
+"file": "ShockGame.int",
+"name": "NewSlotPhysicalTrackMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::NewSlotEngineeringTrackMessage#0",
+"source": "Select an Engineering Tonic to place in your new unlocked slot.",
+"file": "ShockGame.int",
+"name": "NewSlotEngineeringTrackMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::NewSlotCombatTrackMessage#0",
+"source": "Select a Combat Tonic to place in your new unlocked slot.",
+"file": "ShockGame.int",
+"name": "NewSlotCombatTrackMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ComfirmActionNewPlasmidMessage#0",
+"source": "REPLACE",
+"file": "ShockGame.int",
+"name": "ComfirmActionNewPlasmidMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ComfirmActionEmptySlotMessage#0",
+"source": "PLACE IN SLOT",
+"file": "ShockGame.int",
+"name": "ComfirmActionEmptySlotMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ComfirmActionNoPlasmidsMessage#0",
+"source": "OK",
+"file": "ShockGame.int",
+"name": "ComfirmActionNoPlasmidsMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::PlasmiNowUIHighlightNewPlasmidMessage#0",
+"source": "SELECT PLASMID TO REPLACE",
+"file": "ShockGame.int",
+"name": "PlasmiNowUIHighlightNewPlasmidMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::PlasmiNowUIHighlightNewSlotMessage#0",
+"source": "SELECT PLASMID FROM GENE BANK",
+"file": "ShockGame.int",
+"name": "PlasmiNowUIHighlightNewSlotMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::PlasmiNowUIHighlightNewTonicMessage#0",
+"source": "SELECT TONIC TO REPLACE",
+"file": "ShockGame.int",
+"name": "PlasmiNowUIHighlightNewTonicMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::PlasmiNowUIHighlightNewTonicSlotMessage#0",
+"source": "SELECT TONIC FROM GENE BANK",
+"file": "ShockGame.int",
+"name": "PlasmiNowUIHighlightNewTonicSlotMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ReplacedActivePlasmidMessage#0",
+"source": "Replaced %s with %s.",
+"file": "ShockGame.int",
+"name": "ReplacedActivePlasmidMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::HackingResultOverloadedText#0",
+"source": "The machine has OVERLOADED.",
+"file": "ShockGame.int",
+"name": "HackingResultOverloadedText",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::HackingResultShortCircuitText#0",
+"source": "The machine has short circuited.",
+"file": "ShockGame.int",
+"name": "HackingResultShortCircuitText",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::HackingResultAlarmText#0",
+"source": " Bots released due to security alarm being activated.",
+"file": "ShockGame.int",
+"name": "HackingResultAlarmText",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::HackingResultNoHackAttemptedText#0",
+"source": "No hack attempted.",
+"file": "ShockGame.int",
+"name": "HackingResultNoHackAttemptedText",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::HackingResultSuccessText#0",
+"source": "Hack successful!",
+"file": "ShockGame.int",
+"name": "HackingResultSuccessText",
+"kind": "quoted"
+}
+]

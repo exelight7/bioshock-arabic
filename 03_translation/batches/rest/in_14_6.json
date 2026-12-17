@@ -1,0 +1,359 @@
+[
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#42",
+"source": "HOUDINI SPLICER Research Bonus:\\n\\nAcquired Physical Tonic: Natural Camouflage",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#43",
+"source": "Assassin ExtendedText for Level 2",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#44",
+"source": "HOUDINI SPLICER Research Bonus:\\n\\nIncreased Damage ++",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#45",
+"source": "Assassin ExtendedText for Level 3",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#46",
+"source": "HOUDINI SPLICER Research Bonus:\\n\\nEasier to predict Houdini Splicers' teleportation destination.",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#47",
+"source": "Assassin ExtendedText for Level 4",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#48",
+"source": "HOUDINI SPLICER Research Bonus:\\n\\nIncreased Damage +++",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#49",
+"source": "Assassin ExtendedText for Level 5",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#50",
+"source": "BOUNCER Research Bonus:\\n\\nIncreased Damage +\\n\\nBouncers are vulnerable to armor-piercing rounds",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#51",
+"source": "Bouncer ExtendedText for Level 1",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#52",
+"source": "BOUNCER Research Bonus:\\n\\nAcquired Combat Tonic: Wrench Jockey 2",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#53",
+"source": "Bouncer ExtendedText for Level 2",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#54",
+"source": "BOUNCER Research Bonus:\\n\\nIncreased Damage ++",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#55",
+"source": "Bouncer ExtendedText for Level 3",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#56",
+"source": "BOUNCER Research Bonus:\\n\\nPermanent 50% increase to all wrench damage",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#57",
+"source": "Bouncer ExtendedText for Level 4",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#58",
+"source": "BOUNCER Research Bonus:\\n\\nIncreased Damage +++",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#59",
+"source": "Bouncer ExtendedText for Level 5",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#60",
+"source": "ROSIE Research Bonus:\\n\\nIncreased Damage +\\n\\nRosies are vulnerable to armor-piercing rounds",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#61",
+"source": "Rosie ExtendedText for Level 1",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#62",
+"source": "ROSIE Research Bonus:\\n\\nAcquired Combat Tonic: Photographer's Eye 2",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#63",
+"source": "Rosie ExtendedText for Level 2",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#64",
+"source": "ROSIE Research Bonus:\\n\\nIncreased Damage ++",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#65",
+"source": "Rosie ExtendedText for Level 3",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#66",
+"source": "ROSIE Research Bonus:\\n\\nRosie Loot almost always contains rare Invention materials",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#67",
+"source": "Rosie ExtendedText for Level 4",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#68",
+"source": "ROSIE Research Bonus:\\n\\nIncreased Damage +++",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#69",
+"source": "Rosie ExtendedText for Level 5",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#70",
+"source": "SECURITY BOT Research Bonus:\\n\\nIncreased Damage +\\n\\nSecurity Bots are vulnerable to armor-piercing rounds and electricity",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#71",
+"source": "SecurityBot ExtendedText for Level 1",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#72",
+"source": "SECURITY BOT Research Bonus:\\n\\nAcquired Engineering Tonic: Security Expert 2",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#73",
+"source": "SecurityBot ExtendedText for Level 2",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#74",
+"source": "SECURITY BOT Research Bonus:\\n\\nIncreased Damage ++",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#75",
+"source": "SecurityBot ExtendedText for Level 3",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#76",
+"source": "SECURITY BOT Research Bonus:\\n\\nHacking Security Bots automatically succeeds",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#77",
+"source": "SecurityBot ExtendedText for Level 4",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#78",
+"source": "SECURITY BOT Research Bonus:\\n\\nIncreased Damage +++",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#79",
+"source": "SecurityBot ExtendedText for Level 5",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#80",
+"source": "LITTLE SISTER Research Bonus:\\n\\nSmall increases to max Health and EVE",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#81",
+"source": "Gatherer ExtendedText for Level 1",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#82",
+"source": "LITTLE SISTER Research Bonus:\\n\\nSmall increases to max Health and EVE",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#83",
+"source": "Gatherer ExtendedText for Level 2",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#84",
+"source": "LITTLE SISTER Research Bonus:\\n\\nSmall increases to max Health and EVE",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#85",
+"source": "Gatherer ExtendedText for Level 3",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#86",
+"source": "LITTLE SISTER Research Bonus:\\n\\nSmall increases to max Health and EVE",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#87",
+"source": "Gatherer ExtendedText for Level 4",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#88",
+"source": "LITTLE SISTER Research Bonus:\\n\\nSmall increases to max Health and EVE",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#89",
+"source": "Gatherer ExtendedText for Level 5",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#90",
+"source": "TURRET Research Bonus:\\n\\nIncreased Damage +\\n\\nTurrets are vulnerable to armor-piercing rounds and electricity",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#91",
+"source": "Turret ExtendedText for Level 1",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#92",
+"source": "TURRET Research Bonus:\\n\\nYou find twice the ammunition on destroyed Turrets",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+}
+]

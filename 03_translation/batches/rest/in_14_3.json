@@ -1,0 +1,422 @@
+[
+{
+"key": "ShockGame.int::GrenadeLauncher_StickyGrenade::Description#0",
+"source": "Proximity mines for the grenade launcher.\\n\\nThese are effectively used as land-mines, staying primed and ready until an unwitting victim walks too close.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::GrenadeLauncher_StickyGrenade::FriendlyName#0",
+"source": "Proximity Mine",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::GrowthStation::FriendlyName#0",
+"source": "Growth Station",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::HackInfo::AlarmBotType#0",
+"source": "ShockAIClasses.SpawnedMediumSecurityBotA",
+"file": "ShockGame.int",
+"name": "AlarmBotType",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::HackingExpert::FlavorDescription#0",
+"source": "The original HackSmart gene tonic, Hacking Expert defuses alarms and helps avoid overloads. It's the must-have Plasmid of the HackSmart line.",
+"file": "ShockGame.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::HackingExpert::Description#0",
+"source": "1 fewer ALARM tile and 1 fewer OVERLOAD tile when HACKING.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::HackingExpert::FriendlyName#0",
+"source": "Hacking Expert",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::HealthStation::UsedFeedbackTextFullHealth#0",
+"source": "Already at full health.",
+"file": "ShockGame.int",
+"name": "UsedFeedbackTextFullHealth",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::HealthStation::BrokenString#0",
+"source": "Broken",
+"file": "ShockGame.int",
+"name": "BrokenString",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::HealthStation::HackingSuccessFeedbackText#0",
+"source": "RESULT OF SUCCESSFUL HACK:  Cost reduced, and enemies who use it will take damage.",
+"file": "ShockGame.int",
+"name": "HackingSuccessFeedbackText",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::HealthStation::FriendlyName#0",
+"source": "Health Station",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::HealthUpgrade::Description#0",
+"source": "Increase your Maximum Health",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::HealthUpgrade::FriendlyName#0",
+"source": "Health Upgrade",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::HealthyConsumer::FlavorDescription#0",
+"source": "Extra Nutrition boosts your body's natural ability to turn food into renewed vitality.",
+"file": "ShockGame.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::HealthyConsumer::Description#0",
+"source": "You gain a little extra HEALTH from SNACKS and BANDAGES.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::HealthyConsumer::FriendlyName#0",
+"source": "Extra Nutrition",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::IcicleAssault::FlavorDescription#0",
+"source": "Don't get caught without this powerful self-defense tool at the ready. Give your foes the cold shoulder with Winter Blast!",
+"file": "ShockGame.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::IcicleAssault::Description#0",
+"source": "Freeze your foes in place. Shatter them into a thousand pieces! What's not to like?",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::IcicleAssault::FriendlyName#0",
+"source": "Winter Blast",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::IcicleAssaultAbility::FriendlyName#0",
+"source": "Winter Blast",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Incineration::FlavorDescription#0",
+"source": "Incineration: when it absolutely positively has to erupt in flames, don't wait -- Incinerate!",
+"file": "ShockGame.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Incineration::Description#0",
+"source": "Sets objects and creatures ON FIRE.  Repeated use to increase the pain! Ages 12 and up.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Incineration::FriendlyName#0",
+"source": "Incinerate!",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::IncinerationAbility::FriendlyName#0",
+"source": "Incinerate!",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::InsectSwarmAbility::FriendlyName#0",
+"source": "Insect Swarm",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::InsectSwarmPlasmid::FlavorDescription#0",
+"source": "Nothing clears a room like swarms of stinging hornets. (Warning: not recommended for users with allergies.)",
+"file": "ShockGame.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::InsectSwarmPlasmid::Description#0",
+"source": "Releases a swarm of stinging INSECTS that ATTACK multiple enemies.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::InsectSwarmPlasmid::FriendlyName#0",
+"source": "Insect Swarm ",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::InventoryManager::InventoryStackFullMessage#0",
+"source": "You cannot carry any more of item: %s.",
+"file": "ShockGame.int",
+"name": "InventoryStackFullMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Item::Description#0",
+"source": "Item Description Not Yet Configured In Inventory.ini for this Item",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Item::FriendlyName#0",
+"source": "The 'FriendlyName' field needs to be configured in Inventory.ini for this Item",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::KeypadContainer::KeypadFailureText#0",
+"source": "Incorrect code entered.",
+"file": "ShockGame.int",
+"name": "KeypadFailureText",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::MachineBully::FlavorDescription#0",
+"source": "In today's automated environment, you may find yourself up against hostiles not made of flesh and blood. Machine Buster gives you the edge you've been looking for against metal-plated antagonists.",
+"file": "ShockGame.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::MachineBully::Description#0",
+"source": "Increases DAMAGE you deal to CAMERAS, BOTS and TURRETS.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::MachineBully::FriendlyName#0",
+"source": "Machine Buster",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::MachineGun::FriendlyName#0",
+"source": "Machine Gun",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::MachineGun_ArmorPiercingBullet::Description#0",
+"source": "Inventable Item: 2 Kerosene, 3 Shell Casing, 1 Brass Tube\\n\\n.45 caliber armor-piercing rounds for the machine gun.\\n\\nThese bullets are particularly effective against metal or armored targets, like turrets, security bots and Big Daddies.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::MachineGun_ArmorPiercingBullet::FriendlyName#0",
+"source": "Armor-piercing Auto Rounds ",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::MachineGun_Bullet::Description#0",
+"source": ".45 caliber rounds for the machine gun.\\n\\nThese bullets will do the job you want, if the job is spraying death at your opponents.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::MachineGun_Bullet::FriendlyName#0",
+"source": "Machine Gun Rounds",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::MachineGun_FrozenBullet::Description#0",
+"source": ".45 caliber antipersonnel rounds for the machine gun.  These bullets are specially designed to neutralize non-armored targets -- like Splicers.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::MachineGun_FrozenBullet::FriendlyName#0",
+"source": "Antipersonnel Auto Rounds ",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::MedHypoBase::AtFullHealthMessage#0",
+"source": "Health Already Full",
+"file": "ShockGame.int",
+"name": "AtFullHealthMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::MedHypoOmnisynthesis::FlavorDescription#0",
+"source": "Get more out of your First Aid Kits with EVE Link. This revolutionary new gene tonic causes your body to produce EVE whenever you use First Aid Kits.",
+"file": "ShockGame.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::MedHypoOmnisynthesis::Description#0",
+"source": "FIRST AID Kits also give you EVE.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::MedHypoOmnisynthesis::FriendlyName#0",
+"source": "EVE Link",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::MedicineFriendly::FlavorDescription#0",
+"source": "With Medical Expert, your First Aid Kits will go farther, healing sickness and injury at a rate you're sure to find astonishing. Don't use a First Aid Kit without your best friend, Medical Expert!",
+"file": "ShockGame.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::MedicineFriendly::Description#0",
+"source": "FIRST AID Kits give you slightly more HEALTH.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::MedicineFriendly::FriendlyName#0",
+"source": "Medical Expert",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::MeleeMaster::FlavorDescription#0",
+"source": "Wrench Jockey bulks up your upper body, allowing you to wield club-like weapons with unprecedented skill and power!",
+"file": "ShockGame.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::MeleeMaster::Description#0",
+"source": "Increases WRENCH damage.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::MeleeMaster::FriendlyName#0",
+"source": "Wrench Jockey",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::NearSightedCameras::FlavorDescription#0",
+"source": "Has a rival faction set up Security Cameras and Turrets where you need to go? Security Evasion adjusts the thermal signature of your epidermal layer, confusing cameras and turrets and delaying their response.",
+"file": "ShockGame.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::NearSightedCameras::Description#0",
+"source": "SECURITY CAMERAS and TURRETS take longer to SEE you.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::NearSightedCameras::FriendlyName#0",
+"source": "Security Evasion ",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::OrganicPockets::FlavorDescription#0",
+"source": "There's a lot to carry around in this world, and we're here to help!  Organic Pockets literally creates stretchy folds in your epidermis capable of storing almost anything you can think of.  Carry the day with Organic Pockets!",
+"file": "ShockGame.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::OrganicPockets::Description#0",
+"source": "Lets you carry more ammo, hypos, first aid kits and other stuff.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::OrganicPockets::FriendlyName#0",
+"source": "Organic Pockets",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::PhysicalGeneticSlotUpgrade::Description#0",
+"source": "Unlock a PHYSICAL TONIC SLOT.\\n\\nPhysical Tonics make you stronger and more powerful and more Slots allow you to use more of them.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::PhysicalGeneticSlotUpgrade::FriendlyName#0",
+"source": "Physical Tonic Slot",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+}
+]

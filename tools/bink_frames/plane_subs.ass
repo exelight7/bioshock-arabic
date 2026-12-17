@@ -1,0 +1,15 @@
+; Jack's lines in PlaneSequence, timed on sound track 0 (English). Burn: ffmpeg -i b.avi -vf ass=plane_subs.ass:fontsdir=DIR -c:v rawvideo -pix_fmt bgr24 c.avi
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: s,Alexandria-BSAR,48,&H00C8EBE6,&H00C8EBE6,&H00000000,&H60000000,0,0,0,0,100,100,0,0,1,2.2,1,2,60,60,56,-1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:12.65,0:00:14.50,s,,0,0,0,,{\fad(120,120)}قال لي أبي وأمي:
+Dialogue: 0,0:00:14.60,0:00:18.45,s,,0,0,0,,{\fad(120,120)}«يا بني، أنت مميّز.
+Dialogue: 0,0:00:18.60,0:00:21.60,s,,0,0,0,,{\fad(120,120)}وُلدت لتفعل أشياء عظيمة.»
+Dialogue: 0,0:00:23.25,0:00:25.20,s,,0,0,0,,{\fad(120,120)}أتعلم؟
+Dialogue: 0,0:00:26.05,0:00:28.30,s,,0,0,0,,{\fad(120,120)}لقد كانا محقّين.

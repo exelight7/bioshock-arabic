@@ -1,0 +1,422 @@
+[
+{
+"key": "ShockDesignerClasses.int::Med_At_BackUpAmmo::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_BackUpAmmo::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_BackUpAmmo::FriendlyName#0",
+"source": "A Few More Rounds",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_BoltTurrets::Entry#0",
+"source": "Use your Electro Bolt on those turrets!",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_BoltTurrets::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_BoltTurrets::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_BoltTurrets::FriendlyName#0",
+"source": "Electro Bolt On Turrets",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_CollapsingHeadRight::Entry#0",
+"source": "Sounds like another tunnel collapse. Welcome to Rapture, the world's fastest growing pile of junk.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_CollapsingHeadRight::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_CollapsingHeadRight::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_CollapsingHeadRight::FriendlyName#0",
+"source": "Tunnel Collapse",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_ComeToPortNeptune::Entry#0",
+"source": "I don't know how you managed it, but you did. Come through to Port Neptune now. I'm looking forward to shaking your hand.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_ComeToPortNeptune::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_ComeToPortNeptune::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_ComeToPortNeptune::FriendlyName#0",
+"source": "Come To Port Neptune",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_Congrats::Entry#0",
+"source": "Are you almost back to Emergency Access? Come through as soon as you get there. You got Ryan's eye now. You won't hear him coming...but he'll be there before you know it.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_Congrats::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_Congrats::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_Congrats::FriendlyName#0",
+"source": "Got Ryan's Attention",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_DoorLockBusted::Entry#0",
+"source": "The lady with the hooks and that flying machine must seem right out of some fairy tale. You'll get used to things to like that down here soon enough.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_DoorLockBusted::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_DoorLockBusted::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_DoorLockBusted::FriendlyName#0",
+"source": "Getting Used To Rapture",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_ElectroBoltLesson::Entry#0",
+"source": "Remember, all them machines will short out right and proper if you hit them with Electro Bolt! ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_ElectroBoltLesson::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_ElectroBoltLesson::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_ElectroBoltLesson::FriendlyName#0",
+"source": "Shorting Out Machines",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_ElectroBoltWater::Entry#0",
+"source": "Splicer! Give 'em the combo- zap 'em then whack 'em. One-two punch! Remember, the one-two punch!",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_ElectroBoltWater::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_ElectroBoltWater::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_ElectroBoltWater::FriendlyName#0",
+"source": "One Two Punch",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_FightBouncer::Entry#0",
+"source": "But you're going to need the Adam the Sisters are carrying. More Adam, more plasmids. You think that old Electro Bolt is something? You ain't seen nothing yet.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_FightBouncer::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_FightBouncer::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_FightBouncer::FriendlyName#0",
+"source": "Need Adam",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_FindCover::Entry#0",
+"source": "Me wife, Moira- she's a right pain in the neck. But she's a beauty and she means the world to me. I can't help but feel God's punishing me for bringing her and Patrick to this place. I thought this would be a better life for us. Can you imagine a bigger fool than that?",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_FindCover::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_FindCover::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_FindCover::FriendlyName#0",
+"source": "My Wife Moira",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_FindWeapon::Entry#0",
+"source": "Now would you kindly find a crowbar or something? Bloody splicers sealed Johnny in before they...goddamn splicers.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_FindWeapon::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_FindWeapon::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_FindWeapon::FriendlyName#0",
+"source": "Find A Weapon",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_FitIn::Entry#0",
+"source": "You're gonna fit in just fine down here.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_FitIn::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_FitIn::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_FitIn::FriendlyName#0",
+"source": "You're Gonna Fit In",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_GatherersMakeAdam::Entry#0",
+"source": "But before you even dream of toeing it with a Big Daddy, we're gonna need to toughen you up.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_GatherersMakeAdam::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_GatherersMakeAdam::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_GatherersMakeAdam::FriendlyName#0",
+"source": "NEEDS FRIENDLY NAME!",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_GetGathererAdam::Entry#0",
+"source": "There's nothing you can do for that Little Sister. But there's one who can.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_GetGathererAdam::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_GetGathererAdam::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_GetGathererAdam::FriendlyName#0",
+"source": "Nothing You Can Do",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_GoEasy::Entry#0",
+"source": "Easy now, Doctor...He's just looking for a wee bit of Adam, just enough to get by... ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_GoEasy::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_GoEasy::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_GoEasy::FriendlyName#0",
+"source": "NEEDS FRIENDLY NAME!",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_GotQuarKey::Entry#0",
+"source": "You all right? It was time somebody took care of that sick bastard. Make sure you get the key off Steinman and head back to Emergency Access. I'm working my way to the back side of Port Neptune meself. We'll get there soon enough.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+}
+]

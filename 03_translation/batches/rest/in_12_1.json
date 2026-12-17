@@ -1,0 +1,422 @@
+[
+{
+"key": "ShockDesignerClasses.int::Res_Ft_HammerA::Entry#0",
+"source": "You think you're some kind of hero? I ordered you up from Suchong like a Chinese dinner, a little from column A, a little from column B. What do you plan on going back to? Your fake family? Your phony dreams? Putting you out of your misery will be the nicest thing anyone's ever done for you.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_HammerA::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_HammerA::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_HammerA::FriendlyName#0",
+"source": "Some Kind Of Hero?",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_HammerB::Entry#0",
+"source": "I don't like this any more than you do, kid. But you gotta understand where I'm coming from... I've got twelve years down here...big investment. Man can't walk away from a long con like that...",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_HammerB::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_HammerB::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_HammerB::FriendlyName#0",
+"source": "A Big Investment",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_HammerC::Entry#0",
+"source": "Kills me to turn my fist to you, but business is business. Don't let it get you down...won't make a difference when this whole place is fish food.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_HammerC::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_HammerC::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_HammerC::FriendlyName#0",
+"source": "Won't Make A Difference",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_HammerD::Entry#0",
+"source": "Hate to see you this way, kid. Hell, I was there when you were born. You ever have a dog you gotta put down? Breaks your heart.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_HammerD::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_HammerD::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_HammerD::FriendlyName#0",
+"source": "Breaks The Heart",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_HammerE::Entry#0",
+"source": "Whoops! It's not looking too good for you there. You're almost out of stuff. Sorry about that. But I can't have you running around here with a full tank. If it's any consolation, I don't bother icing people who I don't consider a threat.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_HammerE::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_HammerE::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_HammerE::FriendlyName#0",
+"source": "Not Looking Too Good",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_HammerF::Entry#0",
+"source": "Ryan's flesh and blood. Why'd I go to the trouble? Otherwise, you'd have been cut in two by the first security bot you crossed paths with. But not Ryan...he made it so his security would recognize his genetic structure. With half his genes, you ain't immune, but you got just enough to throw them metallic mooks off their game.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_HammerF::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_HammerF::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_HammerF::FriendlyName#0",
+"source": "Ryan's Flesh And Blood",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_HammerG::Entry#0",
+"source": "Adam's the ultimate score, kid. No more grifts. No more scams. A monopoly on Adam makes Standard Oil look like the Piggly Wiggly. All that's left is burying the bodies...and when they're already six miles under the Atlantic, you got one helluva head start!",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_HammerG::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_HammerG::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_HammerG::FriendlyName#0",
+"source": "The Ultimate Score",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_HammerH::Entry#0",
+"source": "That's it, kid. You're busto. My new friends will catch up with you soon... ah, kid... I hope they make it quick...",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_HammerH::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_HammerH::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_HammerH::FriendlyName#0",
+"source": "I Hope They Make It Quick",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_IntroE1a::Entry#0",
+"source": "And now you've got hooked up with Tenenbaum, huh, kid? She's a regular Mother Goose. All right, fun's fun, kid, but now...go get stepped on by a Big Daddy, would you kindly?",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_IntroE1a::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_IntroE1a::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_IntroE1a::FriendlyName#0",
+"source": "Go Get Stepped On",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_IntroE2a::Entry#0",
+"source": "Huh? I says, would you kindly go get stepped on by a Big Daddy?",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_IntroE2a::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_IntroE2a::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_IntroE2a::FriendlyName#0",
+"source": "Huh?",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_IntroE3a::Entry#0",
+"source": "Ah. Seems like Mother Goose has been playing around in your egg salad. If you won't dance to that tune, I got others. 'Code Yellow'.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_IntroE3a::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_IntroE3a::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_IntroE3a::FriendlyName#0",
+"source": "Code Yellow",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_IntroF::Entry#0",
+"source": "I just told your brain to tell your heart to stop beating. Not right off the bat, mind you. The heart's a stubborn muscle. But it ain't that stubborn.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_IntroF::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_IntroF::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_IntroF::FriendlyName#0",
+"source": "A Stubborn Muscle",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_LongCon::Entry#0",
+"source": "Frank Fontaine: Never play a man for the short con when you can play 'em for the long one. Atlas is the longest con of all. Ryan wanted Frank Fontaine dead, I just gave him what he wanted. As Atlas, I got a new face, a clean record, and a fresh start. Now it's time to take back Rapture and-<p>    Diane McClintock: ...Ryan did. I can't wait to tell Atlas. He'll be so pleased...<p>    Frank Fontaine: Uhh, Miss McClintock...what are you doing here? Let me just turn this off...",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_LongCon::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_LongCon::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_LongCon::FriendlyName#0",
+"source": "The Longest Con",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_NotSoQuick::Entry#0",
+"source": "Not so quick, kid. I still got enough of a leash on that brain of yours to keep you from getting any closer to my roost. ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_NotSoQuick::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_NotSoQuick::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_NotSoQuick::FriendlyName#0",
+"source": "Not So Quick",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_NowWhat::Entry#0",
+"source": "You broke the spell?! But layin' all your chips on Mother Goose- it's not like you never been double-crossed before, you know what I'm sayin'? Hoof it to Point Prometheus. We'll discuss this like men. You, me, a submarine topside, and more Adam than you could possibly imagine...",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_NowWhat::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_NowWhat::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_NowWhat::FriendlyName#0",
+"source": "Broke The Mind Control",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+}
+]

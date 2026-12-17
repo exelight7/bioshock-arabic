@@ -1,0 +1,2879 @@
+[
+{
+"key": "challengeroomelectric.int::PanicButton0::UseVerbText#0",
+"source": "USE",
+"file": "challengeroomelectric.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "challengeroomelectric.int::PanicButton1::FriendlyName#0",
+"source": "Elevator Button",
+"file": "challengeroomelectric.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "challengeroomelectric.int::PanicButton1::UseVerbText#0",
+"source": "OPERATE ELEVATOR",
+"file": "challengeroomelectric.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "challengeroomelectric.int::PhysicalReactiveActor4::FriendlyName#0",
+"source": "Instant Piano Prodigy",
+"file": "challengeroomelectric.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "challengeroomelectric.int::PhysicalReactiveActor4::UseVerbText#0",
+"source": "SPLICE UP",
+"file": "challengeroomelectric.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "challengeroomelectric.int::StorageCrate1::FriendlyName#0",
+"source": "Inventing Supplies",
+"file": "challengeroomelectric.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "challengeroomelectric.int::StorageCrate1::UseVerbText#0",
+"source": "SEARCH",
+"file": "challengeroomelectric.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "challengeroomelectric.int::StorageCrate10::FriendlyName#0",
+"source": "Inventing Supplies",
+"file": "challengeroomelectric.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "challengeroomelectric.int::StorageCrate10::UseVerbText#0",
+"source": "SEARCH",
+"file": "challengeroomelectric.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "challengeroomelectric.int::StorageCrate11::FriendlyName#0",
+"source": "Inventing Supplies",
+"file": "challengeroomelectric.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "challengeroomelectric.int::StorageCrate11::UseVerbText#0",
+"source": "SEARCH",
+"file": "challengeroomelectric.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "challengeroomelectric.int::StorageCrate12::FriendlyName#0",
+"source": "Inventing Supplies",
+"file": "challengeroomelectric.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "challengeroomelectric.int::StorageCrate12::UseVerbText#0",
+"source": "SEARCH",
+"file": "challengeroomelectric.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "challengeroomelectric.int::StorageCrate13::FriendlyName#0",
+"source": "Inventing Supplies",
+"file": "challengeroomelectric.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "challengeroomelectric.int::StorageCrate13::UseVerbText#0",
+"source": "SEARCH",
+"file": "challengeroomelectric.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "challengeroomelectric.int::StorageCrate14::FriendlyName#0",
+"source": "Inventing Supplies",
+"file": "challengeroomelectric.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "challengeroomelectric.int::StorageCrate14::UseVerbText#0",
+"source": "SEARCH",
+"file": "challengeroomelectric.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "challengeroomelectric.int::StorageCrate15::FriendlyName#0",
+"source": "Inventing Supplies",
+"file": "challengeroomelectric.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "challengeroomelectric.int::StorageCrate15::UseVerbText#0",
+"source": "SEARCH",
+"file": "challengeroomelectric.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "challengeroomelectric.int::StorageCrate4::FriendlyName#0",
+"source": "Inventing Supplies",
+"file": "challengeroomelectric.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "challengeroomelectric.int::StorageCrate4::UseVerbText#0",
+"source": "SEARCH",
+"file": "challengeroomelectric.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "challengeroomelectric.int::dyn_GUItar1::FriendlyName#0",
+"source": "Guitar",
+"file": "challengeroomelectric.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "challengeroomelectric.int::dyn_GUItar1::UseVerbText#0",
+"source": "USE",
+"file": "challengeroomelectric.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "challengeroomelectric.int::ActionPrintClientMessage1::MessageText#0",
+"source": "You have no ADAM.",
+"file": "challengeroomelectric.int",
+"name": "MessageText",
+"kind": "quoted"
+},
+{
+"key": "Core.int::Language::Language#0",
+"source": "English (International)",
+"file": "Core.int",
+"name": "Language",
+"kind": "unquoted"
+},
+{
+"key": "Core.int::Errors::Unknown#0",
+"source": "Unknown Error",
+"file": "Core.int",
+"name": "Unknown",
+"kind": "unquoted"
+},
+{
+"key": "Core.int::Errors::Aborted#0",
+"source": "Aborted",
+"file": "Core.int",
+"name": "Aborted",
+"kind": "unquoted"
+},
+{
+"key": "Core.int::Errors::ExportOpen#0",
+"source": "Error exporting %s: couldn't open file '%s'",
+"file": "Core.int",
+"name": "ExportOpen",
+"kind": "unquoted"
+},
+{
+"key": "Core.int::Errors::ExportWrite#0",
+"source": "Error exporting %s: couldn't write file '%s'",
+"file": "Core.int",
+"name": "ExportWrite",
+"kind": "unquoted"
+},
+{
+"key": "Core.int::Errors::FileNotFound#0",
+"source": "Can't find file '%s'",
+"file": "Core.int",
+"name": "FileNotFound",
+"kind": "unquoted"
+},
+{
+"key": "Core.int::Errors::ObjectNotFound#0",
+"source": "Failed to find object '%s %s.%s'",
+"file": "Core.int",
+"name": "ObjectNotFound",
+"kind": "unquoted"
+},
+{
+"key": "Core.int::Errors::PackageNotFound#0",
+"source": "Can't find file for package '%s'",
+"file": "Core.int",
+"name": "PackageNotFound",
+"kind": "unquoted"
+},
+{
+"key": "Core.int::Errors::PackageResolveFailed#0",
+"source": "Can't resolve package name",
+"file": "Core.int",
+"name": "PackageResolveFailed",
+"kind": "unquoted"
+},
+{
+"key": "Core.int::Errors::FilenameToPackage#0",
+"source": "Can't convert filename '%s' to package name",
+"file": "Core.int",
+"name": "FilenameToPackage",
+"kind": "unquoted"
+},
+{
+"key": "Core.int::Errors::Sandbox#0",
+"source": "Package '%s' is not accessible in this sandbox",
+"file": "Core.int",
+"name": "Sandbox",
+"kind": "unquoted"
+},
+{
+"key": "Core.int::Errors::PackageVersion#0",
+"source": "Package '%s' version mismatch",
+"file": "Core.int",
+"name": "PackageVersion",
+"kind": "unquoted"
+},
+{
+"key": "Core.int::Errors::FailedLoad#0",
+"source": "Failed to load '%s': %s",
+"file": "Core.int",
+"name": "FailedLoad",
+"kind": "unquoted"
+},
+{
+"key": "Core.int::Errors::ConfigNotFound#0",
+"source": "Can't find '%s' in configuration file",
+"file": "Core.int",
+"name": "ConfigNotFound",
+"kind": "unquoted"
+},
+{
+"key": "Core.int::Errors::LoadClassMismatch#0",
+"source": "%s is not a child class of %s.%s",
+"file": "Core.int",
+"name": "LoadClassMismatch",
+"kind": "unquoted"
+},
+{
+"key": "Core.int::Errors::NotDll#0",
+"source": "'%s' is not a DLL package; can't find export '%s'",
+"file": "Core.int",
+"name": "NotDll",
+"kind": "unquoted"
+},
+{
+"key": "Core.int::Errors::NotInDll#0",
+"source": "Can't find '%s' in '%s.dll'",
+"file": "Core.int",
+"name": "NotInDll",
+"kind": "unquoted"
+},
+{
+"key": "Core.int::Errors::FailedLoadPackage#0",
+"source": "Failed loading package: %s",
+"file": "Core.int",
+"name": "FailedLoadPackage",
+"kind": "unquoted"
+},
+{
+"key": "Core.int::Errors::FailedLoadObject#0",
+"source": "Failed to load '%s %s.%s': %s",
+"file": "Core.int",
+"name": "FailedLoadObject",
+"kind": "unquoted"
+},
+{
+"key": "Core.int::Errors::TransientImport#0",
+"source": "Transient object imported: %s",
+"file": "Core.int",
+"name": "TransientImport",
+"kind": "unquoted"
+},
+{
+"key": "Core.int::Errors::FailedSavePrivate#0",
+"source": "Can't save %s: Graph is linked to external private object %s",
+"file": "Core.int",
+"name": "FailedSavePrivate",
+"kind": "unquoted"
+},
+{
+"key": "Core.int::Errors::FailedImportPrivate#0",
+"source": "Can't import private object %s %s",
+"file": "Core.int",
+"name": "FailedImportPrivate",
+"kind": "unquoted"
+},
+{
+"key": "Core.int::Errors::FailedCreate#0",
+"source": "%s %s not found for creation",
+"file": "Core.int",
+"name": "FailedCreate",
+"kind": "unquoted"
+},
+{
+"key": "Core.int::Errors::FailedImport#0",
+"source": "Can't find %s in file '%s'",
+"file": "Core.int",
+"name": "FailedImport",
+"kind": "unquoted"
+},
+{
+"key": "Core.int::Errors::FailedSaveFile#0",
+"source": "Error saving file '%s': %s",
+"file": "Core.int",
+"name": "FailedSaveFile",
+"kind": "unquoted"
+},
+{
+"key": "Core.int::Errors::SaveWarning#0",
+"source": "Error saving '%s'",
+"file": "Core.int",
+"name": "SaveWarning",
+"kind": "unquoted"
+},
+{
+"key": "Core.int::Errors::NotPackaged#0",
+"source": "Object is not packaged: %s %s",
+"file": "Core.int",
+"name": "NotPackaged",
+"kind": "unquoted"
+},
+{
+"key": "Core.int::Errors::NotWithin#0",
+"source": "Object %s %s created in %s instead of %s",
+"file": "Core.int",
+"name": "NotWithin",
+"kind": "unquoted"
+},
+{
+"key": "Core.int::Errors::Abstract#0",
+"source": "Can't create object %s: class %s is abstract",
+"file": "Core.int",
+"name": "Abstract",
+"kind": "unquoted"
+},
+{
+"key": "Core.int::Errors::NoReplace#0",
+"source": "Can't replace %s with %s",
+"file": "Core.int",
+"name": "NoReplace",
+"kind": "unquoted"
+},
+{
+"key": "Core.int::Errors::NoFindImport#0",
+"source": "Can't find file '%s' for import",
+"file": "Core.int",
+"name": "NoFindImport",
+"kind": "unquoted"
+},
+{
+"key": "Core.int::Errors::ReadFileFailed#0",
+"source": "Failed to read file '%s' for import",
+"file": "Core.int",
+"name": "ReadFileFailed",
+"kind": "unquoted"
+},
+{
+"key": "Core.int::Errors::SeekFailed#0",
+"source": "Error seeking file",
+"file": "Core.int",
+"name": "SeekFailed",
+"kind": "unquoted"
+},
+{
+"key": "Core.int::Errors::OpenFailed#0",
+"source": "Error opening file",
+"file": "Core.int",
+"name": "OpenFailed",
+"kind": "unquoted"
+},
+{
+"key": "Core.int::Errors::WriteFailed#0",
+"source": "Error writing to file",
+"file": "Core.int",
+"name": "WriteFailed",
+"kind": "unquoted"
+},
+{
+"key": "Core.int::Errors::ReadEof#0",
+"source": "Read beyond end of file",
+"file": "Core.int",
+"name": "ReadEof",
+"kind": "unquoted"
+},
+{
+"key": "Core.int::Errors::IniReadOnly#0",
+"source": "The file %s is write protected; settings cannot be saved",
+"file": "Core.int",
+"name": "IniReadOnly",
+"kind": "unquoted"
+},
+{
+"key": "Core.int::Errors::UrlFailed#0",
+"source": "Failed launching URL",
+"file": "Core.int",
+"name": "UrlFailed",
+"kind": "unquoted"
+},
+{
+"key": "Core.int::Errors::Warning#0",
+"source": "Warning",
+"file": "Core.int",
+"name": "Warning",
+"kind": "unquoted"
+},
+{
+"key": "Core.int::Errors::Question#0",
+"source": "Question",
+"file": "Core.int",
+"name": "Question",
+"kind": "unquoted"
+},
+{
+"key": "Core.int::Errors::OutOfMemory#0",
+"source": "Ran out of virtual memory. To prevent this condition, you must free up more space on your primary hard disk.",
+"file": "Core.int",
+"name": "OutOfMemory",
+"kind": "unquoted"
+},
+{
+"key": "Core.int::Errors::History#0",
+"source": "History",
+"file": "Core.int",
+"name": "History",
+"kind": "unquoted"
+},
+{
+"key": "Core.int::Errors::Assert#0",
+"source": "Assertion failed: %s [File:%s] [Line: %i]",
+"file": "Core.int",
+"name": "Assert",
+"kind": "unquoted"
+},
+{
+"key": "Core.int::Errors::Debug#0",
+"source": "Debug assertion failed: %s [File:%s] [Line: %i]",
+"file": "Core.int",
+"name": "Debug",
+"kind": "unquoted"
+},
+{
+"key": "Core.int::Errors::LinkerExists#0",
+"source": "Linker for '%s' already exists",
+"file": "Core.int",
+"name": "LinkerExists",
+"kind": "unquoted"
+},
+{
+"key": "Core.int::Errors::BinaryFormat#0",
+"source": "The file '%s' contains unrecognizable data",
+"file": "Core.int",
+"name": "BinaryFormat",
+"kind": "unquoted"
+},
+{
+"key": "Core.int::Errors::SerialSize#0",
+"source": "%s: Serial size mismatch: Got %i, Expected %i",
+"file": "Core.int",
+"name": "SerialSize",
+"kind": "unquoted"
+},
+{
+"key": "Core.int::Errors::ExportIndex#0",
+"source": "Bad export index %i/%i",
+"file": "Core.int",
+"name": "ExportIndex",
+"kind": "unquoted"
+},
+{
+"key": "Core.int::Errors::ImportIndex#0",
+"source": "Bad import index %i/%i",
+"file": "Core.int",
+"name": "ImportIndex",
+"kind": "unquoted"
+},
+{
+"key": "Core.int::Errors::Password#0",
+"source": "Password not recognized",
+"file": "Core.int",
+"name": "Password",
+"kind": "unquoted"
+},
+{
+"key": "Core.int::Errors::Exec#0",
+"source": "Unrecognized command",
+"file": "Core.int",
+"name": "Exec",
+"kind": "unquoted"
+},
+{
+"key": "Core.int::Errors::BadProperty#0",
+"source": "'%s': Bad or missing property '%s'",
+"file": "Core.int",
+"name": "BadProperty",
+"kind": "unquoted"
+},
+{
+"key": "Core.int::Errors::MisingIni#0",
+"source": "Missing .ini file: %s",
+"file": "Core.int",
+"name": "MisingIni",
+"kind": "unquoted"
+},
+{
+"key": "Core.int::Query::OldVersion#0",
+"source": "The file %s was saved by a previous version which is not backwards compatible with this one.  Reading it will likely fail, and may cause a crash. Do you want to try anyway?",
+"file": "Core.int",
+"name": "OldVersion",
+"kind": "unquoted"
+},
+{
+"key": "Core.int::Query::Name#0",
+"source": "Name:",
+"file": "Core.int",
+"name": "Name",
+"kind": "unquoted"
+},
+{
+"key": "Core.int::Query::Password#0",
+"source": "Password:",
+"file": "Core.int",
+"name": "Password",
+"kind": "unquoted"
+},
+{
+"key": "Core.int::Query::PassPrompt#0",
+"source": "Enter your name and password:",
+"file": "Core.int",
+"name": "PassPrompt",
+"kind": "unquoted"
+},
+{
+"key": "Core.int::Query::PassDlg#0",
+"source": "Identity Check",
+"file": "Core.int",
+"name": "PassDlg",
+"kind": "unquoted"
+},
+{
+"key": "Core.int::Query::Overwrite#0",
+"source": "The file '%s' needs to be updated.  Do you want to overwrite the existing version?",
+"file": "Core.int",
+"name": "Overwrite",
+"kind": "unquoted"
+},
+{
+"key": "Core.int::Query::OverwriteReadOnly#0",
+"source": "'%s' is marked read-only.  Would you like to try to force overwriting it?",
+"file": "Core.int",
+"name": "OverwriteReadOnly",
+"kind": "unquoted"
+},
+{
+"key": "Core.int::Progress::Saving#0",
+"source": "Saving file %s...",
+"file": "Core.int",
+"name": "Saving",
+"kind": "unquoted"
+},
+{
+"key": "Core.int::Progress::Loading#0",
+"source": "Loading file %s...",
+"file": "Core.int",
+"name": "Loading",
+"kind": "unquoted"
+},
+{
+"key": "Core.int::Progress::Closing#0",
+"source": "Closing",
+"file": "Core.int",
+"name": "Closing",
+"kind": "unquoted"
+},
+{
+"key": "Core.int::General::Product#0",
+"source": "Unreal",
+"file": "Core.int",
+"name": "Product",
+"kind": "unquoted"
+},
+{
+"key": "Core.int::General::Engine#0",
+"source": "Unreal Engine",
+"file": "Core.int",
+"name": "Engine",
+"kind": "unquoted"
+},
+{
+"key": "Core.int::General::Copyright#0",
+"source": "Copyright 2001 Epic Games, Inc.",
+"file": "Core.int",
+"name": "Copyright",
+"kind": "unquoted"
+},
+{
+"key": "Core.int::General::Yes#0",
+"source": "Yes",
+"file": "Core.int",
+"name": "Yes",
+"kind": "unquoted"
+},
+{
+"key": "Core.int::HelloWorldCommandlet::HelpCmd#0",
+"source": "HelloWorld",
+"file": "Core.int",
+"name": "HelpCmd",
+"kind": "quoted"
+},
+{
+"key": "Core.int::HelloWorldCommandlet::HelpOneLiner#0",
+"source": "Sample 'hello world' commandlet",
+"file": "Core.int",
+"name": "HelpOneLiner",
+"kind": "quoted"
+},
+{
+"key": "Core.int::HelloWorldCommandlet::HelpUsage#0",
+"source": "HelloWorld (no parameters)",
+"file": "Core.int",
+"name": "HelpUsage",
+"kind": "quoted"
+},
+{
+"key": "Core.int::HelloWorldCommandlet::HelpParm[0]#0",
+"source": "IntParm",
+"file": "Core.int",
+"name": "HelpParm[0]",
+"kind": "quoted"
+},
+{
+"key": "Core.int::HelloWorldCommandlet::HelpParm[1]#0",
+"source": "StrParm",
+"file": "Core.int",
+"name": "HelpParm[1]",
+"kind": "quoted"
+},
+{
+"key": "Core.int::HelloWorldCommandlet::HelpDesc[0]#0",
+"source": "An integer parameter",
+"file": "Core.int",
+"name": "HelpDesc[0]",
+"kind": "quoted"
+},
+{
+"key": "Core.int::HelloWorldCommandlet::HelpDesc[1]#0",
+"source": "A string parameter",
+"file": "Core.int",
+"name": "HelpDesc[1]",
+"kind": "quoted"
+},
+{
+"key": "Core.int::SimpleCommandlet::HelpCmd#0",
+"source": "Simple",
+"file": "Core.int",
+"name": "HelpCmd",
+"kind": "quoted"
+},
+{
+"key": "Core.int::SimpleCommandlet::HelpOneLiner#0",
+"source": "Simple test commandlet",
+"file": "Core.int",
+"name": "HelpOneLiner",
+"kind": "quoted"
+},
+{
+"key": "Core.int::SimpleCommandlet::HelpUsage#0",
+"source": "Simple (no parameters)",
+"file": "Core.int",
+"name": "HelpUsage",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::Errors::NetOpen#0",
+"source": "Error opening file",
+"file": "Engine.int",
+"name": "NetOpen",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::Errors::NetWrite#0",
+"source": "Error writing to file",
+"file": "Engine.int",
+"name": "NetWrite",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::Errors::NetRefused#0",
+"source": "Server refused to send '%s'",
+"file": "Engine.int",
+"name": "NetRefused",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::Errors::NetClose#0",
+"source": "Error closing file",
+"file": "Engine.int",
+"name": "NetClose",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::Errors::NetSize#0",
+"source": "File size mismatch",
+"file": "Engine.int",
+"name": "NetSize",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::Errors::NetMove#0",
+"source": "Error moving file",
+"file": "Engine.int",
+"name": "NetMove",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::Errors::NetInvalid#0",
+"source": "Received invalid file request",
+"file": "Engine.int",
+"name": "NetInvalid",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::Errors::NoDownload#0",
+"source": "Package '%s' is not downloadable",
+"file": "Engine.int",
+"name": "NoDownload",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::Errors::DownloadFailed#0",
+"source": "Downloading package '%s' failed: %s",
+"file": "Engine.int",
+"name": "DownloadFailed",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::Errors::RequestDenied#0",
+"source": "Server requested file from pending level: Denied",
+"file": "Engine.int",
+"name": "RequestDenied",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::Errors::ConnectionFailed#0",
+"source": "Connection failed",
+"file": "Engine.int",
+"name": "ConnectionFailed",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::Errors::ChAllocate#0",
+"source": "Couldn't allocate channel",
+"file": "Engine.int",
+"name": "ChAllocate",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::Errors::NetAlready#0",
+"source": "Already networking",
+"file": "Engine.int",
+"name": "NetAlready",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::Errors::NetListen#0",
+"source": "Listen failed: No linker context available",
+"file": "Engine.int",
+"name": "NetListen",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::Errors::LoadEntry#0",
+"source": "Can't load Entry: %s",
+"file": "Engine.int",
+"name": "LoadEntry",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::Errors::InvalidUrl#0",
+"source": "Invalid URL: %s",
+"file": "Engine.int",
+"name": "InvalidUrl",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::Errors::InvalidLink#0",
+"source": "Invalid Link: %s",
+"file": "Engine.int",
+"name": "InvalidLink",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::Errors::FailedBrowse#0",
+"source": "Failed to enter %s: %s",
+"file": "Engine.int",
+"name": "FailedBrowse",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::Errors::Listen#0",
+"source": "Listen failed: %s",
+"file": "Engine.int",
+"name": "Listen",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::Errors::AbortToEntry#0",
+"source": "Failed; returning to Entry",
+"file": "Engine.int",
+"name": "AbortToEntry",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::Errors::ServerOpen#0",
+"source": "Servers can't open network URLs",
+"file": "Engine.int",
+"name": "ServerOpen",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::Errors::ServerListen#0",
+"source": "Dedicated server can't listen: %s",
+"file": "Engine.int",
+"name": "ServerListen",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::Errors::Pending#0",
+"source": "Pending connect to '%s' failed; %s",
+"file": "Engine.int",
+"name": "Pending",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::Errors::LoadPlayerClass#0",
+"source": "Failed to load player class",
+"file": "Engine.int",
+"name": "LoadPlayerClass",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::Errors::ServerOutdated#0",
+"source": "Server's version is outdated",
+"file": "Engine.int",
+"name": "ServerOutdated",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::HUD::HardDriveHasTooLittleSpace#0",
+"source": "There is not enough available space on the HDD. At least %i MB of free space is required to create game data. Please exit the game and create enough free space to continue.",
+"file": "Engine.int",
+"name": "HardDriveHasTooLittleSpace",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::HUD::HardDriveHasTooLittleSaveDataSpace#0",
+"source": "There is not enough available space on the HDD. At least %i MB of free space is required to create save data. Please exit the game and create enough free space to continue.",
+"file": "Engine.int",
+"name": "HardDriveHasTooLittleSaveDataSpace",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::HUD::HardDriveHasTooLittleSpacePSN#0",
+"source": "There is not enough available space on the HDD. At least %i MB of free space is required to create trophy data.",
+"file": "Engine.int",
+"name": "HardDriveHasTooLittleSpacePSN",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::HUD::HardDriveHasTooLittleSaveDataSpacePSN#0",
+"source": "There is not enough available space on the HDD. At least %i MB of free space is required to create save data.",
+"file": "Engine.int",
+"name": "HardDriveHasTooLittleSaveDataSpacePSN",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::HUD::LoadingMessage#0",
+"source": "LOADING",
+"file": "Engine.int",
+"name": "LoadingMessage",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::HUD::SavingMessage#0",
+"source": "SAVING",
+"file": "Engine.int",
+"name": "SavingMessage",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::HUD::CannotSaveDueToOwner#0",
+"source": "You cannot save the game because you are not the owner of this save data.",
+"file": "Engine.int",
+"name": "CannotSaveDueToOwner",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::HUD::ControllerUnplugged#0",
+"source": "Controller has been disconnected. Please reconnect controller.",
+"file": "Engine.int",
+"name": "ControllerUnplugged",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::HUD::ConnectingMessage#0",
+"source": "CONNECTING",
+"file": "Engine.int",
+"name": "ConnectingMessage",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::HUD::ControllerUnpluggedOrbis#0",
+"source": "The wireless controller has been disconnected. Please reconnect the controller.",
+"file": "Engine.int",
+"name": "ControllerUnpluggedOrbis",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::HUD::NotFullVersionNX#0",
+"source": "Full Game Required, Cannot proceed until the game is fully installed.",
+"file": "Engine.int",
+"name": "NotFullVersionNX",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::Progress::CancelledConnect#0",
+"source": "Cancelled Connect Attempt",
+"file": "Engine.int",
+"name": "CancelledConnect",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::Progress::RunningNet#0",
+"source": "%s: %s (%i players)",
+"file": "Engine.int",
+"name": "RunningNet",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::Progress::NetReceiving#0",
+"source": "Receiving '%s': %i/%i",
+"file": "Engine.int",
+"name": "NetReceiving",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::Progress::NetReceiveOk#0",
+"source": "Successfully received '%s'",
+"file": "Engine.int",
+"name": "NetReceiveOk",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::Progress::NetSend#0",
+"source": "Sending '%s'",
+"file": "Engine.int",
+"name": "NetSend",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::Progress::NetSending#0",
+"source": "Sending '%s': %i/%i",
+"file": "Engine.int",
+"name": "NetSending",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::Progress::Connecting#0",
+"source": "Connecting...",
+"file": "Engine.int",
+"name": "Connecting",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::Progress::Listening#0",
+"source": "Listening for clients...",
+"file": "Engine.int",
+"name": "Listening",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::Progress::Loading#0",
+"source": "Loading",
+"file": "Engine.int",
+"name": "Loading",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::Progress::Saving#0",
+"source": "Saving",
+"file": "Engine.int",
+"name": "Saving",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::Progress::Paused#0",
+"source": "Paused by %s",
+"file": "Engine.int",
+"name": "Paused",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::Progress::ReceiveFile#0",
+"source": "Receiving '%s' (F10 Cancels)",
+"file": "Engine.int",
+"name": "ReceiveFile",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::Progress::ReceiveOptionalFile#0",
+"source": "Receiving optional file '%s' (Press F10 to Skip)",
+"file": "Engine.int",
+"name": "ReceiveOptionalFile",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::Progress::ReceiveSize#0",
+"source": "Size %iK, Complete %3.1f%%",
+"file": "Engine.int",
+"name": "ReceiveSize",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::Progress::ConnectingText#0",
+"source": "Connecting (F10 Cancels):",
+"file": "Engine.int",
+"name": "ConnectingText",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::Console::ClassCaption#0",
+"source": "Standard Unreal Console",
+"file": "Engine.int",
+"name": "ClassCaption",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::Console::ConnectingMessage#0",
+"source": "CONNECTING",
+"file": "Engine.int",
+"name": "ConnectingMessage",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::Console::PausedMessage#0",
+"source": "PAUSED",
+"file": "Engine.int",
+"name": "PausedMessage",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::Console::PrecachingMessage#0",
+"source": "PRECACHING",
+"file": "Engine.int",
+"name": "PrecachingMessage",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::Console::ChatChannel#0",
+"source": "(CHAT) ",
+"file": "Engine.int",
+"name": "ChatChannel",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::Console::TeamChannel#0",
+"source": "(TEAM) ",
+"file": "Engine.int",
+"name": "TeamChannel",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::MasterMD5Commandlet::HelpOneLiner#0",
+"source": "Manipulate the Master MD5 database",
+"file": "Engine.int",
+"name": "HelpOneLiner",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::MasterMD5Commandlet::HelpUsage#0",
+"source": "mastermd5 [-option..] <params>",
+"file": "Engine.int",
+"name": "HelpUsage",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::MasterMD5Commandlet::HelpDesc[0]#0",
+"source": "Creates a new MD5 database",
+"file": "Engine.int",
+"name": "HelpDesc[0]",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::MasterMD5Commandlet::HelpDesc[1]#0",
+"source": "Adds new packages to the database",
+"file": "Engine.int",
+"name": "HelpDesc[1]",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::MasterMD5Commandlet::HelpDesc[2]#0",
+"source": "Show the current database.",
+"file": "Engine.int",
+"name": "HelpDesc[2]",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::MasterMD5Commandlet::HelpDesc[3]#0",
+"source": "Force the revision of all entries to <param>",
+"file": "Engine.int",
+"name": "HelpDesc[3]",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::General::Upgrade#0",
+"source": "To enter this server, you need the latest free update to Unreal available from Epic's Web site:",
+"file": "Engine.int",
+"name": "Upgrade",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::General::UpgradeQuestion#0",
+"source": "Do you want to launch your web browser and go to the upgrade page now?",
+"file": "Engine.int",
+"name": "UpgradeQuestion",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::General::Version#0",
+"source": "Version %i",
+"file": "Engine.int",
+"name": "Version",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::Menu::LeftString#0",
+"source": "Left",
+"file": "Engine.int",
+"name": "LeftString",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::Menu::RightString#0",
+"source": "Right",
+"file": "Engine.int",
+"name": "RightString",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::Menu::CenterString#0",
+"source": "Center",
+"file": "Engine.int",
+"name": "CenterString",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::Menu::EnabledString#0",
+"source": "Enabled",
+"file": "Engine.int",
+"name": "EnabledString",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::Menu::DisabledString#0",
+"source": "Disabled",
+"file": "Engine.int",
+"name": "DisabledString",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::Menu::HelpMessage[1]#0",
+"source": "This menu has not yet been implemented.",
+"file": "Engine.int",
+"name": "HelpMessage[1]",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::Inventory::PickupMessage#0",
+"source": "Snagged an item",
+"file": "Engine.int",
+"name": "PickupMessage",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::Inventory::M_Activated#0",
+"source": " activated",
+"file": "Engine.int",
+"name": "M_Activated",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::Inventory::M_Selected#0",
+"source": " selected",
+"file": "Engine.int",
+"name": "M_Selected",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::Inventory::M_Deactivated#0",
+"source": " deactivated",
+"file": "Engine.int",
+"name": "M_Deactivated",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::GameInfo::SwitchLevelMessage#0",
+"source": "Switching Levels",
+"file": "Engine.int",
+"name": "SwitchLevelMessage",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::GameInfo::DefaultPlayerName#0",
+"source": "Player",
+"file": "Engine.int",
+"name": "DefaultPlayerName",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::GameInfo::LeftMessage#0",
+"source": " left the game.",
+"file": "Engine.int",
+"name": "LeftMessage",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::GameInfo::FailedSpawnMessage#0",
+"source": "Failed to spawn player actor",
+"file": "Engine.int",
+"name": "FailedSpawnMessage",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::GameInfo::FailedPlaceMessage#0",
+"source": "Could not find starting spot (level might need a 'PlayerStart' actor)",
+"file": "Engine.int",
+"name": "FailedPlaceMessage",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::GameInfo::NameChangedMessage#0",
+"source": "Name changed to ",
+"file": "Engine.int",
+"name": "NameChangedMessage",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::GameInfo::EnteredMessage#0",
+"source": " entered the game.",
+"file": "Engine.int",
+"name": "EnteredMessage",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::GameInfo::GameName#0",
+"source": "Game",
+"file": "Engine.int",
+"name": "GameName",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::GameInfo::MaxedOutMessage#0",
+"source": "Server is already at capacity.",
+"file": "Engine.int",
+"name": "MaxedOutMessage",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::GameInfo::WrongPassword#0",
+"source": "The password you entered is incorrect.",
+"file": "Engine.int",
+"name": "WrongPassword",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::GameInfo::NeedPassword#0",
+"source": "You need to enter a password to join this game.",
+"file": "Engine.int",
+"name": "NeedPassword",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::GameInfo::FailedTeamMessage#0",
+"source": "Could not find team for player",
+"file": "Engine.int",
+"name": "FailedTeamMessage",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::LevelInfo::Title#0",
+"source": "Untitled",
+"file": "Engine.int",
+"name": "Title",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::Weapon::MessageNoAmmo#0",
+"source": " has no ammo.",
+"file": "Engine.int",
+"name": "MessageNoAmmo",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::Weapon::PickupMessage#0",
+"source": "You got a weapon",
+"file": "Engine.int",
+"name": "PickupMessage",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::Weapon::DeathMessage#0",
+"source": "%o was killed by %k's %w.",
+"file": "Engine.int",
+"name": "DeathMessage",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::Weapon::ItemName#0",
+"source": "Weapon",
+"file": "Engine.int",
+"name": "ItemName",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::Weapon::DeathMessage[0]#0",
+"source": "%o was killed by %k's %w.",
+"file": "Engine.int",
+"name": "DeathMessage[0]",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::Weapon::DeathMessage[1]#0",
+"source": "%o was killed by %k's %w.",
+"file": "Engine.int",
+"name": "DeathMessage[1]",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::Weapon::DeathMessage[2]#0",
+"source": "%o was killed by %k's %w.",
+"file": "Engine.int",
+"name": "DeathMessage[2]",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::Weapon::DeathMessage[3]#0",
+"source": "%o was killed by %k's %w.",
+"file": "Engine.int",
+"name": "DeathMessage[3]",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::Counter::CountMessage#0",
+"source": "Only %i more to go...",
+"file": "Engine.int",
+"name": "CountMessage",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::Counter::CompleteMessage#0",
+"source": "Completed!",
+"file": "Engine.int",
+"name": "CompleteMessage",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::Ammo::PickupMessage#0",
+"source": "You picked up some ammo.",
+"file": "Engine.int",
+"name": "PickupMessage",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::DamageType::DeathString#0",
+"source": "%o was killed by %k.",
+"file": "Engine.int",
+"name": "DeathString",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::DamageType::FemaleSuicide#0",
+"source": "%o killed herself.",
+"file": "Engine.int",
+"name": "FemaleSuicide",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::DamageType::MaleSuicide#0",
+"source": "%o killed himself.",
+"file": "Engine.int",
+"name": "MaleSuicide",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::PlayerPawn::QuickSaveString#0",
+"source": "Quick Saving",
+"file": "Engine.int",
+"name": "QuickSaveString",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::PlayerPawn::NoPauseMessage#0",
+"source": "Game is not pauseable",
+"file": "Engine.int",
+"name": "NoPauseMessage",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::PlayerPawn::ViewingFrom#0",
+"source": "Now viewing from ",
+"file": "Engine.int",
+"name": "ViewingFrom",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::PlayerPawn::OwnCamera#0",
+"source": "own camera",
+"file": "Engine.int",
+"name": "OwnCamera",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::PlayerPawn::FailedView#0",
+"source": "Failed to change view.",
+"file": "Engine.int",
+"name": "FailedView",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::PlayerPawn::CantChangeNameMsg#0",
+"source": "You can't change your name during a global logged game.",
+"file": "Engine.int",
+"name": "CantChangeNameMsg",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::Pawn::NameArticle#0",
+"source": " a ",
+"file": "Engine.int",
+"name": "NameArticle",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::Spectator::MenuName#0",
+"source": "Spectator",
+"file": "Engine.int",
+"name": "MenuName",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::ServerCommandlet::HelpOneLiner#0",
+"source": "Network game server",
+"file": "Engine.int",
+"name": "HelpOneLiner",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::ServerCommandlet::HelpUsage#0",
+"source": "server map.unr[?game=gametype] [-option...] [parm=value]...",
+"file": "Engine.int",
+"name": "HelpUsage",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::ServerCommandlet::HelpParm[0]#0",
+"source": "Log",
+"file": "Engine.int",
+"name": "HelpParm[0]",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::ServerCommandlet::HelpDesc[0]#0",
+"source": "Specify the log file to generate",
+"file": "Engine.int",
+"name": "HelpDesc[0]",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::ServerCommandlet::HelpDesc[1]#0",
+"source": "Give all players admin privelages",
+"file": "Engine.int",
+"name": "HelpDesc[1]",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::KeyNames::Tab#0",
+"source": "Tab",
+"file": "Engine.int",
+"name": "Tab",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::KeyNames::Enter#0",
+"source": "Enter",
+"file": "Engine.int",
+"name": "Enter",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::KeyNames::Shift#0",
+"source": "Shift",
+"file": "Engine.int",
+"name": "Shift",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::KeyNames::Ctrl#0",
+"source": "Ctrl",
+"file": "Engine.int",
+"name": "Ctrl",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::KeyNames::Alt#0",
+"source": "Alt",
+"file": "Engine.int",
+"name": "Alt",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::KeyNames::Pause#0",
+"source": "Pause",
+"file": "Engine.int",
+"name": "Pause",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::KeyNames::Escape#0",
+"source": "Escape",
+"file": "Engine.int",
+"name": "Escape",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::KeyNames::Space#0",
+"source": "Space",
+"file": "Engine.int",
+"name": "Space",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::KeyNames::End#0",
+"source": "End",
+"file": "Engine.int",
+"name": "End",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::KeyNames::Left#0",
+"source": "Left",
+"file": "Engine.int",
+"name": "Left",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::KeyNames::Right#0",
+"source": "Right",
+"file": "Engine.int",
+"name": "Right",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::KeyNames::Down#0",
+"source": "Down",
+"file": "Engine.int",
+"name": "Down",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::KeyNames::Insert#0",
+"source": "Insert",
+"file": "Engine.int",
+"name": "Insert",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::KeyNames::Delete#0",
+"source": "Delete",
+"file": "Engine.int",
+"name": "Delete",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::KeyNames::Equals#0",
+"source": "Equals",
+"file": "Engine.int",
+"name": "Equals",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::KeyNames::Comma#0",
+"source": "Comma",
+"file": "Engine.int",
+"name": "Comma",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::KeyNames::Backspace#0",
+"source": "Backspace",
+"file": "Engine.int",
+"name": "Backspace",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::KeyNames::home#0",
+"source": "Home",
+"file": "Engine.int",
+"name": "home",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::KeyNames::Select#0",
+"source": "Select",
+"file": "Engine.int",
+"name": "Select",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::KeyNames::Print#0",
+"source": "Print",
+"file": "Engine.int",
+"name": "Print",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::KeyNames::Execute#0",
+"source": "Execute",
+"file": "Engine.int",
+"name": "Execute",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::KeyNames::Help#0",
+"source": "Help",
+"file": "Engine.int",
+"name": "Help",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::KeyNames::Separator#0",
+"source": "Seperator",
+"file": "Engine.int",
+"name": "Separator",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::KeyNames::RShift#0",
+"source": "Right Shift",
+"file": "Engine.int",
+"name": "RShift",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::KeyNames::LControl#0",
+"source": "Left Control",
+"file": "Engine.int",
+"name": "LControl",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::KeyNames::RControl#0",
+"source": "Right Control",
+"file": "Engine.int",
+"name": "RControl",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::KeyNames::Attn#0",
+"source": "Attn",
+"file": "Engine.int",
+"name": "Attn",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::KeyNames::GreyMinus#0",
+"source": "NumPad -",
+"file": "Engine.int",
+"name": "GreyMinus",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::KeyNames::GreyPlus#0",
+"source": "NumPad +",
+"file": "Engine.int",
+"name": "GreyPlus",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::KeyNames::MouseWheelDown#0",
+"source": "Mouse Wheel Down",
+"file": "Engine.int",
+"name": "MouseWheelDown",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::KeyNames::MouseWheelUp#0",
+"source": "Mouse Wheel Up",
+"file": "Engine.int",
+"name": "MouseWheelUp",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::KeyNames::Joy1#0",
+"source": "Joy 1",
+"file": "Engine.int",
+"name": "Joy1",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::KeyNames::Joy2#0",
+"source": "Joy 2",
+"file": "Engine.int",
+"name": "Joy2",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::KeyNames::Joy3#0",
+"source": "Joy 3",
+"file": "Engine.int",
+"name": "Joy3",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::KeyNames::Joy4#0",
+"source": "Joy 4",
+"file": "Engine.int",
+"name": "Joy4",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::KeyNames::Joy5#0",
+"source": "Joy 5",
+"file": "Engine.int",
+"name": "Joy5",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::KeyNames::Joy6#0",
+"source": "Joy 6",
+"file": "Engine.int",
+"name": "Joy6",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::KeyNames::Joy7#0",
+"source": "Joy 7",
+"file": "Engine.int",
+"name": "Joy7",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::KeyNames::Joy8#0",
+"source": "Joy 8",
+"file": "Engine.int",
+"name": "Joy8",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::KeyNames::Joy9#0",
+"source": "Joy 9",
+"file": "Engine.int",
+"name": "Joy9",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::KeyNames::Joy10#0",
+"source": "Joy 10",
+"file": "Engine.int",
+"name": "Joy10",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::KeyNames::Joy11#0",
+"source": "Joy 11",
+"file": "Engine.int",
+"name": "Joy11",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::KeyNames::Joy12#0",
+"source": "Joy 12",
+"file": "Engine.int",
+"name": "Joy12",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::KeyNames::Joy13#0",
+"source": "Joy 13",
+"file": "Engine.int",
+"name": "Joy13",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::KeyNames::Joy14#0",
+"source": "Joy 14",
+"file": "Engine.int",
+"name": "Joy14",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::KeyNames::Joy15#0",
+"source": "Joy 15",
+"file": "Engine.int",
+"name": "Joy15",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::KeyNames::Joy16#0",
+"source": "Joy 16",
+"file": "Engine.int",
+"name": "Joy16",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::KeyNames::JoyX#0",
+"source": "Joy X",
+"file": "Engine.int",
+"name": "JoyX",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::KeyNames::JoyY#0",
+"source": "Joy Y",
+"file": "Engine.int",
+"name": "JoyY",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::KeyNames::JoyZ#0",
+"source": "Joy Z",
+"file": "Engine.int",
+"name": "JoyZ",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::KeyNames::JoyR#0",
+"source": "Joy R",
+"file": "Engine.int",
+"name": "JoyR",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::KeyNames::JoyU#0",
+"source": "Joy U ",
+"file": "Engine.int",
+"name": "JoyU",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::KeyNames::JoyV#0",
+"source": "Joy V",
+"file": "Engine.int",
+"name": "JoyV",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::KeyNames::JoySlider1#0",
+"source": "Joy Slider 1",
+"file": "Engine.int",
+"name": "JoySlider1",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::KeyNames::JoySlider2#0",
+"source": "Joy Slider 2",
+"file": "Engine.int",
+"name": "JoySlider2",
+"kind": "unquoted"
+},
+{
+"key": "Engine.int::AccessControl::IPBanned#0",
+"source": "Your IP address has been banned on this server.",
+"file": "Engine.int",
+"name": "IPBanned",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::AccessControl::WrongPassword#0",
+"source": "The password you entered is incorrect.",
+"file": "Engine.int",
+"name": "WrongPassword",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::AccessControl::NeedPassword#0",
+"source": "You need to enter a password to join this game.",
+"file": "Engine.int",
+"name": "NeedPassword",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::AccessControl::InvalidOptions#0",
+"source": "The options you specified are invalid",
+"file": "Engine.int",
+"name": "InvalidOptions",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::Crushed::DeathString#0",
+"source": "%o was crushed by %k.",
+"file": "Engine.int",
+"name": "DeathString",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::Crushed::FemaleSuicide#0",
+"source": "%o was crushed.",
+"file": "Engine.int",
+"name": "FemaleSuicide",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::Crushed::MaleSuicide#0",
+"source": "%o was crushed.",
+"file": "Engine.int",
+"name": "MaleSuicide",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::DamTypeTelefragged::DeathString#0",
+"source": "%o was telefragged by %k",
+"file": "Engine.int",
+"name": "DeathString",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::DamTypeTelefragged::FemaleSuicide#0",
+"source": "%o was telefragged by %k",
+"file": "Engine.int",
+"name": "FemaleSuicide",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::DamTypeTelefragged::MaleSuicide#0",
+"source": "%o was telefragged by %k",
+"file": "Engine.int",
+"name": "MaleSuicide",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::FailedConnect::FailMessage[0]#0",
+"source": "FAILED TO JOIN GAME.  NEED PASSWORD.",
+"file": "Engine.int",
+"name": "FailMessage[0]",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::FailedConnect::FailMessage[1]#0",
+"source": "FAILED TO JOIN GAME.  WRONG PASSWORD.",
+"file": "Engine.int",
+"name": "FailMessage[1]",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::FailedConnect::FailMessage[2]#0",
+"source": "FAILED TO JOIN GAME.  GAME HAS STARTED.",
+"file": "Engine.int",
+"name": "FailMessage[2]",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::FailedConnect::FailMessage[3]#0",
+"source": "FAILED TO JOIN GAME.",
+"file": "Engine.int",
+"name": "FailMessage[3]",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::FellLava::DeathString#0",
+"source": "%o crashed and burnt",
+"file": "Engine.int",
+"name": "DeathString",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::FellLava::FemaleSuicide#0",
+"source": "%o crashed and burnt",
+"file": "Engine.int",
+"name": "FemaleSuicide",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::FellLava::MaleSuicide#0",
+"source": "%o crashed and burnt",
+"file": "Engine.int",
+"name": "MaleSuicide",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::FlashGUIController::FailedToRebindFormatString#0",
+"source": "Could not bind to reserved key '%s' - please make another selection.",
+"file": "Engine.int",
+"name": "FailedToRebindFormatString",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::FlashGUIController::UnboundKeyText#0",
+"source": "(Unbound)",
+"file": "Engine.int",
+"name": "UnboundKeyText",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::FlashGUIController::VersionText#0",
+"source": "Version",
+"file": "Engine.int",
+"name": "VersionText",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::GameMessage::SwitchLevelMessage#0",
+"source": "Switching Levels",
+"file": "Engine.int",
+"name": "SwitchLevelMessage",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::GameMessage::LeftMessage#0",
+"source": " left the game.",
+"file": "Engine.int",
+"name": "LeftMessage",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::GameMessage::FailedTeamMessage#0",
+"source": "Could not find team for player",
+"file": "Engine.int",
+"name": "FailedTeamMessage",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::GameMessage::FailedPlaceMessage#0",
+"source": "Could not find a starting spot",
+"file": "Engine.int",
+"name": "FailedPlaceMessage",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::GameMessage::FailedSpawnMessage#0",
+"source": "Could not spawn player",
+"file": "Engine.int",
+"name": "FailedSpawnMessage",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::GameMessage::EnteredMessage#0",
+"source": " entered the game.",
+"file": "Engine.int",
+"name": "EnteredMessage",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::GameMessage::MaxedOutMessage#0",
+"source": "Server is already at capacity.",
+"file": "Engine.int",
+"name": "MaxedOutMessage",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::GameMessage::OvertimeMessage#0",
+"source": "Score tied at the end of regulation. Sudden Death Overtime!!!",
+"file": "Engine.int",
+"name": "OvertimeMessage",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::GameMessage::GlobalNameChange#0",
+"source": "changed name to",
+"file": "Engine.int",
+"name": "GlobalNameChange",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::GameMessage::NewTeamMessage#0",
+"source": "is now on",
+"file": "Engine.int",
+"name": "NewTeamMessage",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::GameMessage::NoNameChange#0",
+"source": "Name is already in use.",
+"file": "Engine.int",
+"name": "NoNameChange",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::GameMessage::VoteStarted#0",
+"source": "started a vote.",
+"file": "Engine.int",
+"name": "VoteStarted",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::GameMessage::VotePassed#0",
+"source": "Vote passed.",
+"file": "Engine.int",
+"name": "VotePassed",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::GameMessage::MustHaveStats#0",
+"source": "Must have stats enabled to join this server.",
+"file": "Engine.int",
+"name": "MustHaveStats",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::GameMessage::NewPlayerMessage#0",
+"source": "A new player entered the game.",
+"file": "Engine.int",
+"name": "NewPlayerMessage",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::Gibbed::DeathString#0",
+"source": "%o exploded in a shower of body parts",
+"file": "Engine.int",
+"name": "DeathString",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::Gibbed::FemaleSuicide#0",
+"source": "%o exploded in a shower of body parts",
+"file": "Engine.int",
+"name": "FemaleSuicide",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::Gibbed::MaleSuicide#0",
+"source": "%o exploded in a shower of body parts",
+"file": "Engine.int",
+"name": "MaleSuicide",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::Mutator::FriendlyName#0",
+"source": "Mutator",
+"file": "Engine.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::Mutator::Description#0",
+"source": "Description",
+"file": "Engine.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::PCOptionsData::GraphicsQuality#0",
+"source": "Graphics Quality",
+"file": "Engine.int",
+"name": "GraphicsQuality",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::PCOptionsData::Resolution#0",
+"source": "Resolution",
+"file": "Engine.int",
+"name": "Resolution",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::PCOptionsData::Widescreen#0",
+"source": " (widescreen)",
+"file": "Engine.int",
+"name": "Widescreen",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::PCOptionsData::TextureDetail#0",
+"source": "Texture Detail",
+"file": "Engine.int",
+"name": "TextureDetail",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::PCOptionsData::ActorDetail#0",
+"source": "Actor Detail",
+"file": "Engine.int",
+"name": "ActorDetail",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::PCOptionsData::WindowedMode#0",
+"source": "Windowed Mode",
+"file": "Engine.int",
+"name": "WindowedMode",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::PCOptionsData::ShadowMap#0",
+"source": "Shadow Maps",
+"file": "Engine.int",
+"name": "ShadowMap",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::PCOptionsData::HighDetailPostEffects#0",
+"source": "High Detail Post Processing",
+"file": "Engine.int",
+"name": "HighDetailPostEffects",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::PCOptionsData::HighDetailShaders#0",
+"source": "High Detail Shaders",
+"file": "Engine.int",
+"name": "HighDetailShaders",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::PCOptionsData::RealTimeReflection#0",
+"source": "Real Time Reflection",
+"file": "Engine.int",
+"name": "RealTimeReflection",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::PCOptionsData::Distortion#0",
+"source": "Distortion",
+"file": "Engine.int",
+"name": "Distortion",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::PCOptionsData::VSync#0",
+"source": "Vertical Sync",
+"file": "Engine.int",
+"name": "VSync",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::PCOptionsData::GlobalLighting#0",
+"source": "Force Global Lighting",
+"file": "Engine.int",
+"name": "GlobalLighting",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::PCOptionsData::DX10Enhancements#0",
+"source": "DirectX 10 Detail Surfaces",
+"file": "Engine.int",
+"name": "DX10Enhancements",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::PCOptionsData::Anisotropic#0",
+"source": "Anisotropic Filter",
+"file": "Engine.int",
+"name": "Anisotropic",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::PCOptionsData::Antialiasing#0",
+"source": "Antialiasing",
+"file": "Engine.int",
+"name": "Antialiasing",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::PCOptionsData::HorizontalFOVLock#0",
+"source": "Expanded FOV",
+"file": "Engine.int",
+"name": "HorizontalFOVLock",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::PCOptionsData::InvertMouse#0",
+"source": "Invert Look",
+"file": "Engine.int",
+"name": "InvertMouse",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::PCOptionsData::MouseSensitivity#0",
+"source": "Sensitivity",
+"file": "Engine.int",
+"name": "MouseSensitivity",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::PCOptionsData::UseXBoxController#0",
+"source": "Use Gamepad",
+"file": "Engine.int",
+"name": "UseXBoxController",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::PCOptionsData::SpeakerModes#0",
+"source": "Mono",
+"file": "Engine.int",
+"name": "SpeakerModes",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::PCOptionsData::SpeakerModes#1",
+"source": "Stereo",
+"file": "Engine.int",
+"name": "SpeakerModes",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::PCOptionsData::SpeakerModes#2",
+"source": "Quad",
+"file": "Engine.int",
+"name": "SpeakerModes",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::PCOptionsData::SpeakerModes#3",
+"source": "Surround",
+"file": "Engine.int",
+"name": "SpeakerModes",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::PCOptionsData::SpeakerModes#4",
+"source": "5.1",
+"file": "Engine.int",
+"name": "SpeakerModes",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::PCOptionsData::SpeakerModes#5",
+"source": "7.1",
+"file": "Engine.int",
+"name": "SpeakerModes",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::PCOptionsData::SpeakerMode#0",
+"source": "Audio Mode",
+"file": "Engine.int",
+"name": "SpeakerMode",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::PCOptionsData::SFXVolume#0",
+"source": "Sound Effect Volume",
+"file": "Engine.int",
+"name": "SFXVolume",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::PCOptionsData::MusicVolume#0",
+"source": "Music Volume",
+"file": "Engine.int",
+"name": "MusicVolume",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::PCOptionsData::VoVolume#0",
+"source": "Voice Over Volume",
+"file": "Engine.int",
+"name": "VoVolume",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::PCOptionsData::MasterVolume#0",
+"source": "Master Volume",
+"file": "Engine.int",
+"name": "MasterVolume",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::PCOptionsData::UseReverb#0",
+"source": "Use Reverb",
+"file": "Engine.int",
+"name": "UseReverb",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::PCOptionsData::EAXEnabled#0",
+"source": "Use Creative EAX Audio",
+"file": "Engine.int",
+"name": "EAXEnabled",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::PCOptionsData::DifficultyModes#0",
+"source": "Easy",
+"file": "Engine.int",
+"name": "DifficultyModes",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::PCOptionsData::DifficultyModes#1",
+"source": "Medium",
+"file": "Engine.int",
+"name": "DifficultyModes",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::PCOptionsData::DifficultyModes#2",
+"source": "Hard",
+"file": "Engine.int",
+"name": "DifficultyModes",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::PCOptionsData::DifficultyModes#3",
+"source": "Survivor",
+"file": "Engine.int",
+"name": "DifficultyModes",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::PCOptionsData::Difficulty#0",
+"source": "Difficulty",
+"file": "Engine.int",
+"name": "Difficulty",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::PCOptionsData::AutoAim#0",
+"source": "Auto Aim",
+"file": "Engine.int",
+"name": "AutoAim",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::PCOptionsData::UseRumble#0",
+"source": "Vibration",
+"file": "Engine.int",
+"name": "UseRumble",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::PCOptionsData::AdaptiveTraining#0",
+"source": "Adaptive Training",
+"file": "Engine.int",
+"name": "AdaptiveTraining",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::PCOptionsData::Subtitles#0",
+"source": "Dialog Subtitles",
+"file": "Engine.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::PCOptionsData::ArtSubtitles#0",
+"source": "Art Subtitles",
+"file": "Engine.int",
+"name": "ArtSubtitles",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::PCOptionsData::NoVitaChamber#0",
+"source": "Disable Vita-Chambers",
+"file": "Engine.int",
+"name": "NoVitaChamber",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::PCOptionsData::QuestArrow#0",
+"source": "Quest Arrow",
+"file": "Engine.int",
+"name": "QuestArrow",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::PCOptionsData::Shimmer#0",
+"source": "Item Shimmer",
+"file": "Engine.int",
+"name": "Shimmer",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::PCOptionsData::Highlight#0",
+"source": "Usable Object Highlight",
+"file": "Engine.int",
+"name": "Highlight",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::PCOptionsData::HighText#0",
+"source": "High",
+"file": "Engine.int",
+"name": "HighText",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::PCOptionsData::MediumText#0",
+"source": "Medium",
+"file": "Engine.int",
+"name": "MediumText",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::PCOptionsData::LowText#0",
+"source": "Low",
+"file": "Engine.int",
+"name": "LowText",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::PCOptionsData::CustomText#0",
+"source": "Custom",
+"file": "Engine.int",
+"name": "CustomText",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::PCOptionsData::OnText#0",
+"source": "On",
+"file": "Engine.int",
+"name": "OnText",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::PCOptionsData::OffText#0",
+"source": "Off",
+"file": "Engine.int",
+"name": "OffText",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::PCOptionsData::FOV#0",
+"source": "Field Of View",
+"file": "Engine.int",
+"name": "FOV",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::PCOptionsData::MouseScale#0",
+"source": "Mouse Cursor Scale",
+"file": "Engine.int",
+"name": "MouseScale",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::PCOptionsData::RippleSystem#0",
+"source": "Water Ripple",
+"file": "Engine.int",
+"name": "RippleSystem",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::PCOptionsData::MaintainUIScale#0",
+"source": "Maintain UI Aspect Ratio",
+"file": "Engine.int",
+"name": "MaintainUIScale",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::PCOptionsData::SyncMouseToFramerate#0",
+"source": "Sync Mouse to Framerate",
+"file": "Engine.int",
+"name": "SyncMouseToFramerate",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::PCOptionsData::MouseAccel#0",
+"source": "Mouse Acceleration",
+"file": "Engine.int",
+"name": "MouseAccel",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::PCOptionsData::MouseSmooth#0",
+"source": "Mouse Smoothing",
+"file": "Engine.int",
+"name": "MouseSmooth",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::PCOptionsData::AudioChannels#0",
+"source": "Audio Channels",
+"file": "Engine.int",
+"name": "AudioChannels",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::PlayerController::QuickSaveString#0",
+"source": "Quick Saving",
+"file": "Engine.int",
+"name": "QuickSaveString",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::PlayerController::NoPauseMessage#0",
+"source": "Game is not pauseable",
+"file": "Engine.int",
+"name": "NoPauseMessage",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::PlayerController::ViewingFrom#0",
+"source": "Now viewing from",
+"file": "Engine.int",
+"name": "ViewingFrom",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::PlayerController::OwnCamera#0",
+"source": "Now viewing from own camera",
+"file": "Engine.int",
+"name": "OwnCamera",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::PlayerController::GamePlusSavePrefix#0",
+"source": "Game Plus:",
+"file": "Engine.int",
+"name": "GamePlusSavePrefix",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::PlayerReplicationInfo::StringDead#0",
+"source": "Dead",
+"file": "Engine.int",
+"name": "StringDead",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::PlayerReplicationInfo::StringSpectating#0",
+"source": "Spectating",
+"file": "Engine.int",
+"name": "StringSpectating",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::PlayerReplicationInfo::StringUnknown#0",
+"source": "Unknown",
+"file": "Engine.int",
+"name": "StringUnknown",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::Suicided::DeathString#0",
+"source": "%o had an aneurysm.",
+"file": "Engine.int",
+"name": "DeathString",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::Suicided::FemaleSuicide#0",
+"source": "%o had an aneurysm.",
+"file": "Engine.int",
+"name": "FemaleSuicide",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::Suicided::MaleSuicide#0",
+"source": "%o had an aneurysm.",
+"file": "Engine.int",
+"name": "MaleSuicide",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::TeamInfo::TeamName#0",
+"source": "Team",
+"file": "Engine.int",
+"name": "TeamName",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::TeamInfo::ColorNames[0]#0",
+"source": "Red",
+"file": "Engine.int",
+"name": "ColorNames[0]",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::TeamInfo::ColorNames[1]#0",
+"source": "Blue",
+"file": "Engine.int",
+"name": "ColorNames[1]",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::TeamInfo::ColorNames[2]#0",
+"source": "Green",
+"file": "Engine.int",
+"name": "ColorNames[2]",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::TeamInfo::ColorNames[3]#0",
+"source": "Gold",
+"file": "Engine.int",
+"name": "ColorNames[3]",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::Volume::LocationName#0",
+"source": "unspecified",
+"file": "Engine.int",
+"name": "LocationName",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::fell::DeathString#0",
+"source": "%o left a small crater",
+"file": "Engine.int",
+"name": "DeathString",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::fell::FemaleSuicide#0",
+"source": "%o left a small crater",
+"file": "Engine.int",
+"name": "FemaleSuicide",
+"kind": "quoted"
+},
+{
+"key": "Engine.int::fell::MaleSuicide#0",
+"source": "%o left a small crater",
+"file": "Engine.int",
+"name": "MaleSuicide",
+"kind": "quoted"
+},
+{
+"key": "Gui.int::Bathysphere::SelectDestination#0",
+"source": "Select a Destination",
+"file": "Gui.int",
+"name": "SelectDestination",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::Bathysphere::ComboLock_Accept#0",
+"source": "ACCEPT",
+"file": "Gui.int",
+"name": "ComboLock_Accept",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::Bathysphere::ComboLock_Cancel#0",
+"source": "CANCEL",
+"file": "Gui.int",
+"name": "ComboLock_Cancel",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::BathyspherePC::ComboLock_Accept#0",
+"source": "ACCEPT",
+"file": "Gui.int",
+"name": "ComboLock_Accept",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::BathyspherePC::ComboLock_Cancel#0",
+"source": "CANCEL",
+"file": "Gui.int",
+"name": "ComboLock_Cancel",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::BathyspherePC::SelectDestination#0",
+"source": "Select a Destination",
+"file": "Gui.int",
+"name": "SelectDestination",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::CombatComicContainer::CombatText1#0",
+"source": "Sander Cohen's Chamber Of Thrills!",
+"file": "Gui.int",
+"name": "CombatText1",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::CombatComicContainer::CombatText2#0",
+"source": "Little Sister",
+"file": "Gui.int",
+"name": "CombatText2",
+"kind": "quoted"
+},
+{
+"key": "Gui.int::CombatComicContainer::CombatText3#0",
+"source": "but first you must enter and return from",
+"file": "Gui.int",
+"name": "CombatText3",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::CombatComicContainer::CombatText4#0",
+"source": "The Eight Doors of Doom!!!",
+"file": "Gui.int",
+"name": "CombatText4",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ComboLock::ComboLock_Hack#0",
+"source": "HACK",
+"file": "Gui.int",
+"name": "ComboLock_Hack",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ComboLock::ComboLock_Accept#0",
+"source": "ACCEPT",
+"file": "Gui.int",
+"name": "ComboLock_Accept",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ComboLock::ComboLock_Cancel#0",
+"source": "CANCEL",
+"file": "Gui.int",
+"name": "ComboLock_Cancel",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ComboLockPC::ComboLock_Hack#0",
+"source": "HACK",
+"file": "Gui.int",
+"name": "ComboLock_Hack",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ComboLockPC::ComboLock_Accept#0",
+"source": "DONE",
+"file": "Gui.int",
+"name": "ComboLock_Accept",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ComboLockPC::ComboLock_Cancel#0",
+"source": "CANCEL",
+"file": "Gui.int",
+"name": "ComboLock_Cancel",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ControlsContainer::Fire#0",
+"source": "FIRE WEAPON",
+"file": "Gui.int",
+"name": "Fire",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ControlsContainer::SwitchTo#0",
+"source": "SWITCH WEAPON\\r(HOLD TO ACTIVATE SELECTION RADIAL)",
+"file": "Gui.int",
+"name": "SwitchTo",
+"kind": "unquoted"
+}
+]

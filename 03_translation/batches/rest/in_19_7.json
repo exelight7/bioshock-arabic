@@ -1,0 +1,359 @@
+[
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1949",
+"source": "Welcome to the Circus of Values!",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1950",
+"source": "Plasmid Machine",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1951",
+"source": "A Rapture Reminder: we all have bills to pay, and the temptation to break curfew to make a little extra Adam is forgivable. Breaking curfew is not. Stay on the level, and out of trouble!",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1952",
+"source": "Announcer",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1953",
+"source": "Wallet a little light? At Surgical Savings we'll happily work out an affordable payment plan for any major procedure. Potentially terminal illnesses won't wait until payday. Should you?",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1954",
+"source": "Announcer",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1955",
+"source": "Hey there fellas. You know that nine out of ten ladies prefer the athletic men? Why stay on the sidelines? When the new SportsBoost line of plasmids can turn",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1956",
+"source": "Announcer",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1957",
+"source": "you into the jock you've always wanted to be. Come visit us at the Med Pavillion for a free two hour trial. You'll appreciate the difference, and she will too.",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1958",
+"source": "Announcer",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1959",
+"source": "Jim: 'What's the matter, Frank?' Frank: 'It's this thinning hair, Jim! Every day there's less and less.' Jim: 'You know the problem's not in your hair, it's in your genes.'",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1960",
+"source": "Announcer",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1961",
+"source": "Frank: 'Hey, I don't go in for all that splicing stuff, my buddy says it's not safe.' Jim: 'Shows you what your buddy knows. Come to Genetic Horizons for a trial of Fresh",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1962",
+"source": "Announcer",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1963",
+"source": "Hair. Fresh Hair not only gives you a full head of thick hair, but it's 100% safe.' Frank: 'Full head of hair? And 100% safe? Maybe it's time for me to get a little Fresh Hair!'",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1964",
+"source": "Announcer",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1965",
+"source": "Can anyone ever make you feel like Sander Cohen can? Rapture's most beloved musical artist returns with 'Why Even Ask', his",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1966",
+"source": "Announcer",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1967",
+"source": "greatest album yet. Songs of love, songs of joy, songs of passion. Buy 'Why Even Ask' and invite Sander Cohen into your home, today.",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1968",
+"source": "Announcer",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1969",
+"source": "A Rapture Reminder: the bottom of the ocean is our home, but it can also be a dangerous place. Any leak is a bad leak. Report any unexplained water promptly to the Central Council.",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1970",
+"source": "Announcer",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SummonProtector::FlavorDescription#0",
+"source": "Need a bodyguard in a pinch? Our new Hypnotize plasmid will fool a Big Daddy into protecting you as if you were its own Little Sister.",
+"file": "ShockGame.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SummonProtector::Description#0",
+"source": "Causes a BIG DADDY to PROTECT YOU for a BRIEF TIME.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SummonProtector::FriendlyName#0",
+"source": "Hypnotize Big Daddy",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SummonProtectorAbility::FriendlyName#0",
+"source": "Hypnotize Big Daddy",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SuperHeated::FlavorDescription#0",
+"source": "Human Inferno -- the hottest Plasmid in Rapture!",
+"file": "ShockGame.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SuperHeated::Description#0",
+"source": "You take less DAMAGE from FIRE and inflict more DAMAGE when you use FIRE.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SuperHeated::FriendlyName#0",
+"source": "Human Inferno",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Telekinesis::FlavorDescription#0",
+"source": "Pick up big stuff with your mind. Throw them at your enemies. What else do you need to know?",
+"file": "ShockGame.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Telekinesis::Description#0",
+"source": "PULLS an object to you, then HURLS it (even enemy grenades!).\\nAlso useful for holding objects as a SHIELD or grabbing objects OUT OF REACH.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Telekinesis::FriendlyName#0",
+"source": "Telekinesis",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TelekinesisAbility::FriendlyName#0",
+"source": "Telekinesis",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ThoroughScavenger::FlavorDescription#0",
+"source": "Splicing Scrounger is like having a sixth sense. You'll spot things you'd otherwise miss and discover things you'd otherwise leave behind. With Scrounger, you'll swear you have X-Ray vision!",
+"file": "ShockGame.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ThoroughScavenger::Description#0",
+"source": "When SEARCHING containers or corpses, you can search again to get DIFFERENT LOOT.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ThoroughScavenger::FriendlyName#0",
+"source": "Scrounger",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#0",
+"source": "Use <img src=Button_LS> to MOVE.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#1",
+"source": "Press <Mapping=MoveForward>, <Mapping=MoveBackward>, <Mapping=StrafeLeft> and <Mapping=StrafeRight>  to MOVE.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#2",
+"source": "Click <img src=Button_LS> to CROUCH.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#3",
+"source": "Press <Mapping=Duck> to CROUCH",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#4",
+"source": "Click <img src=Button_LS> to STAND UP.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#5",
+"source": "Press <Mapping=Duck> to STAND UP.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#6",
+"source": "Click <img src=Button_LS> to STAND UP.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#7",
+"source": "Press <Mapping=Duck> to STAND UP.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#8",
+"source": "Press <img src=Button_Y> to JUMP.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#9",
+"source": "Press <Mapping=Jump> to JUMP.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#10",
+"source": "Use <img src=Button_RS> to LOOK around.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#11",
+"source": "Use the MOUSE to LOOK around.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#12",
+"source": "Click <img src=Button_LS> to CROUCH and crawl through small passages.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#13",
+"source": "Press <Mapping=Duck> to CROUCH and crawl through small passages.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#14",
+"source": "Hide from the SECURITY CAMERA!",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+}
+]

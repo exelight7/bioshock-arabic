@@ -1,0 +1,2879 @@
+[
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#93",
+"source": "Turret ExtendedText for Level 2",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#94",
+"source": "TURRET Research Bonus:\\n\\nIncreased Damage ++",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#95",
+"source": "Turret ExtendedText for Level 3",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#96",
+"source": "TURRET Research Bonus:\\n\\nHacking Turrets automatically succeeds",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#97",
+"source": "Turret ExtendedText for Level 4",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#98",
+"source": "TURRET Research Bonus:\\n\\nIncreased Damage +++",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#99",
+"source": "Turret ExtendedText for Level 5",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#100",
+"source": "SECURITY CAMERA Research Bonus:\\n\\nIncreased Damage +\\n\\nSecurity Cameras are vulnerable to armor-piercing rounds and electricity",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#101",
+"source": "Security Camera ExtendedText for Level 1",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#102",
+"source": "SECURITY CAMERA Research Bonus:\\n\\nYou find twice the film on destroyed Security Cameras",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#103",
+"source": "Security Cameras ExtendedText for Level 2",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#104",
+"source": "SECURITY CAMERA Research Bonus:\\n\\nIncreased Damage ++",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#105",
+"source": "Security Camera ExtendedText for Level 3",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#106",
+"source": "SECURITY CAMERA Research Bonus:\\n\\nFlow Speed reduced when hacking any Security Camera",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#107",
+"source": "Security Camera ExtendedText for Level 4",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#108",
+"source": "SECURITY CAMERA Research Bonus:\\n\\nIncreased Damage +++",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#109",
+"source": "Security Camera ExtendedText for Level 5",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchDamageTypes#0",
+"source": "Bludgeoning",
+"file": "ShockGame.int",
+"name": "ResearchDamageTypes",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchDamageTypes#1",
+"source": "Heat",
+"file": "ShockGame.int",
+"name": "ResearchDamageTypes",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchDamageTypes#2",
+"source": "Cold",
+"file": "ShockGame.int",
+"name": "ResearchDamageTypes",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchDamageTypes#3",
+"source": "Electric",
+"file": "ShockGame.int",
+"name": "ResearchDamageTypes",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchResistanceToString#0",
+"source": "Resistance To: ",
+"file": "ShockGame.int",
+"name": "ResearchResistanceToString",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchVulnerableToString#0",
+"source": "Enemy weakness information obtained.\\nVulnerable To: ",
+"file": "ShockGame.int",
+"name": "ResearchVulnerableToString",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayerController::PacifyText#0",
+"source": "HARVEST",
+"file": "ShockGame.int",
+"name": "PacifyText",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayerController::SaveText#0",
+"source": "RESCUE",
+"file": "ShockGame.int",
+"name": "SaveText",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayerController::ReRollText#0",
+"source": "Search Again",
+"file": "ShockGame.int",
+"name": "ReRollText",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayerController::WhatIsThisText#0",
+"source": "WHAT IS THIS?",
+"file": "ShockGame.int",
+"name": "WhatIsThisText",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayerController::PCWhatIsThisText#0",
+"source": "<Mapping=ShowContextHelp> WHAT IS THIS?",
+"file": "ShockGame.int",
+"name": "PCWhatIsThisText",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayerController::LocalizedHackText#0",
+"source": "HACK",
+"file": "ShockGame.int",
+"name": "LocalizedHackText",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayerController::CollectText#0",
+"source": "Rescue",
+"file": "ShockGame.int",
+"name": "CollectText",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShorterAlarm::FlavorDescription#0",
+"source": "What sound is more ominous than a yammering security alarm? With Shorten Alarms spliced, your personal EM signature becomes altered to interact uniquely with alarm sensors, shortening the period until you'll be free and clear.",
+"file": "ShockGame.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShorterAlarm::Description#0",
+"source": "Reduces DURATION of camera ALARMS.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShorterAlarm::FriendlyName#0",
+"source": "Shorten Alarms",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Shotgun::FriendlyName#0",
+"source": "Shotgun",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Shotgun_00Buck::Description#0",
+"source": "Standard buckshot for the shotgun.\\n\\nThis basic buckshot for the shotgun provides a devastating blast at short range.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Shotgun_00Buck::FriendlyName#0",
+"source": "00 Buck",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Shotgun_HighExplosiveBuck::Description#0",
+"source": "Inventable Item: 3 Kerosene, 2 Shell Casing, 1 Steel Screw\\n\\nExplosive buckshot for the shotgun.\\n\\nThis powerful buckshot explodes on contact with a target, dealing extra damage to all targets.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Shotgun_HighExplosiveBuck::FriendlyName#0",
+"source": "Exploding Buck",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Shotgun_IonicBuck::Description#0",
+"source": "Electric Buckshot for the shotgun.\\n\\nElectric buckshot is particularly effective against targets vulnerable to electricity.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Shotgun_IonicBuck::FriendlyName#0",
+"source": "Electric Buck",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SlowFlow::FlavorDescription#0",
+"source": "The most popular of the HackSmart line, Speedy Hacker buys you the time you need to Hack any electronic device. Time is on YOUR side with Speedy Hacker!",
+"file": "ShockGame.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SlowFlow::Description#0",
+"source": "Reduces FLOW SPEED when HACKING.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SlowFlow::FriendlyName#0",
+"source": "Speedy Hacker",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SneakAttack::FlavorDescription#0",
+"source": "When fighting those stronger or faster than yourself, you'll need every advantage possible in a scrum. Wrench Lurker allows you to make the most of your opportunities when your antagonist is caught off-guard.",
+"file": "ShockGame.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SneakAttack::Description#0",
+"source": "Quiets your footsteps, and increases DAMAGE from melee attacks on UNAWARE opponents",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SneakAttack::FriendlyName#0",
+"source": "Wrench Lurker",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SpringBoardTrapAbility::FriendlyName#0",
+"source": "Cyclone Trap",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SpringboardTrap::FlavorDescription#0",
+"source": "Teach your enemies a lesson they'll never forget with Cyclone Trap from Ryan Industries. (Ryan Industries is not liable for damage done to ceiling fans, chandeliers, or other ceiling fixtures.)",
+"file": "ShockGame.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SpringboardTrap::Description#0",
+"source": "Launches Splicers into the air- and hurts them badly on the way down!",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SpringboardTrap::FriendlyName#0",
+"source": "Cyclone Trap",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::StaticMeshContainer::FriendlyName#0",
+"source": "Container",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::StaticMeshContainer::UseVerbText#0",
+"source": "SEARCH",
+"file": "ShockGame.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::StationExpert::FlavorDescription#0",
+"source": "One of HackSmart's more popular offerings, Safecracker lets you into places that THEY want to keep you out of. Splice it now, and get Hacking!",
+"file": "ShockGame.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::StationExpert::Description#0",
+"source": "Reduces DIFFICULTY when HACKING SAFES and COMBO LOCKS.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::StationExpert::FriendlyName#0",
+"source": "Safecracker",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#0",
+"source": "This was our home!",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1",
+"source": "Female Splicer",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#2",
+"source": "When mom and dad put me on that plane to visit my cousins in England, they told me, 'Son, you're special. You were born to do great things.' You know what? They were right.",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#3",
+"source": "Stewardess: Excuse me sir, excuse me... Excuse me sir, your tray table, would you kindly-",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#4",
+"source": "Captain: Ladies and gentlemen, this is Captain Cal Franklin, it seems we have a bit of a problem...",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#5",
+"source": "Captain: We're losing altitude really fast... looks like oversped number one and three... there's smoke coming out of the panel and... I got it...PULL UP!!! PULL UP!!! I got it...PULL UP!!!",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#6",
+"source": "I am Andrew Ryan and I'm here to ask you a question: Is a man not entitled to the sweat of his brow? No, says the man in Washington. It belongs to the poor. No, says the man in the Vatican. It belongs",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#7",
+"source": "Andrew Ryan",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#8",
+"source": "to God. No, says the man in Moscow. It belongs to everyone. I rejected those answers. Instead, I chose something different. I chose the impossible. I chose... Rapture. A city where the artist would not",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#9",
+"source": "Andrew Ryan",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#10",
+"source": "fear the censor. Where the scientist would not be bound by petty morality. Where the great would not be constrained by the small. And with the sweat of your brow, Rapture can become your city as well.",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#11",
+"source": "Andrew Ryan",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#12",
+"source": "Atlas: ...but the lighthouse is all lit up like hellfire...looks like some kind of plane crash...",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#13",
+"source": "Johnny: ...we're in the middle of the Atlantic Ocean... How could it-",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#14",
+"source": "Atlas: ...Dunno, you best get over there, and be quick about it...The splicers are coming...",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#15",
+"source": "Johnny: You've gotta be kidding- How do you know someone's even coming?",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#16",
+"source": "Atlas: 'Cause we got a bathysphere on its way down... That means we've got company.",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#17",
+"source": "Johnny: O-okay, just one more minute...The 'sphere- the 'sphere is coming up now...",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#18",
+"source": "Atlas: Johnny, security's banging off all over...get a move on!",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#19",
+"source": "Johnny: Please, lady... I didn't mean no trespass. Just don't hurt me...",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#20",
+"source": "Splicer - Female: (humming If I Didn't Care by the Inkspots)",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#21",
+"source": "Johnny: Just let me go...you can keep my gun. You can--",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#22",
+"source": "Johnny: (scream) (death gurgle)",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#23",
+"source": "Splicer - Female: (Breathing heavy)",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#24",
+"source": "Splicer - Female: Is it someone new?",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#25",
+"source": "Splicer - Female: (shriek of rage)",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#26",
+"source": "Splicer - Female: (climbing up side of sphere)",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#27",
+"source": "Splicer - Female: (sounds of exertion)",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#28",
+"source": "Splicer - Female: (shout of frustration)",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#29",
+"source": "Johnny! Johnny! No!",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#30",
+"source": "Atlas",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#31",
+"source": "Would you kindly pick up that shortwave radio?",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#32",
+"source": "Atlas",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#33",
+"source": "Grab that shortwave now. That splicer's out there, still.",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#34",
+"source": "Atlas",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#35",
+"source": "I don't know how you survived that plane crash, but I've never been one to question Providence. I'm Atlas, and I aim to keep you alive. Now keep on moving...we're gonna have to get you to higher ground.",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#36",
+"source": "Atlas",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#37",
+"source": "Take a deep breath and step out of the bathysphere. I won't leave you twisting in the wind.",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#38",
+"source": "Atlas",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#39",
+"source": "We're gonna need to draw her out of hiding. But you're gonna have to trust me.",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#40",
+"source": "Atlas",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#41",
+"source": "I'll wrap you in a sheet...",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#42",
+"source": "Female Splicer",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#43",
+"source": "Just a bit further... how do you like that, sister?",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#44",
+"source": "Atlas",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#45",
+"source": "Now would you kindly find a crowbar or something? Bloody splicers sealed Johnny in before they...goddamn splicers.",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#46",
+"source": "Atlas",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#47",
+"source": "That'll turn a bolt or crack a skull. Not much else to do down here anymore. Jesus wept.",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#48",
+"source": "Atlas",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#49",
+"source": "The lady with the hooks and that flying machine must seem right out of some fairy tale. You'll get used to things to like that down here soon enough.",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#50",
+"source": "Atlas",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#51",
+"source": "Imagine if you could be smarter, stronger, healthier. What if you could even have amazing powers, light fires with your mind...That's what Plasmids do for a man.",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#52",
+"source": "Atlas",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#53",
+"source": "Steady now! Your genetic code is being rewritten- just hold on and everything will be fine!",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#54",
+"source": "Atlas",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#55",
+"source": "Splicer One: This little fish looks like he just had his cherry POPPED ...wonder if he's still got some Adam on him?",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#56",
+"source": "Splicer Two: You hear that? Let's bug!",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#57",
+"source": "Splicer One: Weak! You're a weak chopper!",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#58",
+"source": "Splicer Two: This little fish ain't worth toeing it with no Big Daddy!",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#59",
+"source": "Splicer - Male: Yellow! Always have been! You'll be no better off with the metal daddy, little fish. See you floating in the briney...",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#60",
+"source": "Look Mr. Bubbles, it's an angel- I can see light coming from his belly... Wait a minute, he's still breathing. It's alright, I know he'll be an angel soon.",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#61",
+"source": "Little Sister",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#62",
+"source": "Gatherer: I can see light coming from his belly... Wait a minute, he's still breathing. It's alright, I know he'll be an angel soon.",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#63",
+"source": "You all right, boyo? First time plasmid's a real kick from a mule. But...there's nothing like a fistful of lightning, now, is there?",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#64",
+"source": "Atlas",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#65",
+"source": "Looks like you've run out of Eve, the juice that powers all your plasmids. I'll send you some backup in the pneumo tube.",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#66",
+"source": "Atlas",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#67",
+"source": "You all tapped out again? All right, sending you some more Eve in the penumo.",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#68",
+"source": "Atlas",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#69",
+"source": "Splicer! Give 'em the combo- zap 'em then whack 'em. One-two punch! Remember, the one-two punch!",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#70",
+"source": "Atlas",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#71",
+"source": "Trouble ahead. Ryan's boys.",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#72",
+"source": "Atlas",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#73",
+"source": "Tell Ryan I'm sorry, I won't do it again---no, please please, don't do that, the whole thing will go, no!",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#74",
+"source": "Male Splicer",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#75",
+"source": "(burning screams)",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#76",
+"source": "Male Splicer",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#77",
+"source": "(burning screams)",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#78",
+"source": "Male Splicer",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#79",
+"source": "Hold on now...I'll see if I can do something to keep your head above water!",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#80",
+"source": "Atlas",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#81",
+"source": "Listen- I've got a family. I need to get them out of here. But the splicers have cut me off from them- If you can reach them in Neptune's Bounty, then maybe, just maybe- I know",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#82",
+"source": "Atlas",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#83",
+"source": "you must feel like the unluckiest man in the world right now, but you're the only hope I'll ever see my wife and child again. Go to Neptune's Bounty... find my family... please.",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#84",
+"source": "Atlas",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#85",
+"source": "When your daddy's in the ground, mommy's gonna sell you by the pound. When your mommy's up and gone, you're gonna be the lonely one. When you are the lonely one, no one will be there to sing this song. Hush now...Mommy's",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#86",
+"source": "Female Splicer",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#87",
+"source": "gone...and daddy too. Wait...this is happening before and not...why aren't you here? W-why is it today and not then when you were warm and sweet? Why can't mommy hold you to her breast and feel your teeth? Oh no, no no no no ...",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#88",
+"source": "Female Splicer",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#89",
+"source": "Plasmids changed everything. They destroyed our bodies, our minds. We couldn't handle it. Best friends butchering one another, babies strangled in cribs. The whole city went to hell.",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#90",
+"source": "Atlas",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#91",
+"source": "You've really done it this time, Brenda! I'm not some kind of sap!",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#92",
+"source": "Charley",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#93",
+"source": "I'll do what I want! It's my ADAM! I earned it!",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#94",
+"source": "Brenda",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#95",
+"source": "You want this ugly? Or you want this nice? I can do it either way! OPEN THE DAMN DOOR!",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#96",
+"source": "Charley",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#97",
+"source": "You open up!",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#98",
+"source": "Charley",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#99",
+"source": "Brenda!",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#100",
+"source": "Charley",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#101",
+"source": "Brenda!",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#102",
+"source": "Charley",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#103",
+"source": "Last time, I warns ya!",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#104",
+"source": "Charley",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#105",
+"source": "What's the big idea, Charley?!",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#106",
+"source": "Brenda",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#107",
+"source": "Charley?",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#108",
+"source": "Brenda",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#109",
+"source": "Charley? Where you gone?",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#110",
+"source": "Brenda",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#111",
+"source": "Hey, Brenda- You care to tell me why you've had a hole in the wall the size of Plymouth Rock coming out of your crapper going on three weeks now? Now, I ain't saying I'm Shakespeare, but I'm",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#112",
+"source": "Steve Barker",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#113",
+"source": "trying to run a respectable theater. I got working folk coming in from Port Neptune trying to catch a little diversion...and all they can think about is the stink coming out your shitter. Get it fixed.",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#114",
+"source": "Steve Barker",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#115",
+"source": "If you spot a splicer in the water, hit 'em with the Electro Bolt.",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#116",
+"source": "Atlas",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#117",
+"source": "You're gonna fit in just fine down here.",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#118",
+"source": "Atlas",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#119",
+"source": "Another New Year's, another night alone. I'm out, and you're stuck in Hephaestus, working. Imagine my surprise. I guess I'll have another drink...here's a toast to Diane",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#120",
+"source": "Diane McClintock",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#121",
+"source": "McClintock, silliest girl in Rapture. Silly enough to fall in love with Andrew Ryan, silly enough to- What...what happened...I'm bleeding...oh, god...what's happening....",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#122",
+"source": "Diane McClintock",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#123",
+"source": "Careful now...would you kindly lower that weapon for a minute?",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#124",
+"source": "Atlas",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#125",
+"source": "You think that's a child down there? Don't be fooled. She's a Little Sister now. Somebody went and turned a sweet baby girl into a monster. Whatever you thought about right and wrong on the",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#126",
+"source": "Atlas",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#127",
+"source": "surface, well that don't count for much down in Rapture. Those Little Sisters, they carry Adam- the genetic material that keeps the wheels of Rapture turning. Everybody wants it. Everybody needs it.",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#128",
+"source": "Atlas",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#129",
+"source": "You remember what I said about right and wrong?",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#130",
+"source": "Atlas",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#131",
+"source": "There's nothing you can do for that Little Sister. But there's one who can.",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#132",
+"source": "Atlas",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#133",
+"source": "That's the Big Daddy. She gathers Adam, he keeps her safe.",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#134",
+"source": "Atlas",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#135",
+"source": "Hold on now. You stay away from that Big Daddy. You hear me? You're no match for him. You don't bother him, and he won't bother you.",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#136",
+"source": "Atlas",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#137",
+"source": "But you're going to need the Adam the Sisters are carrying. More Adam, more plasmids. You think that old Electro Bolt is something? You ain't seen nothing yet.",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#138",
+"source": "Atlas",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#139",
+"source": "Me wife, Moira- she's a right pain in the neck. But she's a beauty and she means the world to me. I can't help but feel God's",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#140",
+"source": "Atlas",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#141",
+"source": "punishing me for bringing her and Patrick to this place. I thought this would be a better life for us. Can you imagine a bigger fool than that?",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#142",
+"source": "Atlas",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#143",
+"source": "Security alert in progress.",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#144",
+"source": "Announcer",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#145",
+"source": "So tell me, friend...which one of the bitches sent you? The KGB wolf? Or the CIA jackal? Here's the news: Rapture isn't some sunken ship for you to",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#146",
+"source": "Andrew Ryan",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#147",
+"source": "plunder and Andrew Ryan isn't a giddy socialite who can be slapped around by government muscle. And with that, farewell, or Dasvadinya. Whichever you prefer.",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#148",
+"source": "Andrew Ryan",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#149",
+"source": "It's Ryan! Goddamn Andrew Ryan! He found us! Damnit! He's shut off access to Neptune...there's another way to get there...head to Medical! What are you waiting for? Go!",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#150",
+"source": "Atlas",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#151",
+"source": "Use your Electro Bolt on those turrets!",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#152",
+"source": "Atlas",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#153",
+"source": "Ah, Christ! You're trapped...gonna try to override the exit from here!",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#154",
+"source": "Atlas",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#155",
+"source": "I got it...get out of there...get out now!!!",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#156",
+"source": "Atlas",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#157",
+"source": "Now you've met Andrew Ryan, the bloody King of Rapture. Now find your way to Emergency Access.",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#158",
+"source": "Atlas",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#159",
+"source": "Security Alert is in progress. Access is limited for the time being. We appreciate your patience.",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#160",
+"source": "Announcer",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#161",
+"source": "If you want to use the Emergency Access, you'll be needing Doctor Steinman's key. He's the one what runs this place. But I don't",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#162",
+"source": "Atlas",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#163",
+"source": "expect him to hand it to you out of the milk of human kindness. Steinman ain't that kind, and frankly, I'm not even sure he's still human.",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#164",
+"source": "Atlas",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#165",
+"source": "You're gonna have to hack this thing if you ever wanna see the inside of that Medical Pavilion.",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#166",
+"source": "Atlas",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#167",
+"source": "Now you've rattled the monkey cage. Here they come.",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#168",
+"source": "Atlas",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#169",
+"source": "You promised me pretty, Steinman, you promised me pretty...Now look at me...LOOK AT ME!!!",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#170",
+"source": "Ghost Two",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#171",
+"source": "Remember, all them machines will short out right and proper if you hit them with Electro Bolt!",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#172",
+"source": "Atlas",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#173",
+"source": "Security cameras. I can hear the infernal things all around you. Ryan's eyes and ears.",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#174",
+"source": "Atlas",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#175",
+"source": "All roads in Rapture lead to Ryan. The security, the splicers, the Big Daddies, the Little Sisters: he pumps some kind of chemical scent in the air, pheromones they call it, makes them all dance to his tune.",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#176",
+"source": "Atlas",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#177",
+"source": "You keep an eye peeled for Steinman. The daft bastard's set up shop in the surgery wing. You wanna find him, just follow the blood.",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#178",
+"source": "Atlas",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#179",
+"source": "You'll have to find some way to get through to surgery...and Steinman. Chin up, now. The Lord hates a quitter.",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#180",
+"source": "Atlas",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#181",
+"source": "I can hear that splicer sounding off like it's the 4th of July. Explosives are hard to come by down here, but if you get your hands on one of them",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#182",
+"source": "Atlas",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#183",
+"source": "telekinesis plasmids, you could catch the damn firebombs and toss it right back in his gob...or anything else that might be standing in your way.",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#184",
+"source": "Atlas",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#185",
+"source": "I can hear that splicer sounding off like it's the 4th of July. Explosives are hard to come by down here...if only you could get your hands on some of them bombs he's tossing... Things like that could help you turn the tables, or clear a path.",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#186",
+"source": "Atlas",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#187",
+"source": "Look at him! Common!",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#188",
+"source": "Female Splicer",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#189",
+"source": "I can taste you...and it's disgusting!",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#190",
+"source": "Female Splicer",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#191",
+"source": "He's lean...I like that.",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#192",
+"source": "Female Splicer",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#193",
+"source": "Clean and scrub, wash and clean...",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#194",
+"source": "Female Splicer",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#195",
+"source": "Yes, Dr. Steinman...no, Dr. Steinman, sorry Dr. Steinman",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#196",
+"source": "Female Splicer",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#197",
+"source": "See what you did to me! See what you did!",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#198",
+"source": "Female Splicer",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#199",
+"source": "Is it Steinman?",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#200",
+"source": "Female Splicer",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#201",
+"source": "Is it Steinman?",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#202",
+"source": "Female Splicer",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#203",
+"source": "No...but let's take it out on him anyway...",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#204",
+"source": "Female Splicer",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#205",
+"source": "I'm too spliced up, too spliced up...now nobody's gonna want me...",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#206",
+"source": "Ghost Two",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#207",
+"source": "With genetic modifications, beauty is no longer a goal, or even a virtue. It is a moral obligation. Do we force the healthy to",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#208",
+"source": "Doctor Steinman",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#209",
+"source": "live with the contagious? Do we mix the criminal with the law-abiding? Then why are the plain allowed to mingle with the fair?",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#210",
+"source": "Doctor Steinman",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#211",
+"source": "No, goddess, he'll ruin everything! Get him! Have your harpies tear him to bits!",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#212",
+"source": "Doctor Steinman",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#213",
+"source": "What can I do with this one, Aphrodite? She WON'T. STAY. STILL! I want to make them beautiful, but they always turn out wrong! That",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#214",
+"source": "Doctor Steinman",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#215",
+"source": "one...too fat! This one...too tall! This one...too symmetrical! And now- What's this, goddess? An intruder! He's ugly! Ugly ugly UGLY!",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#216",
+"source": "Doctor Steinman",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#217",
+"source": "You all right? It was time somebody took care of that sick bastard. Make sure you get the key off Steinman and head back to Emergency Access. I'm working my way to the back side of Port Neptune meself. We'll get there soon enough.",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#218",
+"source": "Atlas",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#219",
+"source": "It's a Little One... Here's your chance to get some Adam.",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#220",
+"source": "Atlas",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#221",
+"source": "...it's just you, me, and all of the tasty Adam I can drink...",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#222",
+"source": "Male Splicer",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#223",
+"source": "Tenenbaum: Stay away from her or it is you who will be shot next...",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#224",
+"source": "Atlas: Easy now, Doctor...He's just looking for a wee bit of Adam, just enough to get by...",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#225",
+"source": "Tenenbaum: I'll not have him hurt my Little Ones...",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#226",
+"source": "Atlas: It's okay, lad. That's not a child, not anymore it ain't. Dr. Tenenbaum saw to that.",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#227",
+"source": "(scream of terror)",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#228",
+"source": "Little Sister",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#229",
+"source": "The path of the righteous is not always easy, yes? The reward will become clear in time ...be patient.",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#230",
+"source": "Tenenbaum",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#231",
+"source": "Tenenbaum's playing you for a sap. Those things may look like wee little girls, but looks don't make it so. You'll need all the Adam you can get to survive.",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#232",
+"source": "Atlas",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#233",
+"source": "How can you do this thing? To a child? But there are other Little Ones who have need of your help...will you be as cruel to them?",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#234",
+"source": "Tenenbaum",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#235",
+"source": "That Adam should do the trick. You did the right thing. Just remember: them things aren't people no more. And it's Dr. Tenenbaum they've got to thank for it.",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#236",
+"source": "Atlas",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#237",
+"source": "If you cross paths with another of them Gatherer's Garden machines, make sure you pick up a new plasmid or two. That's if the price ain't too dear, of course...",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#238",
+"source": "Atlas",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#239",
+"source": "A parasite wanders the halls. We rebuild our city, and the doubters send a fly to spoil our ointment. One thousand Adam to the man or woman who pins its wings.",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#240",
+"source": "Andrew Ryan",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#241",
+"source": "You're ready now...it's time to take on one of them Big Daddies. It won't be easy, but it's the only way to get to the Little Sisters...and the Adam they carry.",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#242",
+"source": "Atlas",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#243",
+"source": "Are you almost back to Emergency Access? Come through as soon as you get there. You got Ryan's eye now. You won't hear him coming...but he'll be there before you know it.",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#244",
+"source": "Atlas",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#245",
+"source": "Security alert deactivated. Thank you for your patience!",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#246",
+"source": "Announcer",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#247",
+"source": "I don't know how you managed it, but you did. Come through to Port Neptune now. I'm looking forward to shaking your hand.",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#248",
+"source": "Atlas",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#249",
+"source": "Ryan and Adam, Adam and Ryan...all those years of study, and was I ever truly a surgeon before I met them? How we plinked away with our scalpels and toy morality. Yes, we could lop a boil here, and shave down a beak there,",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#250",
+"source": "Doctor Steinman",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#251",
+"source": "but... but could we really change anything? No. But Adam gives us the means to do it. And Ryan frees us from the phony ethics that held us back. Change your look, change your sex, change your race. It's yours to change, nobody else's.",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#252",
+"source": "Doctor Steinman",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#253",
+"source": "Adam presents new problems for the professional. As your tools improve, so do your standards. There was a time, I was happy enough to take off a wart or two, or turn a real circus freak into something",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#254",
+"source": "Doctor Steinman",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#255",
+"source": "you can show in the daylight. But that was then, when we took what we got, but with Adam... the flesh becomes clay. What excuse do we have not to sculpt, and sculpt, and sculpt, until the job is done?",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#256",
+"source": "Doctor Steinman",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#257",
+"source": "I am beautiful, yes. Look at me, what could I do to make my features finer? With Adam and my scalpel, I have been transformed. But is there not something better? What if now it is not my skill that fails me... but my imagination?",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#258",
+"source": "Doctor Steinman",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#259",
+"source": "When Picasso became bored of painting people, he started representing them as cubes and other abstract forms. The world called him a genius! I've spent my entire surgical career creating",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#260",
+"source": "Doctor Steinman",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#261",
+"source": "the same tired shapes, over and over again: the upturned nose, the cleft chin, the ample bosom. Wouldn't it be wonderful if I could do with a knife what that old Spaniard did with a brush?",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#262",
+"source": "Doctor Steinman",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#263",
+"source": "Today I had lunch with the Goddess. 'Steinman,' she said... 'I'm here to free you from the tyranny of the commonplace. I'm here to show",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#264",
+"source": "Doctor Steinman",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#265",
+"source": "you a new kind of beauty.' I asked her, 'What do you mean, goddess?' 'Symmetry, dear Steinman. It's time we did something about symmetry...'",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#266",
+"source": "Doctor Steinman",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#267",
+"source": "Aphrodite is walking the halls - shimmering, like a scalpel... 'Steinman,' she calls, 'Steinman! I have what you're looking for! Just open your eyes!' And when I see her, she cuts me into a thousand beautiful pieces.",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#268",
+"source": "Doctor Steinman",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#269",
+"source": "Steinman: Four-oh silk and ...done. Nurse: The nose looks terrific, Doctor Steinman ...Doctor? Steinman: You know, looking at it now...I didn't realize how much her face sags...Scalpel... Nurse: Excuse me? Steinman:",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#270",
+"source": "Doctor Steinman",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#271",
+"source": "Scalpel! Nurse: Uh, doctor, she's not booked for a face lift... Steinman: Let's just come in here and... Nurse: Doctor... Stop cutting... Doctor, stop cutting... Get me the chief of surgery! Get me the chief of surgery NOW!!!",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#272",
+"source": "Doctor Steinman",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#273",
+"source": "It has been brought to my attention that some citizens have discovered ways to...hack the vending machines. I should not need to remind each",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#274",
+"source": "Andrew Ryan",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#275",
+"source": "and every citizen of Rapture that free enterprise is the foundation upon which our society has been established. Parasites will be punished.",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#276",
+"source": "Andrew Ryan",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#277",
+"source": "On the surface, the Parasite expects the doctor to heal them for free, the farmer to feed them out of charity. How little they differ from the pervert, who prowls the streets, looking for a victim he can ravish for his grotesque amusement.",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#278",
+"source": "Andrew Ryan",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#279",
+"source": "Tenenbaum...sometimes I pity the little freak. Such a tiny imagination... Content to sit there with her tanks of Adam, tweaking and optimizing. I need to create... Adam is a canvas of genetic modification...but plasmids are the paint.",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#280",
+"source": "Suchong",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#281",
+"source": "Clinical Trial Lot 44 Dr. Suchong/Client Fontaine Futuristics. Subject is white male, one Roland Wallace. Can you hear me, Mr. Wallace? 'Yes sir, Mr.",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#282",
+"source": "Suchong",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#283",
+"source": "Suchong, sir' Very well. Right, I'm introducing Lot 44 now...We've codenamed Lot 44 'Enrage' because of its tendency to... Nurse, hold him down...nurse! Nurse!!!",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#284",
+"source": "Suchong",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#285",
+"source": "I was at German prison camp only of sixteen years old when I realize I have love for science. German doctor, he make experiment. Sometime, he make scientific error. I tell him of this error, and this make him angry.",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#286",
+"source": "Tenenbaum",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#287",
+"source": "But then he asks, 'how can a child know such a thing?' I tell him, 'Sometimes, I just know.' He screams at me, 'Then why tell me?' 'Well,' I said, 'if you're going to do such things, at least you should do them properly.'",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#288",
+"source": "Tenenbaum",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#289",
+"source": "At the German prison camp they put me to work on genetic experiments on other prisoners. They call me 'Das Wunderkind', the wonder child. Germans, all they can talk about is blue eyes, and shape of",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#290",
+"source": "Tenenbaum",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#291",
+"source": "forehead. All I care about is why is this one born strong, and that one weak? This one smart, that one stupid? All that killing, you think the Germans could have been interested in something useful?",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#292",
+"source": "Tenenbaum",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#293",
+"source": "Dr. Steinman said he'd release me today. Ryan didn't come to see me since the New Year's attack. Not once. But Dr. Steinman was very attentive. He told me that",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#294",
+"source": "Diane McClintock",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#295",
+"source": "once the scar tissue was gone, he was going to fix me right up. Make me prettier than any girl I've ever seen. He's sweet all right...and so interested in my case!",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#296",
+"source": "Diane McClintock",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#297",
+"source": "Steinman, I know Medical Pavilion is your manor, but you might want to cogitate on this: ocean water is colder than a witch's tit. You don't heat the pipes, the pipes freeze. Pipes freeze, pipes burst. Then Rapture leaks. Now,",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#298",
+"source": "McDonagh",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#299",
+"source": "I realize you're a posh sort of geezer, and, frankly, I don't give a toss if you piss or go fishing. But once Rapture starts leaking, the old girl's never gonna stop. And then I'll be sure to tell Ryan he's got you to thank.",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#300",
+"source": "McDonagh",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#301",
+"source": "Not only are those little girls veritable Adam factories, they're nearly indestructible. They regenerate any wounded flesh with stem versions of the dead cells. But their relationship with the",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#302",
+"source": "Doctor Steinman",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#303",
+"source": "implanted slugs is symbiotic...if you harvest the slug, the host will die. 'So you see it's not like killing,' Tenenbaum said. 'It's more like removing a terminal patient from life support.'",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#304",
+"source": "Doctor Steinman",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#305",
+"source": "Clinical Trial Lot 23 Dr. Suchong/Client Fontaine Futuristics. Work on telekinesis plasmid proceeding well. Lifting objects at distance present no problem. Moving objects through",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#306",
+"source": "Suchong",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#307",
+"source": "space, no problem. Cannot stop speeding bullet, but can catch and throw fast moving object. Problem not with plasmid. Problem with reaction time. ...Suchong just get new idea for plasmid.",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#308",
+"source": "Suchong",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#309",
+"source": "Christ, who do you think you are? Annie Oakley? I'm sending you a couple more rounds through the pneumo tube.",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#310",
+"source": "Atlas",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#311",
+"source": "Now you've had the pleasure of Andrew Ryan's company. He's the one who built this place, and he's the one who run it into the ground. Nobody knows exactly what happened. Maybe he went mad. Maybe the",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#312",
+"source": "Atlas",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#313",
+"source": "power got to him. Maybe he just decided he didn't like people. Whichever way you slice it, good men died. Me family's in a submarine hidden in the foundation of Fontaine Fisheries. I'll meet you there.",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#314",
+"source": "Atlas",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#315",
+"source": "(humming Inkspots song 'If I didn't care')",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#316",
+"source": "Female Splicer",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#317",
+"source": "What crawls in my garden?",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#318",
+"source": "Female Splicer",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#319",
+"source": "Who can blame a lady who craves variety?",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#320",
+"source": "Female Splicer",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#321",
+"source": "But the days go by like wind...",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#322",
+"source": "Female Splicer",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#323",
+"source": "Atlas radioed on ahead, says you were looking for an invite to the fisheries. Nuts, I say. But if'n you heads up to the wharf master's office and find ol' Peach a research camera, maybe I could manage an invite...",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#324",
+"source": "Peach Wilkins",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#325",
+"source": "And one day the gentlemen stopped calling...",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#326",
+"source": "Female Splicer",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#327",
+"source": "What was that?",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#328",
+"source": "Peach Wilkins",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#329",
+"source": "(Lyrics) If I didn't care more than words can say If I didn't care would I feel this way? If this isn't love then why do I thrill? And what makes my head go 'round and 'round While my heart stands",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#330",
+"source": "Female Splicer",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#331",
+"source": "still? If I didn't care would it be the same? Would my ev'ry prayer begin and end with just your name? And would I be sure that this is love beyond compare? Would all this be true if I didn't care for you?",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#332",
+"source": "Female Splicer",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#333",
+"source": "My friend, you are fucked.",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#334",
+"source": "Peach Wilkins",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#335",
+"source": "My youth! My rose! I want it back! I want it back!! Yeargh!",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#336",
+"source": "Female Splicer",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#337",
+"source": "You hold tightly. I'm sending something fierce to watch your back.",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#338",
+"source": "Peach Wilkins",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#339",
+"source": "Friend, here's a present for that bitch. Put it between her eyes.",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#340",
+"source": "Peach Wilkins",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#341",
+"source": "That one's too tough for you. Look on the conveyer belt, you'll find something to keep you alive. Now go get that camera and then snapshots of on those that crawls on the ceiling... Then I'll let you in to the fisheries...",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#342",
+"source": "Peach Wilkins",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#343",
+"source": "Seems like ol' Peach knows where to find a research camera. He seems a decent enough sort. No doubt he'll wait until after you've done his errands to stick a shiv in your belly.",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#344",
+"source": "Atlas",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#345",
+"source": "I took me wife on our first date to this place. You must think I'm a fool, taking a fine lady to a dump like this, but you don't know me Moira. Give",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#346",
+"source": "Atlas",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#347",
+"source": "her a string of pearls and a silk gown, and she'll dance a waltz. Give her a sea shanty and a bottle of rum, and she'll drink a pirate under the table.",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#348",
+"source": "Atlas",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#349",
+"source": "The research camera looks just like one you'd see topside. According to this magazine article I scrounged up, it can also 'analyze genetic information, parse biological structures' and lots of other five dollar words.",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#350",
+"source": "Atlas",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#351",
+"source": "Good, you got the camera. Now get me some snap snaps on those spider splicers! And don't come back down here 'til you got my research!",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#352",
+"source": "Peach Wilkins",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#353",
+"source": "You have the Research Camera? Good. Guess it's time to get to work for ol' Peachy. Take the man's pictures, and let's get the hell out of this place...",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#354",
+"source": "Atlas",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#355",
+"source": "Pictures! I need me the dope on them splicers! I don't want to see you back here 'til you've got them, or you're in forty baby bits. Now hop it!",
+"file": "ShockGame.int",
+"name": "Subtitles",
+"kind": "quoted"
+}
+]

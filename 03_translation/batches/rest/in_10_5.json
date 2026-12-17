@@ -1,0 +1,422 @@
+[
+{
+"key": "ShockDesignerClasses.int::Med_At_LittleSisters::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_LittleSisters::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_LittleSisters::FriendlyName#0",
+"source": "Little Sisters",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_LockGone::Entry#0",
+"source": "That's the Big Daddy. She gathers Adam, he keeps her safe.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_LockGone::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_LockGone::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_LockGone::FriendlyName#0",
+"source": "Big Daddy",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_LowerWeapon::Entry#0",
+"source": "Careful now...would you kindly lower that weapon for a minute?",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_LowerWeapon::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_LowerWeapon::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_LowerWeapon::FriendlyName#0",
+"source": "Lower Weapon",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_MedDoorLocked::Entry#0",
+"source": "Ah, Christ! You're trapped...gonna try to override the exit from here!",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_MedDoorLocked::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_MedDoorLocked::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_MedDoorLocked::FriendlyName#0",
+"source": "Override Exit",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_MedDoorUnlocked::Entry#0",
+"source": "I got it...get out of there...get out now!!!",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_MedDoorUnlocked::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_MedDoorUnlocked::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_MedDoorUnlocked::FriendlyName#0",
+"source": "Get Out Of There!",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_NeedFindWeapon::Entry#0",
+"source": "See if you can find a weapon nearby. Trust me, you'll be needing it.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_NeedFindWeapon::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_NeedFindWeapon::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_NeedFindWeapon::FriendlyName#0",
+"source": "NEEDS FRIENDLY NAME!",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_NotAChild::Entry#0",
+"source": "It's okay, lad. That's not a child, not anymore it ain't. Dr. Tenenbaum saw to that.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_NotAChild::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_NotAChild::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_NotAChild::FriendlyName#0",
+"source": "NEEDS FRIENDLY NAME!",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_NotStrongEnough::Entry#0",
+"source": "I warned you to stay away from them behemoths. Wait until you're strong enough. ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_NotStrongEnough::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_NotStrongEnough::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_NotStrongEnough::FriendlyName#0",
+"source": "NEEDS FRIENDLY NAME!",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_OutOfEve::Entry#0",
+"source": "Looks like you've run out of Eve, the juice that powers all your plasmids. I'll send you some backup in the pneumo tube.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_OutOfEve::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_OutOfEve::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_OutOfEve::FriendlyName#0",
+"source": "Run Out Of Eve",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_OutOfEveAgain::Entry#0",
+"source": "You all tapped out again? All right, sending you some more Eve in the penumo.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_OutOfEveAgain::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_OutOfEveAgain::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_OutOfEveAgain::FriendlyName#0",
+"source": "Tapped Out Again?",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_OutOfHere::Entry#0",
+"source": "All roads in Rapture lead to Ryan. The security, the splicers, the Big Daddies, the Little Sisters: he pumps some kind of chemical scent in the air, pheromones they call it, makes them all dance to his tune. ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_OutOfHere::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_OutOfHere::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_OutOfHere::FriendlyName#0",
+"source": "All Roads Lead To Ryan",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_PickUpRadio::Entry#0",
+"source": "I don't know how you survived that plane crash, but I've never been one to question Providence. I'm Atlas, and I aim to keep you alive. Now keep on moving...we're gonna have to get you to higher ground.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_PickUpRadio::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_PickUpRadio::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_PickUpRadio::FriendlyName#0",
+"source": "Move To Higher Ground",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_PlasmidMachineLesson::Entry#0",
+"source": "That funhouse contraption doles out those Plasmids. WIth them, you can become damn near unstoppable.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_PlasmidMachineLesson::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_PlasmidMachineLesson::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_PlasmidMachineLesson::FriendlyName#0",
+"source": "NEEDS FRIENDLY NAME!",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_RuleBook::Entry#0",
+"source": "You remember what I said about right and wrong?",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_RuleBook::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_RuleBook::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_RuleBook::FriendlyName#0",
+"source": "Right And Wrong?",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_RyanIntro::Entry#0",
+"source": "It's Ryan! Goddamn Andrew Ryan! He found us! Damnit! He's shut off access to Neptune...there's another way to get there...head to Medical! What are you waiting for? Go!",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_RyanIntro::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_RyanIntro::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_RyanIntro::FriendlyName#0",
+"source": "Andrew Ryan",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_SecurityCameraLesson::Entry#0",
+"source": "Security cameras. I can hear the infernal things all around you. Ryan's eyes and ears.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+}
+]

@@ -1,0 +1,422 @@
+[
+{
+"key": "ShockDesignerClasses.int::InsectSwarmPlasmidThree::Description#0",
+"source": "The most dangerous INSECT SWARM of all.",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::InsectSwarmPlasmidThree::FriendlyName#0",
+"source": "Insect Swarm 3",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::InsectSwarmPlasmidTwo::FlavorDescription#0",
+"source": "Insect Swarm 2, with more bite for the buck! (Warning: not recommended for users with allergies or asthma.)",
+"file": "ShockDesignerClasses.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::InsectSwarmPlasmidTwo::Description#0",
+"source": "A more dangerous INSECT SWARM. ",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::InsectSwarmPlasmidTwo::FriendlyName#0",
+"source": "Insect Swarm 2",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::IonicGelCan::FriendlyName#0",
+"source": "Quarter-Can of Ionic Gel",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::IonicGelChemicalFormula::Entry#0",
+"source": "This is the formula for electric gel chemical ammo.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::IonicGelChemicalFormula::FriendlyName#0",
+"source": "Electric Gel Chemical Formula",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::IonicGelChemicalFormulaDLC::Entry#0",
+"source": "This is the formula for electric gel chemical ammo.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::IonicGelChemicalFormulaDLC::FriendlyName#0",
+"source": "Electric Gel Chemical Formula",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::IonicGelChemicalFormulaDLC2::Entry#0",
+"source": "This is the formula for electric gel chemical ammo.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::IonicGelChemicalFormulaDLC2::FriendlyName#0",
+"source": "Electric Gel Chemical Formula",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::IonicPickup::FriendlyName#0",
+"source": "Quarter-Can of Ionic Gel",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::KeroseneComponent::FriendlyName#0",
+"source": "Kerosene",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::KeyToVentControl::FriendlyName#0",
+"source": "Vent Control Key",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::KeyToVentControlPickup::FriendlyName#0",
+"source": "Key To Ventilation Control",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::KeypadWallsafe::FriendlyName#0",
+"source": "Wall Safe",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::LangfordPainting::FriendlyName#0",
+"source": "Botanical Illustration",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::LangfordRose::FriendlyName#0",
+"source": "Rose",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::LangfordRosePickup::FriendlyName#0",
+"source": "Rose",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::LangfordRosePickup::UseVerbText#0",
+"source": "PICK UP",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::LangfordRoseTube::FriendlyName#0",
+"source": "Pneumo Tube",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::LangfordRoseTube::UseVerbText#0",
+"source": "SEND ROSE",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::LangfordRosebush::FriendlyName#0",
+"source": "Rosebush",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::LangfordRosebush::UseVerbText#0",
+"source": "PICK UP",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::LifeDrainThree::Description#0",
+"source": "<b>Use: </b>Fires an energy bolt that damages enemies and heals you.\\n<b>EVE cost:</b> 2\\n\\n\\nParasitic Healing:  His pain, your gain!",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::LifeDrainThree::FriendlyName#0",
+"source": "Parasitic Healing 3",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::LifeDrainTwo::Description#0",
+"source": "<b>Use: </b>Fires an energy bolt that damages enemies and heals you.\\n<b>EVE cost:</b> 2\\n\\n\\nParasitic Healing:  His pain, your gain!",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::LifeDrainTwo::FriendlyName#0",
+"source": "Parasitic Healing 2",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::LockIndicator::FriendlyName#0",
+"source": "Lock Indicator",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::LogPickup::FriendlyName#0",
+"source": "Diary",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::LysergicAcid::FriendlyName#0",
+"source": "Lot 192",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::MPRFormula::Entry#0",
+"source": "This is the formula for the Miracle Plant Restoration Formula.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::MPRFormula::FriendlyName#0",
+"source": "Lazarus Vector",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::MachineBullyTwo::FlavorDescription#0",
+"source": "Machines are getting redesigned every day. If you want to be able to beat them, you'll need to redesign your own genes. Machine Buster Two lets you put those bots back in their place.",
+"file": "ShockDesignerClasses.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::MachineBullyTwo::Description#0",
+"source": "Greatly increases DAMAGE you deal to CAMERAS, BOTS and TURRETS.",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::MachineBullyTwo::FriendlyName#0",
+"source": "Machine Buster 2",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::MachineGunAndStandardBullet::FriendlyName#0",
+"source": "Machine Gun",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::MachineGunPickupItem::FriendlyName#0",
+"source": "Machine Gun",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::MailTube::FriendlyName#0",
+"source": "Pneumo Tube",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::MailTube::Container11.EmptyString#0",
+"source": "Empty",
+"file": "ShockDesignerClasses.int",
+"name": "Container11.EmptyString",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::MailTube::Container11.SearchedString#0",
+"source": "Searched",
+"file": "ShockDesignerClasses.int",
+"name": "Container11.SearchedString",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::MaintenanceHallKey::FriendlyName#0",
+"source": "Storage Closet Key",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::MarketAlarmSpeaker::FriendlyName#0",
+"source": "Speaker",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::MarketKey::FriendlyName#0",
+"source": "Market Key",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::MedCabinet::FriendlyName#0",
+"source": "Cabinet",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::MedHackableOverrideMachine::HackingSuccessFeedbackText#0",
+"source": "RESULT OF SUCCESSFUL HACK: Access to Medical Pavilion now open!",
+"file": "ShockDesignerClasses.int",
+"name": "HackingSuccessFeedbackText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::MedHackableOverrideMachine::FriendlyName#0",
+"source": "Electrical Override Circuit",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::MedHypoOmnisynthesisTwo::FlavorDescription#0",
+"source": "Get more EVE with every First Aid Kit by using new EVE Link Two!",
+"file": "ShockDesignerClasses.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::MedHypoOmnisynthesisTwo::Description#0",
+"source": "FIRST AID Kits also give you a large amount of EVE.",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::MedHypoOmnisynthesisTwo::FriendlyName#0",
+"source": "EVE Link 2",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_AdamIntro::Entry#0",
+"source": "Those Little Sisters, they carry Adam- the genetic material that keeps the wheels of Rapture turning. Everybody wants it. Everybody needs it.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_AdamIntro::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_AdamIntro::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_AdamIntro::FriendlyName#0",
+"source": "Little Sisters Carry Adam",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_AdamLesson::Entry#0",
+"source": "If you cross paths with another of them Gatherer's Garden machines, make sure you pick up a new plasmid or two. That's if the price ain't too dear, of course...",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_AdamLesson::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_AdamLesson::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_AdamLesson::FriendlyName#0",
+"source": "Get New Plasmids",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_BackUpAmmo::Entry#0",
+"source": "Christ, who do you think you are? Annie Oakley? I'm sending you a couple more rounds through the pneumo tube. ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+}
+]

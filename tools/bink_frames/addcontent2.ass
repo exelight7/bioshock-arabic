@@ -1,0 +1,31 @@
+; Lines heard in AddContent2.bik (track 0), found by matching the game recordings. Burn it like plane_subs.ass.
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: s,Alexandria-BSAR,48,&H00C8EBE6,&H00C8EBE6,&H00000000,&H60000000,0,0,0,0,100,100,0,0,1,2.6,1,2,60,60,56,-1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.20,0:00:04.20,s,,0,0,0,,{\fad(80,80)}يطرح آدم مشكلات جديدة على المحترف.
+Dialogue: 0,0:00:04.50,0:00:08.20,s,,0,0,0,,{\fad(80,80)}فكلما تحسّنت أدواتك، ارتفعت معاييرك.
+Dialogue: 0,0:00:08.30,0:00:12.50,s,,0,0,0,,{\fad(80,80)}كان ثمة زمن أرضى فيه بإزالة ثؤلول أو اثنين،
+Dialogue: 0,0:00:12.60,0:00:15.40,s,,0,0,0,,{\fad(80,80)}أو بتحويل مسخ سيرك حقيقي
+Dialogue: 0,0:00:15.50,0:00:18.60,s,,0,0,0,,{\fad(80,80)}إلى شيء يمكن عرضه في ضوء النهار.
+Dialogue: 0,0:00:19.20,0:00:22.85,s,,0,0,0,,{\fad(80,80)}بآدم ومشرطي تحوّلتُ.
+Dialogue: 0,0:00:22.95,0:00:24.50,s,,0,0,0,,{\fad(80,80)}حين كنّا نرضى بما يُعطى لنا،
+Dialogue: 0,0:00:24.70,0:00:27.20,s,,0,0,0,,{\fad(80,80)}أما مع آدم... فاللحم يصبح طيناً.
+Dialogue: 0,0:00:27.30,0:00:30.20,s,,0,0,0,,{\fad(80,80)}فما عذرنا في ألّا ننحت،
+Dialogue: 0,0:00:30.40,0:00:32.10,s,,0,0,0,,{\fad(80,80)}وننحت، وننحت،
+Dialogue: 0,0:00:32.20,0:00:34.70,s,,0,0,0,,{\fad(80,80)}حتى يكتمل العمل؟
+Dialogue: 0,0:00:35.60,0:00:37.50,s,,0,0,0,,{\fad(80,80)}أريد أن أجعلهنّ جميلات،
+Dialogue: 0,0:00:37.70,0:00:39.60,s,,0,0,0,,{\fad(80,80)}لكنهنّ يخرجن مشوّهات دائماً!
+Dialogue: 0,0:00:40.00,0:00:42.00,s,,0,0,0,,{\fad(80,80)}تلك سمينة جداً!
+Dialogue: 0,0:00:42.60,0:00:44.60,s,,0,0,0,,{\fad(80,80)}وهذه... طويلة جداً!
+Dialogue: 0,0:00:44.90,0:00:47.40,s,,0,0,0,,{\fad(80,80)}وهذه... متناظرة جداً!
+Dialogue: 0,0:00:47.70,0:00:48.80,s,,0,0,0,,{\fad(80,80)}والآن...
+Dialogue: 0,0:00:49.40,0:00:50.90,s,,0,0,0,,{\fad(80,80)}ما هذا أيتها الإلهة؟
+Dialogue: 0,0:00:51.70,0:00:54.10,s,,0,0,0,,{\fad(80,80)}متطفّل!
+Dialogue: 0,0:00:54.80,0:00:56.70,s,,0,0,0,,{\fad(80,80)}إنه قبيح!
+Dialogue: 0,0:00:56.80,0:00:59.30,s,,0,0,0,,{\fad(80,80)}قبيح قبيح قبيح!

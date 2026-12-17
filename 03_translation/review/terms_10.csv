@@ -1,0 +1,12 @@
+key,source,proposed,note
+"ShockDesignerClasses.int::Hyd_Ry_FlavorE::Entry#0","Gregory","غريغوري","اسم علم جديد (يخاطبه رايان في الحوار) غير موجود في المسرد؛ يحتاج تأكيداً للتهجئة"
+"ShockDesignerClasses.int::Hyd_Td_RecipeHintB::CreatorFriendlyName#0","Tasha Denu","تاشا دينو","اسم علم جديد لعالمة تربية النحل غير موجود في المسرد؛ يحتاج تأكيداً للتهجئة"
+"ShockDesignerClasses.int::Hyd_Td_RecipeHintB::FriendlyName#0","Bee Enzyme","إنزيم النحل","اسم عنصر؛ ترجمة بالمعنى ولا مقابل في المسرد"
+"ShockDesignerClasses.int::MachineGunPickupItem::FriendlyName#0","Machine Gun","رشاش","اسم سلاح جديد غير موجود في المسرد؛ ترجمة بالمعنى"
+"ShockDesignerClasses.int::LifeDrainThree::FriendlyName#0","Parasitic Healing","الشفاء الطفيلي","اسم بلازميد؛ ترجمة بالمعنى كاسم قدرة (لا تعريب)، يحتاج تأكيداً لاتساقه مع بقية قدرات الشفاء"
+"ShockDesignerClasses.int::MedHypoOmnisynthesisTwo::FriendlyName#0","EVE Link 2","رابط الإيف 2","اسم عنصر؛ EVE = إيف وفق المسرد، والترجمة بالمعنى للرابط"
+"ShockDesignerClasses.int::Med_At_GotQuarKey::FriendlyName#0","Emergency Access","المدخل الطارئ","اسم مكان في جناح الطب؛ ترجمة بالمعنى ولا مقابل في المسرد"
+"ShockDesignerClasses.int::Med_At_LeaveSphere::FriendlyName#0","Bathysphere","كرة الأعماق","وسيلة نقل تحت الماء؛ ترجمة بالمعنى ولا مقابل في المسرد"
+"ShockDesignerClasses.int::Med_At_GotWrench::FriendlyName#0","The Wrench","المفتاح الإنجليزي","أداة عامة؛ ترجمة بالمعنى"
+"ShockDesignerClasses.int::IncineratorSwitch::FriendlyName#0","Furnace Control","التحكم بالفرن","اسم مفتاح تحكم في منشأة؛ ترجمة بالمعنى"
+"ShockDesignerClasses.int::Med_At_GatherersMakeAdam::FriendlyName#0","NEEDS FRIENDLY NAME!","يحتاج إلى اسم عرض!","نص عنصر نائب في الملف الأصلي (وكذلك Med_At_GoEasy وMed_At_NeedFindWeapon وMed_At_NotAChild وMed_At_NotStrongEnough وMed_At_PlasmidMachineLesson وMed_At_Sermon)؛ يحتاج المراجع إلى اسم عرض حقيقي"

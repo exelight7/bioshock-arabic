@@ -1,0 +1,11 @@
+key,source,proposed,note
+ShockDesignerClasses.int::Res_Ft_Reveal::Entry#0,Florence Nightengale,فلورنس نايتينغيل,اسم علم جديد؛ تلاعب لفظي على Florence Nightingale، نُقل الاسم بالحروف كما يُنطق في الأصل
+ShockDesignerClasses.int::Res_Sg_AboutTenenbaum::FriendlyName#0,Mozart,موزارت,اسم علم جديد (الموسيقار)؛ عنوان Mozart Of Genetics ترجم الجزء الوصفي بالمعنى
+ShockDesignerClasses.int::Sci_Ft_Taunt4a::Entry#0,Frankenstein,فرانكنشتاين,اسم علم جديد (الشخصية والمسخ)؛ يُكتب بالحروف العربية
+ShockDesignerClasses.int::Sci_Ft_Taunt7a::Entry#0,Saturday Evening Post,ساترداي إيفننغ بوست,اسم مجلة أمريكية جديد؛ يُكتب بالحروف مع الحفاظ على الاسم الأصلي
+ShockDesignerClasses.int::Sci_Tn_EnoughSamples::Entry#0,Autopsy Room,غرفة التشريح,مكان جديد؛ ترجمة بالمعنى
+ShockDesignerClasses.int::Sci_Tn_EnteringProtectorLabs::FriendlyName#0,Protector Labs,مختبرات الحماية,مكان جديد؛ ترجمة بالمعنى، ويجب أن يطابق تسمية Protector في باقي النصوص
+ShockDesignerClasses.int::Sci_Tn_EnteringGathererLabs::Entry#0,pheromones,الفيرومونات,مصطلح علمي جديد؛ الكلمة معرّبة بالحروف كما هي شائعة
+ShockDesignerClasses.int::Sci_Tn_BecomeAProtector::Entry#0,Suit Control System,نظام التحكم بالبدلة,مصطلح تقني جديد؛ ترجمة بالمعنى
+ShockDesignerClasses.int::Sci_Sg_AboutChild::Entry#0,Skinner boxes,صناديق سكينر,مصطلح علمي جديد (نسبة إلى B. F. Skinner)؛ الاسم علم فيُكتب بالحروف
+ShockDesignerClasses.int::ResiSewerGateButton::FriendlyName#0,Sewer Gate Control,التحكم ببوابة المجاري,اسم زر جديد؛ ترجمة بالمعنى

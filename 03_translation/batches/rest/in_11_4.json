@@ -1,0 +1,422 @@
+[
+{
+"key": "ShockDesignerClasses.int::Rec_Co_ComeIn::CreatorFriendlyName#0",
+"source": "Sander Cohen",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_ComeIn::FriendlyName#0",
+"source": "Come To Fleet Hall",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_ComeToTheater::Entry#0",
+"source": "Atlas, Ryan, Atlas, Ryan, duh duh duh, duh duh dudg... Time was you could get something decent on the radio. The artist has a duty to seduce the ear and delight the spirit ...so say goodbye to those two blowhards and hello, to an evening with Sander Cohen!",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_ComeToTheater::RelevantLevel#0",
+"source": "Fort Frolic",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_ComeToTheater::CreatorFriendlyName#0",
+"source": "Sander Cohen",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_ComeToTheater::FriendlyName#0",
+"source": "An Evening With Cohen",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_DoneA::Entry#0",
+"source": "He was a nasty one...and my favorite. But I think I like him better this way. Take his damn photo, chop chop.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_DoneA::RelevantLevel#0",
+"source": "Fort Frolic",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_DoneA::CreatorFriendlyName#0",
+"source": "Sander Cohen",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_DoneA::FriendlyName#0",
+"source": "Better This Way",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_DoneB::Entry#0",
+"source": "He was a lout. But he was vigorous. Get the photo before he completely dries up.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_DoneB::RelevantLevel#0",
+"source": "Fort Frolic",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_DoneB::CreatorFriendlyName#0",
+"source": "Sander Cohen",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_DoneB::FriendlyName#0",
+"source": "Take Rodriguez' Picture",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_DoorOpenA::Entry#0",
+"source": "The door to Poseidon Plaza is now open for you, my moth. ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_DoorOpenA::RelevantLevel#0",
+"source": "Fort Frolic",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_DoorOpenA::CreatorFriendlyName#0",
+"source": "Sander Cohen",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_DoorOpenA::FriendlyName#0",
+"source": "Poseidon Plaza Door Open",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_DoorOpenB::Entry#0",
+"source": "Allow me to draw back the curtain...",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_DoorOpenB::RelevantLevel#0",
+"source": "Fort Frolic",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_DoorOpenB::CreatorFriendlyName#0",
+"source": "Sander Cohen",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_DoorOpenB::FriendlyName#0",
+"source": "Draw Back The Curtain",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_Doubters::Entry#0",
+"source": "It's coming together...yes...but there will always be Doubters. You don't doubt me, do you? I could never stomach Doubters. ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_Doubters::RelevantLevel#0",
+"source": "Fort Frolic",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_Doubters::CreatorFriendlyName#0",
+"source": "Sander Cohen",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_Doubters::FriendlyName#0",
+"source": "Coming Together",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_FindFriends::Entry#0",
+"source": "I know why you've come, little moth. You've your own canvas, one you'll paint with the blood of a man I once loved...Yes, I'll send you to Ryan, but first you must be part of my masterpiece. Go to the atrium. Hurry now...my muse is a fickle bitch with a very short attention span...",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_FindFriends::RelevantLevel#0",
+"source": "Fort Frolic",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_FindFriends::CreatorFriendlyName#0",
+"source": "Sander Cohen",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_FindFriends::FriendlyName#0",
+"source": "Part Of My Masterpiece",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_FindThem::Entry#0",
+"source": "Yes, and there's Fitzpatrick, freed of his own kinks and defects. And here's the glorious news... this is just the moment of conception... out in this place, there are three men, all former disciples of mine, all connected by a common thread... betrayal. Find them, little moth, and immortalize their mortality in my quadtych. Go. Once they've been sent to their reward, you shall go to yours... and to Ryan... ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_FindThem::RelevantLevel#0",
+"source": "Fort Frolic",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_FindThem::CreatorFriendlyName#0",
+"source": "Sander Cohen",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_FindThem::FriendlyName#0",
+"source": "Creating The Quadtych",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_FirstAmbush::Entry#0",
+"source": "Nicely done. Where did you study?",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_FirstAmbush::RelevantLevel#0",
+"source": "Fort Frolic",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_FirstAmbush::CreatorFriendlyName#0",
+"source": "Sander Cohen",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_FirstAmbush::FriendlyName#0",
+"source": "Nicely Done",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_ForExample::Entry#0",
+"source": "For example.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_ForExample::RelevantLevel#0",
+"source": "Fort Frolic",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_ForExample::CreatorFriendlyName#0",
+"source": "Sander Cohen",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_ForExample::FriendlyName#0",
+"source": "For Example",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_GoingToHell::Entry#0",
+"source": "Rapture's going to hell, and why? Because of them...always behind the scenes. At the Lyceum, at the galleries in SoHo, even down here, in this so-called-Utopia. The Doubters. But Ryan understands. We're simpatico... Yes, there's blood in the streets. Yes, people sometimes...disappear. And those awful little girls...Well, I suppose the Doubters think you can paint a picture without soiling your smock...",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_GoingToHell::RelevantLevel#0",
+"source": "Fort Frolic",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_GoingToHell::CreatorFriendlyName#0",
+"source": "Sander Cohen",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_GoingToHell::FriendlyName#0",
+"source": "The Doubters",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_LocOfFinnegan::Entry#0",
+"source": "You'll find Finnegan in cold storage. I discovered him in Marseilles in 1937. He admired my painting. I admired his...carriage. He was the first of my disciples to bite the hand. Kill him any way you fancy, but I'd prefer it if you could involve burning in some fashion.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_LocOfFinnegan::RelevantLevel#0",
+"source": "Fort Frolic",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_LocOfFinnegan::CreatorFriendlyName#0",
+"source": "Sander Cohen",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_LocOfFinnegan::FriendlyName#0",
+"source": "Finnegan's Location",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_MusicalInsult::Entry#0",
+"source": "Regarding your review of Anna Culpepper's latest musical insult: Of all of the worthy artists in Rapture, why you continue to devote column inches to this musical gremlin is beyond my imagination. Where she is not derivative, she's boring. Where she's not boring, she's obvious. Where she's not obvious, she's dangerous. ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_MusicalInsult::RelevantLevel#0",
+"source": "Fort Frolic",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_MusicalInsult::CreatorFriendlyName#0",
+"source": "Sander Cohen",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_MusicalInsult::FriendlyName#0",
+"source": "Musical Insult",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_NewBlood::Entry#0",
+"source": "Now, I haven't seen a sign of real life down here in months. Let's see if you're just another Johnny come lately...or maybe something more delicious...",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_NewBlood::RelevantLevel#0",
+"source": "Fort Frolic",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_NewBlood::CreatorFriendlyName#0",
+"source": "Sander Cohen",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_NewBlood::FriendlyName#0",
+"source": "A Sign Of Life",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_NiceJump::Entry#0",
+"source": "What an outstanding display of athleticism!",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_NiceJump::RelevantLevel#0",
+"source": "Fort Frolic",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+}
+]

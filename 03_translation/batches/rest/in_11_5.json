@@ -1,0 +1,422 @@
+[
+{
+"key": "ShockDesignerClasses.int::Rec_Co_NiceJump::CreatorFriendlyName#0",
+"source": "Sander Cohen",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_NiceJump::FriendlyName#0",
+"source": "Nice Jump",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_NoDistractions::Entry#0",
+"source": "No need to thank me for jamming the transmissions of those boors Atlas and Ryan. Let them have their squabble. The artist, yes, the artist knows there is richer earth to till...",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_NoDistractions::RelevantLevel#0",
+"source": "Fort Frolic",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_NoDistractions::CreatorFriendlyName#0",
+"source": "Sander Cohen",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_NoDistractions::FriendlyName#0",
+"source": "Jamming Atlas And Ryan",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_PathIsPain::Entry#0",
+"source": "The artist swims in a lake of pain. Sometimes he evolves into something magnificent, sometimes he drowns.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_PathIsPain::RelevantLevel#0",
+"source": "Fort Frolic",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_PathIsPain::CreatorFriendlyName#0",
+"source": "Sander Cohen",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_PathIsPain::FriendlyName#0",
+"source": "Artists' Lake Of Pain",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_PianoFupOne::Entry#0",
+"source": "No! No! No!",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_PianoFupOne::RelevantLevel#0",
+"source": "Fort Frolic",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_PianoFupOne::CreatorFriendlyName#0",
+"source": "Sander Cohen",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_PianoFupOne::FriendlyName#0",
+"source": "No!",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_PianoFupTwo::Entry#0",
+"source": "Allegro...Allegro! ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_PianoFupTwo::RelevantLevel#0",
+"source": "Fort Frolic",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_PianoFupTwo::CreatorFriendlyName#0",
+"source": "Sander Cohen",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_PianoFupTwo::FriendlyName#0",
+"source": "Allegro!",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_PlayFitz::Entry#0",
+"source": "Once again, young Fitzpatrick.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_PlayFitz::RelevantLevel#0",
+"source": "Fort Frolic",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_PlayFitz::CreatorFriendlyName#0",
+"source": "Sander Cohen",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_PlayFitz::FriendlyName#0",
+"source": "Once Again",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_Quicker::Entry#0",
+"source": "Oh, that was quicker than I hoped...",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_Quicker::RelevantLevel#0",
+"source": "Fort Frolic",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_Quicker::CreatorFriendlyName#0",
+"source": "Sander Cohen",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_Quicker::FriendlyName#0",
+"source": "Quicker Than Hoped",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_RejectFans::Entry#0",
+"source": "Could you possibly think I would meet with my public now? When I'm preparing? Unbelievable!",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_RejectFans::RelevantLevel#0",
+"source": "Fort Frolic",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_RejectFans::CreatorFriendlyName#0",
+"source": "Sander Cohen",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_RejectFans::FriendlyName#0",
+"source": "Meet With the Public?",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_Silence::Entry#0",
+"source": "SILENCE!!!",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_Silence::RelevantLevel#0",
+"source": "Fort Frolic",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_Silence::CreatorFriendlyName#0",
+"source": "Sander Cohen",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_Silence::FriendlyName#0",
+"source": "SILENCE!",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_SorryForOutburst::Entry#0",
+"source": "I'm sorry for that outburst. You'll have to forgive an old fool his artistic temperament. The birth is so close now... the labor pains can blur the judgement, and drive the passions of even the finest spirits... ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_SorryForOutburst::RelevantLevel#0",
+"source": "Fort Frolic",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_SorryForOutburst::CreatorFriendlyName#0",
+"source": "Sander Cohen",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_SorryForOutburst::FriendlyName#0",
+"source": "Sorry For Outburst",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_TakePicFin::Entry#0",
+"source": "Quick, take the picture while the ghost is still tangy!!!",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_TakePicFin::RelevantLevel#0",
+"source": "Fort Frolic",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_TakePicFin::CreatorFriendlyName#0",
+"source": "Sander Cohen",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_TakePicFin::FriendlyName#0",
+"source": "Take Finnegan Picture",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_TakePicFitzOne::Entry#0",
+"source": "See young Fitzpatrick here on the stage... Use your camera...take him as he is now...so I may remember him...",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_TakePicFitzOne::RelevantLevel#0",
+"source": "Fort Frolic",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_TakePicFitzOne::CreatorFriendlyName#0",
+"source": "Sander Cohen",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_TakePicFitzOne::FriendlyName#0",
+"source": "Take Fitzpatrick Picture",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_TakePicFitzTwo::Entry#0",
+"source": "What are you waiting for? Fitzpatrick can't hold that pose forever!",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_TakePicFitzTwo::RelevantLevel#0",
+"source": "Fort Frolic",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_TakePicFitzTwo::CreatorFriendlyName#0",
+"source": "Sander Cohen",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_TakePicFitzTwo::FriendlyName#0",
+"source": "Can't Hold That Pose",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_TakePicRod::Entry#0",
+"source": "That was bracing. Take a photo of him, and place it in the quadtych. I'm feeling full, like an expectant mama.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_TakePicRod::RelevantLevel#0",
+"source": "Fort Frolic",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_TakePicRod::CreatorFriendlyName#0",
+"source": "Sander Cohen",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_TakePicRod::FriendlyName#0",
+"source": "Take Finnegan's Picture",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_TakeTheEarsOff::Entry#0",
+"source": "The Wild Bunny by Sander Cohen: I want to take the ears off, but I can't. I hop, and when I hop, I never get off the ground. It's my curse, my eternal curse! I want to take the ears off but I can't! It's my curse! It's my fucking curse! I want to take the ears off! Please! Take them off! Please!",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_TakeTheEarsOff::RelevantLevel#0",
+"source": "Fort Frolic",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_TakeTheEarsOff::CreatorFriendlyName#0",
+"source": "Sander Cohen",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_TakeTheEarsOff::FriendlyName#0",
+"source": "The Wild Bunny",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_TakingLives::Entry#0",
+"source": "You flutter all around the Fort, taking life as you go. You're not a moth...you're an angel. I've never painted an angel...maybe I should....",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_TakingLives::RelevantLevel#0",
+"source": "Fort Frolic",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+}
+]

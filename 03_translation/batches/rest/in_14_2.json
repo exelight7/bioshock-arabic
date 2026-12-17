@@ -1,0 +1,422 @@
+[
+{
+"key": "ShockGame.int::FlashStrings::Normal#0",
+"source": "Medium",
+"file": "ShockGame.int",
+"name": "Normal",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::High#0",
+"source": "Hard",
+"file": "ShockGame.int",
+"name": "High",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::Extreme#0",
+"source": "Survivor",
+"file": "ShockGame.int",
+"name": "Extreme",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::Difficulty#0",
+"source": "Difficulty",
+"file": "ShockGame.int",
+"name": "Difficulty",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::AutoAim#0",
+"source": "Auto-Aim",
+"file": "ShockGame.int",
+"name": "AutoAim",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::Vibration#0",
+"source": "Vibration",
+"file": "ShockGame.int",
+"name": "Vibration",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::Controller#0",
+"source": "Use Controller",
+"file": "ShockGame.int",
+"name": "Controller",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::YAxis#0",
+"source": "Invert Y-Axis",
+"file": "ShockGame.int",
+"name": "YAxis",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::MasterVolume#0",
+"source": "Master Volume",
+"file": "ShockGame.int",
+"name": "MasterVolume",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::SFXVolume#0",
+"source": "Sound Effects Volume",
+"file": "ShockGame.int",
+"name": "SFXVolume",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::MusicVolume#0",
+"source": "Music Volume",
+"file": "ShockGame.int",
+"name": "MusicVolume",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::SpeechVolume#0",
+"source": "Speech Volume",
+"file": "ShockGame.int",
+"name": "SpeechVolume",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::ArtSubtitles#0",
+"source": "Art Subtitles",
+"file": "ShockGame.int",
+"name": "ArtSubtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::NoVitaChamber#0",
+"source": "Disable Vita-Chamber",
+"file": "ShockGame.int",
+"name": "NoVitaChamber",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::DialogSubtitles#0",
+"source": "Dialog Subtitles",
+"file": "ShockGame.int",
+"name": "DialogSubtitles",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::Contrast#0",
+"source": "Contrast",
+"file": "ShockGame.int",
+"name": "Contrast",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::Brightness#0",
+"source": "Brightness",
+"file": "ShockGame.int",
+"name": "Brightness",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::Gamma#0",
+"source": "Gamma",
+"file": "ShockGame.int",
+"name": "Gamma",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::UnlockFramerate#0",
+"source": "Unlock Framerate",
+"file": "ShockGame.int",
+"name": "UnlockFramerate",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::AdaptiveTraining#0",
+"source": "Adaptive Training",
+"file": "ShockGame.int",
+"name": "AdaptiveTraining",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::ControllerSensitivity#0",
+"source": "Sensitivity",
+"file": "ShockGame.int",
+"name": "ControllerSensitivity",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::QuestArrow#0",
+"source": "Quest Arrow",
+"file": "ShockGame.int",
+"name": "QuestArrow",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::Center#0",
+"source": "Center",
+"file": "ShockGame.int",
+"name": "Center",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::Size#0",
+"source": "Size",
+"file": "ShockGame.int",
+"name": "Size",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::Bonus#0",
+"source": "BONUS",
+"file": "ShockGame.int",
+"name": "Bonus",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::Track#0",
+"source": "Track",
+"file": "ShockGame.int",
+"name": "Track",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::Subjects#0",
+"source": "MULTIPLE SUBJECTS",
+"file": "ShockGame.int",
+"name": "Subjects",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::PlasmidBonus#0",
+"source": "Photographer's Eye",
+"file": "ShockGame.int",
+"name": "PlasmidBonus",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::Grade#0",
+"source": "Grade",
+"file": "ShockGame.int",
+"name": "Grade",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::Points#0",
+"source": "Points",
+"file": "ShockGame.int",
+"name": "Points",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::DeadPenalty#0",
+"source": "PENALTY",
+"file": "ShockGame.int",
+"name": "DeadPenalty",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::RepeatPenalty#0",
+"source": "PENALTY",
+"file": "ShockGame.int",
+"name": "RepeatPenalty",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::DeadPenaltyMessage#0",
+"source": "SUBJECT IS DEAD",
+"file": "ShockGame.int",
+"name": "DeadPenaltyMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::RepeatPenaltyMessage#0",
+"source": " SUBJECT ALREADY PHOTOGRAPHED",
+"file": "ShockGame.int",
+"name": "RepeatPenaltyMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::ActionBonusMessage#0",
+"source": " ACTION SHOT!",
+"file": "ShockGame.int",
+"name": "ActionBonusMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::Collected#0",
+"source": "Collected",
+"file": "ShockGame.int",
+"name": "Collected",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::CollectedQuestLog#0",
+"source": "Picked up a Diary",
+"file": "ShockGame.int",
+"name": "CollectedQuestLog",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::ActiveQuestText#0",
+"source": "ACTIVE: ",
+"file": "ShockGame.int",
+"name": "ActiveQuestText",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::RadiosString#0",
+"source": "Radio Messages",
+"file": "ShockGame.int",
+"name": "RadiosString",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::NewJournalEntry#0",
+"source": "New Journal Entry",
+"file": "ShockGame.int",
+"name": "NewJournalEntry",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::CreditsString#0",
+"source": " Dollars",
+"file": "ShockGame.int",
+"name": "CreditsString",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::HackOnlyVendingItemDescription#0",
+"source": "(The machine must be hacked to access this item)",
+"file": "ShockGame.int",
+"name": "HackOnlyVendingItemDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::StackSizeVendingItemDescription#0",
+"source": "(You cannot carry any more of this item)",
+"file": "ShockGame.int",
+"name": "StackSizeVendingItemDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::InsufficientCreditsVendingItemDescription#0",
+"source": "(Insufficient funds to purchase this item)",
+"file": "ShockGame.int",
+"name": "InsufficientCreditsVendingItemDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::VendingPlayerAmount#0",
+"source": "You currently have ",
+"file": "ShockGame.int",
+"name": "VendingPlayerAmount",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::VendingPlayerAmount2#0",
+"source": " out of a maximum of ",
+"file": "ShockGame.int",
+"name": "VendingPlayerAmount2",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::ExorcisedGatherer#0",
+"source": "Exorcised %1/%2 Gatherers",
+"file": "ShockGame.int",
+"name": "ExorcisedGatherer",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FreezingNimbus::FlavorDescription#0",
+"source": "Leave your foes out in the cold with Frozen Field!",
+"file": "ShockGame.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FreezingNimbus::Description#0",
+"source": "You take less DAMAGE from COLD and can FREEZE enemies when you hit them with the WRENCH.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FreezingNimbus::FriendlyName#0",
+"source": "Frozen Field ",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FuseBox::FriendlyName#0",
+"source": "Fuse Box",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FuseBox::UseVerbText#0",
+"source": "REPLACE FUSE",
+"file": "ShockGame.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::GeneticHacker::FlavorDescription#0",
+"source": "With Hacker's Delight, your body converts the altered current from a hacked machine into a powerful healing agent. Hack and heal!",
+"file": "ShockGame.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::GeneticHacker::Description#0",
+"source": "Every time you HACK something, you gain a little HEALTH and EVE.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::GeneticHacker::FriendlyName#0",
+"source": "Hacker's Delight",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::GrenadeLauncher::FriendlyName#0",
+"source": "Grenade Launcher",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::GrenadeLauncher_FragGrenade::Description#0",
+"source": "Fragmentation grenades for the grenade launcher.\\n\\nThese basic frag grenades are massively damaging, and have a significant blast radius.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::GrenadeLauncher_FragGrenade::FriendlyName#0",
+"source": "Frag Grenade",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::GrenadeLauncher_RPG::Description#0",
+"source": "Inventable Item: 3 Distilled Water, 2 Kerosene, 1 Brass Tube\\n\\nHeat-seeking RPGs for the grenade launcher.\\n\\nThese homing missiles are the perfect solution for moving targets, delivering a devastating payload even around corners!",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::GrenadeLauncher_RPG::FriendlyName#0",
+"source": "Heat-seeking RPG",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+}
+]

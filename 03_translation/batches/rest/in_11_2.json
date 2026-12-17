@@ -1,0 +1,422 @@
+[
+{
+"key": "ShockDesignerClasses.int::Med_Tn_RighteousPath::Entry#0",
+"source": "The path of the righteous is not always easy, yes? The reward will become clear in time ...be patient.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_Tn_RighteousPath::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_Tn_RighteousPath::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_Tn_RighteousPath::FriendlyName#0",
+"source": "Path Of The Righteous",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_Tn_Wunderkind::Entry#0",
+"source": "At the German prison camp they put me to work on genetic experiments on other prisoners. They call me 'Das Wunderkind', the wonder child. Germans, all they can talk about is blue eyes, and shape of forehead. All I care about is why is this one born strong, and that one weak? This one smart, that one stupid? All that killing, you think the Germans could have been interested in something useful?",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_Tn_Wunderkind::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_Tn_Wunderkind::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_Tn_Wunderkind::FriendlyName#0",
+"source": "Useless Experiments",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Medical_AccessHandle::FriendlyName#0",
+"source": "Medical Access Switch",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::MedicineFriendlyThree::FlavorDescription#0",
+"source": "Heal your injuries in the blink of an eye with new Medical Expert Three. Your best friend just got better!",
+"file": "ShockDesignerClasses.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::MedicineFriendlyThree::Description#0",
+"source": "FIRST AID Kits give you much more HEALTH.",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::MedicineFriendlyThree::FriendlyName#0",
+"source": "Medical Expert 3",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::MedicineFriendlyTwo::FlavorDescription#0",
+"source": "With new Medical Expert Two, First Aid Kits heal you more than ever!",
+"file": "ShockDesignerClasses.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::MedicineFriendlyTwo::Description#0",
+"source": "FIRST AID Kits give you more HEALTH.",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::MedicineFriendlyTwo::FriendlyName#0",
+"source": "Medical Expert 2",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::MiraclePlantRestorative::Description#0",
+"source": "A newly-invented chemical meant to restore vitality to dead vegetable matter.",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::MiraclePlantRestorative::FriendlyName#0",
+"source": "Lazarus Vector",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::MistingMachine::FriendlyName#0",
+"source": "Misting Machine",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::MistingMachine::UseVerbText#0",
+"source": "INSERT VECTOR",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::MistingRelease::FriendlyName#0",
+"source": "Misting Deployment",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::MonitorEngineeringCore::FriendlyName#0",
+"source": "Monitor",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::MusicBox::FriendlyName#0",
+"source": "Music Box",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::NearSightedCamerasTwo::FlavorDescription#0",
+"source": "Why let THEM know where you've been lately? The latest version of Security Evasion lets you bypass any Security Camera or Turret with ease.",
+"file": "ShockDesignerClasses.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::NearSightedCamerasTwo::Description#0",
+"source": "SECURITY CAMERAS and TURRETS take much longer to SEE you.",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::NearSightedCamerasTwo::FriendlyName#0",
+"source": "Security Evasion 2",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Newsvendor::FriendlyName#0",
+"source": "News Vendor",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Nitroglycerin::FriendlyName#0",
+"source": "Nitroglycerin",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::NitroglycerinPickup::FriendlyName#0",
+"source": "Nitroglycerin Charge",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Padlock::FriendlyName#0",
+"source": "A Lock",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::PanicButton::FriendlyName#0",
+"source": "Intriguing Switch",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::PavlovButton::FriendlyName#0",
+"source": "Button",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Payphone::FriendlyName#0",
+"source": "Phone",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::PheremoneInjectionMachine::FriendlyName#0",
+"source": "Pheremone Injection Machine",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::PhysicalPlasmidPickup::UseVerbText#0",
+"source": "Power Up",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::PhysicalSteamerTrunk::FriendlyName#0",
+"source": "Trunk",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Piano::FriendlyName#0",
+"source": "Piano",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::PictureFrame::FriendlyName#0",
+"source": "Cohen's Masterpiece",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::PistolAndStandardBullet::FriendlyName#0",
+"source": "Pistol",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::PistolPickupItem::FriendlyName#0",
+"source": "Revolver",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::PlaceableCraftingStation::FriendlyName#0",
+"source": "U-INVENT",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::PlaceableCraftingStation::UseVerbText#0",
+"source": "INVENT ITEMS",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::PlaceableGrowthStation::FriendlyName#0",
+"source": "Gatherer's Garden",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::PlaceableGrowthStation::UseVerbText#0",
+"source": "PURCHASE GENE UPGRADES",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::PlaceableHealthStation::UseVerbText#0",
+"source": "HEAL",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::PlaceablePlasmidEquipStation::UseVerbText#0",
+"source": "SWAP GENE UPGRADES",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::PlaceableSecurityStation::FriendlyName#0",
+"source": "Bot Shutdown Panel",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::PlaceableSecurityStation::UseVerbText#0",
+"source": "DEACTIVATE ALARM",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::PlaceableVendingStation::FriendlyName#0",
+"source": "Vending Machine",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::PlaceableVendingStation::UseVerbText#0",
+"source": "PURCHASE ITEMS",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::PlaceableVendingStationAlt::FriendlyName#0",
+"source": "Ammo Vending Machine",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::PlaceableWeaponUpgradeStation::UseVerbText#0",
+"source": "UPGRADE WEAPON",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::PlasmidPickups::FriendlyName#0",
+"source": "Unknown",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::PlasmidPickups::UseVerbText#0",
+"source": "Splice this Plasmid",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::PowerBarPickup::UseVerbText#0",
+"source": "Eat",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::PowerBarPickup2::UseVerbText#0",
+"source": "Eat",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Powerbar::Description#0",
+"source": "A tasty snack that will replenish small amounts of Health and EVE.",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Powerbar::FriendlyName#0",
+"source": "Pep Bar",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Present::FriendlyName#0",
+"source": "Gift",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Present2::FriendlyName#0",
+"source": "Gift",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Present3::FriendlyName#0",
+"source": "Gift",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+}
+]

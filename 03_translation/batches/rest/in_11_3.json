@@ -1,0 +1,422 @@
+[
+{
+"key": "ShockDesignerClasses.int::Present4::FriendlyName#0",
+"source": "Gift",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ProtectorBoots::FriendlyName#0",
+"source": "Big Daddy Boots",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ProtectorControls::FriendlyName#0",
+"source": "Suit Control System",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ProtectorHelmetBouncer::FriendlyName#0",
+"source": "Big Daddy Helmet (Bouncer)",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ProtectorHelmetRosie::FriendlyName#0",
+"source": "Big Daddy Helmet (Rosie)",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ProtectorHelmetSPF::FriendlyName#0",
+"source": "Big Daddy Helmet (Cannoneer)",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ProtectorTorso::FriendlyName#0",
+"source": "Big Daddy Bodysuit",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Purse::FriendlyName#0",
+"source": "Handbag",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::QuarantineControl::FriendlyName#0",
+"source": "Emergency Access Panel",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::QuarantineControlKey::FriendlyName#0",
+"source": "Quarantine Gene Key",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::QuarantineControlKeyPickup::FriendlyName#0",
+"source": "Chompers Dental Key",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::R-34::FriendlyName#0",
+"source": "R-34 Wire Cluster",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::RPGFormula::Entry#0",
+"source": "This is the formula for rocket propelled grenades.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::RPGFormula::FriendlyName#0",
+"source": "RPG Formula",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::RPGFormulaDLC::Entry#0",
+"source": "This is the formula for rocket propelled grenades.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::RPGFormulaDLC::FriendlyName#0",
+"source": "RPG Formula",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Radio::FriendlyName#0",
+"source": "Radio",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::RaptureModel::FriendlyName#0",
+"source": "Rapture Model",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Ac_StableBoy::Entry#0",
+"source": "Cohen's not a musician. He's Ryan's stable boy. Ryan's corrupt policies crap all over the place, and Cohen flutters around clearing it up. But instead of using a shovel, like you would with a proper mule, Cohen tidies with a catchy melody and a clever turn of phrase. But no matter how nicely it sounds, he can't really do anything about the smell...",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Ac_StableBoy::RelevantLevel#0",
+"source": "Fort Frolic",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Ac_StableBoy::CreatorFriendlyName#0",
+"source": "Anna Culpepper",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Ac_StableBoy::FriendlyName#0",
+"source": "Ryan's Stableboy",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Al_FancyCiggies::Entry#0",
+"source": "Some hired Betty tried to sell me on those fancy Oxford Club ciggies. Mmm- no thanks. I told her, I'm a Nico Time man, always will be. Why? They smoke good, and don't cost half a damn. Who cares if the things are made out of sea shells and fish eggs?",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Al_FancyCiggies::RelevantLevel#0",
+"source": "Fort Frolic",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Al_FancyCiggies::CreatorFriendlyName#0",
+"source": "Albert Milonakis",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Al_FancyCiggies::FriendlyName#0",
+"source": "Fancy Cigarettes",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_At_AtlasRun::Entry#0",
+"source": "What happened to you? I've been trying to raise you for a dog's age. Never mind. Would you kindly leg it over to the 'sphere and get on down to Hephaestus? It's time to settle up with Ryan. ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_At_AtlasRun::RelevantLevel#0",
+"source": "Fort Frolic",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_At_AtlasRun::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_At_AtlasRun::FriendlyName#0",
+"source": "On To Hephaestus",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_At_FortFrolic::Entry#0",
+"source": "Ryan's handed the keys to Fort Frolic over to a guy named Sander Cohen. Cohen's an artist, says some. He's a Section Eight, says I. I've seen all kinds of cutthroats, freaks, and hard cases in my life...but Cohen, he's a real lunatic, a dyed in the wool psychopath...",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_At_FortFrolic::RelevantLevel#0",
+"source": "Fort Frolic",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_At_FortFrolic::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_At_FortFrolic::FriendlyName#0",
+"source": "Sander Cohen",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_At_GoToEng::Entry#0",
+"source": "You're almost there. The sphere to Ryan is up on ahead.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_At_GoToEng::RelevantLevel#0",
+"source": "Fort Frolic",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_At_GoToEng::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_At_GoToEng::FriendlyName#0",
+"source": "Bathysphere Ahead",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Cf_StoodUp::Entry#0",
+"source": "Stood up! Again...Second time this week. Ever since my face was...Steinman worked on me, but it was never the same since the blast... Being alone so much gives a girl time to think. Who could hate me so much they'd ruin me like this? What did I do to them? I keep thinking of all them bandits and terrorists Ryan's got locked up in 'pollo Square and I get so mad...sometimes I can hardly breathe...If I could only confront them, tell them what they did to me, how they're ruining everything for me, for Rapture...maybe I'd...well, maybe I'd feel better.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Cf_StoodUp::RelevantLevel#0",
+"source": "Fort Frolic",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Cf_StoodUp::CreatorFriendlyName#0",
+"source": "Diane McClintock",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Cf_StoodUp::FriendlyName#0",
+"source": "Stood Up Again",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_BeforeShowtime::Entry#0",
+"source": "Nobody allowed backstage prior to showtime, little moth. Fidgety, fidgety, fidgety, fidgety...",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_BeforeShowtime::RelevantLevel#0",
+"source": "Fort Frolic",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_BeforeShowtime::CreatorFriendlyName#0",
+"source": "Sander Cohen",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_BeforeShowtime::FriendlyName#0",
+"source": "Not Allowed Backstage",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_BurdenToCapture::Entry#0",
+"source": "Come down now, little moth. Life, death...the burden of the artist is to... capture!",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_BurdenToCapture::RelevantLevel#0",
+"source": "Fort Frolic",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_BurdenToCapture::CreatorFriendlyName#0",
+"source": "Sander Cohen",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_BurdenToCapture::FriendlyName#0",
+"source": "Burden Of The Artist",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_CaughtInGlory::Entry#0",
+"source": "And now you've got Fitzpatrick, caught in his moment of glory. It seems you've got the eye of the shutterbug, little moth! Now head to the atrium and place his photograph in my masterpiece...and so our collaboration commences.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_CaughtInGlory::RelevantLevel#0",
+"source": "Fort Frolic",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_CaughtInGlory::CreatorFriendlyName#0",
+"source": "Sander Cohen",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_CaughtInGlory::FriendlyName#0",
+"source": "Place Fitzpatrick Picture",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_CohenToastBroadway::Entry#0",
+"source": "I could have been the toast of Broadway, the talk of Hollywood. But, instead, I followed you to this soggy bucket. When you needed my star light, I illuminated you. But now I rot, waiting for an audience that doesn't...ever...come...I'm writing something for you, Andrew Ryan...it's a requiem.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_CohenToastBroadway::RelevantLevel#0",
+"source": "Fort Frolic",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_CohenToastBroadway::CreatorFriendlyName#0",
+"source": "Sander Cohen",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_CohenToastBroadway::FriendlyName#0",
+"source": "Requiem For Andrew Ryan",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_ComeIn::Entry#0",
+"source": "Ohhh, I can smell the malt vinegar in this one. I've waited so long for something tasty to come to this little burg, but all that pass are yokels and rubes...Where are my manners? Come in! Come in!!! Sander Cohen awaits you...at the Fleet Hall!!!",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Co_ComeIn::RelevantLevel#0",
+"source": "Fort Frolic",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+}
+]

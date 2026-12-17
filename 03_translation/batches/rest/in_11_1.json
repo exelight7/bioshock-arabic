@@ -1,0 +1,422 @@
+[
+{
+"key": "ShockDesignerClasses.int::Med_Sg_ClinicalTrail::Entry#0",
+"source": "Clinical Trial Lot 44 Dr. Suchong/Client Fontaine Futuristics. Subject is white male, one Roland Wallace. Can you hear me, Mr. Wallace? 'Yes sir, Mr. Suchong, sir' Very well. Right, I'm introducing Lot 44 now...We've codenamed Lot 44 'Enrage' because of its tendency to... Nurse, hold him down...nurse! Nurse!!! ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_Sg_ClinicalTrail::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_Sg_ClinicalTrail::CreatorFriendlyName#0",
+"source": "Suchong",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_Sg_ClinicalTrail::FriendlyName#0",
+"source": "Enrage Trial",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_Sg_PityFreak::Entry#0",
+"source": "Tenenbaum...sometimes I pity the little freak. Such a tiny imagination... Content to sit there with her tanks of Adam, tweaking and optimizing. I need to create... Adam is a canvas of genetic modification...but plasmids are the paint. ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_Sg_PityFreak::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_Sg_PityFreak::CreatorFriendlyName#0",
+"source": "Suchong",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_Sg_PityFreak::FriendlyName#0",
+"source": "Plasmids Are The Paint",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_Sg_TelekinesisProgress::Entry#0",
+"source": "Clinical Trial Lot 23 Dr. Suchong/Client Fontaine Futuristics. Work on telekinesis plasmid proceeding well. Lifting objects at distance present no problem. Moving objects through space, no problem. Cannot stop speeding bullet, but can catch and throw fast moving object. Problem not with plasmid. Problem with reaction time. ...Suchong just get new idea for plasmid.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_Sg_TelekinesisProgress::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_Sg_TelekinesisProgress::CreatorFriendlyName#0",
+"source": "Suchong",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_Sg_TelekinesisProgress::FriendlyName#0",
+"source": "Testing Telekinesis",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_St_AdamFactories::Entry#0",
+"source": "Not only are those little girls veritable Adam factories, they're nearly indestructible. They regenerate any wounded flesh with stem versions of the dead cells. But their relationship with the implanted slugs is symbiotic...if you harvest the slug, the host will die. 'So you see it's not like killing,' Tenenbaum said. 'It's more like removing a terminal patient from life support.'",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_St_AdamFactories::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_St_AdamFactories::CreatorFriendlyName#0",
+"source": "Steinman",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_St_AdamFactories::FriendlyName#0",
+"source": "Gatherer Vulnerability",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_St_Aphrodite::Entry#0",
+"source": "Aphrodite is walking the halls - shimmering, like a scalpel... 'Steinman,' she calls, 'Steinman! I have what you're looking for! Just open your eyes!' And when I see her, she cuts me into a thousand beautiful pieces.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_St_Aphrodite::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_St_Aphrodite::CreatorFriendlyName#0",
+"source": "Steinman",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_St_Aphrodite::FriendlyName#0",
+"source": "Aphrodite Walking",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_St_NotWhatSheWanted::Entry#0",
+"source": "Steinman: Four-oh silk and ...done.<p>  Nurse: The nose looks terrific, Doctor Steinman ...Doctor?<p>  Steinman: You know, looking at it now...I didn't realize how much her face sags...Scalpel...<p>  Nurse: Excuse me?<p>  Steinman: Scalpel!<p>  Nurse: Uh, doctor, she's not booked for a face lift...<p>  Steinman: Let's just come in here and...<p>  Nurse: Doctor... Stop cutting... Doctor, stop cutting... Get me the chief of surgery! Get me the chief of surgery NOW!!!",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_St_NotWhatSheWanted::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_St_NotWhatSheWanted::CreatorFriendlyName#0",
+"source": "Steinman",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_St_NotWhatSheWanted::FriendlyName#0",
+"source": "Not What She Wanted",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_St_Obligation::Entry#0",
+"source": "With genetic modifications, beauty is no longer a goal, or even a virtue. It is a moral obligation. Do we force the healthy to live with the contagious? Do we mix the criminal with the law-abiding? Then why are the plain allowed to mingle with the fair?",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_St_Obligation::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_St_Obligation::CreatorFriendlyName#0",
+"source": "Steinman",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_St_Obligation::FriendlyName#0",
+"source": "Obligatory Beauty",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_St_RantA::Entry#0",
+"source": "Ryan and Adam, Adam and Ryan...all those years of study, and was I ever truly a surgeon before I met them? How we plinked away with our scalpels and toy morality. Yes, we could lop a boil here, and shave down a beak there, but... but could we really change anything? No. But Adam gives us the means to do it. And Ryan frees us from the phony ethics that held us back. Change your look, change your sex, change your race. It's yours to change, nobody else's.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_St_RantA::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_St_RantA::CreatorFriendlyName#0",
+"source": "Steinman",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_St_RantA::FriendlyName#0",
+"source": "Adam's Changes",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_St_RantB::Entry#0",
+"source": "Adam presents new problems for the professional. As your tools improve, so do your standards. There was a time, I was happy enough to take off a wart or two, or turn a real circus freak into something you can show in the daylight. But that was then, when we took what we got, but with Adam... the flesh becomes clay. What excuse do we have not to sculpt, and sculpt, and sculpt, until the job is done?",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_St_RantB::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_St_RantB::CreatorFriendlyName#0",
+"source": "Steinman",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_St_RantB::FriendlyName#0",
+"source": "Higher Standards",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_St_RantC::Entry#0",
+"source": "I am beautiful, yes. Look at me, what could I do to make my features finer? With Adam and my scalpel, I have been transformed. But is there not something better? What if now it is not my skill that fails me... but my imagination?",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_St_RantC::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_St_RantC::CreatorFriendlyName#0",
+"source": "Steinman",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_St_RantC::FriendlyName#0",
+"source": "Limits of Imagination",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_St_RantD::Entry#0",
+"source": "When Picasso became bored of painting people, he started representing them as cubes and other abstract forms. The world called him a genius! I've spent my entire surgical career creating the same tired shapes, over and over again: the upturned nose, the cleft chin, the ample bosom. Wouldn't it be wonderful if I could do with a knife what that old Spaniard did with a brush?",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_St_RantD::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_St_RantD::CreatorFriendlyName#0",
+"source": "Steinman",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_St_RantD::FriendlyName#0",
+"source": "Surgery's Picasso",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_St_Symmetry::Entry#0",
+"source": "Today I had lunch with the Goddess. 'Steinman,' she said... 'I'm here to free you from the tyranny of the commonplace. I'm here to show you a new kind of beauty.' I asked her, 'What do you mean, goddess?' 'Symmetry, dear Steinman. It's time we did something about symmetry...'",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_St_Symmetry::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_St_Symmetry::CreatorFriendlyName#0",
+"source": "Steinman",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_St_Symmetry::FriendlyName#0",
+"source": "Symmetry",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_St_WhyTwo::Entry#0",
+"source": "Why do we have two eyes? Is there some law that says we must? Two arms, two legs, two ears, two breasts.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_St_WhyTwo::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_St_WhyTwo::CreatorFriendlyName#0",
+"source": "Steinman",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_St_WhyTwo::FriendlyName#0",
+"source": "Why Two?",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_Tn_KillGatherer::Entry#0",
+"source": "How can you do this thing? To a child? But there are other Little Ones who have need of your help...will you be as cruel to them?",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_Tn_KillGatherer::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_Tn_KillGatherer::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_Tn_KillGatherer::FriendlyName#0",
+"source": "How Can You Do This?",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_Tn_Properly::Entry#0",
+"source": "I was at German prison camp only of sixteen years old when I realize I have love for science. German doctor, he make experiment. Sometime, he make scientific error. I tell him of this error, and this make him angry. But then he asks, 'how can a child know such a thing?' I tell him, 'Sometimes, I just know.' He screams at me, 'Then why tell me?' 'Well,' I said, 'if you're going to do such things, at least you should do them properly.'",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_Tn_Properly::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_Tn_Properly::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_Tn_Properly::FriendlyName#0",
+"source": "Love For Science",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+}
+]

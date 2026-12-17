@@ -1,0 +1,2879 @@
+[
+{
+"key": "Gui.int::pause::Firelight#0",
+"source": "FMOD EX Sound System, Firelight Technologies",
+"file": "Gui.int",
+"name": "Firelight",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pause::Havok#0",
+"source": "Havok",
+"file": "Gui.int",
+"name": "Havok",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pause::rapan#0",
+"source": "Additional modeling by Rapan",
+"file": "Gui.int",
+"name": "rapan",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pause::ArtContractors#0",
+"source": "Art contractors",
+"file": "Gui.int",
+"name": "ArtContractors",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pause::MoCap#0",
+"source": "Motion Capture and Animation",
+"file": "Gui.int",
+"name": "MoCap",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pause::Animators4#0",
+"source": "Animators",
+"file": "Gui.int",
+"name": "Animators4",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pause::Tech4#0",
+"source": "Technician",
+"file": "Gui.int",
+"name": "Tech4",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pause::Producer4#0",
+"source": "Producer",
+"file": "Gui.int",
+"name": "Producer4",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pause::SThanks4#0",
+"source": "SPECIAL THANKS",
+"file": "Gui.int",
+"name": "SThanks4",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pause::Music#0",
+"source": "Music",
+"file": "Gui.int",
+"name": "Music",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pause::Conductor#0",
+"source": "Conductor",
+"file": "Gui.int",
+"name": "Conductor",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pause::AssistantToGary#0",
+"source": "Assistant To Gary Schyman",
+"file": "Gui.int",
+"name": "AssistantToGary",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pause::Orchestrations#0",
+"source": "Orchestrations",
+"file": "Gui.int",
+"name": "Orchestrations",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pause::OrcRecordingEngineer#0",
+"source": "Music Contractor and Copyist",
+"file": "Gui.int",
+"name": "OrcRecordingEngineer",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pause::Orchestra#0",
+"source": "Orchestra",
+"file": "Gui.int",
+"name": "Orchestra",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pause::SoloViolins#0",
+"source": "Solo Violin",
+"file": "Gui.int",
+"name": "SoloViolins",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pause::Violins#0",
+"source": "Violins",
+"file": "Gui.int",
+"name": "Violins",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pause::Cello#0",
+"source": "Cello",
+"file": "Gui.int",
+"name": "Cello",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pause::Piano#0",
+"source": "Piano",
+"file": "Gui.int",
+"name": "Piano",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pause::Horn#0",
+"source": "Horn",
+"file": "Gui.int",
+"name": "Horn",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pause::VOProduction#0",
+"source": "VO Production",
+"file": "Gui.int",
+"name": "VOProduction",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pause::TelseyandCo#0",
+"source": "Telsey and Co",
+"file": "Gui.int",
+"name": "TelseyandCo",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pause::popsound#0",
+"source": "POP Sound",
+"file": "Gui.int",
+"name": "popsound",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pause::Actors3#0",
+"source": "Actors",
+"file": "Gui.int",
+"name": "Actors3",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pause::foxstudios#0",
+"source": "Fox Studios",
+"file": "Gui.int",
+"name": "foxstudios",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pause::specialthanks5#0",
+"source": "Special Thanks ",
+"file": "Gui.int",
+"name": "specialthanks5",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pause::focusTestersIrr#0",
+"source": "Focus Testers (Boston)",
+"file": "Gui.int",
+"name": "focusTestersIrr",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pause::dedications#0",
+"source": "Dedications",
+"file": "Gui.int",
+"name": "dedications",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pause::FrontEndPressStart#0",
+"source": "Press START button",
+"file": "Gui.int",
+"name": "FrontEndPressStart",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pause::OnMedium#0",
+"source": "On MEDIUM Difficulty",
+"file": "Gui.int",
+"name": "OnMedium",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pause::OnHard#0",
+"source": "On HARD Difficulty",
+"file": "Gui.int",
+"name": "OnHard",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pause::OnSurvivor#0",
+"source": "On SURVIVOR Difficulty",
+"file": "Gui.int",
+"name": "OnSurvivor",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pause::OnEasy#0",
+"source": "On EASY Difficulty",
+"file": "Gui.int",
+"name": "OnEasy",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pause::DLCEndRestart#0",
+"source": "Restart",
+"file": "Gui.int",
+"name": "DLCEndRestart",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pause::DLCEndMapNameText#0",
+"source": "The 'I' In Team",
+"file": "Gui.int",
+"name": "DLCEndMapNameText",
+"kind": "quoted"
+},
+{
+"key": "Gui.int::pause::DLCEndCompleted#0",
+"source": "COMPLETED!",
+"file": "Gui.int",
+"name": "DLCEndCompleted",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pause::EndTime#0",
+"source": "Final Time:",
+"file": "Gui.int",
+"name": "EndTime",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pause::BestTime#0",
+"source": "Best Time:",
+"file": "Gui.int",
+"name": "BestTime",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pause::EndRoses#0",
+"source": "Roses Collected:",
+"file": "Gui.int",
+"name": "EndRoses",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pause::AwardTime#0",
+"source": "Award Time:",
+"file": "Gui.int",
+"name": "AwardTime",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pause::DLCEndFailed#0",
+"source": "FAILED!",
+"file": "Gui.int",
+"name": "DLCEndFailed",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pause::DLCTimeAtFailure#0",
+"source": "Final Time:",
+"file": "Gui.int",
+"name": "DLCTimeAtFailure",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::Level#0",
+"source": "EMPTY",
+"file": "Gui.int",
+"name": "Level",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::GathererText#0",
+"source": "Little Sisters In This Level",
+"file": "Gui.int",
+"name": "GathererText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::LoadSavedGameMessageText#0",
+"source": "Load saved game?\\rUnsaved progress will be lost.\\r",
+"file": "Gui.int",
+"name": "LoadSavedGameMessageText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::YesButtonText#0",
+"source": "YES",
+"file": "Gui.int",
+"name": "YesButtonText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::QuitToMainMessageText#0",
+"source": "Quit to main menu?",
+"file": "Gui.int",
+"name": "QuitToMainMessageText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::SaveCurrentGameMessageText#0",
+"source": "Save your current game before exiting?",
+"file": "Gui.int",
+"name": "SaveCurrentGameMessageText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::QuitToWindowsMessageText#0",
+"source": "Quit to Windows?",
+"file": "Gui.int",
+"name": "QuitToWindowsMessageText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::ChangeResolutionMessageText#0",
+"source": "Keep these changes?  Reverting in:",
+"file": "Gui.int",
+"name": "ChangeResolutionMessageText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::LoseChangesMessageText#0",
+"source": "Navigating away from this screen will cause you to lose your changes.\\rContinue?",
+"file": "Gui.int",
+"name": "LoseChangesMessageText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::MainScreenResume#0",
+"source": "RESUME",
+"file": "Gui.int",
+"name": "MainScreenResume",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::MainScreenSave#0",
+"source": "SAVE",
+"file": "Gui.int",
+"name": "MainScreenSave",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::MainScreenLoad#0",
+"source": "LOAD",
+"file": "Gui.int",
+"name": "MainScreenLoad",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::MainScreenOptions#0",
+"source": "OPTIONS",
+"file": "Gui.int",
+"name": "MainScreenOptions",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::MainScreenQuitToMain#0",
+"source": "QUIT TO MAIN MENU",
+"file": "Gui.int",
+"name": "MainScreenQuitToMain",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::MainScreenQuitToWindows#0",
+"source": "QUIT TO Windows",
+"file": "Gui.int",
+"name": "MainScreenQuitToWindows",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::QuitToMainConfirmText#0",
+"source": "Quit to the main menu?\\rUnsaved progress will be lost.\\r\\r",
+"file": "Gui.int",
+"name": "QuitToMainConfirmText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::ExitToWindowsConfirmText#0",
+"source": "Exit to Windows?\\rUnsaved progress will be lost.\\r",
+"file": "Gui.int",
+"name": "ExitToWindowsConfirmText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::SaveScreenBack#0",
+"source": "BACK",
+"file": "Gui.int",
+"name": "SaveScreenBack",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::DeleteSaveGameText#0",
+"source": "DELETE SAVE ",
+"file": "Gui.int",
+"name": "DeleteSaveGameText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::Header_Save#0",
+"source": "SAVE",
+"file": "Gui.int",
+"name": "Header_Save",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::DeleteSaveGameConfirmText#0",
+"source": "Delete Saved Game?\\r",
+"file": "Gui.int",
+"name": "DeleteSaveGameConfirmText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::OverwriteSaveGameConfirmText#0",
+"source": "Overwrite Saved Game?\\r",
+"file": "Gui.int",
+"name": "OverwriteSaveGameConfirmText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::LoadScreenBack#0",
+"source": "BACK",
+"file": "Gui.int",
+"name": "LoadScreenBack",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::Header_Load#0",
+"source": "LOAD",
+"file": "Gui.int",
+"name": "Header_Load",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::LoadSavedGameConfirmText#0",
+"source": "Load Saved Game?\\rUnsaved progress will be lost.\\r",
+"file": "Gui.int",
+"name": "LoadSavedGameConfirmText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::ChangeValue#0",
+"source": "CHANGE WEAPONS",
+"file": "Gui.int",
+"name": "ChangeValue",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::MenuOptionText#0",
+"source": "Accept Changes",
+"file": "Gui.int",
+"name": "MenuOptionText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::DiffWarning#0",
+"source": "WARNING - ADJUSTING DIFFICULTY AFFECTS ACHIEVEMENTS",
+"file": "Gui.int",
+"name": "DiffWarning",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::VSyncWarning#0",
+"source": "THIS CHANGE WILL NOT TAKE EFFECT UNTIL THE GAME IS RESTARTED",
+"file": "Gui.int",
+"name": "VSyncWarning",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::Header_Options#0",
+"source": "OPTIONS",
+"file": "Gui.int",
+"name": "Header_Options",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::OptionSelectBackButtonText#0",
+"source": "BACK",
+"file": "Gui.int",
+"name": "OptionSelectBackButtonText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::GraphicsOptions#0",
+"source": "Graphics Options",
+"file": "Gui.int",
+"name": "GraphicsOptions",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::CustomizeControls#0",
+"source": "CUSTOMIZE KEYS",
+"file": "Gui.int",
+"name": "CustomizeControls",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::AudioOptions#0",
+"source": "Audio Options",
+"file": "Gui.int",
+"name": "AudioOptions",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::GameplayOptions#0",
+"source": "Gameplay Options",
+"file": "Gui.int",
+"name": "GameplayOptions",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::Header_PCVideoOptions#0",
+"source": "OPTIONS",
+"file": "Gui.int",
+"name": "Header_PCVideoOptions",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::OffLabel_ON#0",
+"source": "OFF",
+"file": "Gui.int",
+"name": "OffLabel_ON",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::OffLabel_OFF#0",
+"source": "OFF",
+"file": "Gui.int",
+"name": "OffLabel_OFF",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::OffLabel_DISABLED#0",
+"source": "OFF",
+"file": "Gui.int",
+"name": "OffLabel_DISABLED",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::ApplyGraphicsChanges#0",
+"source": "APPLY",
+"file": "Gui.int",
+"name": "ApplyGraphicsChanges",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::CancelGraphicsChanges#0",
+"source": "DISCARD",
+"file": "Gui.int",
+"name": "CancelGraphicsChanges",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::AdjustBrightness#0",
+"source": "Adjust Brightness",
+"file": "Gui.int",
+"name": "AdjustBrightness",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::Header_StubOptions1#0",
+"source": "Graphics Options",
+"file": "Gui.int",
+"name": "Header_StubOptions1",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::ApplyControlChanges#0",
+"source": "APPLY",
+"file": "Gui.int",
+"name": "ApplyControlChanges",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::DiscardControlChanges#0",
+"source": "DISCARD",
+"file": "Gui.int",
+"name": "DiscardControlChanges",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::CustomizeKeys#0",
+"source": "VIEW CONTROLS",
+"file": "Gui.int",
+"name": "CustomizeKeys",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::Header_StubOptions2#0",
+"source": "CUSTOMIZE CONTROLS",
+"file": "Gui.int",
+"name": "Header_StubOptions2",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::ApplyAudioChanges#0",
+"source": "APPLY",
+"file": "Gui.int",
+"name": "ApplyAudioChanges",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::DiscardAudioChanges#0",
+"source": "DISCARD",
+"file": "Gui.int",
+"name": "DiscardAudioChanges",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::Header_StubOptions3#0",
+"source": "Audio Options",
+"file": "Gui.int",
+"name": "Header_StubOptions3",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::ApplyGameplayChanges#0",
+"source": "APPLY",
+"file": "Gui.int",
+"name": "ApplyGameplayChanges",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::DiscardGameplayChanges#0",
+"source": "DISCARD",
+"file": "Gui.int",
+"name": "DiscardGameplayChanges",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::Header_StubOptions4#0",
+"source": "EXTRAS",
+"file": "Gui.int",
+"name": "Header_StubOptions4",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::SaveKeyBindings#0",
+"source": "SAVE BINDINGS",
+"file": "Gui.int",
+"name": "SaveKeyBindings",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::DefaultKeyBindings#0",
+"source": "DEFAULT BINDINGS",
+"file": "Gui.int",
+"name": "DefaultKeyBindings",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::KeybindCommandText#0",
+"source": "Command",
+"file": "Gui.int",
+"name": "KeybindCommandText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::Keybind1Text#0",
+"source": "Keybind 1",
+"file": "Gui.int",
+"name": "Keybind1Text",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::Keybind2Text#0",
+"source": "Keybind 2",
+"file": "Gui.int",
+"name": "Keybind2Text",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::KeybindMovement#0",
+"source": "Movement",
+"file": "Gui.int",
+"name": "KeybindMovement",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::KeybindEquipment1#0",
+"source": "Equipment 1",
+"file": "Gui.int",
+"name": "KeybindEquipment1",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::KeybindEquipment2#0",
+"source": "Equipment 2",
+"file": "Gui.int",
+"name": "KeybindEquipment2",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::KeybindMisc#0",
+"source": "Misc",
+"file": "Gui.int",
+"name": "KeybindMisc",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::Header_StubOptions5#0",
+"source": "You can start a new game with your character data (weapons, inventory, research , etc.) carried over from your last completed game. These stats will activate when you reach the Medical Pavilion. You will be able to equip your Plasmids and Gene Tonics at the first available Gene Bank found in Neptune's Bounty.",
+"file": "Gui.int",
+"name": "Header_StubOptions5",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::MessageText#0",
+"source": "Message Box",
+"file": "Gui.int",
+"name": "MessageText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::Header_StubOptions6#0",
+"source": "STUB OPTIONS 6",
+"file": "Gui.int",
+"name": "Header_StubOptions6",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::Header_StubOptions7#0",
+"source": "STUB OPTIONS 7",
+"file": "Gui.int",
+"name": "Header_StubOptions7",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::Header_StubOptions8#0",
+"source": "STUB OPTIONS 8",
+"file": "Gui.int",
+"name": "Header_StubOptions8",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::Header_StubOptions9#0",
+"source": "STUB OPTIONS 9",
+"file": "Gui.int",
+"name": "Header_StubOptions9",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::Header_StubOptions10#0",
+"source": "Please select the saved game that contains the character data you wish to use. Only original game saved games after the Medical Pavilion are valid.",
+"file": "Gui.int",
+"name": "Header_StubOptions10",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::FrontEndNewGame#0",
+"source": "NEW GAME",
+"file": "Gui.int",
+"name": "FrontEndNewGame",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::FrontEndLoadGame#0",
+"source": "LOAD GAME",
+"file": "Gui.int",
+"name": "FrontEndLoadGame",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::FrontEndOptions#0",
+"source": "OPTIONS",
+"file": "Gui.int",
+"name": "FrontEndOptions",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::FrontEndCredits#0",
+"source": "CREDITS",
+"file": "Gui.int",
+"name": "FrontEndCredits",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::FrontEndQuit#0",
+"source": "EXIT",
+"file": "Gui.int",
+"name": "FrontEndQuit",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::FrontEndContinue#0",
+"source": "CONTINUE",
+"file": "Gui.int",
+"name": "FrontEndContinue",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::FrontEndMuseum#0",
+"source": "MUSEUM",
+"file": "Gui.int",
+"name": "FrontEndMuseum",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::FrontEndChallengeRoom#0",
+"source": "ADDITIONAL CONTENT",
+"file": "Gui.int",
+"name": "FrontEndChallengeRoom",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::FrontEndExtras#0",
+"source": "EXTRAS",
+"file": "Gui.int",
+"name": "FrontEndExtras",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::ConfirmExitToWindowsText#0",
+"source": "YES",
+"file": "Gui.int",
+"name": "ConfirmExitToWindowsText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::ExitToWindowsMainMenuConfirmText#0",
+"source": "Exit to Windows?\\r\\r",
+"file": "Gui.int",
+"name": "ExitToWindowsMainMenuConfirmText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::DifficultySelectBack#0",
+"source": "BACK",
+"file": "Gui.int",
+"name": "DifficultySelectBack",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::FrontEndEasy#0",
+"source": "Easy - You're new to shooters",
+"file": "Gui.int",
+"name": "FrontEndEasy",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::FrontEndNormal#0",
+"source": "Medium - You've played other shooters",
+"file": "Gui.int",
+"name": "FrontEndNormal",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::FrontEndHard#0",
+"source": "Hard - You've played a LOT of shooters",
+"file": "Gui.int",
+"name": "FrontEndHard",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::FrontEndExtreme#0",
+"source": "SURVIVOR - EVERY BULLET COUNTS",
+"file": "Gui.int",
+"name": "FrontEndExtreme",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::DiffSelect#0",
+"source": "Select A Difficulty",
+"file": "Gui.int",
+"name": "DiffSelect",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::BioshockName#0",
+"source": "BIOSHOCK",
+"file": "Gui.int",
+"name": "BioshockName",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::Header_Options3#0",
+"source": "Options",
+"file": "Gui.int",
+"name": "Header_Options3",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::StoryWriting#0",
+"source": "Story, Writing, and Creative Direction",
+"file": "Gui.int",
+"name": "StoryWriting",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::DirectorProduct#0",
+"source": "Director of Product Development",
+"file": "Gui.int",
+"name": "DirectorProduct",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::ProjectLead#0",
+"source": "Project Lead",
+"file": "Gui.int",
+"name": "ProjectLead",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::PCProducer#0",
+"source": "PC Producer",
+"file": "Gui.int",
+"name": "PCProducer",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::ArtTeam#0",
+"source": "Art Team",
+"file": "Gui.int",
+"name": "ArtTeam",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::ArtDirector#0",
+"source": "Art Director",
+"file": "Gui.int",
+"name": "ArtDirector",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::LeadAnimator#0",
+"source": "Lead Animator",
+"file": "Gui.int",
+"name": "LeadAnimator",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::ActingEnv#0",
+"source": "Acting Environment Leads",
+"file": "Gui.int",
+"name": "ActingEnv",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::PerfLead#0",
+"source": "Performance Lead",
+"file": "Gui.int",
+"name": "PerfLead",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::Animation#0",
+"source": "Animation",
+"file": "Gui.int",
+"name": "Animation",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::ConceptArt#0",
+"source": "Concept Art",
+"file": "Gui.int",
+"name": "ConceptArt",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::Effects#0",
+"source": "Effects Artist",
+"file": "Gui.int",
+"name": "Effects",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::LevelBuild#0",
+"source": "Level Builders",
+"file": "Gui.int",
+"name": "LevelBuild",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::Modelers#0",
+"source": "Modelers",
+"file": "Gui.int",
+"name": "Modelers",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::UIArt#0",
+"source": "UI Art",
+"file": "Gui.int",
+"name": "UIArt",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::AdditionalConcept#0",
+"source": "Additional Concept Art",
+"file": "Gui.int",
+"name": "AdditionalConcept",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::AdditionalEffects#0",
+"source": "Additional effects",
+"file": "Gui.int",
+"name": "AdditionalEffects",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::AdditionalAnimation#0",
+"source": "Additional Animation",
+"file": "Gui.int",
+"name": "AdditionalAnimation",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::AdditionalUI#0",
+"source": "Additional UI Support",
+"file": "Gui.int",
+"name": "AdditionalUI",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::PCSpecificArt#0",
+"source": "PC Specific Art",
+"file": "Gui.int",
+"name": "PCSpecificArt",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::AdditionalArt#0",
+"source": "Additional Art",
+"file": "Gui.int",
+"name": "AdditionalArt",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::DesignTeam#0",
+"source": "Design Team",
+"file": "Gui.int",
+"name": "DesignTeam",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::LeadDesigner#0",
+"source": "Lead Designer",
+"file": "Gui.int",
+"name": "LeadDesigner",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::LeadLevel#0",
+"source": "Lead Level Designer",
+"file": "Gui.int",
+"name": "LeadLevel",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::Designers#0",
+"source": "Designers",
+"file": "Gui.int",
+"name": "Designers",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::PCSpecificDesign#0",
+"source": "PC Specific Design",
+"file": "Gui.int",
+"name": "PCSpecificDesign",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::AddDesign#0",
+"source": "Additional Design",
+"file": "Gui.int",
+"name": "AddDesign",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::AddStory#0",
+"source": "Additional Story/Writing",
+"file": "Gui.int",
+"name": "AddStory",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::AddInGame#0",
+"source": "Additional Ingame Writing",
+"file": "Gui.int",
+"name": "AddInGame",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::ProgrammingTeam#0",
+"source": "Programming Team",
+"file": "Gui.int",
+"name": "ProgrammingTeam",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::LeadProgrammer#0",
+"source": "Lead Programmer",
+"file": "Gui.int",
+"name": "LeadProgrammer",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::TechDirector#0",
+"source": "Technical Director",
+"file": "Gui.int",
+"name": "TechDirector",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::AILead#0",
+"source": "AI Lead",
+"file": "Gui.int",
+"name": "AILead",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::PCLeadProgrammer#0",
+"source": "PC Lead Programmer",
+"file": "Gui.int",
+"name": "PCLeadProgrammer",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::PCProgrammingTeam#0",
+"source": "PC Programming Team",
+"file": "Gui.int",
+"name": "PCProgrammingTeam",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::AIAnimation#0",
+"source": "AI/Animation Programming",
+"file": "Gui.int",
+"name": "AIAnimation",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::AudioStream#0",
+"source": "Audio/Streaming Programming",
+"file": "Gui.int",
+"name": "AudioStream",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::Gameplay#0",
+"source": "Gameplay Progamming",
+"file": "Gui.int",
+"name": "Gameplay",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::GraphicsProg#0",
+"source": "Graphics Programming",
+"file": "Gui.int",
+"name": "GraphicsProg",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::UIProg#0",
+"source": "UI Programming",
+"file": "Gui.int",
+"name": "UIProg",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::PhysicsProg#0",
+"source": "Physics Programming",
+"file": "Gui.int",
+"name": "PhysicsProg",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::EngineDev#0",
+"source": "Engine Development Team",
+"file": "Gui.int",
+"name": "EngineDev",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::AddProg#0",
+"source": "Additional Programming",
+"file": "Gui.int",
+"name": "AddProg",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::ProductionTeam#0",
+"source": "Production Team",
+"file": "Gui.int",
+"name": "ProductionTeam",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::AssociateProducer#0",
+"source": "Associate Producer",
+"file": "Gui.int",
+"name": "AssociateProducer",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::APs#0",
+"source": "Assistant Producers",
+"file": "Gui.int",
+"name": "APs",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::ProdAssist#0",
+"source": "Production Assistant/Localization",
+"file": "Gui.int",
+"name": "ProdAssist",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::AdditionalProd#0",
+"source": "Additional Production Support",
+"file": "Gui.int",
+"name": "AdditionalProd",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::SoundTeam#0",
+"source": "Sound Team",
+"file": "Gui.int",
+"name": "SoundTeam",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::SoundDesigner#0",
+"source": "Sound Designer",
+"file": "Gui.int",
+"name": "SoundDesigner",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::SoundAssistants#0",
+"source": "Sound Assistants",
+"file": "Gui.int",
+"name": "SoundAssistants",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::AudioCon#0",
+"source": "Audio Consultant",
+"file": "Gui.int",
+"name": "AudioCon",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::QAIrr#0",
+"source": "Quality Assurance",
+"file": "Gui.int",
+"name": "QAIrr",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::QAMan#0",
+"source": "QA Manager",
+"file": "Gui.int",
+"name": "QAMan",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::AssistantLeads#0",
+"source": "Assistant Leads",
+"file": "Gui.int",
+"name": "AssistantLeads",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::Testers#0",
+"source": "Testers",
+"file": "Gui.int",
+"name": "Testers",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::AddTesting#0",
+"source": "Additional testing",
+"file": "Gui.int",
+"name": "AddTesting",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::OpsTeam#0",
+"source": "Operations Team",
+"file": "Gui.int",
+"name": "OpsTeam",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::OpsDir#0",
+"source": "Director of Operations",
+"file": "Gui.int",
+"name": "OpsDir",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::OpsDirAus#0",
+"source": "Director of Operations, Australia",
+"file": "Gui.int",
+"name": "OpsDirAus",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::ITManAus#0",
+"source": "IT Manager Australia",
+"file": "Gui.int",
+"name": "ITManAus",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::ITManBos#0",
+"source": "IT Manager Boston",
+"file": "Gui.int",
+"name": "ITManBos",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::ITAssts#0",
+"source": "IT Assistants",
+"file": "Gui.int",
+"name": "ITAssts",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::TeamSupp#0",
+"source": "Team Support",
+"file": "Gui.int",
+"name": "TeamSupp",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::HRManAus#0",
+"source": "HR Manager, Australia",
+"file": "Gui.int",
+"name": "HRManAus",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::OperationalSupport#0",
+"source": "Operational Support",
+"file": "Gui.int",
+"name": "OperationalSupport",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::OfficeMan#0",
+"source": "Office Manager, Australia",
+"file": "Gui.int",
+"name": "OfficeMan",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::Marketing#0",
+"source": "Marketing / PR Support Team",
+"file": "Gui.int",
+"name": "Marketing",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::FocusTestWrangler#0",
+"source": "Focus Test Wrangler",
+"file": "Gui.int",
+"name": "FocusTestWrangler",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::AddSupport#0",
+"source": "Additional Support",
+"file": "Gui.int",
+"name": "AddSupport",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::2kPublishing#0",
+"source": "2K Publishing",
+"file": "Gui.int",
+"name": "2kPublishing",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::President#0",
+"source": "President",
+"file": "Gui.int",
+"name": "President",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::VPProdDev#0",
+"source": "VP Product Development",
+"file": "Gui.int",
+"name": "VPProdDev",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::DevManager#0",
+"source": "Development Manager",
+"file": "Gui.int",
+"name": "DevManager",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::Producer#0",
+"source": "Producer",
+"file": "Gui.int",
+"name": "Producer",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::AssProducer#0",
+"source": "Associate Producer",
+"file": "Gui.int",
+"name": "AssProducer",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::LeadGameAnalyst#0",
+"source": "Lead Game Analyst",
+"file": "Gui.int",
+"name": "LeadGameAnalyst",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::Game Analysts#0",
+"source": "Game Analysts",
+"file": "Gui.int",
+"name": "Game Analysts",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::VP Marketing#0",
+"source": "VP Marketing",
+"file": "Gui.int",
+"name": "VP Marketing",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::Director of Marketing#0",
+"source": "Director of Marketing",
+"file": "Gui.int",
+"name": "Director of Marketing",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::SenProdMan#0",
+"source": "Senior Product Manager/Promotions",
+"file": "Gui.int",
+"name": "SenProdMan",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::AssProdMan#0",
+"source": "Associate Product Manager/Promotions",
+"file": "Gui.int",
+"name": "AssProdMan",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::MarketingCoo#0",
+"source": "Marketing Coordinator",
+"file": "Gui.int",
+"name": "MarketingCoo",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::DPR#0",
+"source": "Director of Public Relations",
+"file": "Gui.int",
+"name": "DPR",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::MediaSpecialist#0",
+"source": "Media Specialist",
+"file": "Gui.int",
+"name": "MediaSpecialist",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::ArtDirCS#0",
+"source": "Art Director, Creative Services",
+"file": "Gui.int",
+"name": "ArtDirCS",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::WebMan#0",
+"source": "Web Manager",
+"file": "Gui.int",
+"name": "WebMan",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::WebDesigner#0",
+"source": "Web Designer",
+"file": "Gui.int",
+"name": "WebDesigner",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::ComMan#0",
+"source": "Community Manager",
+"file": "Gui.int",
+"name": "ComMan",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::SeniorProdMan#0",
+"source": "Senior Production Manager",
+"file": "Gui.int",
+"name": "SeniorProdMan",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::ProdMan#0",
+"source": "Production Manager",
+"file": "Gui.int",
+"name": "ProdMan",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::DirOfOps#0",
+"source": "Director of Operations",
+"file": "Gui.int",
+"name": "DirOfOps",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::VIPSales#0",
+"source": "VP Sales & Licensing",
+"file": "Gui.int",
+"name": "VIPSales",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::SalesNLicence#0",
+"source": "Strategic Sales and Licensing Manager",
+"file": "Gui.int",
+"name": "SalesNLicence",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::QADirector#0",
+"source": "Quality Assurance Director ",
+"file": "Gui.int",
+"name": "QADirector",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::LeadTester#0",
+"source": "Lead Tester",
+"file": "Gui.int",
+"name": "LeadTester",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::Senior Tester#0",
+"source": "Senior Tester",
+"file": "Gui.int",
+"name": "Senior Tester",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::QATeam#0",
+"source": "Quality Assurance Team",
+"file": "Gui.int",
+"name": "QATeam",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::StandardsLead#0",
+"source": "Standards Lead",
+"file": "Gui.int",
+"name": "StandardsLead",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::StandardsSenior#0",
+"source": "Standards Senior",
+"file": "Gui.int",
+"name": "StandardsSenior",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::StandardsTeam#0",
+"source": "Standards Team",
+"file": "Gui.int",
+"name": "StandardsTeam",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::nightLead#0",
+"source": "Night Lead",
+"file": "Gui.int",
+"name": "nightLead",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::NightSeniorTester#0",
+"source": "Night Senior Tester",
+"file": "Gui.int",
+"name": "NightSeniorTester",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::2KInternational#0",
+"source": "2K International",
+"file": "Gui.int",
+"name": "2KInternational",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::GeneralManager#0",
+"source": "General Manager",
+"file": "Gui.int",
+"name": "GeneralManager",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::InternationalMarketingDirector#0",
+"source": "International Marketing Director",
+"file": "Gui.int",
+"name": "InternationalMarketingDirector",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::InternationalPR#0",
+"source": "International PR Director",
+"file": "Gui.int",
+"name": "InternationalPR",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::InternationalProductMan#0",
+"source": "International Product Manager",
+"file": "Gui.int",
+"name": "InternationalProductMan",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::InternationalPRMan#0",
+"source": "Licensing Director",
+"file": "Gui.int",
+"name": "InternationalPRMan",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::InternationalManAss#0",
+"source": "International Marketing Assistant",
+"file": "Gui.int",
+"name": "InternationalManAss",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::2KInternProductDev#0",
+"source": "2K International Product Development",
+"file": "Gui.int",
+"name": "2KInternProductDev",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::IDevelopmentManager#0",
+"source": "Development Manager",
+"file": "Gui.int",
+"name": "IDevelopmentManager",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::SenInterPro#0",
+"source": "Senior International Producer",
+"file": "Gui.int",
+"name": "SenInterPro",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::InterPro#0",
+"source": "International Producer",
+"file": "Gui.int",
+"name": "InterPro",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::LocMan#0",
+"source": "Localisation Manager",
+"file": "Gui.int",
+"name": "LocMan",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::ExLocTeam#0",
+"source": "External Localisation Teams",
+"file": "Gui.int",
+"name": "ExLocTeam",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::2KIntQA#0",
+"source": "2K International Quality Assurance",
+"file": "Gui.int",
+"name": "2KIntQA",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::QAManager#0",
+"source": "QA Manager",
+"file": "Gui.int",
+"name": "QAManager",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::FuncSuper#0",
+"source": "Functionality Supervisor",
+"file": "Gui.int",
+"name": "FuncSuper",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::LocalisationSupervisor#0",
+"source": "Localisation Supervisor",
+"file": "Gui.int",
+"name": "LocalisationSupervisor",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::MasteringEngineer#0",
+"source": "Mastering Engineer",
+"file": "Gui.int",
+"name": "MasteringEngineer",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::LeadQATechnician#0",
+"source": "Lead QA Technician",
+"file": "Gui.int",
+"name": "LeadQATechnician",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::FuncQATech#0",
+"source": "QA Technicians - Functionality",
+"file": "Gui.int",
+"name": "FuncQATech",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::LocProgLead#0",
+"source": "Localisation Project Lead",
+"file": "Gui.int",
+"name": "LocProgLead",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::QATechLocal#0",
+"source": "QA Technicians - Localisation",
+"file": "Gui.int",
+"name": "QATechLocal",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::IDesignTeam#0",
+"source": "Design Team",
+"file": "Gui.int",
+"name": "IDesignTeam",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::T2PubTeam#0",
+"source": "Take Two Publishing Team ",
+"file": "Gui.int",
+"name": "T2PubTeam",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::ThanksMarketing#0",
+"source": "Thanks to our Marketing Partners",
+"file": "Gui.int",
+"name": "ThanksMarketing",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::SpecialThanks#0",
+"source": "Special Thanks",
+"file": "Gui.int",
+"name": "SpecialThanks",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::Director#0",
+"source": "Director ",
+"file": "Gui.int",
+"name": "Director",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::LeadAnim#0",
+"source": "Lead Animation",
+"file": "Gui.int",
+"name": "LeadAnim",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::AnimatorsPW#0",
+"source": "Lead Textures",
+"file": "Gui.int",
+"name": "AnimatorsPW",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::Textures#0",
+"source": "Textures",
+"file": "Gui.int",
+"name": "Textures",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::LeadLight#0",
+"source": "Lead Lighting\\Render",
+"file": "Gui.int",
+"name": "LeadLight",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::LeadCompositing#0",
+"source": "Lead Compositing ",
+"file": "Gui.int",
+"name": "LeadCompositing",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::Compositing#0",
+"source": "Compositing",
+"file": "Gui.int",
+"name": "Compositing",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::Editor2#0",
+"source": "Editor",
+"file": "Gui.int",
+"name": "Editor2",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::Scheduling#0",
+"source": "Scheduling",
+"file": "Gui.int",
+"name": "Scheduling",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::ITManager#0",
+"source": "IT Manager",
+"file": "Gui.int",
+"name": "ITManager",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::ITSupport2#0",
+"source": "IT Support",
+"file": "Gui.int",
+"name": "ITSupport2",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::CEO3#0",
+"source": "CEO",
+"file": "Gui.int",
+"name": "CEO3",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::ShanghaiTeam#0",
+"source": "Shanghai Team",
+"file": "Gui.int",
+"name": "ShanghaiTeam",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::Producer3#0",
+"source": "Producer",
+"file": "Gui.int",
+"name": "Producer3",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::SLeadAnim#0",
+"source": "Lead Animator",
+"file": "Gui.int",
+"name": "SLeadAnim",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::SAnimator#0",
+"source": "Animator",
+"file": "Gui.int",
+"name": "SAnimator",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::SLeadArtist#0",
+"source": "Lead Artist",
+"file": "Gui.int",
+"name": "SLeadArtist",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::SArtist#0",
+"source": "Artist",
+"file": "Gui.int",
+"name": "SArtist",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::SGameDesigner#0",
+"source": "Game Designer",
+"file": "Gui.int",
+"name": "SGameDesigner",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::SProgrammer#0",
+"source": "Programmer",
+"file": "Gui.int",
+"name": "SProgrammer",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::SSupportingstaff#0",
+"source": "Supporting staff",
+"file": "Gui.int",
+"name": "SSupportingstaff",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::VenomTeam#0",
+"source": "Venom Team",
+"file": "Gui.int",
+"name": "VenomTeam",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::ExternalSupport#0",
+"source": "External Support",
+"file": "Gui.int",
+"name": "ExternalSupport",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::dSonic#0",
+"source": "Additional Sound By dSonic",
+"file": "Gui.int",
+"name": "dSonic",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::lamplighter#0",
+"source": "Additional character modeling by Lamplighter Studios",
+"file": "Gui.int",
+"name": "lamplighter",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::Bearcage#0",
+"source": "Bearcage",
+"file": "Gui.int",
+"name": "Bearcage",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::demiurge#0",
+"source": "Demiurge Studios, Inc.",
+"file": "Gui.int",
+"name": "demiurge",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::Epic#0",
+"source": "Epic ",
+"file": "Gui.int",
+"name": "Epic",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::Eyecandy#0",
+"source": "Additional character models and textures by EyeCandy Studios",
+"file": "Gui.int",
+"name": "Eyecandy",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::Firelight#0",
+"source": "FMOD EX Sound System, Firelight Technologies",
+"file": "Gui.int",
+"name": "Firelight",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::Havok#0",
+"source": "Havok",
+"file": "Gui.int",
+"name": "Havok",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::rapan#0",
+"source": "Additional modeling by Rapan",
+"file": "Gui.int",
+"name": "rapan",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::ArtContractors#0",
+"source": "Art contractors",
+"file": "Gui.int",
+"name": "ArtContractors",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::MoCap#0",
+"source": "Motion Capture and Animation",
+"file": "Gui.int",
+"name": "MoCap",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::Animators4#0",
+"source": "Animators",
+"file": "Gui.int",
+"name": "Animators4",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::Tech4#0",
+"source": "Technician",
+"file": "Gui.int",
+"name": "Tech4",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::Producer4#0",
+"source": "Producer",
+"file": "Gui.int",
+"name": "Producer4",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::SThanks4#0",
+"source": "SPECIAL THANKS",
+"file": "Gui.int",
+"name": "SThanks4",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::Music#0",
+"source": "Music",
+"file": "Gui.int",
+"name": "Music",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::Conductor#0",
+"source": "Conductor",
+"file": "Gui.int",
+"name": "Conductor",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::AssistantToGary#0",
+"source": "Assistant To Gary Schyman",
+"file": "Gui.int",
+"name": "AssistantToGary",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::Orchestrations#0",
+"source": "Orchestrations",
+"file": "Gui.int",
+"name": "Orchestrations",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::OrcRecordingEngineer#0",
+"source": "Music Contractor and Copyist",
+"file": "Gui.int",
+"name": "OrcRecordingEngineer",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::Orchestra#0",
+"source": "Orchestra",
+"file": "Gui.int",
+"name": "Orchestra",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::SoloViolins#0",
+"source": "Solo Violin",
+"file": "Gui.int",
+"name": "SoloViolins",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::Violins#0",
+"source": "Violins",
+"file": "Gui.int",
+"name": "Violins",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::Cello#0",
+"source": "Cello",
+"file": "Gui.int",
+"name": "Cello",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::Piano#0",
+"source": "Piano",
+"file": "Gui.int",
+"name": "Piano",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::Horn#0",
+"source": "Horn",
+"file": "Gui.int",
+"name": "Horn",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::VOProduction#0",
+"source": "VO Production",
+"file": "Gui.int",
+"name": "VOProduction",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::TelseyandCo#0",
+"source": "Telsey and Co",
+"file": "Gui.int",
+"name": "TelseyandCo",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::popsound#0",
+"source": "POP Sound",
+"file": "Gui.int",
+"name": "popsound",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::Actors3#0",
+"source": "Actors",
+"file": "Gui.int",
+"name": "Actors3",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::foxstudios#0",
+"source": "Fox Studios",
+"file": "Gui.int",
+"name": "foxstudios",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::specialthanks5#0",
+"source": "Special Thanks ",
+"file": "Gui.int",
+"name": "specialthanks5",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::focusTestersIrr#0",
+"source": "Focus Testers (Boston)",
+"file": "Gui.int",
+"name": "focusTestersIrr",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::dedications#0",
+"source": "Dedications",
+"file": "Gui.int",
+"name": "dedications",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::FrontEndPressStart#0",
+"source": "START GAME",
+"file": "Gui.int",
+"name": "FrontEndPressStart",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::FrontEndMovie1#0",
+"source": "Welcome To Rapture",
+"file": "Gui.int",
+"name": "FrontEndMovie1",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::FrontEndMovie2#0",
+"source": "Dr. Steinman",
+"file": "Gui.int",
+"name": "FrontEndMovie2",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::FrontEndMovie3#0",
+"source": "Sander Cohen",
+"file": "Gui.int",
+"name": "FrontEndMovie3",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::FrontEndMovie4#0",
+"source": "BioShock 2 Teaser Trailer (Unlocked)",
+"file": "Gui.int",
+"name": "FrontEndMovie4",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::FrontEndNewGamePlus#0",
+"source": "NEW GAME PLUS",
+"file": "Gui.int",
+"name": "FrontEndNewGamePlus",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::NewGamePlusNotAwarded#0",
+"source": "(Achievements are not awarded in this mode.)\\r",
+"file": "Gui.int",
+"name": "NewGamePlusNotAwarded",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::NewGamePlusNotUnlocked#0",
+"source": "(You must complete the final level to enable this feature!)\\r",
+"file": "Gui.int",
+"name": "NewGamePlusNotUnlocked",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::FrontEndChallengeRoomOne#0",
+"source": "Worlds of Hurt",
+"file": "Gui.int",
+"name": "FrontEndChallengeRoomOne",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::FrontEndChallengeRoomTwo#0",
+"source": "The 'I' in Team",
+"file": "Gui.int",
+"name": "FrontEndChallengeRoomTwo",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::FrontEndChallengeRoomThree#0",
+"source": "A Shocking Turn of Events",
+"file": "Gui.int",
+"name": "FrontEndChallengeRoomThree",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::ChallengeRoomSelect#0",
+"source": "Additional Content",
+"file": "Gui.int",
+"name": "ChallengeRoomSelect",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::DecoyText#0",
+"source": "With no weapons and no damage-dealing plasmids, find a way to defeat the Big Daddy and rescue the Little Sister.",
+"file": "Gui.int",
+"name": "DecoyText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::ElectricText#0",
+"source": "Save a Little Sister trapped at the top of a malfunctioning Ferris wheel.",
+"file": "Gui.int",
+"name": "ElectricText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::CombatText#0",
+"source": "To save the Little Sister, choose from a wide variety of tools, weapons and strategies in a set of combat arenas.",
+"file": "Gui.int",
+"name": "CombatText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::DLCWelcome2#0",
+"source": "Please note that while this is a BioShock product, it is NOT meant to extend the BioShock story, or connect to the narrative events of the main game. This is a separate product, intended to be enjoyed on its own merits. We do recommend that you play BioShock first, to gain familiarity with the game's interface and systems.\\r\\rThese challenges require a mixture of puzzle solving, exploration, combat and experimentation. Each provides a different kind of experience. We hope you enjoy them!\\r\\r- The BioShock Challenge Room Team\\r\\r\\r",
+"file": "Gui.int",
+"name": "DLCWelcome2",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::GenericPressAnyKey#0",
+"source": "Press Any Key",
+"file": "Gui.int",
+"name": "GenericPressAnyKey",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::DLCWelcome1#0",
+"source": "Welcome to the BioShock Challenge Rooms!\\r",
+"file": "Gui.int",
+"name": "DLCWelcome1",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::OnMedium#0",
+"source": "On MEDIUM Difficulty",
+"file": "Gui.int",
+"name": "OnMedium",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::OnHard#0",
+"source": "On HARD Difficulty",
+"file": "Gui.int",
+"name": "OnHard",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::OnSurvivor#0",
+"source": "On SURVIVOR Difficulty",
+"file": "Gui.int",
+"name": "OnSurvivor",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::OnEasy#0",
+"source": "On EASY Difficulty",
+"file": "Gui.int",
+"name": "OnEasy",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::DLCEndRestart#0",
+"source": "Restart",
+"file": "Gui.int",
+"name": "DLCEndRestart",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::DLCEndMapNameText#0",
+"source": "The 'I' In Team",
+"file": "Gui.int",
+"name": "DLCEndMapNameText",
+"kind": "quoted"
+},
+{
+"key": "Gui.int::pausePC::DLCEndCompleted#0",
+"source": "COMPLETED!",
+"file": "Gui.int",
+"name": "DLCEndCompleted",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::EndTime#0",
+"source": "Final Time:",
+"file": "Gui.int",
+"name": "EndTime",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::BestTime#0",
+"source": "Best Time:",
+"file": "Gui.int",
+"name": "BestTime",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::EndRoses#0",
+"source": "Roses Collected:",
+"file": "Gui.int",
+"name": "EndRoses",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::AwardTime#0",
+"source": "Award Time:",
+"file": "Gui.int",
+"name": "AwardTime",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::InGameLoadScreenBack#0",
+"source": "BACK",
+"file": "Gui.int",
+"name": "InGameLoadScreenBack",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::DLCEndFailed#0",
+"source": "FAILED!",
+"file": "Gui.int",
+"name": "DLCEndFailed",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::DLCTimeAtFailure#0",
+"source": "Final Time:",
+"file": "Gui.int",
+"name": "DLCTimeAtFailure",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::NewGamePlusNotAwardedORBIS#0",
+"source": "(Trophies are not awarded in this mode.)\\r",
+"file": "Gui.int",
+"name": "NewGamePlusNotAwardedORBIS",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::xboxone_selectprofile#0",
+"source": "Change Profile",
+"file": "Gui.int",
+"name": "xboxone_selectprofile",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::xboxone_openhelpmenu#0",
+"source": "Open Help",
+"file": "Gui.int",
+"name": "xboxone_openhelpmenu",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::StillInstallingHeader#0",
+"source": "Content Is Installing",
+"file": "Gui.int",
+"name": "StillInstallingHeader",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::StillInstallingMessage#0",
+"source": "This content will be available to play once installation is complete.\\r\\rPlease explore other available content from the Main Menu.",
+"file": "Gui.int",
+"name": "StillInstallingMessage",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::FrontEndSelect#0",
+"source": "SELECT",
+"file": "Gui.int",
+"name": "FrontEndSelect",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::CreditsPlasticWax#0",
+"source": "Plastic Wax",
+"file": "Gui.int",
+"name": "CreditsPlasticWax",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::GenericPressAnyKey_Console#0",
+"source": "Press",
+"file": "Gui.int",
+"name": "GenericPressAnyKey_Console",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::DiffWarningORBIS#0",
+"source": "WARNING - ADJUSTING DIFFICULTY AFFECTS TROPHIES",
+"file": "Gui.int",
+"name": "DiffWarningORBIS",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::GenericPressEnter#0",
+"source": "Press Enter",
+"file": "Gui.int",
+"name": "GenericPressEnter",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::ConfirmRestartChallengeRoom#0",
+"source": "Restart the current challenge room?\\rUnsaved progress will be lost.\\r",
+"file": "Gui.int",
+"name": "ConfirmRestartChallengeRoom",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::DiffWarningPC#0",
+"source": "WARNING - ADJUSTING DIFFICULTY AFFECTS ACHIEVEMENTS",
+"file": "Gui.int",
+"name": "DiffWarningPC",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::NewGamePlusNotAwardedPC#0",
+"source": "(Achievements are not awarded in this mode.)",
+"file": "Gui.int",
+"name": "NewGamePlusNotAwardedPC",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::NotLoggedInText#0",
+"source": "Not Signed In",
+"file": "Gui.int",
+"name": "NotLoggedInText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::DeadText#0",
+"source": "YOU HAVE DIED",
+"file": "Gui.int",
+"name": "DeadText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::ReloadSaveText#0",
+"source": "Load Last Saved Game",
+"file": "Gui.int",
+"name": "ReloadSaveText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::MainMenuText#0",
+"source": "Return To Main Menu\\r",
+"file": "Gui.int",
+"name": "MainMenuText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::DeveloperFilm#0",
+"source": "Director's Commentary",
+"file": "Gui.int",
+"name": "DeveloperFilm",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::TheLighthouse#0",
+"source": "The Lighthouse",
+"file": "Gui.int",
+"name": "TheLighthouse",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::WelcomeToRapture#0",
+"source": "Welcome To Rapture",
+"file": "Gui.int",
+"name": "WelcomeToRapture",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::MedicalPavilion#0",
+"source": "Medical Pavilion",
+"file": "Gui.int",
+"name": "MedicalPavilion",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::NeptunesBounty#0",
+"source": "Neptune's Bounty",
+"file": "Gui.int",
+"name": "NeptunesBounty",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::SmugglersHideout#0",
+"source": "Smuggler's Hideout",
+"file": "Gui.int",
+"name": "SmugglersHideout",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::Arcadia#0",
+"source": "Arcadia",
+"file": "Gui.int",
+"name": "Arcadia",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::FarmersMarket#0",
+"source": "Farmer's Market",
+"file": "Gui.int",
+"name": "FarmersMarket",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::FortFrolic#0",
+"source": "Fort Frolic",
+"file": "Gui.int",
+"name": "FortFrolic",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::Hephaestus#0",
+"source": "Hephaestus",
+"file": "Gui.int",
+"name": "Hephaestus",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::RaptureCentralControl#0",
+"source": "Rapture Central Control",
+"file": "Gui.int",
+"name": "RaptureCentralControl",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::OlympusHeights#0",
+"source": "Olympus Heights",
+"file": "Gui.int",
+"name": "OlympusHeights",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::ApolloSquare#0",
+"source": "Apollo Sqaure",
+"file": "Gui.int",
+"name": "ApolloSquare",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::PointPrometheus#0",
+"source": "Point Prometheus",
+"file": "Gui.int",
+"name": "PointPrometheus",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::ProvingGrounds#0",
+"source": "Proving Grounds",
+"file": "Gui.int",
+"name": "ProvingGrounds",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::Fontaine#0",
+"source": "Fontaine",
+"file": "Gui.int",
+"name": "Fontaine",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::FrontEndPlayFilm#0",
+"source": "Play Film",
+"file": "Gui.int",
+"name": "FrontEndPlayFilm",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::GoldenFilmHeader#0",
+"source": "GOLDEN FILM REELS",
+"file": "Gui.int",
+"name": "GoldenFilmHeader",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::GoldenFilmBody#0",
+"source": "You’ve unlocked an episode of the Director’s Commentary.\\n\\nPlay it now or view it later from the MAIN MENU.\\n\\nSPOILER WARNING: The commentary contains in-depth discussion of plot details, including the ending. First-time players may wish to complete the game before viewing.",
+"file": "Gui.int",
+"name": "GoldenFilmBody",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::MouseOverLocked#0",
+"source": "You have not yet unlocked this Golden Reel. You can find it in ",
+"file": "Gui.int",
+"name": "MouseOverLocked",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::MouseOverNoneUnlocked#0",
+"source": "You have not yet unlocked any Golden Reels.",
+"file": "Gui.int",
+"name": "MouseOverNoneUnlocked",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::BehindThePitch#0",
+"source": "Behind the Pitch ",
+"file": "Gui.int",
+"name": "BehindThePitch",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::MakingRaptureReal#0",
+"source": "Making Rapture Real",
+"file": "Gui.int",
+"name": "MakingRaptureReal",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::TheDeeperShooter#0",
+"source": "The Deeper Shooter",
+"file": "Gui.int",
+"name": "TheDeeperShooter",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::TheCreativeProcess#0",
+"source": "The Creative Process",
+"file": "Gui.int",
+"name": "TheCreativeProcess",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::CommunityTheatre#0",
+"source": "Community Theatre",
+"file": "Gui.int",
+"name": "CommunityTheatre",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::RealityCheck#0",
+"source": "Reality Check",
+"file": "Gui.int",
+"name": "RealityCheck",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::AWorldOfThemes#0",
+"source": "A World of Themes",
+"file": "Gui.int",
+"name": "AWorldOfThemes",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::RapturesDenizens#0",
+"source": "Rapture’s Denizens",
+"file": "Gui.int",
+"name": "RapturesDenizens",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::QuestionsOfMorality#0",
+"source": "Questions of Morality",
+"file": "Gui.int",
+"name": "QuestionsOfMorality",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::Excelsior#0",
+"source": "Excelsior",
+"file": "Gui.int",
+"name": "Excelsior",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::GoldenFilmInstallingHeader#0",
+"source": "GOLDEN FILM REELS\\nCONTENT IS INSTALLING",
+"file": "Gui.int",
+"name": "GoldenFilmInstallingHeader",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::GoldenFilmInstallingBody#0",
+"source": "You've unlocked an episode of the Director's Commentary.\\n\\nThis content will be available to play from the MAIN MENU once installation is complete.\\n\\nSPOILER WARNING: The commentary contains in-depth discussion of plot details, including the ending. First-time players may wish to complete the game before viewing.",
+"file": "Gui.int",
+"name": "GoldenFilmInstallingBody",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::StateConnecting#0",
+"source": "CONNECTING",
+"file": "Gui.int",
+"name": "StateConnecting",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::StateOffline#0",
+"source": "OFFLINE",
+"file": "Gui.int",
+"name": "StateOffline",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::StateLinked#0",
+"source": "LINKED",
+"file": "Gui.int",
+"name": "StateLinked",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::StateNotLinked#0",
+"source": "<img src=Button_Y>NOT LINKED",
+"file": "Gui.int",
+"name": "StateNotLinked",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::StateRetryLink#0",
+"source": "<img src=Button_Y>RETRY",
+"file": "Gui.int",
+"name": "StateRetryLink",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::2KAccount#0",
+"source": "2K ACCOUNT",
+"file": "Gui.int",
+"name": "2KAccount",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::ConErrorTitle#0",
+"source": "CONNECTION ERROR",
+"file": "Gui.int",
+"name": "ConErrorTitle",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::ConErrorBody#0",
+"source": "A connection to 2K could not be established. Please connect to the internet and try again. If you are connected to the internet and are still experiencing continued difficulties, please contact 2K Support at support.2k.com.",
+"file": "Gui.int",
+"name": "ConErrorBody",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::UnxErrorTitle#0",
+"source": "UNEXPECTED ERROR",
+"file": "Gui.int",
+"name": "UnxErrorTitle",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::UnxErrorBody#0",
+"source": "We have encountered an unexpected error. Please try again later. If you continue to experience issues, please contact 2K Support at support.2k.com.",
+"file": "Gui.int",
+"name": "UnxErrorBody",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::TryAgainTitle#0",
+"source": "TRY AGAIN",
+"file": "Gui.int",
+"name": "TryAgainTitle",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::ButtonBack#0",
+"source": "BACK",
+"file": "Gui.int",
+"name": "ButtonBack",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::pausePC::ButtonCancel#0",
+"source": "CANCEL",
+"file": "Gui.int",
+"name": "ButtonCancel",
+"kind": "unquoted"
+}
+]

@@ -1,0 +1,25 @@
+; Lines heard in AddContent3.bik (track 0), found by matching the game recordings. Burn it like plane_subs.ass.
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: s,Alexandria-BSAR,48,&H00C8EBE6,&H00C8EBE6,&H00000000,&H60000000,0,0,0,0,100,100,0,0,1,2.6,1,2,60,60,56,-1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.80,0:00:06.40,s,,0,0,0,,{\fad(80,80)}أطلس، رايان، أطلس، رايان، دا دا دا...
+Dialogue: 0,0:00:06.90,0:00:08.90,s,,0,0,0,,{\fad(80,80)}دعهما يتشاجران.
+Dialogue: 0,0:00:09.00,0:00:11.90,s,,0,0,0,,{\fad(80,80)}أما الفنان، نعم،
+Dialogue: 0,0:00:12.00,0:00:15.80,s,,0,0,0,,{\fad(80,80)}الفنان يعرف أن هناك أرضاً أخصب ليحرثها...
+Dialogue: 0,0:00:16.40,0:00:18.10,s,,0,0,0,,{\fad(80,80)}حين أصير تراباً،
+Dialogue: 0,0:00:18.20,0:00:20.80,s,,0,0,0,,{\fad(80,80)}سيشيرون إلى هذه!
+Dialogue: 0,0:00:21.30,0:00:23.50,s,,0,0,0,,{\fad(80,80)}تحفتي.
+Dialogue: 0,0:00:24.30,0:00:26.10,s,,0,0,0,,{\fad(80,80)}تفضّل،
+Dialogue: 0,0:00:26.40,0:00:28.00,s,,0,0,0,,{\fad(80,80)}لا تخف،
+Dialogue: 0,0:00:28.10,0:00:29.60,s,,0,0,0,,{\fad(80,80)}المسها...
+Dialogue: 0,0:00:30.20,0:00:31.60,s,,0,0,0,,{\fad(80,80)}ما هذه النظرة؟
+Dialogue: 0,0:00:31.70,0:00:33.80,s,,0,0,0,,{\fad(80,80)}لا يعجبك، أليس كذلك؟
+Dialogue: 0,0:00:34.00,0:00:37.10,s,,0,0,0,,{\fad(80,80)}لا أحتاج أن يحكم عليّ أحد... لا أنت ولا غيرك...
+Dialogue: 0,0:00:37.20,0:00:40.40,s,,0,0,0,,{\fad(80,80)}اللعنة عليك! اللعنة على كل المشككين اللعينين!
+Dialogue: 0,0:00:40.50,0:00:44.20,s,,0,0,0,,{\fad(80,80)}أنا ساندر كوهين، بحق الجحيم!

@@ -1,0 +1,422 @@
+[
+{
+"key": "ShockDesignerClasses.int::ResearchCameraAndFilm::FriendlyName#0",
+"source": "Camera",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ResearchCameraPickup::FriendlyName#0",
+"source": "Research Camera",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ResearchCameraPickupItem::FriendlyName#0",
+"source": "Camera",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ResiSewerGateButton::FriendlyName#0",
+"source": "Sewer Gate Control",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ResiSewerGateButton::UseVerbText#0",
+"source": "OPEN GATE",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::RubberHoseComponent::FriendlyName#0",
+"source": "Rubber Hose",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_BetterOrWorse::Entry#0",
+"source": "I really wound you up with that wife and child bit...Oh, me poor Moira...Ay, me wee baby Patrick. Maybe one day I'll get me a real family...they play well with the suckers.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_BetterOrWorse::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_BetterOrWorse::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_BetterOrWorse::FriendlyName#0",
+"source": "Moira and Patrick",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Final1a::Entry#0",
+"source": "I remember when me and the Kraut put you in that sub. You were no more than two. You were my ace in the hole, but you were also the closest thing I ever had to a son. And that's why this hurts. Betrayal, kid. Life ain't strictly business. ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Final1a::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Final1a::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Final1a::FriendlyName#0",
+"source": "Ain't Strictly Business",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Final2a::Entry#0",
+"source": "I had you built! I sent you top side! I called you back, showed you what you was, what you was capable of! Even that life you thought you had, that was something I dreamed up and had tattooed inside your head. Now, if you don't call that family, I don't know what is. And now-",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Final2a::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Final2a::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Final2a::FriendlyName#0",
+"source": "NEEDS FRIENDLY NAME!",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Flee0a::Entry#0",
+"source": "You're playing a bad hand, kid! You're just too spliced to smell it! Roll on back to Mother Goose now, or everything's gonna go busto!",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Flee0a::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Flee0a::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Flee0a::FriendlyName#0",
+"source": "Playing A Bad Hand",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_GauntletTaunt1a::Entry#0",
+"source": "All right, all right, you looking to slug it out? I'm game. But I've got all the Adam in the city, pal. And now, I'm jake to take her out for a spin... ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_GauntletTaunt1a::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_GauntletTaunt1a::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_GauntletTaunt1a::FriendlyName#0",
+"source": "Take Her Out For A Spin",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_GauntletTaunt2a::Entry#0",
+"source": "(exhilarated) Don't know what I was thinking...never spliced up once the whole time I was down here in this aquarium...figured it was bad to mix business with pleasure, but, whew!!! Forget all the nose candy and floor polish I've been wasting time with- This stuff is the mother's milk...",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_GauntletTaunt2a::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_GauntletTaunt2a::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_GauntletTaunt2a::FriendlyName#0",
+"source": "The Mother's Milk",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_GauntletTaunt3a::Entry#0",
+"source": "-Hah! That might be plenty for the working scrubs and the pencil-pushers, but I need more, more...I want to splice 'til there ain't nothing left to splice with!",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_GauntletTaunt3a::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_GauntletTaunt3a::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_GauntletTaunt3a::FriendlyName#0",
+"source": "Need More",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_HelmetsHere::Entry#0",
+"source": "I'd turn tail if I were you, kid. Ain't nothin' here for you but tears.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_HelmetsHere::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_HelmetsHere::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_HelmetsHere::FriendlyName#0",
+"source": "Nothing But Tears",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_LongRoad::Entry#0",
+"source": "That's it, kid. It's been a long road. You don't even remember most of it. Put you on a sub when you were just a sprout. ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_LongRoad::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_LongRoad::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_LongRoad::FriendlyName#0",
+"source": "A Long Road",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Taunt10a::Entry#0",
+"source": "You know, you should be THANKING me! I brought you here! I showed you who you are! Nobody never told you nothing but lies till I come along!",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Taunt10a::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Taunt10a::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Taunt10a::FriendlyName#0",
+"source": "You Should Thank Me",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Taunt1a::Entry#0",
+"source": "Shame things turned out this way, kid. You and me coulda run the table in this place. Now there's nothing left for you but a long cold nothing.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Taunt1a::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Taunt1a::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Taunt1a::FriendlyName#0",
+"source": "Coulda Run The Table",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Taunt2a::Entry#0",
+"source": "Look around you, kid. You think two-bit heroics count for a fig in this pit? You're staring down the puke stain of Ryan's busted dream. You think there's something worth saving down here? Then you deserve to gargle with the rest of these scrubs.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Taunt2a::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Taunt2a::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Taunt2a::FriendlyName#0",
+"source": "Ryan's Busted Dream",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Taunt3a::Entry#0",
+"source": "Has Mother Goose really got her hooks into you. You can knock Ryan all you want, but the old man was bingo on one point of fact: you won't even walk till somebody says 'go'!",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Taunt3a::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Taunt3a::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Taunt3a::FriendlyName#0",
+"source": "Hooks In You",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Taunt4a::Entry#0",
+"source": "You think turning yourself into one of those tin men is a two-way street? The Kraut's holding auditions for the Frankenstein parade and you're first in line!",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Taunt4a::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+}
+]

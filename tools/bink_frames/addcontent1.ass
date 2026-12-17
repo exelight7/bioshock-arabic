@@ -1,0 +1,12 @@
+; Lines heard in AddContent1.bik (track 0), found by matching the game recordings. Burn it like plane_subs.ass.
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: s,Alexandria-BSAR,48,&H00C8EBE6,&H00C8EBE6,&H00000000,&H60000000,0,0,0,0,100,100,0,0,1,2.6,1,2,60,60,56,-1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:39.50,0:00:41.90,s,,0,0,0,,{\fad(80,80)}ها قد أثرتَ هياج قفص القرود.
+Dialogue: 0,0:00:42.00,0:00:43.60,s,,0,0,0,,{\fad(80,80)}ها هم قادمون.

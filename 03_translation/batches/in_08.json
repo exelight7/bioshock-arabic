@@ -1,0 +1,2879 @@
+[
+{
+"key": "ShockDesignerClasses.int::AnimatedSlotMachine::UseVerbText#0",
+"source": "GAMBLE (10 Dollars)",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::AntipersonnelBulletFormula::Entry#0",
+"source": "This is the formula for antipersonnel bullets.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::AntipersonnelBulletFormula::FriendlyName#0",
+"source": "Antipersonnel Bullet Formula",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::AntipersonnelBulletFormulaDLC::Entry#0",
+"source": "This is the formula for antipersonnel bullets.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::AntipersonnelBulletFormulaDLC::FriendlyName#0",
+"source": "Antipersonnel Bullet Formula",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ApiarySmokeSwitch::FriendlyName#0",
+"source": "Smoker Control",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ArcSealDoorSwitch::FriendlyName#0",
+"source": "Lab Access Seal",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ArmorPiercingMachineGunBulletFormula::Entry#0",
+"source": "This is the formula for standard machine gun bullet.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ArmorPiercingMachineGunBulletFormula::FriendlyName#0",
+"source": "Standard Machine gun Bullet Formula",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ArmorPiercingMachineGunBulletFormulaDLC::Entry#0",
+"source": "This is the formula for standard machine gun bullet.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ArmorPiercingMachineGunBulletFormulaDLC::FriendlyName#0",
+"source": "Standard Machine gun Bullet Formula",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ArmoredBodyTwo::FlavorDescription#0",
+"source": "When the bullets and blows are blasting away, you need all the protection you can get. Armored Shell Two provides more protection than our competitor!",
+"file": "ShockDesignerClasses.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ArmoredBodyTwo::Description#0",
+"source": "Greatly reduces all physical damage.",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ArmoredBodyTwo::FriendlyName#0",
+"source": "Armored Shell 2",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::AsbestosBodyTwo::Description#0",
+"source": "Reduces heat damage by 30% and returns 50% of the damage prevented as EVE.\\n\\nCan't take the heat?  Stay in the kitchen, and splice Improved Heat Sink instead!  Burns will soon be a thing of the past when you've got Improved Heat Sink installed!",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::AsbestosBodyTwo::FriendlyName#0",
+"source": "Heat Sink v.2",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::AshPile::FriendlyName#0",
+"source": "Cremains",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::AutoHackFormula::Entry#0",
+"source": "This is the formula for auto-hack devices.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::AutoHackFormula::FriendlyName#0",
+"source": "Auto-Hack Tool Formula",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::AutoHackFormulaDLC::Entry#0",
+"source": "This is the formula for auto-hack devices.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::AutoHackFormulaDLC::FriendlyName#0",
+"source": "Auto-Hack Tool Formula",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Balloons::FriendlyName#0",
+"source": "Television",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::BandagesPickup::UseVerbText#0",
+"source": "Apply",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Bathroom_tub::FriendlyName#0",
+"source": "Bathtub",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::BathysphereSwitch::FriendlyName#0",
+"source": "Bathysphere Lever",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::BathysphereSwitch::UseVerbText#0",
+"source": "PULL",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::BatteryComponent::FriendlyName#0",
+"source": "Battery",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Beer::Description#0",
+"source": "A bottle of beer will restore a small amount of Health, but drain a small amount of EVE.",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Beer::FriendlyName#0",
+"source": "Old Harbinger Beer",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::BeerPickup::UseVerbText#0",
+"source": "Drink",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::BerserkRageNonBallisticAbility::FriendlyName#0",
+"source": "Enrage!",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::BerserkRagePlasmidFormula::Entry#0",
+"source": "This is the formula for the Bloodlust plasmid.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::BerserkRagePlasmidFormula::Entry#1",
+"source": "This is the formula for the Berserk Rage plasmid.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::BerserkRagePlasmidFormula::FriendlyName#0",
+"source": "Berserk Rage Plasmid Formula",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::BioAmmoPoolBoostThree::Description#0",
+"source": "Your maximum EVE is increased by 20.\\n\\nDo you often find yourself running low on EVE?  Now you can do something about it!  Increase your body's natural capacity for EVE with our new EVE-Up! plasmid, and always have something left in the tank.",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::BioAmmoPoolBoostThree::FriendlyName#0",
+"source": "EVE-Up! v.3",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::BioAmmoPoolBoostTwo::Description#0",
+"source": "Your maximum EVE is increased by 12.\\n\\nDo you often find yourself running low on EVE?  Now you can do something about it!  Increase your body's natural capacity for EVE with our new EVE-Up! plasmid, and always have something left in the tank.",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::BioAmmoPoolBoostTwo::FriendlyName#0",
+"source": "EVE-Up! v.2",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::BioWeaponPickup::FriendlyName#0",
+"source": "Experimental BioWeapon",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::BioWeaponPickupItem::FriendlyName#0",
+"source": "Experimental BioWeapon",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::BloodlustPlasmidFormula::Entry#0",
+"source": "This is the formula for the Bloodlust plasmid.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::BloodlustPlasmidFormula::FriendlyName#0",
+"source": "Bloodlust Plasmid Formula",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::BoozeHoundPlasmidFormula::Entry#0",
+"source": "This is the formula for the Booze Hound plasmid.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::BoozeHoundPlasmidFormula::FriendlyName#0",
+"source": "Booze Hound Plasmid Formula",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::BrandyPickup::UseVerbText#0",
+"source": "Drink",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::BrassTubeComponent::FriendlyName#0",
+"source": "Brass Tube",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::BrokenVendingMachine::FriendlyName#0",
+"source": "A Broken Vending Machine",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Cabinet::FriendlyName#0",
+"source": "File Cabinet",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Cabinet2::FriendlyName#0",
+"source": "File cabinet",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::CabinetA::FriendlyName#0",
+"source": "Cabinet",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::CabinetA::Container5.EmptyString#0",
+"source": "Empty",
+"file": "ShockDesignerClasses.int",
+"name": "Container5.EmptyString",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::CabinetA::Container5.SearchedString#0",
+"source": "Searched",
+"file": "ShockDesignerClasses.int",
+"name": "Container5.SearchedString",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::CabinetB::FriendlyName#0",
+"source": "Cabinet",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::CashRegister::FriendlyName#0",
+"source": "Register",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::CentralControlSwitch::FriendlyName#0",
+"source": "Circuit Breaker",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ChameleonBloodPlasmidFormula::Entry#0",
+"source": "This is the formula for the Organic Camouflage plasmid.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ChameleonBloodPlasmidFormula::FriendlyName#0",
+"source": "Organic Camouflage Plasmid Formula",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ChemicalThrowerAndNapalm::FriendlyName#0",
+"source": "Chemical Thrower",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ChemicalThrowerPickup::FriendlyName#0",
+"source": "Chemical Thrower",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ChemicalThrowerPickupItem::FriendlyName#0",
+"source": "Chemical Thrower",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ChemosynthesisTwo::Description#0",
+"source": "You can eat crafting components to gain 25 health.\\n\\nYou'll never look at useless junk the same way again, once you've spliced Iron Gut.  Adjust your metabolism to make good use of almost anything you can find!  Cloth?  Nails?  Glue?  Down the hatch!",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ChemosynthesisTwo::FriendlyName#0",
+"source": "Iron Gut v.2",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ChipsPickup::UseVerbText#0",
+"source": "Eat",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ChlorophyllPickup::FriendlyName#0",
+"source": "Chlorophyll Solution",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ChlorophyllSolutionComponent::FriendlyName#0",
+"source": "Chlorophyll Solution",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ChompersDentalButton::UseVerbText#0",
+"source": "USE KEY",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ChompersDentalKey::FriendlyName#0",
+"source": "Chompers Dental Office Key",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ChompersDentalKeyPickup::FriendlyName#0",
+"source": "Chompers Dental Office Key",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::CigarettesPickup::FriendlyName#0",
+"source": "Cigarettes",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::CigarettesPickup::UseVerbText#0",
+"source": "Smoke",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Coffee::Description#0",
+"source": "The burst of caffeine from a cup of coffee will restore a small amount of EVE.",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Coffee::FriendlyName#0",
+"source": "Coffee",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::CoffeePickup::FriendlyName#0",
+"source": "Coffee",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::CoffeePickup::UseVerbText#0",
+"source": "Drink",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::CohenBox::FriendlyName#0",
+"source": "Cohen's Muse Box (Unlocked)",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::CohenBox::Container1.EmptyString#0",
+"source": "Empty",
+"file": "ShockDesignerClasses.int",
+"name": "Container1.EmptyString",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::CohenBox::Container1.SearchedString#0",
+"source": "Searched",
+"file": "ShockDesignerClasses.int",
+"name": "Container1.SearchedString",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::CohenBox_Physical::FriendlyName#0",
+"source": "Cohen's Muse Box (Unlocked)",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::CohenLock1::FriendlyName#0",
+"source": "Cohen's Muse Box (Locked)",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::CohenLock1::UseVerbText#0",
+"source": "UNLOCK",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::CohenLock2::FriendlyName#0",
+"source": "Cohen's Muse Box (Locked)",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::CohenLock2::UseVerbText#0",
+"source": "UNLOCK",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::CohensKey::FriendlyName#0",
+"source": "Sander Cohen's Muse Key",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::CoreBombPlatform::FriendlyName#0",
+"source": "Place EMP Bomb",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::CoreLiftSwitch::FriendlyName#0",
+"source": "Core Lift Control",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::CrateBox::FriendlyName#0",
+"source": "Box",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::CrateWoodYellow::FriendlyName#0",
+"source": "Crate",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::CrawlspaceDoor::FriendlyName#0",
+"source": "Crawlspace Door",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::CremationAshes::FriendlyName#0",
+"source": "Remains",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::CrossbowAndStandardBolt::FriendlyName#0",
+"source": "Crossbow",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::CrossbowPickup::FriendlyName#0",
+"source": "Crossbow",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::CrossbowPickupItem::FriendlyName#0",
+"source": "Crossbow",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::DeadBodyA::FriendlyName#0",
+"source": "Dead Body",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::DeadBodyB::FriendlyName#0",
+"source": "Dead Body",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::DeadBodyC::FriendlyName#0",
+"source": "Dead Body",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::DeadBodyC::Container3.EmptyString#0",
+"source": "Empty",
+"file": "ShockDesignerClasses.int",
+"name": "Container3.EmptyString",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::DeadBodyC::Container3.SearchedString#0",
+"source": "Searched",
+"file": "ShockDesignerClasses.int",
+"name": "Container3.SearchedString",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::DeadBodyD::FriendlyName#0",
+"source": "Dead Body",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::DebugLoadoutActive::FriendlyName#0",
+"source": "Active Loadout",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::DebugLoadoutEngineering::FriendlyName#0",
+"source": "Engineering Loadout",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::DebugLoadoutPhysical::FriendlyName#0",
+"source": "Physical Loadout",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::DebugLoadoutWeapons::FriendlyName#0",
+"source": "Weapons Loadout",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::DeepResearcherTwo::FlavorDescription#0",
+"source": "Hit 'em where it hurts, and hit 'em hard! New Damage Research Two lets you exploit your enemies' weaknesses even more than before.",
+"file": "ShockDesignerClasses.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::DeepResearcherTwo::Description#0",
+"source": "Greatly increases DAMAGE bonuses gained from RESEARCH.",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::DeepResearcherTwo::FriendlyName#0",
+"source": "Damage Research 2",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::DelaySwitch::FriendlyName#0",
+"source": "Override Switch",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Desk::FriendlyName#0",
+"source": "Desk",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Desk2::FriendlyName#0",
+"source": "Desk",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::DistilledWaterComponent::FriendlyName#0",
+"source": "Distilled Water",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::DistilledWaterPickup::FriendlyName#0",
+"source": "Distilled Water",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::DoorSwitch::FriendlyName#0",
+"source": "Door Control",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::EMPBomb::FriendlyName#0",
+"source": "EMP Bomb",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::EMPBombCasing::FriendlyName#0",
+"source": "EMP Bomb Casing",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::EMPBombCasing::UseVerbText#0",
+"source": "CONSTRUCT",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::EMPBombComplete::FriendlyName#0",
+"source": "Completed EMP Bomb",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::EMPBombComplete::UseVerbText#0",
+"source": "PICK UP",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::EMPBombPartial::UseVerbText#0",
+"source": "INSPECT",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::EMPBombPickup::FriendlyName#0",
+"source": "EMP Bomb",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::EMPBombPlaced::FriendlyName#0",
+"source": "Live EMP Bomb",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::EMPBombPlaced::UseVerbText#0",
+"source": "DETONATE",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::EVEEfficiency::Description#0",
+"source": "Your Active Plasmids use 25% less EVE\\n\\nIn today's genetic wonderland, you probably feel like there's never enough EVE at hand.  With EVE Efficient, your EVE will go farther than ever before!",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::EVEEfficiency::FriendlyName#0",
+"source": "EVE Efficient ",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ElectricBodyTwo::FlavorDescription#0",
+"source": "When we said Electric Flesh was the ultimate in electricity enhancements, we turned out to be premature. New Electric Flesh Two is even better! Be the shock-er, not the shock-ee, with Electric Flesh Two!",
+"file": "ShockDesignerClasses.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ElectricBodyTwo::Description#0",
+"source": "You take much less DAMAGE from ELECTRICITY.\\nYou deal much more DAMAGE when you use ELECTRICAL attacks.",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ElectricBodyTwo::FriendlyName#0",
+"source": "Electric Flesh 2",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ElectricBoltThree::FlavorDescription#0",
+"source": "Almost no one can resist the stunning effects of Electro Bolt 3!",
+"file": "ShockDesignerClasses.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ElectricBoltThree::Description#0",
+"source": "The ULTIMATE in Electrical attacks.\\nStuns LONGER than any other.",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ElectricBoltThree::FriendlyName#0",
+"source": "Electro Bolt 3",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ElectricBoltTwo::FlavorDescription#0",
+"source": "Electro Bolt letting you down? Try the new and improved Electro Bolt 2!",
+"file": "ShockDesignerClasses.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ElectricBoltTwo::Description#0",
+"source": "Electrical Bolt that STUNS for LONGER. ",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ElectricBoltTwo::FriendlyName#0",
+"source": "Electro Bolt 2",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ElectricBoltZero::Description#0",
+"source": "Fires a bolt of electricity that does 120 points of damage, and has a 50% chance of shocking a close target.\\n<b>EVE cost:</b>6\\n\\nDon't be a dolt -- use Electro Bolt!",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ElectricBoltZero::FriendlyName#0",
+"source": "Temporary Electro Bolt",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ElectronicsExpertTwo::FlavorDescription#0",
+"source": "When you have to hack the most delicate systems out there, only Focused Hacker Two, from HackSmart, can ensure your safety from overloads.",
+"file": "ShockDesignerClasses.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ElectronicsExpertTwo::Description#0",
+"source": "4 fewer OVERLOAD tiles when HACKING.",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ElectronicsExpertTwo::FriendlyName#0",
+"source": "Focused Hacker 2",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ElevatorButton::FriendlyName#0",
+"source": "Elevator Button",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ElevatorButton::UseVerbText#0",
+"source": "OPERATE ELEVATOR",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ElevatorCallButton::FriendlyName#0",
+"source": "Elevator Button",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ElevatorCallButton::UseVerbText#0",
+"source": "CALL ELEVATOR",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::EmptyHypoComponent::FriendlyName#0",
+"source": "Empty Hypo",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::EngHackableElectricPanel::HackingSuccessFeedbackText#0",
+"source": "RESULT OF SUCCESSFUL HACK: Electrical current will be disabled.",
+"file": "ShockDesignerClasses.int",
+"name": "HackingSuccessFeedbackText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::EngHackableElectricPanel::FriendlyName#0",
+"source": "Disable Electrical Current",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_At_DoorHint::Entry#0",
+"source": "Christ, what a racket you're making down there. If you've surged the core, then there's only one more task to be done. Head on back to Ryan's gate and throw the circuit breaker. That'll let you right into his place. ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_At_DoorHint::RelevantLevel#0",
+"source": "Hephaestus -- Rapture Central Control",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_At_DoorHint::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_At_DoorHint::FriendlyName#0",
+"source": "Throw Circuit Breaker",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_At_EnterDeckA::Entry#0",
+"source": "Watch yourself. Ryan's stirring. We best keep to our knitting. ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_At_EnterDeckA::RelevantLevel#0",
+"source": "Hephaestus -- Rapture Central Control",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_At_EnterDeckA::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_At_EnterDeckA::FriendlyName#0",
+"source": "Ryan Stirring",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_At_EnterDeckB::Entry#0",
+"source": "It's time to either run the table or go home empty. Ryan's got the genetic key to Rapture, we get that from him and we get out of this hellhole. We don't, then you and I are ghosts.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_At_EnterDeckB::RelevantLevel#0",
+"source": "Hephaestus -- Rapture Central Control",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_At_EnterDeckB::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_At_EnterDeckB::FriendlyName#0",
+"source": "Time To Run The Table",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_At_EnterDeckC::Entry#0",
+"source": "Now would you kindly head to Ryan's office and kill the son of a bitch...it's time to finish this.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_At_EnterDeckC::RelevantLevel#0",
+"source": "Hephaestus -- Rapture Central Control",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_At_EnterDeckC::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_At_EnterDeckC::FriendlyName#0",
+"source": "Kill Ryan",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_At_GeoVictory::Entry#0",
+"source": "Are they all dead? Hope so. Best be heading on to the Core.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_At_GeoVictory::RelevantLevel#0",
+"source": "Hephaestus -- Rapture Central Control",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_At_GeoVictory::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_At_GeoVictory::FriendlyName#0",
+"source": "Continue To Core",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_At_GetInThere::Entry#0",
+"source": "What?! Ryan's set the core to self destruct! This is different than what you did...He's got a mind to take down the whole damn city! Get in there and whack the chump before the whole joint blows!",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_At_GetInThere::RelevantLevel#0",
+"source": "Hephaestus -- Rapture Central Control",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_At_GetInThere::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_At_GetInThere::FriendlyName#0",
+"source": "Self-Destruct",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_At_GetToRyan::Entry#0",
+"source": "I'm guessing you just opened the path to Ryan. Head on back to his place, now. But you better be loaded for bear.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_At_GetToRyan::RelevantLevel#0",
+"source": "Hephaestus -- Rapture Central Control",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_At_GetToRyan::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_At_GetToRyan::FriendlyName#0",
+"source": "Back To Ryan",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_At_GoToGeo::Entry#0",
+"source": "Does it look like it's a real bomb? It better. You got to put it on the core past Geothermal Control, and we'll see if these needlenoses knew what the hell they were talking about.    ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_At_GoToGeo::RelevantLevel#0",
+"source": "Hephaestus -- Rapture Central Control",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_At_GoToGeo::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_At_GoToGeo::FriendlyName#0",
+"source": "Take Bomb To Core",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_At_HeadToGeo::Entry#0",
+"source": "Looks like the ocean's got an itch to retake this corner of Rapture...this happened right after the start of the war, read about it in the papers...head on in, I'll see what I can dig up to help...",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_At_HeadToGeo::RelevantLevel#0",
+"source": "Hephaestus -- Rapture Central Control",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_At_HeadToGeo::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_At_HeadToGeo::FriendlyName#0",
+"source": "Ocean Retaking Rapture",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_At_NearGeoQuest::Entry#0",
+"source": "I'm no engineer, but if I read these plans right, you can channel that magma flow using the Redirect Valve. It'll boil off that water right quick, and you'll be able to reach the Core. But Ryan's sure to take notice- might want to set up a perimeter, just to be certain.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_At_NearGeoQuest::RelevantLevel#0",
+"source": "Hephaestus -- Rapture Central Control",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_At_NearGeoQuest::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_At_NearGeoQuest::FriendlyName#0",
+"source": "Redirect Valve",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_At_OutroA::Entry#0",
+"source": "Hurry now...grab Ryan's genetic key! Now would you kindly put it in that goddamn machine?",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_At_OutroA::RelevantLevel#0",
+"source": "Hephaestus -- Rapture Central Control",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_At_OutroA::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_At_OutroA::FriendlyName#0",
+"source": "Override Self-Destruct",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_At_OutroB::Entry#0",
+"source": "Nice work, boyo!<p>  (laughter)<p>  It's time to end this little masquerade. There ain't no Atlas, kid. Never was. Fella in my line a work takes on a variety of aliases. Hell, once I was even a china-man for six months. But you've been a sport, so I guess I owe you a little honesty. The name's Frank Fontaine.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_At_OutroB::RelevantLevel#0",
+"source": "Hephaestus -- Rapture Central Control",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_At_OutroB::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_At_OutroB::FriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_At_OutroSearchBody::Entry#0",
+"source": "Search that asshole's body, would you kindly?",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_At_OutroSearchBody::RelevantLevel#0",
+"source": "Hephaestus -- Rapture Central Control",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_At_OutroSearchBody::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_At_OutroSearchBody::FriendlyName#0",
+"source": "Search Ryan's Body",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ft_OutroHitPanel::Entry#0",
+"source": "I gotta say, I had a lot of business partners in my life, but you... 'Course the fact that you were genetically conditioned to bark like a cocker spaniel when I said 'Would you kindly' might have had something to do with it, but still... Now as soon as that machine finishes processing the genetic key you just fished off Ryan, I'm gonna run Rapture, tits to toes. You been a pal, but you know what they say... Never mix business with friendship. Thanks for everything, kid... Don't forget to say hi to Ryan for me.  ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ft_OutroHitPanel::RelevantLevel#0",
+"source": "Hephaestus -- Rapture Central Control",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ft_OutroHitPanel::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ft_OutroHitPanel::FriendlyName#0",
+"source": "Say Hi To Ryan",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ft_OutroOpenDoor::Entry#0",
+"source": "Now as soon as that machine finishes processing the genetic key you just fished off Ryan, I'm gonna run Rapture, tits to toes. You been a pal, but you know what they say...",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ft_OutroOpenDoor::RelevantLevel#0",
+"source": "Hephaestus -- Rapture Central Control",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ft_OutroOpenDoor::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ft_OutroOpenDoor::FriendlyName#0",
+"source": "Ryan's Genetic Key",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ft_OutroUseKey::Entry#0",
+"source": "Never mix business with friendship.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ft_OutroUseKey::RelevantLevel#0",
+"source": "Hephaestus -- Rapture Central Control",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ft_OutroUseKey::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ft_OutroUseKey::FriendlyName#0",
+"source": "Business And Friendship",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ft_SayHi::Entry#0",
+"source": "Thanks for everything, kid... Don't forget to say hi to Ryan for me.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ft_SayHi::RelevantLevel#0",
+"source": "Hephaestus -- Rapture Central Control",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ft_SayHi::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ft_SayHi::FriendlyName#0",
+"source": "Say Hi To Ryan",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Md_FlavourA::Entry#0",
+"source": "Ryan nationalized Fontaine Futuristics- he owns it now, lock, stock and barrel. For the good of the city, he says. He'll break it up in due time, he says. I've resigned from the council and lodged me letter of protest, but that's just pissing in the wind. It'll be war, I say...unless somebody stops Ryan and right fast.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Md_FlavourA::RelevantLevel#0",
+"source": "Hephaestus -- Rapture Central Control",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Md_FlavourA::CreatorFriendlyName#0",
+"source": "McDonagh",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Md_FlavourA::FriendlyName#0",
+"source": "Ryan Takes F Futuristics",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Md_FlavourB::Entry#0",
+"source": "Strikes me that Fontaine wasn't overly inconvenienced by his own demise. On New Year's Eve, his wretched splicers came streaming out of the poor houses and stormed the proverbial barricades! The dead rot in the streets, and Johnny and Janey Citizen are lined up round the block for plasmids...anything to help fend off the rabble. ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Md_FlavourB::RelevantLevel#0",
+"source": "Hephaestus -- Rapture Central Control",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Md_FlavourB::CreatorFriendlyName#0",
+"source": "McDonagh",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Md_FlavourB::FriendlyName#0",
+"source": "Fontaine's Legacy",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Md_FlavourC::Entry#0",
+"source": "I begged Mr. Ryan to hand Fontaine Futuristics over to Atlas' boys as a peace offering, but the stupid sod won't listen to reason. 'Stead he's just splicing his mob up, giving them more and tougher plasmids. There's an arms race on here in Rapture, but it's not about who can build the best guns and the biggest bombs. It's about who can become less of a man and more of a monster..",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Md_FlavourC::RelevantLevel#0",
+"source": "Hephaestus -- Rapture Central Control",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Md_FlavourC::CreatorFriendlyName#0",
+"source": "McDonagh",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Md_FlavourC::FriendlyName#0",
+"source": "Genetic Arms Race",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Md_FlavourD::Entry#0",
+"source": "I never killed a man, let alone a mate. But this is what things come to. I don't know if killing Mr. Ryan will stop the war, but I know it won't stop while that man breathes. I love Mr. Ryan. But I love Rapture. If I have to kill one to save the other, so be it.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Md_FlavourD::RelevantLevel#0",
+"source": "Hephaestus -- Rapture Central Control",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Md_FlavourD::CreatorFriendlyName#0",
+"source": "McDonagh",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Md_FlavourD::FriendlyName#0",
+"source": "Stopping Ryan",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Pt_Assassin::Entry#0",
+"source": "Me. An assassin...that's rich. I could have gone along, I suppose. Spliced up, forgot. I believed in this place. I believed in Ryan. But when it got hard, Ryan didn't believe in Rapture, didn't believe in the Great Chain. He believed in power. And now this place is busto. And my girl is...gone...worse than gone...one of those ...things. So am I an assassin? ...Well, only one way to find out.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Pt_Assassin::RelevantLevel#0",
+"source": "Hephaestus -- Rapture Central Control",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Pt_Assassin::CreatorFriendlyName#0",
+"source": "Anya Andersdotter",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Pt_Assassin::FriendlyName#0",
+"source": "Assassin",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Pt_GoToHeatLoss::Entry#0",
+"source": "I had to go jungle-style with that filthy ape for three weeks, but he finally spilled the beans on how to get to Andrew Ryan. Generate a sympathetic overload in Harmonic Core #3. That's simple. Now all I gotta do is figure out what the hell a sympathetic overload is, and for that matter, a Harmonic Core #3! Piece of cake for an electrical engineer. Too bad I design lady's shoes. Gonna go see the grease monkeys left alive in Heat Loss monitoring, see what I can shake out of their trees.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Pt_GoToHeatLoss::RelevantLevel#0",
+"source": "Hephaestus -- Rapture Central Control",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Pt_GoToHeatLoss::CreatorFriendlyName#0",
+"source": "Anya Andersdotter",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Pt_GoToHeatLoss::FriendlyName#0",
+"source": "Going To Heat Loss",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Pu_BombLocation::Entry#0",
+"source": "I didn't recognize the twist that come into the shop today... Stacked like Sally and dressed to the nines. She's play her cards pretty close to the vest, but you ain't gotta be no college yob to see that she's into some bad china. She was asking about magnetic locks, and some such. I played it coy, but she took wise. After she showed me 'round her backyard, I gave her directions to Kyburz' tool shop. Rapture's gone to hell, but sometimes the Great Chain still cuts you a break.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Pu_BombLocation::RelevantLevel#0",
+"source": "Hephaestus -- Rapture Central Control",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Pu_BombLocation::CreatorFriendlyName#0",
+"source": "Pablo Navarro",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Pu_BombLocation::FriendlyName#0",
+"source": "Getting A Break",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Pu_KyburzCodeHint::Entry#0",
+"source": "Let me tell you something about Kyburz and all them university types... they're so smart, except when they ain't. I put a couple of drinks in him last week, and before I could say 'boo' he's telling me he's got the code to his office keyed to the date of Australia Day. Nows every weeks, I slip in real gentle and nick a buck or two from the till. The Aussie never notices, and I ain't about to tell him. Seems like there's all kind of crazy stuff back there. Maybe... maybe one day I'll get more ambitious.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Pu_KyburzCodeHint::RelevantLevel#0",
+"source": "Hephaestus -- Rapture Central Control",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Pu_KyburzCodeHint::CreatorFriendlyName#0",
+"source": "Pablo Navarro",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Pu_KyburzCodeHint::FriendlyName#0",
+"source": "Kyburz Door Code",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Pu_MarketCode::Entry#0",
+"source": "I tracked the problem that was blocking the tubes here, and you'll never believe where I ended up...the damn Farmer's Market, clear on the other end of Rapture. I fixed it right up and installed some new gaskets...oof, what a mess. Anyway, the code is 0512 if you ever need to get back in there to do maintenance.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Pu_MarketCode::RelevantLevel#0",
+"source": "Hephaestus -- Rapture Central Control",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Pu_MarketCode::CreatorFriendlyName#0",
+"source": "Pablo Navarro",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Pu_MarketCode::FriendlyName#0",
+"source": "Market Maintenance  Code",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Pu_RecipeHint::Entry#0",
+"source": "Do you guys have any idea there's a war on? If you don't follow proper maintenance on those Big Daddys, they burn through those R-34s like them Eve's apple betties go through penicillin. I've got Atlas' goons hitting us non-stop, and two dead mechanics just this week, we need to control costs. If I wanted to deal with amateurs, I would have stayed on dry land.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Pu_RecipeHint::RelevantLevel#0",
+"source": "Hephaestus -- Rapture Central Control",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Pu_RecipeHint::CreatorFriendlyName#0",
+"source": "Pablo Navarro",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Pu_RecipeHint::FriendlyName#0",
+"source": "Running Short On R-34s",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Pv_AlmostFinished::Entry#0",
+"source": "Ryan's splicers are dragging the young woman off right now. I'm certain she's one of Ryan's spies, sent to feel me out...I think she is...If I'm wrong, an innocent girl'll end up on Ryan's bloody trophy wall. If I'm right...well, I best be right. The device is almost finished. I can't get soft now, I can't!",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Pv_AlmostFinished::RelevantLevel#0",
+"source": "Hephaestus -- Rapture Central Control",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Pv_AlmostFinished::CreatorFriendlyName#0",
+"source": "Kyburz",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Pv_AlmostFinished::FriendlyName#0",
+"source": "Device Almost Finished",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Pv_BombRecipe::Entry#0",
+"source": "The basic casing is ready. I've got one charge of nitroglycerin in my office, that will serve as a catalyst. Now I need four R-34 lead shield wire stubs to pass the circuit. Then a half-can of Ionic Gel - that's the pretty Betty of the mix. Should send the core into compensation mode, push power down the line and trigger the circuit breaker on Ryan's gate. That's the theory. It'll either work like a charm, or blow up half of Rapture. Nothing ventured...",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Pv_BombRecipe::RelevantLevel#0",
+"source": "Hephaestus -- Rapture Central Control",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Pv_BombRecipe::CreatorFriendlyName#0",
+"source": "Kyburz",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Pv_BombRecipe::FriendlyName#0",
+"source": "Assembling The Bomb",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Pv_Dream::Entry#0",
+"source": "What a barmy dream...some kind of fruit tree, spinning like a top, and it was pouring juice down Ryan's throat, choking the bastard. But it wasn't a tree, really, when I looked closer, it was the core control, the gizmo that feeds the mag locks on Ryan's gate. You can't cut off the power, comes right from the volcanic vents...Ryan always gets his juice. But I suppose you could drown the son of a bitch in it...",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Pv_Dream::RelevantLevel#0",
+"source": "Hephaestus -- Rapture Central Control",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Pv_Dream::CreatorFriendlyName#0",
+"source": "Kyburz",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Pv_Dream::FriendlyName#0",
+"source": "The Dream",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Pv_ScopeGate::Entry#0",
+"source": "I spent the afternoon trying to get as close to Ryan's gate as possible without making a spectacle of myself...He's got it shielded six ways till Easter. There's no way into that place. All I got for my trouble was the hairy eyeball from Ryan's splicer mates. That's the reward you get for trying to outsmart the best electrical engineer of our generation. ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Pv_ScopeGate::RelevantLevel#0",
+"source": "Hephaestus -- Rapture Central Control",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Pv_ScopeGate::CreatorFriendlyName#0",
+"source": "Kyburz",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Pv_ScopeGate::FriendlyName#0",
+"source": "Scoping The Gate",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_AtTheCore::Entry#0",
+"source": "Rapture is coming back to life. Even now, can't you hear the breath returning to her lungs? The shops re-opening, the schools humming with the thoughts of young minds? My city will live, my city will thrive. And when that day comes, we'll use your tombstone for paving tiles. ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_AtTheCore::RelevantLevel#0",
+"source": "Hephaestus -- Rapture Central Control",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_AtTheCore::CreatorFriendlyName#0",
+"source": "Andrew Ryan",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_AtTheCore::FriendlyName#0",
+"source": "Rapture Will Thrive",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_AtTheGates_PartB::Entry#0",
+"source": "A worm looks up and sees the face of God! But look around...it's a regular convention of worms in here. They all had mothers, fathers, people who loved them. They got married, fucked their wives. What makes you think you're any different? I haven't chosen a spot for you on the wall yet...let me know if you have a preference.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_AtTheGates_PartB::RelevantLevel#0",
+"source": "Hephaestus -- Rapture Central Control",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_AtTheGates_PartB::CreatorFriendlyName#0",
+"source": "Andrew Ryan",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_AtTheGates_PartB::FriendlyName#0",
+"source": "A Worm Sees God",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_AtTheGates_partA::Entry#0",
+"source": "You can taste it, can't you? Andrew Ryan!",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_AtTheGates_partA::RelevantLevel#0",
+"source": "Hephaestus -- Rapture Central Control",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_AtTheGates_partA::CreatorFriendlyName#0",
+"source": "Andrew Ryan",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_AtTheGates_partA::FriendlyName#0",
+"source": "You Can Taste It",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_ComeToDaddy::Entry#0",
+"source": "Even in the book of lies, sometimes you find truth...there is indeed a season for all things. And now that I see you flesh to flesh and blood to blood, I know I cannot raise my hand against you. But know this: you are my greatest disappointment. Does your master hear me? Atlas!? You can kill me, but you will never have my city! My strength is not in steel and fire! That is what the parasites will never understand. A season for all things: A time to live, and a time to die. A time to build, and a time to destroy. Come now, my child. There is one final thing to discuss.    ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_ComeToDaddy::RelevantLevel#0",
+"source": "Hephaestus -- Rapture Central Control",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_ComeToDaddy::CreatorFriendlyName#0",
+"source": "Andrew Ryan",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_ComeToDaddy::FriendlyName#0",
+"source": "A Time To Destroy",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_Difference::Entry#0",
+"source": "What is the difference between a man and a parasite? A man builds. A parasite asks 'Where is my share?' A man creates. A parasite says, 'What will the neighbors think?' A man invents. A parasite says, 'Watch out, or you might tread on the toes of God...'",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_Difference::RelevantLevel#0",
+"source": "Hephaestus -- Rapture Central Control",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_Difference::CreatorFriendlyName#0",
+"source": "Andrew Ryan",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_Difference::FriendlyName#0",
+"source": "A Man Or A Parasite",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_EnterDeckA::Entry#0",
+"source": "I see Cohen's lost his touch. If you knew him when...when he used to believe in the work... in the struggle. And now, he rots in that never-land, waiting for someone to come and tell him he's still got it. I suppose that's why he let you live. ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_EnterDeckA::RelevantLevel#0",
+"source": "Hephaestus -- Rapture Central Control",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_EnterDeckA::CreatorFriendlyName#0",
+"source": "Andrew Ryan",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_EnterDeckA::FriendlyName#0",
+"source": "Cohen Lost His Touch",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_EnterDeckB::Entry#0",
+"source": "Is there anything you won't trade for another breath, parasite? Dignity? Honor? Your own identity? You've come to rob my city, but in your absence, I've studied up on you. And I wondered if there was something I could take from you. And now I know just what it is...",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_EnterDeckB::RelevantLevel#0",
+"source": "Hephaestus -- Rapture Central Control",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_EnterDeckB::CreatorFriendlyName#0",
+"source": "Andrew Ryan",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_EnterDeckB::FriendlyName#0",
+"source": "Taking From You",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_FireAway::Entry#0",
+"source": "Oh do fire away! That's bound to succeed this time. To think of the effort that was put into creating you...how little they got for their money!",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_FireAway::RelevantLevel#0",
+"source": "Hephaestus -- Rapture Central Control",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_FireAway::CreatorFriendlyName#0",
+"source": "Andrew Ryan",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_FireAway::FriendlyName#0",
+"source": "Wasted Effort",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_GeoAmbush::Entry#0",
+"source": "Will these creatures kill you? Even I don't know. As you drag me closer to the abyss, you pull yourself right along with me. I offer you a quick death, parasite. It will be preferable to what you will learn if you win.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_GeoAmbush::RelevantLevel#0",
+"source": "Hephaestus -- Rapture Central Control",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_GeoAmbush::CreatorFriendlyName#0",
+"source": "Andrew Ryan",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_GeoAmbush::FriendlyName#0",
+"source": "Better A Quick Death",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_NearGeoQuest::Entry#0",
+"source": "How like all Parasites who ever tried to walk in stolen shoes. I'd explain the science that renders what you're trying to do impossible. But that would be like playing Mozart for a tree frog. ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_NearGeoQuest::RelevantLevel#0",
+"source": "Hephaestus -- Rapture Central Control",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_NearGeoQuest::CreatorFriendlyName#0",
+"source": "Andrew Ryan",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_NearGeoQuest::FriendlyName#0",
+"source": "Mozart For A Tree Frog",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_OnRaptureA::Entry#0",
+"source": "Is there blood in the streets? Of course. Have some chosen to destroy themselves with careless splicing? Undeniable. But I will make no proclamations, I will dictate no laws. The Great Chain moves slowly, but with wisdom. It is our impatience that invites in the Parasite of big government. And once you've invited it in, it will never stop feeding on the body of the city.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_OnRaptureA::RelevantLevel#0",
+"source": "Hephaestus -- Rapture Central Control",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_OnRaptureA::CreatorFriendlyName#0",
+"source": "Andrew Ryan",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_OnRaptureA::FriendlyName#0",
+"source": "Great Chain Moves Slowly",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_OnRaptureB::Entry#0",
+"source": "Imagine the will it took to create a place like this. And what have you built? Nothing, you can only loot, and break. You're not a man...you're just a termite at Versailles.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_OnRaptureB::RelevantLevel#0",
+"source": "Hephaestus -- Rapture Central Control",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_OnRaptureB::CreatorFriendlyName#0",
+"source": "Andrew Ryan",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_OnRaptureB::FriendlyName#0",
+"source": "Termite At Versailles",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_OnRaptureC::Entry#0",
+"source": "Before the final rat has eaten the last gram of you, Rapture will have returned. I will lead a parade. Who was that, they'll say, as they point to the sad shape hanging on my wall. Who was that?",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_OnRaptureC::RelevantLevel#0",
+"source": "Hephaestus -- Rapture Central Control",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_OnRaptureC::CreatorFriendlyName#0",
+"source": "Andrew Ryan",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_OnRaptureC::FriendlyName#0",
+"source": "Who Was That?",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_OnRaptureD::Entry#0",
+"source": "So far away from your family, from your friends, from everything you ever loved. But for some reason, you like it here...you feel something, you can't quite put your finger on...think about it for a second, and maybe the word will come to you: nostalgia... ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_OnRaptureD::RelevantLevel#0",
+"source": "Hephaestus -- Rapture Central Control",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_OnRaptureD::CreatorFriendlyName#0",
+"source": "Andrew Ryan",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_OnRaptureD::FriendlyName#0",
+"source": "Nostalgia",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_OnRaptureE::Entry#0",
+"source": "A man builds a city at the bottom of the sea. That's a marvel. Another man happens to be on a plane that crash lands on the same city in the middle of the ocean. Why...that sounds more like...a miracle.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_OnRaptureE::RelevantLevel#0",
+"source": "Hephaestus -- Rapture Central Control",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_OnRaptureE::CreatorFriendlyName#0",
+"source": "Andrew Ryan",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_OnRaptureE::FriendlyName#0",
+"source": "A Miracle",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_OnRaptureF::Entry#0",
+"source": "In the end, all that matters to me - is me. And all that matters to you - is you. It is the nature of things. ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_OnRaptureF::RelevantLevel#0",
+"source": "Hephaestus -- Rapture Central Control",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_OnRaptureF::CreatorFriendlyName#0",
+"source": "Andrew Ryan",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_OnRaptureF::FriendlyName#0",
+"source": "All That Matters To Me",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_OnRaptureG::Entry#0",
+"source": "What did Atlas offer you? A piece of my plundered city? Mark my words- your only reward will be a knife in the back.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_OnRaptureG::RelevantLevel#0",
+"source": "Hephaestus -- Rapture Central Control",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_OnRaptureG::CreatorFriendlyName#0",
+"source": "Andrew Ryan",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_OnRaptureG::FriendlyName#0",
+"source": "Atlas' Reward",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_OnRaptureH::Entry#0",
+"source": "Though my physical defenses fall, you'll not defeat me. My strength is not in steel and fire, but in my intellect and will. You hear me, Atlas!? Andrew Ryan offers you nothing but ashes!",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_OnRaptureH::RelevantLevel#0",
+"source": "Hephaestus -- Rapture Central Control",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_OnRaptureH::CreatorFriendlyName#0",
+"source": "Andrew Ryan",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_OnRaptureH::FriendlyName#0",
+"source": "Nothing But Ashes",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_Speech1A::Entry#0",
+"source": "The assassin has overcome my final defense, and now he's come to murder me. In the end, what separates a man from a slave? Money, Power? No. A man chooses. A slave obeys. You think you have memories. A farm. A family. An airplane. A crash. And then this place. Was there really a family? Did that airplane crash, or was it hijacked? Forced down. Forced down by something less than a man. Something bred to sleepwalk through life until they are activated by a simple phrase, spoken by their kindly master. Was a man sent to kill? Or a slave? A man chooses, a slave obeys. Come in.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_Speech1A::RelevantLevel#0",
+"source": "Hephaestus -- Rapture Central Control",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_Speech1A::CreatorFriendlyName#0",
+"source": "Andrew Ryan",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_Speech1A::FriendlyName#0",
+"source": "Come In",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_Speech2A::Entry#0",
+"source": "Stop, would you kindly? Would you kindly. Powerful phrase. Familiar phrase? Sit, would you kindly. Stand, would you kindly. Run. Stop! Turn. A man chooses. A slave obeys. Kill. A man chooses. A slave obeys. OBEY.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_Speech2A::RelevantLevel#0",
+"source": "Hephaestus -- Rapture Central Control",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_Speech2A::CreatorFriendlyName#0",
+"source": "Andrew Ryan",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_Speech2A::FriendlyName#0",
+"source": "Would You Kindly",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_WhereElse::Entry#0",
+"source": "To build a city at the bottom of the sea! Insanity. But where else could we be free from the clutching hand of the Parasites? Where else could we build an economy that they would not try to control, a society that they would not try to destroy? It was not impossible to build Rapture at the bottom of the sea. It was impossible to build it anywhere else.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_WhereElse::RelevantLevel#0",
+"source": "Hephaestus -- Rapture Central Control",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_WhereElse::CreatorFriendlyName#0",
+"source": "Andrew Ryan",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Ry_WhereElse::FriendlyName#0",
+"source": "Impossible Anywhere Else",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Sg_FlavourBaby::Entry#0",
+"source": "Advanced Deployment, Lot 111 Dr. Suchong/Client Fontaine Futuristics. Baby is now a year old, weighs 58 pounds, and possesses gross musculature of a fit, 19 year old. The results are disappointing, but within expected tolerances.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Sg_FlavourBaby::RelevantLevel#0",
+"source": "Hephaestus -- Rapture Central Control",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Sg_FlavourBaby::CreatorFriendlyName#0",
+"source": "Suchong",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Sg_FlavourBaby::FriendlyName#0",
+"source": "Baby Status",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Sg_PuppyScene::Entry#0",
+"source": "Suchong: Is that your puppy? She's very pretty...<p>    Little Boy: Thank you, Papa Suchong<p>    Suchong: Break her neck for me.<p>    Little Boy: What?<p>    Suchong: Break that sweet puppy's neck.<p>    Little Boy: No...please...<p>    Suchong: Break that puppy's neck- would you kindly...<p>    Little Boy: No...no...<p>    Suchong: Very good",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Sg_PuppyScene::RelevantLevel#0",
+"source": "Hephaestus -- Rapture Central Control",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Sg_PuppyScene::CreatorFriendlyName#0",
+"source": "Suchong",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Sg_PuppyScene::FriendlyName#0",
+"source": "Mind Control Test",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Sg_VitaChamber::Entry#0",
+"source": "Initial Deployment, Vita Chamber/Client Ryan Industries Stage one is complete. Sinclair and Alexander tried to explain the science to me, but Suchong does not believe them. They keep saying plasmid reconstruction this and quantum entanglement that, and then poof, dead people come back to life. Bullshit! Of course, Ryan will only allow it to be tuned to his genetic frequencies for the testing...",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Sg_VitaChamber::RelevantLevel#0",
+"source": "Hephaestus -- Rapture Central Control",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Sg_VitaChamber::CreatorFriendlyName#0",
+"source": "Suchong",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eng_Sg_VitaChamber::FriendlyName#0",
+"source": "The Vita Chamber",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::EngineeringPlasmidPickup::UseVerbText#0",
+"source": "Power Up",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::EnzymeSampleComponent::FriendlyName#0",
+"source": "Enzyme Sample",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::EscapeVent::FriendlyName#0",
+"source": "Gatherer Vent",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::EscapeVent::UseVerbText#0",
+"source": "ESCAPE",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ExplosiveBuckshotFormulaDLC::Entry#0",
+"source": "This is the formula for explosive buckshot.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ExplosiveBuckshotFormulaDLC::FriendlyName#0",
+"source": "High Explosive Buckshot Formula",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ExtendedShutdownTwo::FlavorDescription#0",
+"source": "Shutdown Expert gives you more freedom from odious security systems, once you've hacked into their controls. Now you see them, now they don't!",
+"file": "ShockDesignerClasses.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ExtendedShutdownTwo::Description#0",
+"source": "HACKED SECURITY SYSTEMS stay SHUT DOWN for much LONGER.",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ExtendedShutdownTwo::FriendlyName#0",
+"source": "Shutdown Expert 2",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Eyewash_Station::FriendlyName#0",
+"source": "Eye Wash Station",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::FakeShotgun::FriendlyName#0",
+"source": "Shotgun",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::FalseAcidVial::FriendlyName#0",
+"source": "Mysterious Chemical",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::FirstPlasmidMachine::FriendlyName#0",
+"source": "Plasmi-Quik Station",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::FirstPlasmidMachine::UseVerbText#0",
+"source": "SWAP GENE UPGRADES",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_AllDark::Entry#0",
+"source": "You blow a fuse up there? Can't see a damn thing in that booth. Give me a tick, and I'll get you out of there. Moira! Can you hear me in there, darling?",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_AllDark::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_AllDark::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_AllDark::FriendlyName#0",
+"source": "Dark In The Booth",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_AmbushEverywhere::Entry#0",
+"source": "Splicers! ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_AmbushEverywhere::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_AmbushEverywhere::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_AmbushEverywhere::FriendlyName#0",
+"source": "Splicers!",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_CantWalkNaked::Entry#0",
+"source": "Can't have you walkin' round naked as a jaybird. I'm sending you me very own firearm. You'll find it in the nearest pneumo.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_CantWalkNaked::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_CantWalkNaked::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_CantWalkNaked::FriendlyName#0",
+"source": "Sending You My Gun",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_FontaineDead::Entry#0",
+"source": "Grown man, jumpin' at ghosts. Fontaine's dead and everybody knows it. In the ground for months, and half the place still jumping at his shadow...Christ, even Ryan. <changing subject> You never mind all that. We got work to do.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_FontaineDead::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_FontaineDead::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_FontaineDead::FriendlyName#0",
+"source": "Jumping At Ghosts",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_FoundCamera::Entry#0",
+"source": "You have the Research Camera? Good. Guess it's time to get to work for ol' Peachy. Take the man's pictures, and let's get the hell out of this place...",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_FoundCamera::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_FoundCamera::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_FoundCamera::FriendlyName#0",
+"source": "Take Pictures For Peach",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_GetCover::Entry#0",
+"source": "Sounds like trouble. I'll do what I can to help!",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_GetCover::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_GetCover::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_GetCover::FriendlyName#0",
+"source": "Sounds Like Trouble",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_GetOut::Entry#0",
+"source": "Get out if you can! Get out and we'll regroup!",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_GetOut::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_GetOut::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_GetOut::FriendlyName#0",
+"source": "Get Out!",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_GetToArcadia::Entry#0",
+"source": "Get out...Get out and get to Arcadia...Jesus Christ...",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_GetToArcadia::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_GetToArcadia::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_GetToArcadia::FriendlyName#0",
+"source": "Get To Arcadia",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_GoBuyFilm::Entry#0",
+"source": "I took me wife on our first date to this place. You must think I'm a fool, taking a fine lady to a dump like this, but you don't know me Moira. Give her a string of pearls and a silk gown, and she'll dance a waltz. Give her a sea shanty and a bottle of rum, and she'll drink a pirate under the table. ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_GoBuyFilm::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+}
+]

@@ -1,0 +1,3280 @@
+[
+{
+"id": "All_At_ComingApart",
+"speaker_code": "At",
+"items": [
+{
+"key": "ShockDesignerClasses.int::All_At_ComingApart::Entry#0",
+"en": "Everything all right there? Sounds like the whole world's coming apart!",
+"ar": "هل كل شيء بخير هناك؟ يبدو أن العالم كله ينهار!"
+},
+{
+"key": "ShockDesignerClasses.int::All_At_ComingApart::RelevantLevel#0",
+"en": "Rapture",
+"ar": "رابتشر"
+},
+{
+"key": "ShockDesignerClasses.int::All_At_ComingApart::CreatorFriendlyName#0",
+"en": "Atlas",
+"ar": "أطلس"
+},
+{
+"key": "ShockDesignerClasses.int::All_At_ComingApart::FriendlyName#0",
+"en": "World Coming Apart?",
+"ar": "هل ينهار العالم؟"
+}
+]
+},
+{
+"id": "All_At_HitWithElectro",
+"speaker_code": "At",
+"items": [
+{
+"key": "ShockDesignerClasses.int::All_At_HitWithElectro::Entry#0",
+"en": "That door just needs some juice and she'll open right up. Hit her with the electro bolt.",
+"ar": "هذا الباب يحتاج إلى قليل من التيار فقط وسينفتح على الفور. أصِبه بالإلكترو بولت."
+},
+{
+"key": "ShockDesignerClasses.int::All_At_HitWithElectro::FriendlyName#0",
+"en": "Hit Door With ElectroBolt",
+"ar": "اضرب الباب بالإلكترو بولت"
+}
+]
+},
+{
+"id": "All_At_HitWithElectroB",
+"speaker_code": "At",
+"items": [
+{
+"key": "ShockDesignerClasses.int::All_At_HitWithElectroB::Entry#0",
+"en": "Now go on, son. Hit the door with the electro bolt...you wanna live down here?",
+"ar": "هيا تابع يا بني. اضرب الباب بالإلكترو بولت... أتريد أن تعيش هنا في الأسفل؟"
+},
+{
+"key": "ShockDesignerClasses.int::All_At_HitWithElectroB::FriendlyName#0",
+"en": "Go On, Hit Door",
+"ar": "هيا، اضرب الباب"
+}
+]
+},
+{
+"id": "All_At_NastyThingsStirring",
+"speaker_code": "At",
+"items": [
+{
+"key": "ShockDesignerClasses.int::All_At_NastyThingsStirring::Entry#0",
+"en": "Sounds like nasty things are stirring. You keep a watch out, now.",
+"ar": "يبدو أن أشياء بغيضة تتحرك. ابقَ على حذر الآن."
+},
+{
+"key": "ShockDesignerClasses.int::All_At_NastyThingsStirring::FriendlyName#0",
+"en": "Nasty Things Stirring",
+"ar": "تحرّك أشياء خبيثة"
+}
+]
+},
+{
+"id": "All_At_OutroUseB",
+"speaker_code": "At",
+"items": [
+{
+"key": "ShockDesignerClasses.int::All_At_OutroUseB::Entry#0",
+"en": "So here's the deal. You're gonna put the genetic key you just fished off the human golf ball into that machine. When that happens, I'm gonna run this place, tits to toes. Then I'm gonna have you waxed. Now pop that key in, would you kindly. You been a pal, but you know what they say about mixing business and friendship. Always leaves a bad taste.",
+"ar": "إليك الاتفاق. ستضع المفتاح الجيني الذي انتشلته للتو من كرة الغولف البشرية داخل تلك الآلة. وحين يحدث ذلك، سأدير هذا المكان من الرأس إلى أخمص القدمين. ثم سأتخلص منك. والآن أدخل المفتاح، هلا تفضّلتَ. كنت رفيقاً طيباً، لكنك تعرف ما يقولونه: الخلط بين العمل والصداقة لا يترك إلا طعماً مراً."
+},
+{
+"key": "ShockDesignerClasses.int::All_At_OutroUseB::FriendlyName#0",
+"en": "The Genetic Key",
+"ar": "المفتاح الجيني"
+}
+]
+},
+{
+"id": "All_Tn_GathererFlu",
+"speaker_code": "Tn",
+"items": [
+{
+"key": "ShockDesignerClasses.int::All_Tn_GathererFlu::Entry#0",
+"en": "They're all dying. For months, they are fine, and then...poof. And from what? Influenza. The goddamned flu. The little things are virtually indestructible. A bullet, they heal. Fire, they heal. But if they catch the bug, boom, they are gone in days. Something about the implantation process. Only one of them remains, und she must be resistant to this particular strain. This one little girl. One set of genes. Even if all the others die, it will be enough to save the program from extinction.",
+"ar": "إنهن جميعاً يحتضرن. لشهور يكنّ بخير، ثم... فجأة يرحلن. وبسبب ماذا؟ الإنفلونزا. الإنفلونزا اللعينة. هؤلاء الصغيرات منيعات تقريباً ضد التدمير. رصاصة؟ يتعافين. نار؟ يتعافين. لكن إن أصابهن هذا الفيروس، فبوم، يرحلن خلال أيام. شيء ما في عملية الزرع. لم يبقَ منهن سوى واحدة، ولا بد أنها مقاومة لهذه السلالة بالذات. هذه الفتاة الصغيرة وحدها. مجموعة جينية واحدة. حتى لو ماتت الباقيات، فسيكفي هذا لإنقاذ البرنامج من الانقراض."
+},
+{
+"key": "ShockDesignerClasses.int::All_Tn_GathererFlu::CreatorFriendlyName#0",
+"en": "Tenenbaum",
+"ar": "تينينباوم"
+},
+{
+"key": "ShockDesignerClasses.int::All_Tn_GathererFlu::FriendlyName#0",
+"en": "The Gatherer Flu",
+"ar": "إنفلونزا الأخوات الصغيرات"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1602",
+"en": "They're all dying. For months, they are fine, and then...poof. And from what? Influenza. The goddamned flu. The little things are virtually indestructible. A bullet, they heal. Fire, they heal. But if they catch the bug, boom, they are gone in",
+"ar": "إنهن يمتن جميعاً. يكنّ بخير لشهور، ثم... فجأةً ينتهين! وبسبب ماذا؟ الإنفلونزا. الإنفلونزا اللعينة. هؤلاء الصغيرات يكاد يستحيل قتلهن. رصاصة؟ يتعافين. نار؟ يتعافين. لكن إن أصابهن الفيروس، بوم، يرحلن في غضون"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1604",
+"en": "days. Something about the implantation process. Only one of them remains, und she must be resistant to this particular strain. This one little girl. One set of genes. Even if all the others die, it will be enough to save the program from extinction.",
+"ar": "أيام. شيء ما في عملية الزرع. لم يبقَ منهن إلا واحدة، وهي لا بد أن تكون مقاومة لهذه السلالة بالذات. هذه الفتاة الصغيرة. مجموعة واحدة من الجينات. حتى لو ماتت الباقيات، فستكفي لإنقاذ البرنامج من الانقراض."
+}
+]
+},
+{
+"id": "All_Tn_Gathererreward1a",
+"speaker_code": "Tn",
+"items": [
+{
+"key": "ShockDesignerClasses.int::All_Tn_Gathererreward1a::Entry#0",
+"en": "You have shown kindness to my Little Ones...but are you really a friend to us? Regardless, a Little One brings you a gift to demonstrate our appreciation. ",
+"ar": "لقد أحسنت إلى صغيراتي... لكن هل أنت صديق لنا حقاً؟ على كل حال، ستحمل إليك إحدى الصغيرات هدية تعبيراً عن امتناننا. "
+},
+{
+"key": "ShockDesignerClasses.int::All_Tn_Gathererreward1a::FriendlyName#0",
+"en": "Kindness To Little Ones",
+"ar": "الإحسان إلى الصغيرات"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1606",
+"en": "You have shown kindness to my Little Ones...but are you really a friend to us? Regardless, a Little One brings you a gift to demonstrate our appreciation.",
+"ar": "لقد أحسنت إلى صغيراتي... لكن هل أنت صديق لنا حقاً؟ على كل حال، ستحمل إليك إحدى الصغيرات هدية تعبيراً عن امتناننا."
+}
+]
+},
+{
+"id": "All_Tn_Gathererreward2a",
+"speaker_code": "Tn",
+"items": [
+{
+"key": "ShockDesignerClasses.int::All_Tn_Gathererreward2a::Entry#0",
+"en": "Even in the gathering dark, you light a candle. You have saved the Little Ones when you might have shown your cruelty. I'm sending something your way to demonstrate our thanks.",
+"ar": "حتى في الظلام المتراكم، تُشعل أنت شمعة. أنقذتَ الصغيرات حين كان بوسعك أن تُظهر قسوتك. سأرسل إليك شيئاً تعبيراً عن شكرنا."
+},
+{
+"key": "ShockDesignerClasses.int::All_Tn_Gathererreward2a::FriendlyName#0",
+"en": "Saved The Little Ones",
+"ar": "إنقاذ الصغيرات"
+}
+]
+},
+{
+"id": "All_Tn_Gathererreward3a",
+"speaker_code": "Tn",
+"items": [
+{
+"key": "ShockDesignerClasses.int::All_Tn_Gathererreward3a::Entry#0",
+"en": "The Little Ones have never had anyone to look to...except for me...and I am not much to speak of. You give them hope. And for this, I am grateful. I'll send something to demonstrate that gratitude.",
+"ar": "لم يكن للصغيرات يوماً من يلجأن إليه... سواي أنا... ولست بذات شأن يُذكر. أنت تمنحهن الأمل، ولأجل ذلك أنا ممتنة. سأرسل إليك شيئاً يعبّر عن هذا الامتنان."
+},
+{
+"key": "ShockDesignerClasses.int::All_Tn_Gathererreward3a::FriendlyName#0",
+"en": "Demonstrating Gratitude",
+"ar": "إظهار الامتنان"
+}
+]
+},
+{
+"id": "All_Tn_Gathererreward4a",
+"speaker_code": "Tn",
+"items": [
+{
+"key": "ShockDesignerClasses.int::All_Tn_Gathererreward4a::Entry#0",
+"en": "I've seen such terrible things. And done worse myself. Thank you for reminding me that the light of the world has not yet been snuffed out. I'm sending a Little One to help you on your way.",
+"ar": "لقد رأيت أشياء فظيعة، وفعلت ما هو أسوأ منها. شكراً لأنك ذكّرتني بأن نور العالم لم ينطفئ بعد. سأرسل إليك إحدى الصغيرات لتعينك في طريقك."
+},
+{
+"key": "ShockDesignerClasses.int::All_Tn_Gathererreward4a::FriendlyName#0",
+"en": "Light Of The World",
+"ar": "نور العالم"
+}
+]
+},
+{
+"id": "All_Tn_Gathererreward5a",
+"speaker_code": "Tn",
+"items": [
+{
+"key": "ShockDesignerClasses.int::All_Tn_Gathererreward5a::Entry#0",
+"en": "Adam improved every aspect of man...except his character. Perhaps there is a plasmid that can grow the spirit. Perhaps in your DNA this secret lies. I've sent a Little One with some goodies to help ease your burden. ",
+"ar": "حسّن آدم كل جانب من الإنسان... إلا أخلاقه. ربما يوجد بلازميد يُنمّي الروح. وربما يكمن هذا السر في حمضك النووي. أرسلتُ إليك إحدى الصغيرات ببعض الهدايا لتخفف عنك أعباءك. "
+},
+{
+"key": "ShockDesignerClasses.int::All_Tn_Gathererreward5a::FriendlyName#0",
+"en": "Some Goodies",
+"ar": "بعض الهدايا"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1614",
+"en": "Adam improved every aspect of man...except his character. Perhaps there is a plasmid that can grow the spirit. Perhaps in your DNA this secret lies. I've sent a Little One with some goodies to help ease your burden.",
+"ar": "حسّن آدم كل جانب من الإنسان... إلا أخلاقه. ربما يوجد بلازميد يُنمّي الروح. وربما يكمن هذا السر في حمضك النووي. أرسلتُ إليك إحدى الصغيرات ببعض الهدايا لتخفف عنك أعباءك."
+}
+]
+},
+{
+"id": "All_Tn_Gathererreward6a",
+"speaker_code": "Tn",
+"items": [
+{
+"key": "ShockDesignerClasses.int::All_Tn_Gathererreward6a::Entry#0",
+"en": "What can I really do for these Little Ones? I am tainted by sins. But you...perhaps you unlock a future for them that I cannot even imagine. A Little One heads your way with a gift ...please, be careful.",
+"ar": "ماذا يمكنني أن أفعل حقاً لأجل هؤلاء الصغيرات؟ أنا ملوّثة بالخطايا. أما أنت... فربما تفتح لهن مستقبلاً لا أستطيع حتى تخيّله. إحدى الصغيرات في طريقها إليك ومعها هدية... أرجوك، توخَّ الحذر."
+},
+{
+"key": "ShockDesignerClasses.int::All_Tn_Gathererreward6a::FriendlyName#0",
+"en": "A Gift",
+"ar": "هدية"
+}
+]
+},
+{
+"id": "All_Tn_Gathererreward7a",
+"speaker_code": "Tn",
+"items": [
+{
+"key": "ShockDesignerClasses.int::All_Tn_Gathererreward7a::Entry#0",
+"en": "It's a wounded world, is it not? How can I thank you for this kindness. I send another Little One with a token of our appreciation.",
+"ar": "إنه عالم جريح، أليس كذلك؟ كيف أشكرك على هذا اللطف؟ سأرسل إليك صغيرة أخرى ومعها عربون تقديرنا."
+},
+{
+"key": "ShockDesignerClasses.int::All_Tn_Gathererreward7a::FriendlyName#0",
+"en": "Token of Appreciation",
+"ar": "رمز التقدير"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1622",
+"en": "It's a wounded world, is it not? How can I thank you for this kindness? I send another Little One with a token of our appreciation.",
+"ar": "إنه عالم جريح، أليس كذلك؟ كيف أشكرك على هذا اللطف؟ سأرسل إليك صغيرة أخرى ومعها عربون تقديرنا."
+}
+]
+},
+{
+"id": "Med_At_AdamIntro",
+"speaker_code": "At",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_At_AdamIntro::Entry#0",
+"en": "Those Little Sisters, they carry Adam- the genetic material that keeps the wheels of Rapture turning. Everybody wants it. Everybody needs it.",
+"ar": "تلك الأخوات الصغيرات يحملن الآدم، المادة الجينية التي تُبقي عجلات رابتشر تدور. الجميع يريده. الجميع يحتاجه."
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_AdamIntro::RelevantLevel#0",
+"en": "Welcome To Rapture -- Medical Pavilion",
+"ar": "أهلاً بك في رابتشر -- جناح الطب"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_AdamIntro::FriendlyName#0",
+"en": "Little Sisters Carry Adam",
+"ar": "الأخوات الصغيرات يحملن الآدم"
+}
+]
+},
+{
+"id": "Med_At_AdamLesson",
+"speaker_code": "At",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_At_AdamLesson::Entry#0",
+"en": "If you cross paths with another of them Gatherer's Garden machines, make sure you pick up a new plasmid or two. That's if the price ain't too dear, of course...",
+"ar": "إن صادفت آلة أخرى من آلات حديقة الجامعين، فتأكّد من الحصول على بلازميد جديد أو اثنين. هذا إن لم يكن السعر باهظاً، بالطبع..."
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_AdamLesson::FriendlyName#0",
+"en": "Get New Plasmids",
+"ar": "احصل على بلازميدات جديدة"
+}
+]
+},
+{
+"id": "Med_At_BackUpAmmo",
+"speaker_code": "At",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_At_BackUpAmmo::Entry#0",
+"en": "Christ, who do you think you are? Annie Oakley? I'm sending you a couple more rounds through the pneumo tube. ",
+"ar": "يا إلهي، من تظن نفسك؟ آني أوكلي؟ أرسل لك بضع طلقات إضافية عبر الأنبوب الهوائي. "
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_BackUpAmmo::FriendlyName#0",
+"en": "A Few More Rounds",
+"ar": "بضع طلقات أخرى"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#309",
+"en": "Christ, who do you think you are? Annie Oakley? I'm sending you a couple more rounds through the pneumo tube.",
+"ar": "يا إلهي، من تظن نفسك؟ آني أوكلي؟ سأرسل إليك بضع طلقات أخرى عبر الأنبوب الهوائي."
+}
+]
+},
+{
+"id": "Med_At_BoltTurrets",
+"speaker_code": "At",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_At_BoltTurrets::Entry#0",
+"en": "Use your Electro Bolt on those turrets!",
+"ar": "استخدم إلكترو بولت على تلك الأبراج!"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_BoltTurrets::FriendlyName#0",
+"en": "Electro Bolt On Turrets",
+"ar": "إلكترو بولت على الأبراج"
+}
+]
+},
+{
+"id": "Med_At_CollapsingHeadRight",
+"speaker_code": "At",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_At_CollapsingHeadRight::Entry#0",
+"en": "Sounds like another tunnel collapse. Welcome to Rapture, the world's fastest growing pile of junk.",
+"ar": "يبدو أن نفقاً آخر قد انهار. أهلاً بك في رابتشر، أسرع كومة خردة نمواً في العالم."
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_CollapsingHeadRight::FriendlyName#0",
+"en": "Tunnel Collapse",
+"ar": "انهيار النفق"
+}
+]
+},
+{
+"id": "Med_At_ComeToPortNeptune",
+"speaker_code": "At",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_At_ComeToPortNeptune::Entry#0",
+"en": "I don't know how you managed it, but you did. Come through to Port Neptune now. I'm looking forward to shaking your hand.",
+"ar": "لا أعرف كيف تدبّرت الأمر، لكنك فعلتها. تعال الآن إلى ميناء نبتون. أتطلع إلى مصافحتك."
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_ComeToPortNeptune::FriendlyName#0",
+"en": "Come To Port Neptune",
+"ar": "تعال إلى ميناء نبتون"
+}
+]
+},
+{
+"id": "Med_At_Congrats",
+"speaker_code": "At",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_At_Congrats::Entry#0",
+"en": "Are you almost back to Emergency Access? Come through as soon as you get there. You got Ryan's eye now. You won't hear him coming...but he'll be there before you know it.",
+"ar": "هل أوشكت على العودة إلى مدخل الطوارئ؟ مرّ فور وصولك إليه. أصبحت تحت عين رايان الآن. لن تسمعه قادماً... لكنه سيكون هناك قبل أن تدري."
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_Congrats::FriendlyName#0",
+"en": "Got Ryan's Attention",
+"ar": "لفتّ انتباه رايان"
+}
+]
+},
+{
+"id": "Med_At_DoorLockBusted",
+"speaker_code": "At",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_At_DoorLockBusted::Entry#0",
+"en": "The lady with the hooks and that flying machine must seem right out of some fairy tale. You'll get used to things to like that down here soon enough.",
+"ar": "السيدة ذات الخطاطيف وتلك الآلة الطائرة لا بد أنهما يبدوان كأنهما خرجا من حكاية خرافية. ستعتاد على أشياء من هذا القبيل هنا قريباً بما يكفي."
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_DoorLockBusted::FriendlyName#0",
+"en": "Getting Used To Rapture",
+"ar": "الاعتياد على رابتشر"
+}
+]
+},
+{
+"id": "Med_At_ElectroBoltLesson",
+"speaker_code": "At",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_At_ElectroBoltLesson::Entry#0",
+"en": "Remember, all them machines will short out right and proper if you hit them with Electro Bolt! ",
+"ar": "تذكّر، كل تلك الآلات ستتعطل تعطلاً تاماً إن ضربتها بإلكترو بولت! "
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_ElectroBoltLesson::FriendlyName#0",
+"en": "Shorting Out Machines",
+"ar": "تعطيل الآلات"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#171",
+"en": "Remember, all them machines will short out right and proper if you hit them with Electro Bolt!",
+"ar": "تذكّر، كل تلك الآلات ستتعطل تماماً إذا ضربتها بإلكترو بولت!"
+}
+]
+},
+{
+"id": "Med_At_ElectroBoltWater",
+"speaker_code": "At",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_At_ElectroBoltWater::Entry#0",
+"en": "Splicer! Give 'em the combo- zap 'em then whack 'em. One-two punch! Remember, the one-two punch!",
+"ar": "سبلايسر! عليك بالتركيبة: اصعقهم ثم اضربهم. ضربة مزدوجة! تذكّر، الضربة المزدوجة!"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_ElectroBoltWater::FriendlyName#0",
+"en": "One Two Punch",
+"ar": "اللكمة المزدوجة"
+}
+]
+},
+{
+"id": "Med_At_FightBouncer",
+"speaker_code": "At",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_At_FightBouncer::Entry#0",
+"en": "But you're going to need the Adam the Sisters are carrying. More Adam, more plasmids. You think that old Electro Bolt is something? You ain't seen nothing yet.",
+"ar": "لكنك ستحتاج إلى الآدم الذي تحمله الأخوات. كلما زاد الآدم زادت البلازميدات. أتظن أن إلكترو بولت ذاك شيء عظيم؟ لم ترَ شيئاً بعد."
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_FightBouncer::FriendlyName#0",
+"en": "Need Adam",
+"ar": "تحتاج إلى الآدم"
+}
+]
+},
+{
+"id": "Med_At_FindCover",
+"speaker_code": "At",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_At_FindCover::Entry#0",
+"en": "Me wife, Moira- she's a right pain in the neck. But she's a beauty and she means the world to me. I can't help but feel God's punishing me for bringing her and Patrick to this place. I thought this would be a better life for us. Can you imagine a bigger fool than that?",
+"ar": "زوجتي مويرا، إنها وجع رأس حقيقي. لكنها جميلة وتعني لي كل شيء. لا أستطيع إلا أن أشعر بأن الله يعاقبني لأني جلبتها وباتريك إلى هذا المكان. ظننت أن هذا سيكون حياة أفضل لنا. أتستطيع أن تتخيل أحمق أكبر من هذا؟"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_FindCover::FriendlyName#0",
+"en": "My Wife Moira",
+"ar": "زوجتي مويرا"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#139",
+"en": "Me wife, Moira- she's a right pain in the neck. But she's a beauty and she means the world to me. I can't help but feel God's",
+"ar": "زوجتي، مويرا- إنها وجع رأس حقيقي. لكنها جميلة وتعني لي العالم كله. لا أستطيع إلا أن أشعر أن الرب"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#141",
+"en": "punishing me for bringing her and Patrick to this place. I thought this would be a better life for us. Can you imagine a bigger fool than that?",
+"ar": "يعاقبني لأنني جلبتها وباتريك إلى هذا المكان. ظننت أن هذه ستكون حياة أفضل لنا. هل تتخيّل أحمق أكبر من ذلك؟"
+}
+]
+},
+{
+"id": "Med_At_FindWeapon",
+"speaker_code": "At",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_At_FindWeapon::Entry#0",
+"en": "Now would you kindly find a crowbar or something? Bloody splicers sealed Johnny in before they...goddamn splicers.",
+"ar": "والآن هلا تفضّلتَ بإيجاد عتلة أو شيء من هذا القبيل؟ هؤلاء السبلايسرز الملعونون حبسوا جوني هناك قبل أن... اللعنة على السبلايسرز."
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_FindWeapon::FriendlyName#0",
+"en": "Find A Weapon",
+"ar": "ابحث عن سلاح"
+}
+]
+},
+{
+"id": "Med_At_FitIn",
+"speaker_code": "At",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_At_FitIn::Entry#0",
+"en": "You're gonna fit in just fine down here.",
+"ar": "ستتأقلم هنا بسهولة."
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_FitIn::FriendlyName#0",
+"en": "You're Gonna Fit In",
+"ar": "ستندمج هنا"
+}
+]
+},
+{
+"id": "Med_At_GatherersMakeAdam",
+"speaker_code": "At",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_At_GatherersMakeAdam::Entry#0",
+"en": "But before you even dream of toeing it with a Big Daddy, we're gonna need to toughen you up.",
+"ar": "لكن قبل أن تحلم حتى بمواجهة أب كبير، سنحتاج إلى تقويتك."
+}
+]
+},
+{
+"id": "Med_At_GetGathererAdam",
+"speaker_code": "At",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_At_GetGathererAdam::Entry#0",
+"en": "There's nothing you can do for that Little Sister. But there's one who can.",
+"ar": "لا يمكنك فعل شيء لتلك الأخت الصغيرة. لكن هناك من يستطيع."
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_GetGathererAdam::FriendlyName#0",
+"en": "Nothing You Can Do",
+"ar": "لا شيء يمكنك فعله"
+}
+]
+},
+{
+"id": "Med_At_GoEasy",
+"speaker_code": "At",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_At_GoEasy::Entry#0",
+"en": "Easy now, Doctor...He's just looking for a wee bit of Adam, just enough to get by... ",
+"ar": "على رِسلك أيها الدكتور... إنه يبحث عن قليل من الآدم، ما يكفيه ليصمد... "
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#224",
+"en": "Atlas: Easy now, Doctor...He's just looking for a wee bit of Adam, just enough to get by...",
+"ar": "أطلس: على مهلك يا دكتورة... إنه يبحث عن قليل من آدم، بقدر ما يكفيه ليعيش..."
+}
+]
+},
+{
+"id": "Med_At_GotQuarKey",
+"speaker_code": "At",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_At_GotQuarKey::Entry#0",
+"en": "You all right? It was time somebody took care of that sick bastard. Make sure you get the key off Steinman and head back to Emergency Access. I'm working my way to the back side of Port Neptune meself. We'll get there soon enough.",
+"ar": "هل أنت بخير؟ كان لا بد أن يتولّى أحدهم أمر ذلك الوغد المريض. تأكد من الحصول على المفتاح من شتاينمان، ثم عُد إلى مدخل الطوارئ. أنا أشق طريقي بنفسي نحو الجانب الخلفي لميناء نبتون. سنصل إلى هناك قريباً بما يكفي."
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_GotQuarKey::FriendlyName#0",
+"en": "Back To Emergency Access",
+"ar": "العودة إلى مدخل الطوارئ"
+}
+]
+},
+{
+"id": "Med_At_GotWrench",
+"speaker_code": "At",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_At_GotWrench::Entry#0",
+"en": "That'll turn a bolt or crack a skull. Not much else to do down here anymore. Jesus wept. ",
+"ar": "هذا سيدير برغياً أو يهشّم جمجمة. لم يعد هناك الكثير لنفعله هنا في الأسفل. يا إلهي. "
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_GotWrench::FriendlyName#0",
+"en": "The Wrench",
+"ar": "مفتاح الربط"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#47",
+"en": "That'll turn a bolt or crack a skull. Not much else to do down here anymore. Jesus wept.",
+"ar": "يكفي هذا لفكّ مسمار أو كسر جمجمة. لم يعد هناك الكثير لنفعله هنا في الأسفل. يا للهول."
+}
+]
+},
+{
+"id": "Med_At_GrenadeCatchLesson",
+"speaker_code": "At",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_At_GrenadeCatchLesson::Entry#0",
+"en": "I can hear that splicer sounding off like it's the 4th of July. Explosives are hard to come by down here, but if you get your hands on one of them telekinesis plasmids, you could catch the damn firebombs and toss it right back in his gob...or anything else that might be standing in your way.",
+"ar": "أسمع ذلك السبلايسر يصيح كأنها ليلة عيد الاستقلال. المتفجرات نادرة هنا في الأسفل، لكن إن وقعت يدك على أحد تلك البلازميدات التيليكينيسيس، فيمكنك التقاط القنابل الحارقة اللعينة وإعادتها إلى فمه... أو إلى أي شيء آخر قد يقف في طريقك."
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_GrenadeCatchLesson::FriendlyName#0",
+"en": "Catch Explosives?",
+"ar": "هل تلتقط المتفجرات؟"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#181",
+"en": "I can hear that splicer sounding off like it's the 4th of July. Explosives are hard to come by down here, but if you get your hands on one of them",
+"ar": "أسمع ذلك السبلايسر يطلق صوته كأنه عيد الاستقلال. المتفجرات نادرة هنا في الأسفل، لكن إن حصلت على واحدة منها"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#183",
+"en": "telekinesis plasmids, you could catch the damn firebombs and toss it right back in his gob...or anything else that might be standing in your way.",
+"ar": "بلازميدات التيليكينيسيس، يمكنك أن تلتقط تلك القنابل الحارقة اللعينة وتعيدها إلى فمه... أو أي شيء آخر قد يقف في طريقك."
+}
+]
+},
+{
+"id": "Med_At_GrenadeCatchLessonB",
+"speaker_code": "At",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_At_GrenadeCatchLessonB::Entry#0",
+"en": "I can hear that splicer sounding off like it's the 4th of July. Explosives are hard to come by down here...if only you could get your hands on some of them bombs he's tossing... Things like that could help you turn the tables, or clear a path.",
+"ar": "أسمع ذلك السبلايسر يطلق صوته كأنه عيد الاستقلال. المتفجرات نادرة هنا في الأسفل... لو استطعت الحصول على بعض تلك القنابل التي يلقيها... أشياء كهذه قد تساعدك على قلب الطاولة، أو فتح طريق."
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_GrenadeCatchLessonB::FriendlyName#0",
+"en": "Getting Explosives",
+"ar": "الحصول على المتفجرات"
+}
+]
+},
+{
+"id": "Med_At_GuyWithBombs",
+"speaker_code": "At",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_At_GuyWithBombs::Entry#0",
+"en": "You'll have to find some way to get through to surgery...and Steinman. Chin up, now. The Lord hates a quitter. ",
+"ar": "عليك أن تجد طريقة للوصول إلى غرفة العمليات... وإلى شتاينمان. ارفع رأسك الآن، فالرب يكره المتخاذلين. "
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_GuyWithBombs::FriendlyName#0",
+"en": "Find A Way To Surgery",
+"ar": "ابحث عن طريق إلى غرفة العمليات"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#179",
+"en": "You'll have to find some way to get through to surgery...and Steinman. Chin up, now. The Lord hates a quitter.",
+"ar": "عليك أن تجد طريقة للوصول إلى الجراحة... وإلى شتاينمان. ارفع رأسك الآن. الرب يكره المستسلمين."
+}
+]
+},
+{
+"id": "Med_At_HackThis",
+"speaker_code": "At",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_At_HackThis::Entry#0",
+"en": "You're gonna have to hack this thing if you ever wanna see the inside of that Medical Pavilion. ",
+"ar": "ستحتاج إلى اختراق هذا الجهاز إن أردت يوماً أن ترى داخل جناح الطب. "
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_HackThis::FriendlyName#0",
+"en": "Hack To Get In",
+"ar": "اخترقه للدخول"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#165",
+"en": "You're gonna have to hack this thing if you ever wanna see the inside of that Medical Pavilion.",
+"ar": "عليك أن تخترق هذا الجهاز إن أردت يوماً رؤية داخل جناح الطب ذاك."
+}
+]
+},
+{
+"id": "Med_At_HackWin",
+"speaker_code": "At",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_At_HackWin::Entry#0",
+"en": "Now you've rattled the monkey cage. Here they come.  ",
+"ar": "والآن أزعجت قفص القرود. ها هم قادمون. "
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_HackWin::FriendlyName#0",
+"en": "Rattled The Monkey Cage",
+"ar": "أزعجنا قفص القرود"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#167",
+"en": "Now you've rattled the monkey cage. Here they come.",
+"ar": "الآن أثرتَ الفوضى في قفص القرود. ها هم قادمون."
+}
+]
+},
+{
+"id": "Med_At_HesGotPlasmids",
+"speaker_code": "At",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_At_HesGotPlasmids::Entry#0",
+"en": "Imagine if you could be smarter, stronger, healthier. What if you could even have amazing powers, light fires with your mind...That's what Plasmids do for a man.",
+"ar": "تخيّل لو استطعت أن تكون أذكى وأقوى وأصحّ. ماذا لو امتلكت قدرات مذهلة، تُشعل النيران بعقلك... هذا ما تفعله البلازميدات بالرجل."
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_HesGotPlasmids::FriendlyName#0",
+"en": "Plasmids And Gene Tonic",
+"ar": "البلازميدات ومقوٍّ جيني"
+}
+]
+},
+{
+"id": "Med_At_HigherGround",
+"speaker_code": "At",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_At_HigherGround::Entry#0",
+"en": "Hold on now...I'll see if I can do something to keep your head above water!",
+"ar": "تماسك الآن... سأرى إن كان بإمكاني فعل شيء يُبقي رأسك فوق الماء!"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_HigherGround::FriendlyName#0",
+"en": "Hold On",
+"ar": "انتظر"
+}
+]
+},
+{
+"id": "Med_At_InstalledGeneticMod",
+"speaker_code": "At",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_At_InstalledGeneticMod::Entry#0",
+"en": "Steady now! Your genetic code is being rewritten- just hold on and everything will be fine!  ",
+"ar": "هدوءاً الآن! تُعاد كتابة شفرتك الجينية... تماسك فقط وكل شيء سيكون بخير! "
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_InstalledGeneticMod::FriendlyName#0",
+"en": "Genetic Code Rewritten",
+"ar": "أُعيدت كتابة الشفرة الجينية"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#53",
+"en": "Steady now! Your genetic code is being rewritten- just hold on and everything will be fine!",
+"ar": "على مهلك! تُعاد كتابة شفرتك الجينية. تماسك وكل شيء سيكون على ما يرام!"
+}
+]
+},
+{
+"id": "Med_At_KeepALowProfile",
+"speaker_code": "At",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_At_KeepALowProfile::Entry#0",
+"en": "Now you've met Andrew Ryan, the bloody King of Rapture. Now find your way to Emergency Access.",
+"ar": "والآن وقد التقيت أندرو رايان، ملك رابتشر اللعين، ابحث عن طريقك إلى مدخل الطوارئ."
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_KeepALowProfile::FriendlyName#0",
+"en": "Keep A Low Profile",
+"ar": "لا تلفت الانتباه"
+}
+]
+},
+{
+"id": "Med_At_KeepMoving",
+"speaker_code": "At",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_At_KeepMoving::Entry#0",
+"en": "We're gonna need to draw her out of hiding. But you're gonna have to trust me.",
+"ar": "علينا أن نُخرجها من مخبئها. لكن عليك أن تثق بي."
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_KeepMoving::FriendlyName#0",
+"en": "Draw Her Out",
+"ar": "اجذبها للخروج"
+}
+]
+},
+{
+"id": "Med_At_KillBouncer",
+"speaker_code": "At",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_At_KillBouncer::Entry#0",
+"en": "Hold on now. You stay away from that Big Daddy. You hear me? You're no match for him. You don't bother him, and he won't bother you.",
+"ar": "انتظر الآن. ابتعد عن ذلك الأب الكبير. أتسمعني؟ لست نداً له. لا تزعجه، فلن يزعجك."
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_KillBouncer::FriendlyName#0",
+"en": "Stay Away From Big Daddy",
+"ar": "ابتعد عن الأب الكبير"
+}
+]
+},
+{
+"id": "Med_At_KilledGatherer",
+"speaker_code": "At",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_At_KilledGatherer::Entry#0",
+"en": "That Adam should do the trick. You did the right thing. Just remember: them things aren't people no more. And it's Dr. Tenenbaum they've got to thank for it.",
+"ar": "ذلك الآدم سيؤدي الغرض. فعلت الصواب. تذكّر فقط: لم تعد تلك الأشياء بشراً. والدكتورة تينينباوم هي من ينبغي أن يشكروها على ذلك."
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_KilledGatherer::FriendlyName#0",
+"en": "You Did The Right Thing",
+"ar": "فعلت الصواب"
+}
+]
+},
+{
+"id": "Med_At_LeaveSphere",
+"speaker_code": "At",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_At_LeaveSphere::Entry#0",
+"en": "Take a deep breath and step out of the bathysphere. I won't leave you twisting in the wind.",
+"ar": "خذ نفساً عميقاً واخرج من كرة الأعماق. لن أتركك تتخبط في الريح."
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_LeaveSphere::FriendlyName#0",
+"en": "Leave The Bathysphere",
+"ar": "اخرج من كرة الأعماق"
+}
+]
+},
+{
+"id": "Med_At_LittleSisters",
+"speaker_code": "At",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_At_LittleSisters::Entry#0",
+"en": "You think that's a child down there? Don't be fooled. She's a Little Sister now. Somebody went and turned a sweet baby girl into a monster. Whatever you thought about right and wrong on the surface, well that don't count for much down in Rapture. Those Little Sisters, they carry Adam- the genetic material that keeps the wheels of Rapture turning. Everybody wants it. Everybody needs it.",
+"ar": "تظن أن تلك طفلة هناك في الأسفل؟ لا تنخدع. إنها أخت صغيرة الآن. فقد حوّل أحدهم فتاة صغيرة لطيفة إلى وحش. أياً كان ما تظنه عن الصواب والخطأ على السطح، فهذا لا يعني كثيراً في رابتشر. تلك الأخوات الصغيرات يحملن الآدم، المادة الجينية التي تُبقي عجلات رابتشر تدور. الجميع يريده. الجميع يحتاجه."
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_LittleSisters::FriendlyName#0",
+"en": "Little Sisters",
+"ar": "الأخوات الصغيرات"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#125",
+"en": "You think that's a child down there? Don't be fooled. She's a Little Sister now. Somebody went and turned a sweet baby girl into a monster. Whatever you thought about right and wrong on the",
+"ar": "تظن أن تلك طفلة هناك في الأسفل؟ لا تنخدع. إنها الآن أخت صغيرة. شخص ما ذهب وحوّل طفلة حلوة إلى وحش. مهما كانت أفكارك عن الصواب والخطأ على"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#127",
+"en": "surface, well that don't count for much down in Rapture. Those Little Sisters, they carry Adam- the genetic material that keeps the wheels of Rapture turning. Everybody wants it. Everybody needs it.",
+"ar": "السطح، فهذا لا يعني الكثير في رابتشر. تلك الأخوات الصغيرات يحملن آدم، المادة الجينية التي تُبقي عجلات رابتشر تدور. الجميع يريدها. الجميع يحتاجها."
+}
+]
+},
+{
+"id": "Med_At_LockGone",
+"speaker_code": "At",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_At_LockGone::Entry#0",
+"en": "That's the Big Daddy. She gathers Adam, he keeps her safe.",
+"ar": "ذاك هو الأب الكبير. هي تجمع آدم، وهو يحميها."
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_LockGone::FriendlyName#0",
+"en": "Big Daddy",
+"ar": "الأب الكبير"
+}
+]
+},
+{
+"id": "Med_At_LowerWeapon",
+"speaker_code": "At",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_At_LowerWeapon::Entry#0",
+"en": "Careful now...would you kindly lower that weapon for a minute?",
+"ar": "على مهلك... هلا تفضّلتَ بخفض ذلك السلاح لحظة؟"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_LowerWeapon::FriendlyName#0",
+"en": "Lower Weapon",
+"ar": "أنزل السلاح"
+}
+]
+},
+{
+"id": "Med_At_MedDoorLocked",
+"speaker_code": "At",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_At_MedDoorLocked::Entry#0",
+"en": "Ah, Christ! You're trapped...gonna try to override the exit from here!",
+"ar": "آه، يا إلهي! أنت محاصر... سأحاول تجاوز قفل المخرج من هنا!"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_MedDoorLocked::FriendlyName#0",
+"en": "Override Exit",
+"ar": "تجاوز المخرج"
+}
+]
+},
+{
+"id": "Med_At_MedDoorUnlocked",
+"speaker_code": "At",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_At_MedDoorUnlocked::Entry#0",
+"en": "I got it...get out of there...get out now!!!",
+"ar": "حصلت عليه... اخرج من هناك... اخرج الآن!!!"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_MedDoorUnlocked::FriendlyName#0",
+"en": "Get Out Of There!",
+"ar": "اخرج من هناك!"
+}
+]
+},
+{
+"id": "Med_At_NeedFindWeapon",
+"speaker_code": "At",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_At_NeedFindWeapon::Entry#0",
+"en": "See if you can find a weapon nearby. Trust me, you'll be needing it.",
+"ar": "حاول أن تجد سلاحاً قريباً. صدّقني، ستحتاج إليه."
+}
+]
+},
+{
+"id": "Med_At_NotAChild",
+"speaker_code": "At",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_At_NotAChild::Entry#0",
+"en": "It's okay, lad. That's not a child, not anymore it ain't. Dr. Tenenbaum saw to that.",
+"ar": "لا بأس يا فتى. تلك ليست طفلة، لم تعد كذلك. الدكتورة تينينباوم هي من تكفّلت بذلك."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#226",
+"en": "Atlas: It's okay, lad. That's not a child, not anymore it ain't. Dr. Tenenbaum saw to that.",
+"ar": "أطلس: لا بأس يا فتى. تلك ليست طفلة، لم تعد كذلك. الدكتورة تينينباوم هي من تكفّلت بذلك."
+}
+]
+},
+{
+"id": "Med_At_NotStrongEnough",
+"speaker_code": "At",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_At_NotStrongEnough::Entry#0",
+"en": "I warned you to stay away from them behemoths. Wait until you're strong enough. ",
+"ar": "حذّرتك من الاقتراب من تلك الوحوش الضخمة. انتظر حتى تصبح أقوى. "
+}
+]
+},
+{
+"id": "Med_At_OutOfEve",
+"speaker_code": "At",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_At_OutOfEve::Entry#0",
+"en": "Looks like you've run out of Eve, the juice that powers all your plasmids. I'll send you some backup in the pneumo tube.",
+"ar": "يبدو أن الإيف قد نفد منك، وهو العصارة التي تشغّل بلازميداتك كلها. سأرسل لك بعض الاحتياط عبر الأنبوب الهوائي."
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_OutOfEve::FriendlyName#0",
+"en": "Run Out Of Eve",
+"ar": "نفد الإيف"
+}
+]
+},
+{
+"id": "Med_At_OutOfEveAgain",
+"speaker_code": "At",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_At_OutOfEveAgain::Entry#0",
+"en": "You all tapped out again? All right, sending you some more Eve in the penumo.",
+"ar": "نفد منك الإيف مرة أخرى؟ حسناً، سأرسل إليك المزيد من الإيف عبر الأنبوب الهوائي."
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_OutOfEveAgain::FriendlyName#0",
+"en": "Tapped Out Again?",
+"ar": "نفد منك الإيف مجدداً؟"
+}
+]
+},
+{
+"id": "Med_At_OutOfHere",
+"speaker_code": "At",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_At_OutOfHere::Entry#0",
+"en": "All roads in Rapture lead to Ryan. The security, the splicers, the Big Daddies, the Little Sisters: he pumps some kind of chemical scent in the air, pheromones they call it, makes them all dance to his tune. ",
+"ar": "كل الطرق في رابتشر تؤدي إلى رايان. الحراس والسبلايسرز والآباء الكبار والأخوات الصغيرات: إنه يضخ نوعاً من الرائحة الكيميائية في الهواء، يسمونها الفيرومونات، فيجعلهم جميعاً يرقصون على لحنه. "
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_OutOfHere::FriendlyName#0",
+"en": "All Roads Lead To Ryan",
+"ar": "كل الطرق تؤدي إلى رايان"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#175",
+"en": "All roads in Rapture lead to Ryan. The security, the splicers, the Big Daddies, the Little Sisters: he pumps some kind of chemical scent in the air, pheromones they call it, makes them all dance to his tune.",
+"ar": "كل الطرق في رابتشر تؤدي إلى رايان. الأمن، والسبلايسرز، والآباء الكبار، والأخوات الصغيرات: يضخ نوعاً من الروائح الكيميائية في الهواء، يسمّونها الفيرومونات، فيجعلهم جميعاً يرقصون على لحنه."
+}
+]
+},
+{
+"id": "Med_At_PickUpRadio",
+"speaker_code": "At",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_At_PickUpRadio::Entry#0",
+"en": "I don't know how you survived that plane crash, but I've never been one to question Providence. I'm Atlas, and I aim to keep you alive. Now keep on moving...we're gonna have to get you to higher ground.",
+"ar": "لا أعرف كيف نجوت من تحطم تلك الطائرة، لكنني لم أكن يوماً ممن يشككون في العناية الإلهية. أنا أطلس، وأنوي أن أبقيك حياً. الآن واصل التحرك... سنضطر إلى إيصالك إلى مكان أعلى."
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_PickUpRadio::FriendlyName#0",
+"en": "Move To Higher Ground",
+"ar": "انتقل إلى مكان أعلى"
+}
+]
+},
+{
+"id": "Med_At_PlasmidMachineLesson",
+"speaker_code": "At",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_At_PlasmidMachineLesson::Entry#0",
+"en": "That funhouse contraption doles out those Plasmids. WIth them, you can become damn near unstoppable.",
+"ar": "تلك الآلة الترفيهية هي التي توزّع تلك البلازميدات. وبها تصبح شبه لا يُقهر."
+}
+]
+},
+{
+"id": "Med_At_RuleBook",
+"speaker_code": "At",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_At_RuleBook::Entry#0",
+"en": "You remember what I said about right and wrong?",
+"ar": "أتذكر ما قلته عن الصواب والخطأ؟"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_RuleBook::FriendlyName#0",
+"en": "Right And Wrong?",
+"ar": "الصواب والخطأ؟"
+}
+]
+},
+{
+"id": "Med_At_RyanIntro",
+"speaker_code": "At",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_At_RyanIntro::Entry#0",
+"en": "It's Ryan! Goddamn Andrew Ryan! He found us! Damnit! He's shut off access to Neptune...there's another way to get there...head to Medical! What are you waiting for? Go!",
+"ar": "إنه رايان! أندرو رايان اللعين! لقد وجدنا! اللعنة! لقد أغلق الوصول إلى نبتون... هناك طريقة أخرى للوصول إلى هناك... توجّه إلى جناح الطب! ماذا تنتظر؟ هيا!"
+}
+]
+},
+{
+"id": "Med_At_SecurityCameraLesson",
+"speaker_code": "At",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_At_SecurityCameraLesson::Entry#0",
+"en": "Security cameras. I can hear the infernal things all around you. Ryan's eyes and ears.",
+"ar": "كاميرات المراقبة. أسمع تلك الأشياء اللعينة تحيط بك من كل جانب. عينا رايان وأذناه."
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_SecurityCameraLesson::FriendlyName#0",
+"en": "Security Cameras",
+"ar": "كاميرات المراقبة"
+}
+]
+},
+{
+"id": "Med_At_Sermon",
+"speaker_code": "At",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_At_Sermon::Entry#0",
+"en": "Aye, that's a pretty sermon coming from the ghoul who cooked up them creatures in the first place. Took fine little girls and turned them into that, didn't you? Listen to me, boyo: you won't survive without the Adam those...things...are carrying. Are you prepared to trade your life, the lives of my wife and child for Tenenbaum's little Frankensteins?",
+"ar": "نعم، هذه موعظة لطيفة صادرة عن الغولة التي صنعت تلك المخلوقات أصلاً. أخذتِ فتيات صغيرات بريئات وحوّلتِهن إلى ذلك، أليس كذلك؟ استمع إليّ يا فتى: لن تنجو من دون الآدم الذي تحمله تلك... الأشياء... هل أنت مستعد لأن تقايض حياتك، وحياة زوجتي وطفلي، بمسوخ تينينباوم الصغيرة؟"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1847",
+"en": "Atlas: Aye, that's a pretty sermon coming from the ghoul who cooked up them creatures in the first place. Took fine little girls and turned them into that, didn't you? Listen to me, boyo: you won't survive without the Adam those...things...are carrying. Are you prepared to trade your life, the lives of my wife and child for Tenenbaum's little Frankensteins?",
+"ar": "أطلس: أجل، إنها موعظة جميلة قادمة من الغولة التي صنعت تلك المخلوقات أصلاً! أخذتِ فتيات صغيرات بريئات وحوّلتِهن إلى ذلك، أليس كذلك؟ اسمعني يا فتى: لن تنجو من دون الآدم الذي تحمله تلك... الأشياء... فهل أنت مستعد لمقايضة حياتك، وحياة زوجتي وطفلي، من أجل فرانكشتايناتِ تينينباوم الصغيرة؟"
+}
+]
+},
+{
+"id": "Med_At_ShockWater",
+"speaker_code": "At",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_At_ShockWater::Entry#0",
+"en": "If you spot a splicer in the water, hit 'em with the Electro Bolt.    ",
+"ar": "إن رصدت سبلايسراً في الماء، فاضربه بإلكترو بولت. "
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_ShockWater::FriendlyName#0",
+"en": "Electro Bolt In Water",
+"ar": "إلكترو بولت في الماء"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#115",
+"en": "If you spot a splicer in the water, hit 'em with the Electro Bolt.",
+"ar": "إذا رأيت سبلايسراً في الماء، اضربه بإلكترو بولت."
+}
+]
+},
+{
+"id": "Med_At_SmileCamera",
+"speaker_code": "At",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_At_SmileCamera::Entry#0",
+"en": "Just a bit further... how do you like that, sister?",
+"ar": "أبعد قليلاً... ما رأيك بهذا يا أختاه؟"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_SmileCamera::FriendlyName#0",
+"en": "Smile For The Camera",
+"ar": "ابتسم للكاميرا"
+}
+]
+},
+{
+"id": "Med_At_SoftTouch",
+"speaker_code": "At",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_At_SoftTouch::Entry#0",
+"en": "Tenenbaum's playing you for a sap. Those things may look like wee little girls, but looks don't make it so. You'll need all the Adam you can get to survive. ",
+"ar": "تينينباوم تتلاعب بك. تلك الأشياء قد تبدو كفتيات صغيرات، لكن المظهر لا يصنع الحقيقة. ستحتاج إلى كل الآدم الذي تستطيع الحصول عليه لتنجو. "
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_SoftTouch::FriendlyName#0",
+"en": "Played For A Sap",
+"ar": "خُدعت كساذج"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#231",
+"en": "Tenenbaum's playing you for a sap. Those things may look like wee little girls, but looks don't make it so. You'll need all the Adam you can get to survive.",
+"ar": "تينينباوم تتلاعب بك كأنك مغفّل. قد تبدو تلك الأشياء كفتيات صغيرات، لكن المظاهر لا تصنع الحقيقة. ستحتاج إلى كل الآدم الذي يمكنك الحصول عليه لتنجو."
+}
+]
+},
+{
+"id": "Med_At_SoonerOrLater",
+"speaker_code": "At",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_At_SoonerOrLater::Entry#0",
+"en": "I told you, boyo, you're gonna need to go after one of them hulking Big Daddys sooner rather than later. Once you defeat one, their little sister and the precious Adam they're carrying will be yours for the taking.",
+"ar": "قلت لك يا فتى، عليك أن تلاحق أحد هؤلاء الآباء الكبار الضخام عاجلاً لا آجلاً. ما إن تهزم واحداً منهم، حتى تصبح أخته الصغيرة والآدم الثمين الذي تحمله ملكاً لك تأخذه."
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_SoonerOrLater::FriendlyName#0",
+"en": "Sooner Or Later",
+"ar": "عاجلاً أم آجلاً"
+}
+]
+},
+{
+"id": "Med_At_SteinmanHasKey",
+"speaker_code": "At",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_At_SteinmanHasKey::Entry#0",
+"en": "If you want to use the Emergency Access, you'll be needing Doctor Steinman's key. He's the one what runs this place. But I don't expect him to hand it to you out of the milk of human kindness. Steinman ain't that kind, and frankly, I'm not even sure he's still human. ",
+"ar": "إن أردتَ استخدام مدخل الطوارئ، فستحتاج إلى مفتاح الدكتور شتاينمان. هو من يدير هذا المكان. لكنني لا أتوقع أن يعطيك إياه من باب الرحمة الإنسانية. شتاينمان ليس من ذلك النوع، وبصراحة لستُ متأكداً أنه ما زال إنساناً."
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_SteinmanHasKey::FriendlyName#0",
+"en": "Doctor Steinman",
+"ar": "الدكتور شتاينمان"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#161",
+"en": "If you want to use the Emergency Access, you'll be needing Doctor Steinman's key. He's the one what runs this place. But I don't",
+"ar": "إذا أردت استخدام مدخل الطوارئ، فستحتاج إلى مفتاح الدكتور شتاينمان. هو الذي يدير هذا المكان. لكنني لا"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#163",
+"en": "expect him to hand it to you out of the milk of human kindness. Steinman ain't that kind, and frankly, I'm not even sure he's still human.",
+"ar": "أتوقع أن يسلّمه لك بدافع من الرحمة الإنسانية. شتاينمان ليس من هذا النوع، وبصراحة، لست متأكداً أنه ما زال إنساناً."
+}
+]
+},
+{
+"id": "Med_At_SteinmanSurgery",
+"speaker_code": "At",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_At_SteinmanSurgery::Entry#0",
+"en": "You keep an eye peeled for Steinman. The daft bastard's set up shop in the surgery wing. You wanna find him, just follow the blood.",
+"ar": "أبقِ عينيك مفتوحتين لشتاينمان. ذلك الأحمق اللعين أقام عيادته في جناح الجراحة. إن أردت أن تجده، فاتبع الدماء فقط."
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_SteinmanSurgery::FriendlyName#0",
+"en": "Watch Out For Steinman",
+"ar": "احذر شتاينمان"
+}
+]
+},
+{
+"id": "Med_At_TheKilling",
+"speaker_code": "At",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_At_TheKilling::Entry#0",
+"en": "Plasmids changed everything. They destroyed our bodies, our minds. We couldn't handle it. Best friends butchering one another, babies strangled in cribs. The whole city went to hell.",
+"ar": "غيّرت البلازميدات كل شيء. دمّرت أجسادنا وعقولنا. لم نستطع تحمّل ذلك. أصدقاء مقرّبون يذبح بعضهم بعضاً، وأطفال يُخنقون في مهودهم. المدينة بأكملها ذهبت إلى الجحيم."
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_TheKilling::FriendlyName#0",
+"en": "Overdoing Plasmids",
+"ar": "الإفراط في البلازميدات"
+}
+]
+},
+{
+"id": "Med_At_ToughestThings",
+"speaker_code": "At",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_At_ToughestThings::Entry#0",
+"en": "The Big Daddies are the toughest things going down here. But, if you don't bother him, then he won't bother you. But those little Sisters they guard the Adam you need. You start the fight when you're ready to finish it.",
+"ar": "الآباء الكبار هم أصعب ما يواجهك هنا. لكن إن لم تزعجه، فلن يزعجك. أما تلك الأخوات الصغيرات فهنّ يحرسن الآدم الذي تحتاجه. ابدأ القتال حين تكون مستعداً لإنهائه."
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_ToughestThings::FriendlyName#0",
+"en": "Toughest Things Down Here",
+"ar": "أصعب ما هنا"
+}
+]
+},
+{
+"id": "Med_At_Trouble",
+"speaker_code": "At",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_At_Trouble::Entry#0",
+"en": "Trouble ahead. Ryan's boys.",
+"ar": "متاعب أمامنا. رجال رايان."
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_Trouble::FriendlyName#0",
+"en": "Trouble Ahead",
+"ar": "متاعب في الطريق"
+}
+]
+},
+{
+"id": "Med_At_UseBolt",
+"speaker_code": "At",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_At_UseBolt::Entry#0",
+"en": "You all right, boyo? First time plasmid's a real kick from a mule. But...there's nothing like a fistful of lightning, now, is there?",
+"ar": "أأنت بخير يا فتى؟ أول مرة يكون فيها البلازميد ركلةَ بغلٍ حقيقية. لكن... لا شيء يضاهي قبضة من البرق، أليس كذلك؟"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_UseBolt::FriendlyName#0",
+"en": "You all right?",
+"ar": "أأنت بخير؟"
+}
+]
+},
+{
+"id": "Med_At_WelcomeTwo",
+"speaker_code": "At",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_At_WelcomeTwo::Entry#0",
+"en": "Listen- I've got a family. I need to get them out of here. But the splicers have cut me off from them- If you can reach them in Neptune's Bounty, then maybe, just maybe- I know you must feel like the unluckiest man in the world right now, but you're the only hope I'll ever see my wife and child again. Go to Neptune's Bounty... find my family... please.",
+"ar": "اسمع- لدي عائلة، ويجب أن أُخرجهم من هنا. لكن السبلايسرز قطعوا صلتي بهم. إن استطعتَ الوصول إليهم في مكافأة نبتون، فربما، فقط ربما... أعلم أنك تشعر الآن أنك أتعس رجل في العالم، لكنك الأمل الوحيد الذي سأرى به زوجتي وطفلي مجدداً. اذهب إلى مكافأة نبتون... ابحث عن عائلتي... أرجوك."
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_WelcomeTwo::FriendlyName#0",
+"en": "Go To Neptune's Bounty",
+"ar": "اذهب إلى مكافأة نبتون"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#81",
+"en": "Listen- I've got a family. I need to get them out of here. But the splicers have cut me off from them- If you can reach them in Neptune's Bounty, then maybe, just maybe- I know",
+"ar": "اسمع- لديّ عائلة. يجب أن أخرجهم من هنا. لكن السبلايسرز قطعوا اتصالي بهم- إن استطعت الوصول إليهم في مكافأة نبتون، فربما، ربما فقط- أنا أعلم"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#83",
+"en": "you must feel like the unluckiest man in the world right now, but you're the only hope I'll ever see my wife and child again. Go to Neptune's Bounty... find my family... please.",
+"ar": "لا بد أنك تشعر بأنك أكثر رجل تعيس في العالم الآن، لكنك الأمل الوحيد الذي سأرى به زوجتي وطفلي مجدداً. اذهب إلى مكافأة نبتون... اعثر على عائلتي... أرجوك."
+}
+]
+},
+{
+"id": "Med_At_YourChance",
+"speaker_code": "At",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_At_YourChance::Entry#0",
+"en": "It's a Little One... Here's your chance to get some Adam.",
+"ar": "إنها إحدى الصغيرات... هذه فرصتك للحصول على بعض آدم."
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_YourChance::FriendlyName#0",
+"en": "Chance For Adam",
+"ar": "فرصة آدم"
+}
+]
+},
+{
+"id": "Med_At_YoureReadyNow",
+"speaker_code": "At",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_At_YoureReadyNow::Entry#0",
+"en": "You're ready now...it's time to take on one of them Big Daddies. It won't be easy, but it's the only way to get to the Little Sisters...and the Adam they carry. ",
+"ar": "أصبحتَ مستعداً الآن... حان وقت مواجهة أحد أولئك الآباء الكبار. لن يكون الأمر سهلاً، لكنه السبيل الوحيد إلى الأخوات الصغيرات... والآدم الذي يحملنه."
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_YoureReadyNow::FriendlyName#0",
+"en": "Ready For Big Daddy",
+"ar": "الاستعداد للأب الكبير"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#241",
+"en": "You're ready now...it's time to take on one of them Big Daddies. It won't be easy, but it's the only way to get to the Little Sisters...and the Adam they carry.",
+"ar": "أنت جاهز الآن... حان وقت مواجهة أحد أولئك الآباء الكبار. لن يكون الأمر سهلاً، لكنها الطريقة الوحيدة للوصول إلى الأخوات الصغيرات... وإلى الآدم الذي يحملنه."
+}
+]
+},
+{
+"id": "Med_Cf_ReleasedToday",
+"speaker_code": "Cf",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_Cf_ReleasedToday::Entry#0",
+"en": "Dr. Steinman said he'd release me today. Ryan didn't come to see me since the New Year's attack. Not once. But Dr. Steinman was very attentive. He told me that once the scar tissue was gone, he was going to fix me right up. Make me prettier than any girl I've ever seen. He's sweet all right...and so interested in my case! ",
+"ar": "قال الدكتور شتاينمان إنه سيخرجني اليوم. رايان لم يأتِ لرؤيتي منذ هجوم رأس السنة. ولا مرة واحدة. لكن الدكتور شتاينمان كان مهتماً جداً بي. أخبرني أنه ما إن تزول أنسجة الندبة، سيصلحني على الفور. سيجعلني أجمل من أي فتاة رأيتها في حياتي. إنه لطيف فعلاً... ومهتم جداً بحالتي!"
+},
+{
+"key": "ShockDesignerClasses.int::Med_Cf_ReleasedToday::FriendlyName#0",
+"en": "Released Today",
+"ar": "أُفرج عنها اليوم"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#293",
+"en": "Dr. Steinman said he'd release me today. Ryan didn't come to see me since the New Year's attack. Not once. But Dr. Steinman was very attentive. He told me that",
+"ar": "الدكتور شتاينمان قال إنه سيخرجني اليوم. رايان لم يأتِ لزيارتي منذ هجوم رأس السنة. ولا مرة واحدة. لكن الدكتور شتاينمان كان متفانياً جداً. أخبرني أن"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#295",
+"en": "once the scar tissue was gone, he was going to fix me right up. Make me prettier than any girl I've ever seen. He's sweet all right...and so interested in my case!",
+"ar": "بمجرد أن تزول أنسجة الندبة، سيصلحني تماماً. سيجعلني أجمل من أي فتاة رأيتها. إنه لطيف فعلاً... ومهتم جداً بحالتي!"
+}
+]
+},
+{
+"id": "Med_Cf_WishUWereHere",
+"speaker_code": "Cf",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_Cf_WishUWereHere::Entry#0",
+"en": "Another New Year's, another night alone. I'm out, and you're stuck in Hephaestus, working. Imagine my surprise. I guess I'll have another drink...here's a toast to Diane McClintock, silliest girl in Rapture. Silly enough to fall in love with Andrew Ryan, silly enough to- What...what happened...I'm bleeding...oh, god...what's happening.... ",
+"ar": "رأس سنة جديدة، وليلة أخرى وحيدة. أنا خارجة، وأنت عالق في هيفايستوس تعمل. تخيّل دهشتي. أظن أنني سأشرب كأساً أخرى... هذا نخب ديان ماكلينتوك، أكثر فتاة حمقاء في رابتشر. حمقاء بما يكفي لتقع في حب أندرو رايان، وحمقاء بما يكفي لـ- ما... ما الذي حدث... أنا أنزف... يا إلهي... ما الذي يحدث..."
+},
+{
+"key": "ShockDesignerClasses.int::Med_Cf_WishUWereHere::FriendlyName#0",
+"en": "New Year's Eve Alone",
+"ar": "ليلة رأس السنة وحيدة"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#119",
+"en": "Another New Year's, another night alone. I'm out, and you're stuck in Hephaestus, working. Imagine my surprise. I guess I'll have another drink...here's a toast to Diane",
+"ar": "رأس سنة جديدة وليلة أخرى وحدي. أنا خارج، وأنت عالق في هيفايستوس تعمل. تخيّل مفاجأتي. أظن أنني سأشرب كأساً أخرى... هذا نخبٌ لديان"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#121",
+"en": "McClintock, silliest girl in Rapture. Silly enough to fall in love with Andrew Ryan, silly enough to- What...what happened...I'm bleeding...oh, god...what's happening....",
+"ar": "ماكلينتوك، أكثر فتاة حمقاء في رابتشر. حمقاء بما يكفي لتقع في حب أندرو رايان، حمقاء بما يكفي لأن- ماذا... ماذا حدث... أنا أنزف... يا إلهي... ما الذي يحدث..."
+}
+]
+},
+{
+"id": "Med_Md_FrozenPipes",
+"speaker_code": "Md",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_Md_FrozenPipes::Entry#0",
+"en": "Steinman, I know Medical Pavilion is your manor, but you might want to cogitate on this: ocean water is colder than a witch's tit. You don't heat the pipes, the pipes freeze. Pipes freeze, pipes burst. Then Rapture leaks. Now, I realize you're a posh sort of geezer, and, frankly, I don't give a toss if you piss or go fishing. But once Rapture starts leaking, the old girl's never gonna stop. And then I'll be sure to tell Ryan he's got you to thank.",
+"ar": "شتاينمان، أعلم أن جناح الطب مملكتك، لكن ربما يجدر بك التفكير في هذا: ماء المحيط أبرد من ثدي ساحرة. إن لم تُدفّئ الأنابيب، ستتجمد. تتجمد الأنابيب، فتنفجر. وعندها تبدأ رابتشر بالتسرّب. أعلم أنك رجل أنيق المظهر، وبصراحة لا يهمني إن كنت تتبوّل أو تذهب للصيد. لكن ما إن تبدأ رابتشر بالتسرب، فلن تتوقف تلك العجوز أبداً. وعندها سأحرص على إخبار رايان بأنه مدين لك بالشكر على ذلك."
+},
+{
+"key": "ShockDesignerClasses.int::Med_Md_FrozenPipes::FriendlyName#0",
+"en": "Freezing Pipes",
+"ar": "تجمّد الأنابيب"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#297",
+"en": "Steinman, I know Medical Pavilion is your manor, but you might want to cogitate on this: ocean water is colder than a witch's tit. You don't heat the pipes, the pipes freeze. Pipes freeze, pipes burst. Then Rapture leaks. Now,",
+"ar": "شتاينمان، أعرف أن جناح الطب مملكتك، لكن ربما تود أن تفكّر في هذا: ماء المحيط أبرد من صدر ساحرة عجوز. إن لم تُسخّن الأنابيب، تتجمّد. تتجمّد الأنابيب، تنفجر. وعندها تتسرّب رابتشر. الآن،"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#299",
+"en": "I realize you're a posh sort of geezer, and, frankly, I don't give a toss if you piss or go fishing. But once Rapture starts leaking, the old girl's never gonna stop. And then I'll be sure to tell Ryan he's got you to thank.",
+"ar": "أدرك أنك رجل راقٍ، وبصراحة، لا يهمني إن كنت تتبوّل أو تذهب للصيد. لكن ما إن تبدأ رابتشر بالتسرّب، فلن تتوقف هذه المدينة العجوز أبداً. وعندها سأتأكد من إخبار رايان بأن عليه أن يشكرك."
+}
+]
+},
+{
+"id": "Med_Ry_ProwlStreets",
+"speaker_code": "Ry",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_Ry_ProwlStreets::Entry#0",
+"en": "On the surface, the Parasite expects the doctor to heal them for free, the farmer to feed them out of charity. How little they differ from the pervert, who prowls the streets, looking for a victim he can ravish for his grotesque amusement.",
+"ar": "على السطح، يتوقّع الطفيلي أن يعالجه الطبيب مجاناً، ويطعمه المزارع من باب الإحسان. ما أقل اختلافهم عن المنحرف الذي يتجوّل في الشوارع، باحثاً عن ضحية يعتدي عليها من أجل تسليته الشنيعة."
+},
+{
+"key": "ShockDesignerClasses.int::Med_Ry_ProwlStreets::FriendlyName#0",
+"en": "Parasite Expectations",
+"ar": "توقعات الطفيلي"
+}
+]
+},
+{
+"id": "Med_Ry_Vandalism",
+"speaker_code": "Ry",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_Ry_Vandalism::Entry#0",
+"en": "It has been brought to my attention that some citizens have discovered ways to...hack the vending machines. I should not need to remind each and every citizen of Rapture that free enterprise is the foundation upon which our society has been established. Parasites will be punished.",
+"ar": "وصلني أن بعض المواطنين اكتشفوا طرقاً لـ... اختراق آلات البيع. لا ينبغي أن أذكّر كل مواطن في رابتشر بأن المبادرة الحرة هي الأساس الذي قامت عليه مجتمعنا. سيُعاقَب الطفيليون."
+},
+{
+"key": "ShockDesignerClasses.int::Med_Ry_Vandalism::FriendlyName#0",
+"en": "Vandalism",
+"ar": "التخريب"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#273",
+"en": "It has been brought to my attention that some citizens have discovered ways to...hack the vending machines. I should not need to remind each",
+"ar": "لقد وصل إلى علمي أن بعض المواطنين اكتشفوا طرقاً لـ... اختراق آلات البيع. لا ينبغي أن أحتاج إلى تذكير كل"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#275",
+"en": "and every citizen of Rapture that free enterprise is the foundation upon which our society has been established. Parasites will be punished.",
+"ar": "ومواطن في رابتشر بأن المشروع الحر هو الأساس الذي قام عليه مجتمعنا. وسيُعاقَب الطفيليون."
+}
+]
+},
+{
+"id": "Med_Sb_BathroomWall",
+"speaker_code": "Sb",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_Sb_BathroomWall::Entry#0",
+"en": "Hey, Brenda- You care to tell me why you've had a hole in the wall the size of Plymouth Rock coming out of your crapper going on three weeks now? Now, I ain't saying I'm Shakespeare, but I'm trying to run a respectable theater. I got working folk coming in from Port Neptune trying to catch a little diversion...and all they can think about is the stink coming out your shitter. Get it fixed.",
+"ar": "يا برندا- هل تودّين أن تخبريني لماذا لديك ثقب في الجدار بحجم صخرة بليموث يخرج من مرحاضك منذ ما يقارب ثلاثة أسابيع؟ لستُ أقول إنني شكسبير، لكنني أحاول إدارة مسرح محترم. يأتيني عمّال من ميناء نبتون يريدون قليلاً من التسلية... وكل ما يفكرون فيه هو الرائحة الكريهة الخارجة من مرحاضك. أصلحيه."
+},
+{
+"key": "ShockDesignerClasses.int::Med_Sb_BathroomWall::CreatorFriendlyName#0",
+"en": "Steve Barker",
+"ar": "ستيف باركر"
+},
+{
+"key": "ShockDesignerClasses.int::Med_Sb_BathroomWall::FriendlyName#0",
+"en": "Hole in Bathroom Wall",
+"ar": "ثقب في جدار الحمام"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#111",
+"en": "Hey, Brenda- You care to tell me why you've had a hole in the wall the size of Plymouth Rock coming out of your crapper going on three weeks now? Now, I ain't saying I'm Shakespeare, but I'm",
+"ar": "يا برندا- هل تودّين أن تخبريني لماذا لديك ثقب في الجدار بحجم صخرة بليموث يخرج من مرحاضك منذ ثلاثة أسابيع الآن؟ الآن، لا أدّعي أنني شكسبير، لكنني"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#113",
+"en": "trying to run a respectable theater. I got working folk coming in from Port Neptune trying to catch a little diversion...and all they can think about is the stink coming out your shitter. Get it fixed.",
+"ar": "أحاول إدارة مسرح محترم. يأتيني عمّال من ميناء نبتون يحاولون الترفيه قليلاً... وكل ما يفكرون فيه هو الرائحة الكريهة المنبعثة من مرحاضك. أصلحه."
+}
+]
+},
+{
+"id": "Med_Sg_ClinicalTrail",
+"speaker_code": "Sg",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_Sg_ClinicalTrail::Entry#0",
+"en": "Clinical Trial Lot 44 Dr. Suchong/Client Fontaine Futuristics. Subject is white male, one Roland Wallace. Can you hear me, Mr. Wallace? 'Yes sir, Mr. Suchong, sir' Very well. Right, I'm introducing Lot 44 now...We've codenamed Lot 44 'Enrage' because of its tendency to... Nurse, hold him down...nurse! Nurse!!! ",
+"ar": "تجربة سريرية، الدفعة 44، الدكتور سوتشونغ / العميل: فونتين فيوتريستيكس. المفحوص رجل أبيض اسمه رولاند والاس. هل تسمعني يا سيد والاس؟ «نعم يا سيدي، سيد سوتشونغ، يا سيدي». حسناً جداً. صحيح، أنا أقدّم الدفعة 44 الآن... أطلقنا على الدفعة 44 اسم «إنراج» لميلها إلى... أيتها الممرضة، أمسكيه... ممرضة! ممرضة!!!"
+},
+{
+"key": "ShockDesignerClasses.int::Med_Sg_ClinicalTrail::FriendlyName#0",
+"en": "Enrage Trial",
+"ar": "تجربة إنراج"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#281",
+"en": "Clinical Trial Lot 44 Dr. Suchong/Client Fontaine Futuristics. Subject is white male, one Roland Wallace. Can you hear me, Mr. Wallace? 'Yes sir, Mr.",
+"ar": "التجربة السريرية، الدفعة 44، الدكتور سوتشونغ / العميل فونتين فيوتريستيكس. الخاضع للتجربة رجل أبيض، واسمه رولاند والاس. هل تسمعني يا سيد والاس؟ «نعم يا سيدي، سيد"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#283",
+"en": "Suchong, sir' Very well. Right, I'm introducing Lot 44 now...We've codenamed Lot 44 'Enrage' because of its tendency to... Nurse, hold him down...nurse! Nurse!!!",
+"ar": "سوتشونغ، يا سيدي». حسناً. صحيح، أقدّم الدفعة 44 الآن... أطلقنا على الدفعة 44 الاسم الرمزي «إنراج» بسبب ميلها إلى... أيتها الممرضة، أمسكيه... ممرضة! ممرضة!!!"
+}
+]
+},
+{
+"id": "Med_Sg_PityFreak",
+"speaker_code": "Sg",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_Sg_PityFreak::Entry#0",
+"en": "Tenenbaum...sometimes I pity the little freak. Such a tiny imagination... Content to sit there with her tanks of Adam, tweaking and optimizing. I need to create... Adam is a canvas of genetic modification...but plasmids are the paint. ",
+"ar": "تينينباوم... أشعر أحياناً بالشفقة على تلك المسخة الصغيرة. خيالها ضئيل جداً... راضية بالجلوس هناك مع خزاناتها من آدم، تعدّل وتحسّن. أنا بحاجة إلى أن أبتكر... آدم لوحة للتعديل الجيني... لكن البلازميدات هي الألوان."
+},
+{
+"key": "ShockDesignerClasses.int::Med_Sg_PityFreak::FriendlyName#0",
+"en": "Plasmids Are The Paint",
+"ar": "البلازميدات هي الألوان"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#279",
+"en": "Tenenbaum...sometimes I pity the little freak. Such a tiny imagination... Content to sit there with her tanks of Adam, tweaking and optimizing. I need to create... Adam is a canvas of genetic modification...but plasmids are the paint.",
+"ar": "تينينباوم... أشفق أحياناً على تلك المسخة الصغيرة. خيال ضئيل جداً... راضية بالجلوس هناك مع خزاناتها من آدم، تعدّل وتحسّن. أنا بحاجة إلى الخلق... آدم لوحة للتعديل الجيني... لكن البلازميدات هي الألوان."
+}
+]
+},
+{
+"id": "Med_Sg_TelekinesisProgress",
+"speaker_code": "Sg",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_Sg_TelekinesisProgress::Entry#0",
+"en": "Clinical Trial Lot 23 Dr. Suchong/Client Fontaine Futuristics. Work on telekinesis plasmid proceeding well. Lifting objects at distance present no problem. Moving objects through space, no problem. Cannot stop speeding bullet, but can catch and throw fast moving object. Problem not with plasmid. Problem with reaction time. ...Suchong just get new idea for plasmid.",
+"ar": "تجربة سريرية، الدفعة 23، الدكتور سوتشونغ / العميل: فونتين فيوتريستيكس. العمل على بلازميد التيليكينيسيس يسير على ما يرام. رفع الأشياء من بعيد لا يطرح أي مشكلة. تحريك الأشياء عبر الفضاء لا مشكلة فيه. لا يمكن إيقاف الرصاصة المندفعة، لكن يمكن التقاط الأجسام السريعة المتحركة ورميها. المشكلة ليست في البلازميد، بل في زمن الاستجابة... لقد خطرت لسوتشونغ للتو فكرة جديدة للبلازميد."
+},
+{
+"key": "ShockDesignerClasses.int::Med_Sg_TelekinesisProgress::FriendlyName#0",
+"en": "Testing Telekinesis",
+"ar": "اختبار التيليكينيسيس"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#305",
+"en": "Clinical Trial Lot 23 Dr. Suchong/Client Fontaine Futuristics. Work on telekinesis plasmid proceeding well. Lifting objects at distance present no problem. Moving objects through",
+"ar": "التجربة السريرية، الدفعة 23، الدكتور سوتشونغ / العميل فونتين فيوتريستيكس. العمل على بلازميد التيليكينيسيس يسير على ما يرام. رفع الأشياء عن بُعد لا يشكّل أي مشكلة. نقل الأشياء عبر"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#307",
+"en": "space, no problem. Cannot stop speeding bullet, but can catch and throw fast moving object. Problem not with plasmid. Problem with reaction time. ...Suchong just get new idea for plasmid.",
+"ar": "الفضاء لا يشكّل مشكلة. لا أستطيع إيقاف رصاصة مسرعة، لكن أستطيع التقاط جسم سريع الحركة ورميه. المشكلة ليست في البلازميد. المشكلة في زمن الاستجابة... لقد خطرت لسوتشونغ فكرة جديدة للبلازميد للتو."
+}
+]
+},
+{
+"id": "Med_St_AdamFactories",
+"speaker_code": "St",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_St_AdamFactories::Entry#0",
+"en": "Not only are those little girls veritable Adam factories, they're nearly indestructible. They regenerate any wounded flesh with stem versions of the dead cells. But their relationship with the implanted slugs is symbiotic...if you harvest the slug, the host will die. 'So you see it's not like killing,' Tenenbaum said. 'It's more like removing a terminal patient from life support.'",
+"ar": "هؤلاء الفتيات الصغيرات لسن مصانع آدم فحسب، بل يكاد يستحيل قتلهن. يجددن أي لحم مجروح بنسخ جذعية من الخلايا الميتة. لكن علاقتهن بالديدان المزروعة تكافلية... فإن استُخرجت الدودة، يموت المضيف. «كما ترى، الأمر ليس كالقتل»، قالت تينينباوم. «الأمر أشبه بنزع أجهزة الإنعاش عن مريض في مرحلته الأخيرة»."
+},
+{
+"key": "ShockDesignerClasses.int::Med_St_AdamFactories::CreatorFriendlyName#0",
+"en": "Steinman",
+"ar": "شتاينمان"
+},
+{
+"key": "ShockDesignerClasses.int::Med_St_AdamFactories::FriendlyName#0",
+"en": "Gatherer Vulnerability",
+"ar": "نقطة ضعف الأخوات الصغيرات"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#301",
+"en": "Not only are those little girls veritable Adam factories, they're nearly indestructible. They regenerate any wounded flesh with stem versions of the dead cells. But their relationship with the",
+"ar": "هؤلاء الفتيات الصغيرات لسن مصانع آدم حقيقية فحسب، بل يكاد يستحيل قتلهن. يُجدّدن أي لحم مجروح بنسخ جذعية من الخلايا الميتة. لكن علاقتهنّ بـ"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#303",
+"en": "implanted slugs is symbiotic...if you harvest the slug, the host will die. 'So you see it's not like killing,' Tenenbaum said. 'It's more like removing a terminal patient from life support.'",
+"ar": "الديدان المزروعة تكافلية... إن حصدت الدودة سيموت المضيف. «كما ترى، ليس الأمر أشبه بالقتل»، قالت تينينباوم. «بل هو أشبه بفصل مريض ميؤوس منه عن أجهزة الإنعاش»."
+}
+]
+},
+{
+"id": "Med_St_Aphrodite",
+"speaker_code": "St",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_St_Aphrodite::Entry#0",
+"en": "Aphrodite is walking the halls - shimmering, like a scalpel... 'Steinman,' she calls, 'Steinman! I have what you're looking for! Just open your eyes!' And when I see her, she cuts me into a thousand beautiful pieces.",
+"ar": "أفروديت تتجوّل في الممرات، تلمع كمشرط... «شتاينمان»، تناديني، «شتاينمان! عندي ما تبحث عنه! فقط افتح عينيك!» وحين أراها، تقطعني إلى ألف قطعة جميلة."
+},
+{
+"key": "ShockDesignerClasses.int::Med_St_Aphrodite::FriendlyName#0",
+"en": "Aphrodite Walking",
+"ar": "أفروديت تمشي"
+}
+]
+},
+{
+"id": "Med_St_NotWhatSheWanted",
+"speaker_code": "St",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_St_NotWhatSheWanted::Entry#0",
+"en": "Steinman: Four-oh silk and ...done.<p>  Nurse: The nose looks terrific, Doctor Steinman ...Doctor?<p>  Steinman: You know, looking at it now...I didn't realize how much her face sags...Scalpel...<p>  Nurse: Excuse me?<p>  Steinman: Scalpel!<p>  Nurse: Uh, doctor, she's not booked for a face lift...<p>  Steinman: Let's just come in here and...<p>  Nurse: Doctor... Stop cutting... Doctor, stop cutting... Get me the chief of surgery! Get me the chief of surgery NOW!!!",
+"ar": "شتاينمان: خيط حرير 4-0 و... انتهيتُ.<p>  الممرضة: الأنف يبدو رائعاً يا دكتور شتاينمان... دكتور؟<p>  شتاينمان: أتعلمين، حين أنظر إليه الآن... لم أدرك كم يترهّل وجهها... مشرط...<p>  الممرضة: عفواً؟<p>  شتاينمان: مشرط!<p>  الممرضة: آه، دكتور، هي ليست محجوزة لشد الوجه...<p>  شتاينمان: هيا ندخل إلى هنا و...<p>  الممرضة: دكتور... توقف عن القطع... دكتور، توقف عن القطع... أحضروا لي رئيس قسم الجراحة! أحضروا لي رئيس قسم الجراحة الآن!!!"
+},
+{
+"key": "ShockDesignerClasses.int::Med_St_NotWhatSheWanted::FriendlyName#0",
+"en": "Not What She Wanted",
+"ar": "ليس ما أرادته"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#269",
+"en": "Steinman: Four-oh silk and ...done. Nurse: The nose looks terrific, Doctor Steinman ...Doctor? Steinman: You know, looking at it now...I didn't realize how much her face sags...Scalpel... Nurse: Excuse me? Steinman:",
+"ar": "شتاينمان: خيط حرير 4-0... انتهيت. الممرضة: الأنف يبدو رائعاً يا دكتور شتاينمان... دكتور؟ شتاينمان: تعلمين، وأنا أنظر إليه الآن... لم أدرك كم يترهّل وجهها... مشرط... الممرضة: عفواً؟ شتاينمان:"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#271",
+"en": "Scalpel! Nurse: Uh, doctor, she's not booked for a face lift... Steinman: Let's just come in here and... Nurse: Doctor... Stop cutting... Doctor, stop cutting... Get me the chief of surgery! Get me the chief of surgery NOW!!!",
+"ar": "المشرط! الممرضة: آه يا دكتور، إنها ليست مسجّلة لعملية شد وجه... شتاينمان: هيا فقط لندخل هنا و... الممرضة: يا دكتور... توقّف عن القطع... يا دكتور، توقّف عن القطع... أحضروا لي رئيس الجراحة! أحضروا لي رئيس الجراحة الآن!!!"
+}
+]
+},
+{
+"id": "Med_St_Obligation",
+"speaker_code": "St",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_St_Obligation::Entry#0",
+"en": "With genetic modifications, beauty is no longer a goal, or even a virtue. It is a moral obligation. Do we force the healthy to live with the contagious? Do we mix the criminal with the law-abiding? Then why are the plain allowed to mingle with the fair?",
+"ar": "مع التعديلات الجينية، لم يعد الجمال هدفاً، ولا حتى فضيلة. إنه واجب أخلاقي. هل نُجبر الأصحاء على العيش مع المصابين بالعدوى؟ هل نخلط المجرمين بالملتزمين بالقانون؟ فلماذا يُسمح للعاديين بالاختلاط بالجميلين؟"
+},
+{
+"key": "ShockDesignerClasses.int::Med_St_Obligation::FriendlyName#0",
+"en": "Obligatory Beauty",
+"ar": "الجمال الواجب"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#207",
+"en": "With genetic modifications, beauty is no longer a goal, or even a virtue. It is a moral obligation. Do we force the healthy to",
+"ar": "مع التعديلات الجينية لم يعد الجمال هدفاً، ولا حتى فضيلة. إنه التزام أخلاقي. هل نُجبر الأصحاء على"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#209",
+"en": "live with the contagious? Do we mix the criminal with the law-abiding? Then why are the plain allowed to mingle with the fair?",
+"ar": "أن يعيشوا مع المعدِيين؟ هل نخلط المجرم بالملتزم بالقانون؟ فلماذا يُسمح للعاديين بالاختلاط بالجميلين؟"
+}
+]
+},
+{
+"id": "Med_St_RantA",
+"speaker_code": "St",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_St_RantA::Entry#0",
+"en": "Ryan and Adam, Adam and Ryan...all those years of study, and was I ever truly a surgeon before I met them? How we plinked away with our scalpels and toy morality. Yes, we could lop a boil here, and shave down a beak there, but... but could we really change anything? No. But Adam gives us the means to do it. And Ryan frees us from the phony ethics that held us back. Change your look, change your sex, change your race. It's yours to change, nobody else's.",
+"ar": "رايان وآدم، آدم ورايان... كل تلك السنين من الدراسة، فهل كنتُ جراحاً حقاً قبل أن ألتقيهما؟ كم كنّا نعبث بمشارطنا وبأخلاقيات هزلية! نعم، كان بوسعنا أن نجتث دمّلة هنا، ونُقلّم أنفاً معقوفاً هناك، لكن... لكن هل كان بمقدورنا أن نغيّر شيئاً حقاً؟ لا. لكن آدم يمنحنا الوسيلة لذلك، ورايان يحررنا من الأخلاقيات الزائفة التي كانت تكبّلنا. غيّر مظهرك، وغيّر جنسك، وغيّر عرقك. إنه حقك وحدك في أن تغيّره، لا لأحد غيرك."
+},
+{
+"key": "ShockDesignerClasses.int::Med_St_RantA::FriendlyName#0",
+"en": "Adam's Changes",
+"ar": "تغييرات آدم"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#249",
+"en": "Ryan and Adam, Adam and Ryan...all those years of study, and was I ever truly a surgeon before I met them? How we plinked away with our scalpels and toy morality. Yes, we could lop a boil here, and shave down a beak there,",
+"ar": "رايان وآدم، آدم ورايان... كل تلك السنوات من الدراسة، فهل كنت يوماً جراحاً حقيقياً قبل أن ألتقيهم؟ كيف كنّا نعبث بمشارطنا وأخلاقياتنا اللعبية. نعم، كان بوسعنا أن نقطع دمّلة هنا، وأن نُصغّر أنفاً هناك،"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#251",
+"en": "but... but could we really change anything? No. But Adam gives us the means to do it. And Ryan frees us from the phony ethics that held us back. Change your look, change your sex, change your race. It's yours to change, nobody else's.",
+"ar": "لكن... هل يمكننا حقاً أن نغيّر أي شيء؟ لا. لكن آدم يمنحنا الوسيلة لفعل ذلك. ورايان يحررنا من الأخلاقيات الزائفة التي كبّلتنا. غيّر مظهرك، وغيّر جنسك، وغيّر عرقك. التغيير ملكك أنت، لا ملك أحد غيرك."
+}
+]
+},
+{
+"id": "Med_St_RantB",
+"speaker_code": "St",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_St_RantB::Entry#0",
+"en": "Adam presents new problems for the professional. As your tools improve, so do your standards. There was a time, I was happy enough to take off a wart or two, or turn a real circus freak into something you can show in the daylight. But that was then, when we took what we got, but with Adam... the flesh becomes clay. What excuse do we have not to sculpt, and sculpt, and sculpt, until the job is done?",
+"ar": "يطرح آدم مشكلات جديدة للمحترف. فكلما تحسّنت أدواتك، ارتفعت معاييرك. كان ثمة زمن كنتُ راضياً فيه بأن أزيل ثآليل أو اثنتين، أو أحوّل مسخاً سيركياً حقيقياً إلى شيء يمكن عرضه في ضوء النهار. لكن ذلك كان زمناً مضى، حين كنّا نقبل بما يُعطى لنا؛ أما مع آدم... فاللحم يصبح طيناً. فما العذر الذي يمنعنا من النحت، ثم النحت، ثم النحت، حتى يُنجَز العمل؟"
+},
+{
+"key": "ShockDesignerClasses.int::Med_St_RantB::FriendlyName#0",
+"en": "Higher Standards",
+"ar": "معايير أعلى"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#253",
+"en": "Adam presents new problems for the professional. As your tools improve, so do your standards. There was a time, I was happy enough to take off a wart or two, or turn a real circus freak into something",
+"ar": "يطرح آدم مشكلات جديدة للمحترف. كلما تحسّنت أدواتك، تحسّنت معاييرك أيضاً. كان هناك وقت كنت فيه راضياً بإزالة ثؤلول أو اثنين، أو بتحويل مسخ سيرك حقيقي إلى شيء"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#255",
+"en": "you can show in the daylight. But that was then, when we took what we got, but with Adam... the flesh becomes clay. What excuse do we have not to sculpt, and sculpt, and sculpt, until the job is done?",
+"ar": "يمكنك أن تعرضه في ضوء النهار. لكن ذلك كان حينها، حين كنا نأخذ ما نحصل عليه، أما مع آدم... فيصبح اللحم طيناً. ما العذر الذي لدينا كي لا ننحت، وننحت، وننحت، حتى ينتهي العمل؟"
+}
+]
+},
+{
+"id": "Med_St_RantC",
+"speaker_code": "St",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_St_RantC::Entry#0",
+"en": "I am beautiful, yes. Look at me, what could I do to make my features finer? With Adam and my scalpel, I have been transformed. But is there not something better? What if now it is not my skill that fails me... but my imagination?",
+"ar": "أنا جميل، نعم. انظروا إليّ، ماذا عساي أن أفعل لأجعل ملامحي أدقّ؟ بآدم ومشرطي تحوّلتُ. لكن أليس ثمة ما هو أفضل؟ ماذا لو لم تكن مهارتي هي ما يخذلني الآن... بل خيالي؟"
+},
+{
+"key": "ShockDesignerClasses.int::Med_St_RantC::FriendlyName#0",
+"en": "Limits of Imagination",
+"ar": "حدود الخيال"
+}
+]
+},
+{
+"id": "Med_St_RantD",
+"speaker_code": "St",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_St_RantD::Entry#0",
+"en": "When Picasso became bored of painting people, he started representing them as cubes and other abstract forms. The world called him a genius! I've spent my entire surgical career creating the same tired shapes, over and over again: the upturned nose, the cleft chin, the ample bosom. Wouldn't it be wonderful if I could do with a knife what that old Spaniard did with a brush?",
+"ar": "حين ملّ بيكاسو من رسم الناس، راح يصوّرهم مكعبات وأشكالاً تجريدية أخرى. وقد أطلق العالم عليه لقب عبقري! وأنا قضيتُ مسيرتي الجراحية كلها في صنع الأشكال المبتذلة ذاتها، مراراً وتكراراً: الأنف المرفوع، والذقن المشقوقة، والصدر الممتلئ. أليس رائعاً لو استطعتُ أن أفعل بالمشرط ما فعله ذلك الإسباني العجوز بالفرشاة؟"
+},
+{
+"key": "ShockDesignerClasses.int::Med_St_RantD::FriendlyName#0",
+"en": "Surgery's Picasso",
+"ar": "بيكاسو الجراحة"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#259",
+"en": "When Picasso became bored of painting people, he started representing them as cubes and other abstract forms. The world called him a genius! I've spent my entire surgical career creating",
+"ar": "عندما ملّ بيكاسو من رسم الناس، بدأ يمثّلهم على هيئة مكعبات وأشكال مجرّدة أخرى. نادى العالم بأنه عبقري! لقد أمضيت حياتي الجراحية كلها أخلق"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#261",
+"en": "the same tired shapes, over and over again: the upturned nose, the cleft chin, the ample bosom. Wouldn't it be wonderful if I could do with a knife what that old Spaniard did with a brush?",
+"ar": "الأشكال المتعبة نفسها، مراراً وتكراراً: الأنف المرفوع، والذقن المشقوقة، والصدر الممتلئ. أليس رائعاً لو استطعت أن أفعل بالسكين ما فعله ذلك الإسباني العجوز بالفرشاة؟"
+}
+]
+},
+{
+"id": "Med_St_Symmetry",
+"speaker_code": "St",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_St_Symmetry::Entry#0",
+"en": "Today I had lunch with the Goddess. 'Steinman,' she said... 'I'm here to free you from the tyranny of the commonplace. I'm here to show you a new kind of beauty.' I asked her, 'What do you mean, goddess?' 'Symmetry, dear Steinman. It's time we did something about symmetry...'",
+"ar": "تناولتُ الغداء اليوم مع الإلهة. «شتاينمان»، قالت... «جئتُ لأحررك من طغيان المألوف. جئتُ لأريك نوعاً جديداً من الجمال». سألتها: «ماذا تقصدين أيتها الإلهة؟» «التناظر، عزيزي شتاينمان. آن الأوان لنفعل شيئاً حيال التناظر...»"
+},
+{
+"key": "ShockDesignerClasses.int::Med_St_Symmetry::FriendlyName#0",
+"en": "Symmetry",
+"ar": "التناظر"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#263",
+"en": "Today I had lunch with the Goddess. 'Steinman,' she said... 'I'm here to free you from the tyranny of the commonplace. I'm here to show",
+"ar": "اليوم تناولت الغداء مع الإلهة. قالت: «شتاينمان...» «جئت لأحررك من طغيان المألوف. جئت لأريك"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#265",
+"en": "you a new kind of beauty.' I asked her, 'What do you mean, goddess?' 'Symmetry, dear Steinman. It's time we did something about symmetry...'",
+"ar": "نوعاً جديداً من الجمال.» سألتها: «ماذا تقصدين أيتها الإلهة؟» «التناظر يا شتاينمان العزيز. آن الأوان أن نفعل شيئاً بشأن التناظر...»"
+}
+]
+},
+{
+"id": "Med_St_WhyTwo",
+"speaker_code": "St",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_St_WhyTwo::Entry#0",
+"en": "Why do we have two eyes? Is there some law that says we must? Two arms, two legs, two ears, two breasts.",
+"ar": "لماذا لدينا عينان؟ هل ثمة قانون يقول إن علينا ذلك؟ ذراعان، ساقان، أذنان، ثديان."
+},
+{
+"key": "ShockDesignerClasses.int::Med_St_WhyTwo::FriendlyName#0",
+"en": "Why Two?",
+"ar": "لماذا اثنان؟"
+}
+]
+},
+{
+"id": "Med_Tn_KillGatherer",
+"speaker_code": "Tn",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_Tn_KillGatherer::Entry#0",
+"en": "How can you do this thing? To a child? But there are other Little Ones who have need of your help...will you be as cruel to them?",
+"ar": "كيف تستطيع أن تفعل هذا؟ بطفلة؟ لكن هناك صغيرات أخريات بحاجة إلى مساعدتك... فهل ستكون بالقسوة نفسها معهن؟"
+},
+{
+"key": "ShockDesignerClasses.int::Med_Tn_KillGatherer::FriendlyName#0",
+"en": "How Can You Do This?",
+"ar": "كيف تستطيع فعل هذا؟"
+}
+]
+},
+{
+"id": "Med_Tn_Properly",
+"speaker_code": "Tn",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_Tn_Properly::Entry#0",
+"en": "I was at German prison camp only of sixteen years old when I realize I have love for science. German doctor, he make experiment. Sometime, he make scientific error. I tell him of this error, and this make him angry. But then he asks, 'how can a child know such a thing?' I tell him, 'Sometimes, I just know.' He screams at me, 'Then why tell me?' 'Well,' I said, 'if you're going to do such things, at least you should do them properly.'",
+"ar": "كنتُ في معسكر اعتقال ألماني ولم أبلغ السادسة عشرة حين أدركت أن لدي حباً للعلم. كان الطبيب الألماني يجري التجارب، وأحياناً كان يرتكب خطأً علمياً. فأخبره بالخطأ، فيغضبه ذلك. ثم يسألني: «كيف يعرف طفل مثل هذا الشيء؟» فأقول له: «أحياناً، أعرفه فحسب». فيصرخ في وجهي: «إذن، لماذا تخبرني؟» فقلت: «حسناً، إن كنتَ ستفعل مثل هذه الأشياء، فعلى الأقل افعلها على الوجه الصحيح»."
+},
+{
+"key": "ShockDesignerClasses.int::Med_Tn_Properly::FriendlyName#0",
+"en": "Love For Science",
+"ar": "حبّ العلم"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#285",
+"en": "I was at German prison camp only of sixteen years old when I realize I have love for science. German doctor, he make experiment. Sometime, he make scientific error. I tell him of this error, and this make him angry.",
+"ar": "كنت في معسكر اعتقال ألماني وأنا في السادسة عشرة فقط، حين أدركت أن لدي حباً للعلم. كان هناك طبيب ألماني يجري التجارب. وأحياناً كان يرتكب خطأً علمياً. أخبرته بذلك الخطأ، فأغضبه ذلك."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#287",
+"en": "But then he asks, 'how can a child know such a thing?' I tell him, 'Sometimes, I just know.' He screams at me, 'Then why tell me?' 'Well,' I said, 'if you're going to do such things, at least you should do them properly.'",
+"ar": "ثم سألني: «كيف يعرف طفل مثل هذا الشيء؟» فأجبته: «أحياناً أعرفه فحسب». صرخ في وجهي: «إذن لماذا تخبرني؟» «حسناً»، قلت، «إن كنت ستفعل تلك الأشياء، فعلى الأقل افعلها بالطريقة الصحيحة»."
+}
+]
+},
+{
+"id": "Med_Tn_RighteousPath",
+"speaker_code": "Tn",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_Tn_RighteousPath::Entry#0",
+"en": "The path of the righteous is not always easy, yes? The reward will become clear in time ...be patient.",
+"ar": "طريق الأبرار ليس سهلاً دائماً، أليس كذلك؟ ستتضح المكافأة مع الوقت... تحلَّ بالصبر."
+},
+{
+"key": "ShockDesignerClasses.int::Med_Tn_RighteousPath::FriendlyName#0",
+"en": "Path Of The Righteous",
+"ar": "طريق الأبرار"
+}
+]
+},
+{
+"id": "Med_Tn_Wunderkind",
+"speaker_code": "Tn",
+"items": [
+{
+"key": "ShockDesignerClasses.int::Med_Tn_Wunderkind::Entry#0",
+"en": "At the German prison camp they put me to work on genetic experiments on other prisoners. They call me 'Das Wunderkind', the wonder child. Germans, all they can talk about is blue eyes, and shape of forehead. All I care about is why is this one born strong, and that one weak? This one smart, that one stupid? All that killing, you think the Germans could have been interested in something useful?",
+"ar": "في معسكر الاعتقال الألماني أجبروني على العمل في التجارب الجينية على سجناء آخرين. كانوا يسمّونني «داس فوندركيند»، أي الطفل المعجز. الألمان، كل ما يتحدثون عنه هو العيون الزرقاء وشكل الجبهة. أما أنا فكل ما يهمني: لماذا وُلد هذا قوياً وذاك ضعيفاً؟ هذا ذكي وذاك غبي؟ كل ذلك القتل، أتظنّ أن الألمان كانوا مهتمين بشيء نافع؟"
+},
+{
+"key": "ShockDesignerClasses.int::Med_Tn_Wunderkind::FriendlyName#0",
+"en": "Useless Experiments",
+"ar": "تجارب عديمة الجدوى"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#289",
+"en": "At the German prison camp they put me to work on genetic experiments on other prisoners. They call me 'Das Wunderkind', the wonder child. Germans, all they can talk about is blue eyes, and shape of",
+"ar": "في معسكر الاعتقال الألماني أجبروني على العمل في تجارب جينية على سجناء آخرين. كانوا يسمّونني «داس فوندركيند»، أي الطفل المعجزة. الألمان، كل ما يتحدثون عنه هو العيون الزرقاء، وشكل"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#291",
+"en": "forehead. All I care about is why is this one born strong, and that one weak? This one smart, that one stupid? All that killing, you think the Germans could have been interested in something useful?",
+"ar": "الجبهة. كل ما يهمني هو لماذا وُلد هذا قوياً وذاك ضعيفاً؟ هذا ذكي وذاك غبي؟ كل ذلك القتل، أتظنّ أن الألمان كانوا مهتمين بشيء مفيد؟"
+}
+]
+},
+{
+"id": "subtitles_0_74",
+"speaker_code": "?",
+"items": [
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#0",
+"en": "This was our home!",
+"ar": "كان هذا بيتنا!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1",
+"en": "Female Splicer",
+"ar": "سبلايسر أنثى"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#2",
+"en": "When mom and dad put me on that plane to visit my cousins in England, they told me, 'Son, you're special. You were born to do great things.' You know what? They were right.",
+"ar": "عندما وضعني أبي وأمي على تلك الطائرة لأزور أبناء عمومتي في إنجلترا، قالا لي: «يا بني، أنت مميّز. وُلدت لتفعل أشياء عظيمة.» أتعلم؟ لقد كانا محقّين."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#3",
+"en": "Stewardess: Excuse me sir, excuse me... Excuse me sir, your tray table, would you kindly-",
+"ar": "المضيفة: معذرةً يا سيدي، معذرةً... معذرةً يا سيدي، طاولة صينيتك، هلا تفضّلتَ بـ-"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#4",
+"en": "Captain: Ladies and gentlemen, this is Captain Cal Franklin, it seems we have a bit of a problem...",
+"ar": "القائد: سيداتي وسادتي، معكم القائد كال فرانكلين، يبدو أن لدينا مشكلة صغيرة..."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#5",
+"en": "Captain: We're losing altitude really fast... looks like oversped number one and three... there's smoke coming out of the panel and... I got it...PULL UP!!! PULL UP!!! I got it...PULL UP!!!",
+"ar": "القائد: نفقد الارتفاع بسرعة كبيرة... يبدو أننا زوّدنا السرعة على المحركين الأول والثالث... يتصاعد دخان من اللوحة و... أمسكتُها... اسحب للأعلى!!! اسحب للأعلى!!! أمسكتُها... اسحب للأعلى!!!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#6",
+"en": "I am Andrew Ryan and I'm here to ask you a question: Is a man not entitled to the sweat of his brow? No, says the man in Washington. It belongs to the poor. No, says the man in the Vatican. It belongs",
+"ar": "أنا أندرو رايان، وجئت لأطرح عليكم سؤالاً: ألا يحق للرجل أن ينعم بثمرة عرق جبينه؟ لا، يقول الرجل في واشنطن، إنها ملك للفقراء. لا، يقول الرجل في الفاتيكان، إنها ملك"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#8",
+"en": "to God. No, says the man in Moscow. It belongs to everyone. I rejected those answers. Instead, I chose something different. I chose the impossible. I chose... Rapture. A city where the artist would not",
+"ar": "لله. لا، يقول الرجل في موسكو، إنها ملك للجميع. لقد رفضت تلك الإجابات. بل اخترت شيئاً مختلفاً. اخترت المستحيل. اخترت... رابتشر. مدينة لا يخاف فيها الفنان"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#10",
+"en": "fear the censor. Where the scientist would not be bound by petty morality. Where the great would not be constrained by the small. And with the sweat of your brow, Rapture can become your city as well.",
+"ar": "الرقيب. حيث لا يُقيَّد العالِم بأخلاق تافهة. حيث لا يُكبَّل العظماء بالصغار. وبعرق جبينك، يمكن لرابتشر أن تصبح مدينتك أنت أيضاً."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#12",
+"en": "Atlas: ...but the lighthouse is all lit up like hellfire...looks like some kind of plane crash...",
+"ar": "أطلس: ...لكن المنارة مضاءة كلها كالجحيم... يبدو أنه حادث تحطم طائرة..."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#13",
+"en": "Johnny: ...we're in the middle of the Atlantic Ocean... How could it-",
+"ar": "جوني: ...نحن في وسط المحيط الأطلسي... كيف يمكن أن يكون-"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#14",
+"en": "Atlas: ...Dunno, you best get over there, and be quick about it...The splicers are coming...",
+"ar": "أطلس: ...لا أعرف، الأفضل أن تذهب إلى هناك، وبسرعة...السبلايسرز قادمون..."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#15",
+"en": "Johnny: You've gotta be kidding- How do you know someone's even coming?",
+"ar": "جوني: أنت تمزح- كيف تعرف أن أحداً قادم أصلاً؟"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#16",
+"en": "Atlas: 'Cause we got a bathysphere on its way down... That means we've got company.",
+"ar": "أطلس: لأن كرة الأعماق في طريقها للأسفل... وهذا يعني أن لدينا ضيوفاً."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#17",
+"en": "Johnny: O-okay, just one more minute...The 'sphere- the 'sphere is coming up now...",
+"ar": "جوني: ح-حسناً، دقيقة واحدة فقط... الكرة- الكرة صاعدة الآن..."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#18",
+"en": "Atlas: Johnny, security's banging off all over...get a move on!",
+"ar": "أطلس: جوني، الأمن يطلق النار في كل مكان... تحرّك!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#19",
+"en": "Johnny: Please, lady... I didn't mean no trespass. Just don't hurt me...",
+"ar": "جوني: أرجوكِ يا سيدتي... لم أقصد أي تعدٍّ. فقط لا تؤذيني..."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#20",
+"en": "Splicer - Female: (humming If I Didn't Care by the Inkspots)",
+"ar": "سبلايسر أنثى: (تدندن أغنية «If I Didn't Care» لفرقة The Inkspots)"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#21",
+"en": "Johnny: Just let me go...you can keep my gun. You can--",
+"ar": "جوني: فقط دعني أذهب... يمكنك الاحتفاظ ببندقيتي. يمكنك-"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#22",
+"en": "Johnny: (scream) (death gurgle)",
+"ar": "جوني: (صرخة) (غرغرة الموت)"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#23",
+"en": "Splicer - Female: (Breathing heavy)",
+"ar": "سبلايسر أنثى: (تتنفس بصعوبة)"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#24",
+"en": "Splicer - Female: Is it someone new?",
+"ar": "سبلايسر أنثى: هل هو شخص جديد؟"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#25",
+"en": "Splicer - Female: (shriek of rage)",
+"ar": "سبلايسر أنثى: (صرخة غضب)"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#26",
+"en": "Splicer - Female: (climbing up side of sphere)",
+"ar": "سبلايسر أنثى: (تتسلق جانب الكرة)"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#27",
+"en": "Splicer - Female: (sounds of exertion)",
+"ar": "سبلايسر أنثى: (أصوات مجهود)"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#28",
+"en": "Splicer - Female: (shout of frustration)",
+"ar": "سبلايسر أنثى: (صيحة إحباط)"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#29",
+"en": "Johnny! Johnny! No!",
+"ar": "جوني! جوني! لا!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#31",
+"en": "Would you kindly pick up that shortwave radio?",
+"ar": "هلا تفضّلتَ بالتقاط جهاز الراديو قصير الموجة؟"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#33",
+"en": "Grab that shortwave now. That splicer's out there, still.",
+"ar": "التقط جهاز الراديو الآن. ذلك السبلايسر ما زال هناك في الخارج."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#41",
+"en": "I'll wrap you in a sheet...",
+"ar": "سألفّك بملاءة..."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#55",
+"en": "Splicer One: This little fish looks like he just had his cherry POPPED ...wonder if he's still got some Adam on him?",
+"ar": "السبلايسر الأول: هذه السمكة الصغيرة يبدو أنها فقدت عذريتها للتو... أتساءل إن كان ما زال معه شيء من آدم؟"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#56",
+"en": "Splicer Two: You hear that? Let's bug!",
+"ar": "السبلايسر الثاني: أتسمع ذلك؟ هيا نضايقه!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#57",
+"en": "Splicer One: Weak! You're a weak chopper!",
+"ar": "السبلايسر الأول: ضعيف! أنت مجرد قاطع ضعيف!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#58",
+"en": "Splicer Two: This little fish ain't worth toeing it with no Big Daddy!",
+"ar": "السبلايسر الثاني: هذه السمكة الصغيرة لا تستحق أن نواجه من أجلها أباً كبيراً!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#59",
+"en": "Splicer - Male: Yellow! Always have been! You'll be no better off with the metal daddy, little fish. See you floating in the briney...",
+"ar": "سبلايسر ذكر: جبان! كنتَ دائماً كذلك! لن تكون أفضل حالاً مع الأب المعدني، أيتها السمكة الصغيرة. أراك تطفو في مياه البحر المالح..."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#60",
+"en": "Look Mr. Bubbles, it's an angel- I can see light coming from his belly... Wait a minute, he's still breathing. It's alright, I know he'll be an angel soon.",
+"ar": "انظر يا مستر بابلز، إنه ملاك- أرى ضوءاً يخرج من بطنه... انتظر لحظة، إنه ما زال يتنفس. لا بأس، أعرف أنه سيصبح ملاكاً قريباً."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#62",
+"en": "Gatherer: I can see light coming from his belly... Wait a minute, he's still breathing. It's alright, I know he'll be an angel soon.",
+"ar": "الأخت الصغيرة: أرى ضوءاً يخرج من بطنه... انتظر لحظة، إنه ما زال يتنفس. لا بأس، أعرف أنه سيصبح ملاكاً قريباً."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#73",
+"en": "Tell Ryan I'm sorry, I won't do it again---no, please please, don't do that, the whole thing will go, no!",
+"ar": "قل لرايان إنني آسف، لن أفعلها مجدداً— لا، أرجوك، لا تفعل ذلك، سينهار كل شيء، لا!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#74",
+"en": "Male Splicer",
+"ar": "سبلايسر ذكر"
+}
+]
+},
+{
+"id": "subtitles_75_159",
+"speaker_code": "?",
+"items": [
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#75",
+"en": "(burning screams)",
+"ar": "(صرخات احتراق)"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#85",
+"en": "When your daddy's in the ground, mommy's gonna sell you by the pound. When your mommy's up and gone, you're gonna be the lonely one. When you are the lonely one, no one will be there to sing this song. Hush now...Mommy's",
+"ar": "(تغني تهويدة)"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#87",
+"en": "gone...and daddy too. Wait...this is happening before and not...why aren't you here? W-why is it today and not then when you were warm and sweet? Why can't mommy hold you to her breast and feel your teeth? Oh no, no no no no ...",
+"ar": "...ذهبت... وبابا أيضاً. انتظر... هذا يحدث قبلاً وليس الآن... لماذا لست هنا؟ لماذا هو اليوم وليس حينها، عندما كنت دافئاً وحلواً؟ لماذا لا تستطيع أمي أن تضمّك إلى صدرها وتشعر بأسنانك؟ أوه لا، لا، لا، لا، لا..."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#91",
+"en": "You've really done it this time, Brenda! I'm not some kind of sap!",
+"ar": "لقد تجاوزتِ الحد هذه المرة يا برندا! أنا لست مغفّلاً!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#92",
+"en": "Charley",
+"ar": "تشارلي"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#93",
+"en": "I'll do what I want! It's my ADAM! I earned it!",
+"ar": "سأفعل ما أريد! آدم الخاص بي! لقد كسبته!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#94",
+"en": "Brenda",
+"ar": "برندا"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#95",
+"en": "You want this ugly? Or you want this nice? I can do it either way! OPEN THE DAMN DOOR!",
+"ar": "أتريدينه قبيحاً؟ أم تريدينه جميلاً؟ أستطيع فعلها بأي طريقة! افتحي الباب اللعين!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#97",
+"en": "You open up!",
+"ar": "افتحي!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#99",
+"en": "Brenda!",
+"ar": "برندا!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#103",
+"en": "Last time, I warns ya!",
+"ar": "هذه آخر مرة أحذّرك!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#105",
+"en": "What's the big idea, Charley?!",
+"ar": "ماذا تظن نفسك فاعلاً يا تشارلي؟!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#107",
+"en": "Charley?",
+"ar": "تشارلي؟"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#109",
+"en": "Charley? Where you gone?",
+"ar": "تشارلي؟ أين ذهبت؟"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#143",
+"en": "Security alert in progress.",
+"ar": "تنبيه أمني جارٍ."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#144",
+"en": "Announcer",
+"ar": "المذيع"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#145",
+"en": "So tell me, friend...which one of the bitches sent you? The KGB wolf? Or the CIA jackal? Here's the news: Rapture isn't some sunken ship for you to",
+"ar": "قل لي يا صديقي... أيّ أولئك الأوغاد أرسلك؟ ذئب الكي جي بي؟ أم ابن آوى من وكالة الاستخبارات المركزية؟ إليك الخبر: رابتشر ليست سفينة غارقة لتنهبها"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#147",
+"en": "plunder and Andrew Ryan isn't a giddy socialite who can be slapped around by government muscle. And with that, farewell, or Dasvadinya. Whichever you prefer.",
+"ar": "نهب، وأندرو رايان ليس شخصية اجتماعية طائشة تدفعها عضلات الحكومة كما تشاء. وبهذا، وداعاً، أو داسفادينيا. أيّهما تفضّل."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#159",
+"en": "Security Alert is in progress. Access is limited for the time being. We appreciate your patience.",
+"ar": "إنذار أمني جارٍ. الوصول مقيّد مؤقتاً. نشكر لكم صبركم."
+}
+]
+},
+{
+"id": "subtitles_169_245",
+"speaker_code": "?",
+"items": [
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#169",
+"en": "You promised me pretty, Steinman, you promised me pretty...Now look at me...LOOK AT ME!!!",
+"ar": "وعدتني بالجمال يا شتاينمان، وعدتني بالجمال... الآن انظر إليّ... انظر إليّ!!!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#170",
+"en": "Ghost Two",
+"ar": "الشبح الثاني"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#187",
+"en": "Look at him! Common!",
+"ar": "انظر إليه! هيا!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#189",
+"en": "I can taste you...and it's disgusting!",
+"ar": "أستطيع أن أتذوقك... وهذا مقرف!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#191",
+"en": "He's lean...I like that.",
+"ar": "إنه نحيل... هذا يعجبني."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#193",
+"en": "Clean and scrub, wash and clean...",
+"ar": "تنظيف وفرك، غسل وتنظيف..."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#195",
+"en": "Yes, Dr. Steinman...no, Dr. Steinman, sorry Dr. Steinman",
+"ar": "نعم يا دكتور شتاينمان... لا، يا دكتور شتاينمان، آسفة يا دكتور شتاينمان"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#197",
+"en": "See what you did to me! See what you did!",
+"ar": "انظر ماذا فعلت بي! انظر ماذا فعلت!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#199",
+"en": "Is it Steinman?",
+"ar": "هل هو شتاينمان؟"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#203",
+"en": "No...but let's take it out on him anyway...",
+"ar": "لا... لكن لنُفرّغ غضبنا فيه على أي حال..."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#205",
+"en": "I'm too spliced up, too spliced up...now nobody's gonna want me...",
+"ar": "لقد تشوّهت كثيراً، تشوّهت كثيراً... الآن لن يرغب بي أحد..."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#211",
+"en": "No, goddess, he'll ruin everything! Get him! Have your harpies tear him to bits!",
+"ar": "لا، أيتها الإلهة، سيُفسد كل شيء! امسكيه! دعي هاربياتك تمزّقه إرباً!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#213",
+"en": "What can I do with this one, Aphrodite? She WON'T. STAY. STILL! I want to make them beautiful, but they always turn out wrong! That",
+"ar": "ماذا أفعل بهذه يا أفروديت؟ إنها لا تبقى ساكنة! أريد أن أجعلهنّ جميلات، لكنهنّ يخرجن دائماً بشكل خاطئ! ذلك"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#215",
+"en": "one...too fat! This one...too tall! This one...too symmetrical! And now- What's this, goddess? An intruder! He's ugly! Ugly ugly UGLY!",
+"ar": "واحدة... سمينة جداً! هذه... طويلة جداً! هذه... متناظرة جداً! والآن- ما هذا أيتها الإلهة؟ متطفّل! إنه قبيح! قبيح قبيح قبيح!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#221",
+"en": "...it's just you, me, and all of the tasty Adam I can drink...",
+"ar": "...لا يوجد سوى أنت وأنا، وكل ذلك الآدم اللذيذ الذي أستطيع شربه..."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#223",
+"en": "Tenenbaum: Stay away from her or it is you who will be shot next...",
+"ar": "تينينباوم: ابتعد عنها وإلا فأنت من سيُطلق عليه الرصاص التالي..."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#225",
+"en": "Tenenbaum: I'll not have him hurt my Little Ones...",
+"ar": "تينينباوم: لن أدعه يؤذي صغيراتي..."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#227",
+"en": "(scream of terror)",
+"ar": "(صرخة رعب)"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#239",
+"en": "A parasite wanders the halls. We rebuild our city, and the doubters send a fly to spoil our ointment. One thousand Adam to the man or woman who pins its wings.",
+"ar": "طفيلي يتجوّل في الممرات. نعيد بناء مدينتنا، ويرسل المشككون ذبابة لتفسد مرهمنا. ألف آدم لمن يثبّت جناحيها، رجلاً كان أو امرأة."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#245",
+"en": "Security alert deactivated. Thank you for your patience!",
+"ar": "تم إلغاء تفعيل الإنذار الأمني. شكراً لصبركم!"
+}
+]
+},
+{
+"id": "subtitles_315_383",
+"speaker_code": "?",
+"items": [
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#315",
+"en": "(humming Inkspots song 'If I didn't care')",
+"ar": "(تدندن أغنية «If I Didn't Care» لفرقة The Inkspots)"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#317",
+"en": "What crawls in my garden?",
+"ar": "ما الذي يزحف في حديقتي؟"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#319",
+"en": "Who can blame a lady who craves variety?",
+"ar": "من يلوم سيدة تتوق إلى التنوّع؟"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#321",
+"en": "But the days go by like wind...",
+"ar": "لكن الأيام تمرّ كالريح..."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#325",
+"en": "And one day the gentlemen stopped calling...",
+"ar": "وفي يوم ما توقّف السادة عن الاتصال..."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#329",
+"en": "(Lyrics) If I didn't care more than words can say If I didn't care would I feel this way? If this isn't love then why do I thrill? And what makes my head go 'round and 'round While my heart stands",
+"ar": "(تغني كلمات الأغنية)"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#331",
+"en": "still? If I didn't care would it be the same? Would my ev'ry prayer begin and end with just your name? And would I be sure that this is love beyond compare? Would all this be true if I didn't care for you?",
+"ar": "(تواصل الغناء)"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#335",
+"en": "My youth! My rose! I want it back! I want it back!! Yeargh!",
+"ar": "شبابي! وردتي! أريد أن أستعيده! أريد أن أستعيده!! آرغ!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#383",
+"en": "Atlas! He was ours! Ours!!!",
+"ar": "أطلس! لقد كان ملكنا! ملكنا!!!"
+}
+]
+},
+{
+"id": "subtitles_525_598",
+"speaker_code": "?",
+"items": [
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#525",
+"en": "Ghost 1: You can't quit...Fontaine will find you... Ghost 2: Hey, fuck Fontaine! Ghost 1: You don't fuck Fontaine. Fontaine fucks you.",
+"ar": "الشبح 1: لا يمكنك الانسحاب... فونتين سيجدك... الشبح 2: اللعنة على فونتين! الشبح 1: أنت لا تعبث مع فونتين. فونتين هو من يعبث بك."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#526",
+"en": "Hey, fuck Fontaine!",
+"ar": "اللعنة على فونتين!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#544",
+"en": "What are you waiting for, silly? It's beautiful!!!",
+"ar": "ماذا تنتظرين يا شقية؟ إنه جميل!!!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#545",
+"en": "Ghost Female",
+"ar": "شبح أنثى"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#546",
+"en": "Female Ghost: 'Oh, sugar...I'm spliced up in ways you never dreamed of...'   Dieter Sonnekalb: 'Get over here...'   Female Ghost: (giggle)",
+"ar": "شبح أنثى: « أوه يا حبيبي... لقد عُدّلت بطرق لم تحلم بها أبداً... »   ديتر زونيكالب: « تعالي إلى هنا... »   شبح أنثى: (ضحكة)"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#548",
+"en": "Christ, is somebody there?",
+"ar": "يا إلهي، هل هناك أحد؟"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#550",
+"en": "The splicers, they're everywhere!",
+"ar": "السبلايسرز في كل مكان!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#552",
+"en": "Can you help me? Can you help?!",
+"ar": "هل يمكنك مساعدتي؟ هل يمكنك المساعدة؟!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#554",
+"en": "Wait! This way!",
+"ar": "انتظر! من هنا!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#556",
+"en": "Over here!",
+"ar": "هنا!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#558",
+"en": "Jesus, God, somebody help!",
+"ar": "يا يسوع، يا إلهي، ساعدوني!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#560",
+"en": "Hello, beautiful...",
+"ar": "مرحباً يا جميلة..."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#569",
+"en": "Julie Langford",
+"ar": "جولي لانغفورد"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#584",
+"en": "You got the chlorophyll, what else do you Saturnines want! Leave me alone, or I'll sick my turrets on the whole damn lot of you!",
+"ar": "لديكم الكلوروفيل، فماذا تريدون أيها الساتورنيون بعد! دعوني وشأني، وإلا سأطلق عليكم أبراجي الأمنية اللعينة كلكم!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#592",
+"en": "You'll ruin everything! Everything!",
+"ar": "ستدمّر كل شيء! كل شيء!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#594",
+"en": "Saturnine! Run, run!",
+"ar": "الساتورنيون! اهربوا، اهربوا!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#596",
+"en": "They're coming!",
+"ar": "إنهم قادمون!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#598",
+"en": "It's those damn cultists!",
+"ar": "إنهم أولئك الطائفيون اللعينون!"
+}
+]
+},
+{
+"id": "subtitles_600_676",
+"speaker_code": "?",
+"items": [
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#600",
+"en": "We Saturnine don't like strangers.",
+"ar": "نحن الساتورنيون لا نحب الغرباء."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#602",
+"en": "Toxic! Toxic! Unclean!",
+"ar": "سامّ! سامّ! نجس!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#603",
+"en": "Doctor Grossman",
+"ar": "الدكتور غروسمان"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#604",
+"en": "This is our place. Ours!",
+"ar": "هذا مكاننا. مكاننا!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#606",
+"en": "Oh friend, you've tangled with the wrong people.",
+"ar": "يا صديقي، لقد تورّطت مع الأشخاص الخطأ."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#608",
+"en": "You defile this place.",
+"ar": "أنت تدنّس هذا المكان."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#610",
+"en": "You trifle with the Saturnine?!",
+"ar": "أتستهين بالساتورنيين؟!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#614",
+"en": "You're dirty! Filthy!",
+"ar": "أنت قذر! دنس!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#620",
+"en": "Oxygen levels critical. Lockdown initiated. All bulkhead doors are now sealed. Thank you!",
+"ar": "مستويات الأكسجين حرجة. بدأ الإغلاق الأمني. جميع أبواب الحواجز مغلقة الآن. شكراً لكم!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#630",
+"en": "My trees! It wasn't you, was it? No...Ryan!......I think I've got a way to save the trees, it's a genetic vector that...oh, look who",
+"ar": "أشجاري! لم تكن أنت، أليس كذلك؟ لا... رايان!...... أظن أن لدي طريقة لإنقاذ الأشجار، إنه ناقل جيني يقوم بـ... أوه، انظروا من"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#632",
+"en": "I'm talking to...Could you find a sample of Rosa Gallica for me?...look in the Grotto...I've got to keep working while there's time...",
+"ar": "أنا أتحدث إلى... هل يمكنك أن تجد لي عينة من روزا غاليكا؟... ابحث في المغارة... عليّ أن أواصل العمل ما دام هناك وقت..."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#640",
+"en": "You've brought the Rosa Gallica? Well, what are you waiting for? An engraved invitation? Send it through the pneumo!",
+"ar": "هل أحضرت روزا غاليكا؟ حسناً، ماذا تنتظر؟ دعوة مطبوعة بالنقش؟ أرسلها عبر الأنبوب الهوائي!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#642",
+"en": "Yes, this is perfect...perfect...Come on up to my office...I'm letting you in now.... I think I've got just the thing to put the green back in this forest.",
+"ar": "نعم، هذا مثالي... مثالي... تعال إلى مكتبي... أنا أفتح لك الآن... أظن أن لدي الشيء المناسب لإعادة الخضرة إلى هذه الغابة."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#644",
+"en": "I've got the security system In this joint hacked, so those turrets won't bite. Come on up to my office.",
+"ar": "لقد اخترقت نظام الأمن في هذا المكان، فلن تعضّك تلك الأبراج. تعال إلى مكتبي."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#650",
+"en": "Andrew Ryan: Julie, we made a business deal, you and I, did we not? Money changed hands. Let me read to you from the agreement... Section 3, Subsection 4",
+"ar": "أندرو رايان: جولي، عقدنا صفقة عمل، أنا وأنتِ، أليس كذلك؟ تبادلنا المال. دعني أقرأ عليك من الاتفاقية... البند 3، الفقرة الفرعية 4"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#651",
+"en": "Langford: Mr. Ryan?",
+"ar": "لانغفورد: السيد رايان؟"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#664",
+"en": "You are the poison!",
+"ar": "أنت السم!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#666",
+"en": "You have poisoned our earth.",
+"ar": "لقد سمّمتَ أرضنا."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#668",
+"en": "He is the poison! Kill him!",
+"ar": "هو السم! اقتلوه!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#670",
+"en": "This one—he brought the poison!",
+"ar": "هذا الرجل—هو من جلب السم!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#674",
+"en": "The poison! Kill the poison!",
+"ar": "السم! اقتلوا السم!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#676",
+"en": "Cut out the poison!",
+"ar": "اقطعوا السم!"
+}
+]
+},
+{
+"id": "subtitles_678_754",
+"speaker_code": "?",
+"items": [
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#678",
+"en": "This one- He brought the poison!",
+"ar": "هذا الرجل- هو من جلب السم!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#680",
+"en": "This ground is sacred.",
+"ar": "هذه الأرض مقدّسة."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#682",
+"en": "You smell the blood of Saturnine.",
+"ar": "أنت تشمّ دم الساتورنيين."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#684",
+"en": "Saturnine! We're dead men!",
+"ar": "الساتورنيون! نحن رجال موتى!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#686",
+"en": "It's those goddamn fanatics!",
+"ar": "إنهم أولئك المتعصبون اللعينون!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#692",
+"en": "You bring poison, you DIE!",
+"ar": "من يجلب السم يموت!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#694",
+"en": "He's the poison! Kill him!",
+"ar": "هو السم! اقتلوه!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#696",
+"en": "Kill him! He poisoned the trees!",
+"ar": "اقتلوه! لقد سمّم الأشجار!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#726",
+"en": "C'mon! C'mon already!",
+"ar": "هيا! هيا بحق!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#728",
+"en": "What's taking so long?",
+"ar": "ما الذي يستغرق كل هذا الوقت؟"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#730",
+"en": "Let's do it! Let's do it!",
+"ar": "لنفعلها! لنفعلها!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#732",
+"en": "Ready...Ready...",
+"ar": "جاهزون... جاهزون..."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#734",
+"en": "Now!",
+"ar": "الآن!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#738",
+"en": "Kill the parasite!",
+"ar": "اقتلوا الطفيلي!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#740",
+"en": "Fix em! Fix 'em good!",
+"ar": "اقضوا عليهم! اقضوا عليهم جيداً!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#742",
+"en": "You die here and now, Parasite!",
+"ar": "تموت هنا والآن أيها الطفيلي!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#744",
+"en": "Crush the Parasite!",
+"ar": "اسحقوا الطفيلي!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#754",
+"en": "Oxygen levels normalized. All bulkhead doors now accessible.",
+"ar": "عادت مستويات الأكسجين إلى طبيعتها. جميع أبواب الحواجز صارت متاحة الآن."
+}
+]
+},
+{
+"id": "subtitles_842_856",
+"speaker_code": "?",
+"items": [
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#842",
+"en": "Mr. Cohen, please...",
+"ar": "سيد كوهين، أرجوك..."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#843",
+"en": "Fitzpatrick",
+"ar": "فيتزباتريك"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#848",
+"en": "Da, Da, Da, Da Da DA, Presto...Presto!!! NO!!! No!!!",
+"ar": "دا، دا، دا، دا دا دَا، بريستو... بريستو!!! لا!!! لا!!!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#850",
+"en": "I'm trying...Please....!",
+"ar": "أحاول... أرجوك....!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#854",
+"en": "Dum, DUM, DAH DAH! NO NO!!!",
+"ar": "دوم، دوم، داه داه! لا لا!!!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#856",
+"en": "Oh Cohen, you sick fuck!!! Let me out of this...",
+"ar": "يا كوهين، أيها المريض الحقير!!! أخرجني من هذا..."
+}
+]
+},
+{
+"id": "subtitles_892_948",
+"speaker_code": "?",
+"items": [
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#892",
+"en": "Vandalism is a serious crime. Remember: vandals are Parasites.",
+"ar": "التخريب جريمة خطيرة. تذكّر: المخرّبون طفيليون."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#894",
+"en": "Well, if it isn't the long lost Andrew Ryan. Come here, tiger...",
+"ar": "حسناً، أليس هذا أندرو رايان الذي طال غيابه؟ تعال إلى هنا أيها النمر..."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#896",
+"en": "I thought you had forgotten about poor Jasmine. But I'm so glad you didn't.",
+"ar": "ظننتُ أنك نسيتَ المسكينة ياسمين. لكنني سعيدة جداً أنك لم تفعل."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#898",
+"en": "I'm sorry, Mr. Ryan, I didn't know...I didn't know Fontaine had something to do with it...I...wha- What are you doing? No, no don't, please! I loved you don't, don't please... No! No!!",
+"ar": "آسفة يا سيد رايان، لم أكن أعلم... لم أكن أعلم أن لفونتين علاقة بالأمر... أنا... ماذا- ماذا تفعل؟ لا، لا، لا تفعل، أرجوك! أحببتك، لا تفعل، أرجوك... لا! لا!!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#908",
+"en": "How about some fucking SERVICE around here?!?!",
+"ar": "ألا توجد أي خدمة لعينة هنا؟!؟!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#910",
+"en": "The things that man had me do...fuck you.",
+"ar": "الأشياء التي أجبرني ذلك الرجل على فعلها... اللعنة عليك."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#914",
+"en": "Maybe I'll just, y'know, do something?",
+"ar": "ربما سأفعل شيئاً، أتعرف؟"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#924",
+"en": "Guess the old grape finally sent someone!",
+"ar": "يبدو أن ذلك العجوز أرسل أحداً أخيراً!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#926",
+"en": "Son of a bitch left me to freeze...",
+"ar": "ابن الكلب تركني أتجمّد..."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#928",
+"en": "Take a good look, friend...you're looking at your future.",
+"ar": "انظر جيداً يا صديقي... أنت تنظر إلى مستقبلك."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#930",
+"en": "I can see your breath!",
+"ar": "أستطيع أن أرى أنفاسك!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#932",
+"en": "I've got a pose all picked out for you...",
+"ar": "لقد اخترتُ لك وضعية جاهزة..."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#940",
+"en": "My collection's almost complete. Then we'll see who the REAL artist is down here.",
+"ar": "مجموعتي تكاد تكتمل. عندها سنرى من هو الفنان الحقيقي هنا في الأسفل."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#942",
+"en": "It's all a game, errand boy! Cohen, Ryan! Two old birds pulling on each others milk sticks!",
+"ar": "إنها كلها لعبة، يا ساعي الأشغال! كوهين، رايان! طائران عجوزان يتنازعان على لعبة بعضهما!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#944",
+"en": "If the fruitcake wants me on the slab, why didn't he send someone with teeth?",
+"ar": "إن كان ذلك المخبول يريدني على طاولة التشريح، فلماذا لم يرسل من يملك أنياباً؟"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#946",
+"en": "My kittens! You murdered my kittens!",
+"ar": "قططي! لقد قُتلت قططي!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#948",
+"en": "Spend a little time with my kittens, sugar!",
+"ar": "اقضِ بعض الوقت مع قططي يا عزيزي!"
+}
+]
+},
+{
+"id": "subtitles_950_986",
+"speaker_code": "?",
+"items": [
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#950",
+"en": "Yaaaarrgghh!",
+"ar": "آااه!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#952",
+"en": "You Cohen's messenger boy? I've got something for that crow!",
+"ar": "أأنت رسول كوهين؟ عندي شيء لذلك الغراب!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#954",
+"en": "Tell the old crow his music cooks better than it sounds!",
+"ar": "أخبر الغراب العجوز أن موسيقاه تُطهى أفضل مما تبدو!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#964",
+"en": "Smile! SMILE!",
+"ar": "ابتسم! ابتسم!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#966",
+"en": "Ha ha ha!",
+"ar": "ها ها ها!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#968",
+"en": "Prepare the plaster cast, he'll make a fine addition to the collection...",
+"ar": "جهّزوا القالب الجصّي، سيكون إضافة رائعة إلى المجموعة..."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#970",
+"en": "Go on, RUN!",
+"ar": "اركض!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#972",
+"en": "Fly away, little moth! Fly!",
+"ar": "طِر بعيداً يا فراشتي الصغيرة! طِر!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#976",
+"en": "It...is...accomplished...",
+"ar": "لقد... تمّ... إنجازه..."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#978",
+"en": "Let me see it...",
+"ar": "دعني أرَ ذلك..."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#980",
+"en": "My god, my god, my god, my god, my god, my god...It's...",
+"ar": "يا إلهي، يا إلهي، يا إلهي، يا إلهي، يا إلهي، يا إلهي... إنه..."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#982",
+"en": "You'll find your path to Ryan is now clear. Tell him Sander said hello. Oh yes, you may avail yourself upon one of my lesser works as a token of our time together. If you",
+"ar": "سيكون طريقك إلى رايان واضحاً الآن. أخبره أن ساندر يسلّم عليه. آه نعم، يمكنك أن تأخذ أحد أعمالي الأقل شأناً تذكاراً لوقتنا معاً. لو"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#984",
+"en": "had become my one and true disciple, you might have been worthy of seeing inside the box of my most private muse...but who knows if that man is yet even born? Now...go!",
+"ar": "كنتَ قد صرتَ تلميذي الحقيقي الوحيد، لربما استحققتَ أن ترى داخل صندوق ملهمتي الأكثر خصوصية... لكن من يدري إن كان ذلك الرجل قد وُلد بعد؟ الآن... اذهب!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#986",
+"en": "Go.",
+"ar": "اذهب."
+}
+]
+},
+{
+"id": "subtitles_1154_1160",
+"speaker_code": "?",
+"items": [
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1154",
+"en": "Kill him, then string him up like the others!",
+"ar": "اقتله، ثم علّقه كالآخرين!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1156",
+"en": "(disembodied, whispered) Ahh, a present.. You like, yes?",
+"ar": "(همس بلا جسد) آه، هدية... أعجبتك، أليس كذلك؟"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1158",
+"en": "That's right, boyos...try now to mess with me gizmos...I'll show you sticks and stones...",
+"ar": "هذا صحيح يا أولاد... حاولوا الآن العبث بأدواتي... سأريكم العصي والحجارة..."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1160",
+"en": "Ghost 1: The circuit breaker's over there, yeah...   Ghost 2: Why can't Ryan take care of this crap himself?   Ghost 1: Because Mr. Ryan's got more important",
+"ar": "الشبح 1: قاطع الدائرة هناك، نعم...   الشبح 2: لماذا لا يتولى رايان هذه الفوضى بنفسه؟   الشبح 1: لأن السيد رايان لديه أمور أهم"
+}
+]
+},
+{
+"id": "subtitles_1162_1250",
+"speaker_code": "?",
+"items": [
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1162",
+"en": "things to do than to enforce loyalty in the ranks...   Ghost 2: What... hey, no, don't- (screams)   Ghost 1: Say hello to Fontaine, you backstabbing son of a bitch...",
+"ar": "من أن يفرض الولاء في الصفوف...   الشبح 2: ماذا... مهلاً، لا، لا تفعل- (صرخة)   الشبح 1: سلّم على فونتين، أيها ابن الكلب الطاعن في الظهر..."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1170",
+"en": "The city is experiencing a self-destruct scenario. Please standby.",
+"ar": "المدينة تمر بسيناريو التدمير الذاتي. يرجى الانتظار."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1184",
+"en": "Self-Destruct scenario canceled. Thank you.",
+"ar": "أُلغي سيناريو التدمير الذاتي. شكراً لكم."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1210",
+"en": "There's a land called LILLIPOPPI  And living there is the LILLIPOP  I'll go there soon with MISTER BUBBLES  And we'll search the place from",
+"ar": "ثمة أرض اسمها ليليبوبّي  وفيها يعيش الليليبوب  سأذهب إلى هناك قريباً مع مستر باببلز  وسنفتّش المكان من"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1212",
+"en": "TAIL TO TOP    And if we find no TATTLELAMBY  And if I eye no PORQUINAUT  Perhaps we'll dine on HAM AND JAMMY  If we can't find the LILLIPOP",
+"ar": "من الذيل إلى الرأس    وإن لم نجد تاتلالامبي  وإن لم أرَ بوركينوت  فلربما نتعشّى الهام والمربى  وإن لم نجد الليليبوب"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1230",
+"en": "and I've seen great bunco, but when you waltz through Rapture and World War Two without even a scratch? You got more than leprachauns watching over you.",
+"ar": "ولقد رأيتُ نصباً عظيماً، لكن حين تتمشّى في رابتشر وفي الحرب العالمية الثانية دون حتى خدش؟ لديك أكثر من مجرد حظ يحرسك."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1250",
+"en": "Time for some tasty, boys!",
+"ar": "حان وقت وجبة شهية يا أولاد!"
+}
+]
+},
+{
+"id": "subtitles_1460_1596",
+"speaker_code": "?",
+"items": [
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1460",
+"en": "Tick, Tock, Rabbit Clock, Bunny's out of time...",
+"ar": "تيك توك، يا ساعة الأرنب، فقد الأرنب وقته..."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1462",
+"en": "Please Papa Suchong...I don't want to go on the table...",
+"ar": "أرجوك يا بابا سوتشونغ... لا أريد أن أستلقي على الطاولة..."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1566",
+"en": "Here...take this...stick it in the bad man!",
+"ar": "هاك... خذ هذا... اغرسه في الرجل السيء!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1570",
+"en": "What are you waiting for? Pick up the needle!",
+"ar": "ما الذي تنتظره؟ التقط الإبرة!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1582",
+"en": "Come on now, kid... You wanna get serious?",
+"ar": "هيا يا فتى... هل تريد أن تأخذ الأمر بجدية؟"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1584",
+"en": "You got nothing but deuces and threes kid!",
+"ar": "ليس في يدك سوى ورق رديء يا فتى!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1586",
+"en": "You're busto, you hear me!? I'm just getting more jinx and you're spitting nickels!",
+"ar": "أنت خاسر، أتسمعني؟! أنا أزداد حظاً عاثراً وأنت لا تُخرج سوى الفكّة!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1588",
+"en": "Come on! Make a move if you're gonna make it...",
+"ar": "هيا! تحرّك إن كنتَ ستفعلها..."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1590",
+"en": "I've got Adam flowing into me, kid. You think you got power? You're twenty watts and I'm the lights 'a Broadway.",
+"ar": "آدم يجري في عروقي يا فتى. تظن أن لديك قوة؟ أنت مصباح بعشرين واط، وأنا أضواء برودواي."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1592",
+"en": "You think you can take me down? Who do you think it was who built you in the first place?",
+"ar": "تظن أنك تستطيع إسقاطي؟ من تظن أنه صنعك في المقام الأول؟"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1594",
+"en": "When I'm done with you, I'm coming for Mother Goose and all her little eggs!",
+"ar": "عندما أنتهي منك، سآتي إلى أم الأوزة وكل بيوضها الصغيرة!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1596",
+"en": "You think I'm alone in this world? I've got more than enough mugs to watch my back while I recharge!",
+"ar": "تظن أنني وحيد في هذا العالم؟ عندي ما يكفي من الأوغاد لحماية ظهري بينما أعيد شحن نفسي!"
+}
+]
+},
+{
+"id": "subtitles_1685_1742",
+"speaker_code": "?",
+"items": [
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1685",
+"en": "For a time, I thought I had found Paradise.",
+"ar": "لوقتٍ ما، ظننت أنني وجدت الجنة."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1686",
+"en": "I had thought I had left the Parasites of Moscow behind me. I had thought I had left the Marxist altruists to their collective farms and their five year plans. But as the German fools threw themselves on Hitler's sword for the good of the Reich, the Americans drank deeper and deeper of the Bolshevik poison spoonfed to them by Roosevelt and his 'New Dealers.'",
+"ar": "ظننت أنني تركت طفيليي موسكو خلفي. ظننت أنني تركت دعاة الإيثار الماركسيين لمزارعهم الجماعية وخططهم الخماسية. لكن بينما ألقى الألمان الحمقى بأنفسهم على سيف هتلر من أجل خير الرايخ، كان الأمريكيون يتجرعون أكثر فأكثر سم البلشفية الذي لقّمهم إياه روزفلت و«أنصار الصفقة الجديدة»."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1687",
+"en": "And so, I asked myself, in what country was there a place for men like me? Men who refused to say yes to the Parasites and the Doubters? Men who believed that work was sacred, and property rights inviolate? And then, one day, the happy answer came to me, my friends: there was no country for people like me.",
+"ar": "فسألت نفسي: في أي بلد يوجد مكان لرجال مثلي؟ رجال رفضوا أن يقولوا نعم للطفيليين والمشككين؟ رجال آمنوا بأن العمل مقدّس، وبأن حقوق الملكية لا تُنتهك؟ ثم، ذات يوم، جاءتني الإجابة السعيدة، يا أصدقائي: لا يوجد بلد لأمثالي."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1688",
+"en": "And that was the moment I decided to build one.",
+"ar": "وعندها قررتُ أن أبني واحداً."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1689",
+"en": "Freeze your enemies.  Shatter them into a thousand pieces.",
+"ar": "جمّد أعداءك.  حطّمهم إلى ألف قطعة."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1691",
+"en": "Enrage your enemies.  Laugh as your enemies fight each other.",
+"ar": "أثِر غضب أعدائك.  اضحك وهم يتقاتلون فيما بينهم."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1693",
+"en": "Trick the security system.  Set security bots and turrets on your enemies.",
+"ar": "اخدع نظام الأمن.  وجّه روبوتات الأمن والأبراج الأمنية إلى أعدائك."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1695",
+"en": "Distract your enemies.  Buy yourself time in dangerous situations.",
+"ar": "شتّت انتباه أعدائك.  اشترِ لنفسك وقتاً في المواقف الخطرة."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1697",
+"en": "Unleash insects against groups of monsters.  Attack lots of enemies at the same time.",
+"ar": "أطلق الحشرات على جماعات الوحوش.  هاجم عدداً كبيراً من الأعداء في الوقت نفسه."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1699",
+"en": "Set traps for unsuspecting enemies.  Lure your foes into deadly ambushes.",
+"ar": "انصب الفخاخ للأعداء غير المتوقعين.  استدرج خصومك إلى كمائن قاتلة."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1701",
+"en": "Cry out for Big Daddy's help Make him think you're a Little Sister Watch as he fights to protect you",
+"ar": "استغث بمساعدة الأب الكبير، واجعله يظنك أختاً صغيرة، وشاهده يقاتل ليحميك"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1716",
+"en": "It won't go well...it won't go well at all.",
+"ar": "لن تسير الأمور على ما يرام... لن تسير أبداً على ما يرام."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1717",
+"en": "Fortune Teller",
+"ar": "العرّافة"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1718",
+"en": "So, you think you're getting out of here?",
+"ar": "إذاً، تظن أنك ستخرج من هنا؟"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1720",
+"en": "I wouldn't bet on you.",
+"ar": "ما كنت لأراهن عليك."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1722",
+"en": "Hmmm...no.",
+"ar": "همم... لا."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1724",
+"en": "Ah...better luck next time.",
+"ar": "آه... حظاً أوفر في المرة القادمة."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1726",
+"en": "Maybe you should ask somebody else.",
+"ar": "ربما عليك أن تسأل غيري."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1728",
+"en": "Ah...you must have done something to somebody.",
+"ar": "آه... لا بد أنك أسأت إلى أحدهم."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1730",
+"en": "Hmmm...I wouldn't want to be in your shoes.",
+"ar": "همم... لا أود أن أكون مكانك."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1732",
+"en": "Well...I hope you have somebody to carry on your family name.",
+"ar": "حسناً... أتمنى أن يكون لديك من يحمل اسم عائلتك من بعدك."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1734",
+"en": "Well...maybe it will be quick and painless.",
+"ar": "حسناً... ربما يكون الأمر سريعاً ولا يؤلم."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1736",
+"en": "So, do you have plot picked out yet?",
+"ar": "إذاً، هل اخترت قبرك بعد؟"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1738",
+"en": "Just close your eyes and hope it's over quickly...",
+"ar": "أغمض عينيك فحسب، وتأمل أن ينتهي كل شيء بسرعة..."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1740",
+"en": "THIEF! Kill him!",
+"ar": "لص! اقتلوه!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1742",
+"en": "Filthy little thief!",
+"ar": "لص قذر صغير!"
+}
+]
+},
+{
+"id": "subtitles_1748_1814",
+"speaker_code": "?",
+"items": [
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1748",
+"en": "(disembodied, whispered) Mooore? You want some more, greedy little piglet?",
+"ar": "(صوت بلا جسد، همساً) مزيد؟ أتريد المزيد أيها الخنزير الصغير الجشع؟"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1750",
+"en": "You got greedy, didn't you!",
+"ar": "طمعت، أليس كذلك!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1752",
+"en": "Amazing Grace verse 1",
+"ar": "النعمة العجيبة، المقطع الأول"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1754",
+"en": "Amazing Grace verse 2",
+"ar": "النعمة العجيبة، المقطع الثاني"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1756",
+"en": "Amazing Grace verse 3",
+"ar": "النعمة العجيبة، المقطع الثالث"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1758",
+"en": "Amazing Grace verse 4",
+"ar": "النعمة العجيبة، المقطع الرابع"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1760",
+"en": "Knock foes back with hurricane force, laugh as they bounce off the walls.",
+"ar": "اصدم أعداءك بقوة الإعصار، واضحك وهم يرتدّون عن الجدران."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1762",
+"en": "Stun your foes with a thousand bolts. Shock them in water to deal damage.",
+"ar": "اصعق أعداءك بألف شرارة. اصعقهم في الماء لإلحاق الضرر بهم."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1764",
+"en": "Light up foes to a thousand degrees. Warning: fire spreads.",
+"ar": "أشعل أعداءك حتى ألف درجة. تحذير: النار تنتشر."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1766",
+"en": "Throw objects at foes. Even catch grenades and throw them back.",
+"ar": "ارمِ الأشياء على أعدائك. بل التقط القنابل وأعِد رميها."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1772",
+"en": "Dance with me.",
+"ar": "ارقص معي."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1774",
+"en": "(Quarter to Nine song)The stars are gonna twinkle and shine. This evening, about a quarter to nine. My loving arms, are gonna tenderly twine - tw-tw-twine. Around you, around a quarter to nine.",
+"ar": "(أغنية الثامنة والربع) ستلمع النجوم وتتلألأ. هذا المساء، نحو الثامنة والربع. ذراعاي المحبّتان ستلتفان بحنان... تلتف، تلتف، تلتف. حولك، حول الثامنة والربع."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1776",
+"en": "Here is Suchong's problem- Little Ones are repulsed by the look and the smell of corpses. Must find a way to make gathering task more",
+"ar": "هذه مشكلة سوتشونغ: الصغيرات ينفرن من منظر الجثث ورائحتها. يجب إيجاد طريقة لجعل مهمة الجمع أكثر"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1778",
+"en": "attractive...maybe if we programmed them to see bodies as something more appealing - kitties, chocolate bar...some other stupid thing these children enjoy.",
+"ar": "جاذبية... ربما لو برمجناهن ليرين الجثث شيئاً أكثر إغراءً، كالقطط أو ألواح الشوكولاتة... أو أي شيء سخيف آخر تستمتع به هؤلاء الصغيرات."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1780",
+"en": "Come back when you get some money, buddy!",
+"ar": "عُد عندما تجمع بعض المال يا صديقي!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1782",
+"en": "(laughter) Kill your cravings at the Circus of Values!",
+"ar": "(ضحك) اقضِ على رغباتك في سيرك القيم!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1784",
+"en": "Bienvenido al Ammo Vandido!",
+"ar": "أهلاً بك في بيع الذخيرة المسروقة!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1786",
+"en": "Bienvenido al Vandido de amunicion",
+"ar": "أهلاً بك في بائع الذخيرة."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1788",
+"en": "No dinero, no ammo!",
+"ar": "لا مال، لا ذخيرة!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1790",
+"en": "Muchas gracias, senor!",
+"ar": "شكراً جزيلاً يا سيدي!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1792",
+"en": "(Bandito) Hey, I have a family to feed!",
+"ar": "(قاطع طريق) هيه! عليّ أن أطعم عائلتي!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1794",
+"en": "Hey... Yo tengo que dar de comer a mi familia!",
+"ar": "يا... عليّ أن أطعم عائلتي!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1796",
+"en": "(Bandito laugh)",
+"ar": "(ضحكة قاطع الطريق)"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1798",
+"en": "Hey, I've gotta family to feed!",
+"ar": "يا، عليّ أن أطعم عائلة!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1800",
+"en": "No refunds, no returns!",
+"ar": "لا استرجاع ولا إرجاع!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1802",
+"en": "Choose wisely, and you may get a treat",
+"ar": "اختر بحكمة، فقد تنال مكافأة."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1804",
+"en": "A man has a choice. I chose the impossible. I built a city where the artist would not fear censor, where the great would not be constrained by the small, where the scientist would not be bound by petty morality. I chose to",
+"ar": "للإنسان خيار. اخترت المستحيل. بنيت مدينة لا يخشى فيها الفنان الرقابة، ولا يُقيَّد فيها العظيم بالصغار، ولا يُكبَّل فيها العالم بأخلاق تافهة. اخترت أن"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1806",
+"en": "build Rapture! But my city was betrayed by the weak. So I ask you my friend, if your life was the prize, would you kill the innocent? Would you sacrifice your humanity? We all make choices, but in the end our choices make us.",
+"ar": "أبني رابتشر! لكن مدينتي خانها الضعفاء. فأسألك يا صديقي: لو كانت حياتك هي الجائزة، فهل تقتل الأبرياء؟ هل تضحّي بإنسانيتك؟ كلنا نصنع خياراتنا، لكن في النهاية خياراتنا هي التي تصنعنا."
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1808",
+"en": "Jim: Hey, Mary. Everything okay?   Mary: Did you hear that Andrew Ryan took control of Fontaine Futuristics?! I'm hopping mad!   Jim: Slow down there, little lady.   Mary: Sorry, Jim, but I'm real upset. We came to Rapture to get",
+"ar": "جيم: مرحباً يا ماري، هل كل شيء على ما يرام؟   ماري: هل سمعت أن أندرو رايان سيطر على فونتين فيوتريستيكس؟! أنا غاضبة جداً!   جيم: مهلاً على رِسلك يا آنستي.   ماري: آسفة يا جيم، لكنني منزعجة حقاً. أتينا إلى رابتشر لنبتعد"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1809",
+"en": "Jim",
+"ar": "جيم"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1810",
+"en": "away from government muscling in on private business people.   Jim: Sure thing, Mary. But Andrew Ryan didn't 'take control' of anything. The government council just assumed stewardship of Fontaine Futuristics until all of Frank Fontaine's",
+"ar": "عن تدخّل الحكومة في شؤون رجال الأعمال الخاصين.   جيم: بالتأكيد يا ماري. لكن أندرو رايان لم «يسيطر» على شيء. فقد تولّى مجلس الحكومة إدارة فونتين فيوتريستيكس بالوكالة، إلى أن تُحسم كل جرائم فرانك فونتين"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1812",
+"en": "crimes and betrayals against the people of Rapture are sorted out. Pretty soon, everything will be back to normal!   Mary: Really? Well, that's a weight off my shoulders!   Jim: Remember, Mary- doubting the council only emboldens the bandits!",
+"ar": "وخياناته بحق شعب رابتشر. وقريباً ستعود كل الأمور إلى طبيعتها!   ماري: حقاً؟ حسناً، هذا يخفف عن كتفيّ ثقلاً!   جيم: تذكّري يا ماري: التشكيك في المجلس لا يشجع إلا قطاع الطرق!"
+},
+{
+"key": "ShockGame.int::SubtitleManager::Subtitles#1814",
+"en": "Jim: Hey Mary, why so down in the mouth?   Mary: I don't know, Jim. I guess I just don't know how I feel about those Little Sisters.   Jim: The Little Sisters? Gee! Don't you know they're the glue that holds Rapture together?",
+"ar": "جيم: مرحباً يا ماري، لماذا كل هذا الحزن؟   ماري: لا أدري يا جيم. أظن أنني ببساطة لا أعرف ما أشعر به تجاه تلك الأخوات الصغيرات.   جيم: الأخوات الصغيرات؟ يا للعجب! ألا تعلمين أنهن الغراء الذي يُمسك رابتشر معاً؟"
+}
+]
+}
+]

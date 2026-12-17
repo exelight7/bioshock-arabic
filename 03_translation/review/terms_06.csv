@@ -1,0 +1,35 @@
+key,source,proposed,note
+Manual.int::Assassin::FriendlyName#0,Houdini Splicer,سبلايسر هوديني,اسم فئة عدو جديد؛ هوديني اسم علم يُعرَّب بالحروف
+Manual.int::CeilingCrawler::FriendlyName#0,Spider Splicer,سبلايسر العنكبوت,اسم فئة عدو جديد؛ ترجمة بالمعنى
+Gui.int::PlasmidEquipStation::PlasmidName#0,Organic Camouflage,أورغانيك كاموفلاج,اسم قدرة بلازميد؛ تعريب بالحروف حسب D-003
+Gui.int::PlasmiNow::PlasmidName#0,Aggressor Irritant,أغريسور إريتانت,اسم قدرة بلازميد؛ تعريب بالحروف حسب D-003
+Gui.int::PlasmidEquipStation::windowMessage#0,GUPS,غوبس,عملة رابتشر؛ يحتاج تأكيد التعريب
+Gui.int::Warning::NewPhysicalTonic#0,Physical Tonic,مقوٍّ بدني,فئة مقويات جديدة؛ لا مقابل في المسرد
+Gui.int::Warning::NewEngineeringTonic#0,Engineering Tonic,مقوٍّ هندسي,فئة مقويات جديدة؛ لا مقابل في المسرد
+Gui.int::Warning::NewCombatTonic#0,Combat Tonic,مقوٍّ قتالي,فئة مقويات جديدة؛ لا مقابل في المسرد
+Gui.int::Collectibles::ItemCollectibleLabel#0,Lore Item,عنصر قصة,مصطلح جديد؛ الجمع عناصر القصة
+Gui.int::Warning::HealthTextBox#0,Resurrection Station,حجرة الإحياء,مطابق لـ Vita-Chamber في المسرد
+Manual.int::EveHypo::FriendlyName#0,EVE Hypo,حقنة إيف,مشتق من EVE وهو إيف في المسرد
+Manual.int::AntiPersonnelBullet::Entry#0,Inventable,قابلة للتصنيع,فئة ذخيرة تُصنع بآلة الاختراع
+Manual.int::CraftingMachine::Entry#0,U-Invent,يو-إنفنت,اسم آلة التصنيع؛ تعريب بالحروف
+Gui.int::ProgressBar::ImportingNGP#0,New Game Plus,اللعب الجديد+,وضع اللعب الجديد؛ يحتاج تأكيد الاسم
+Manual.int::AntiPersonnelBullet::FriendlyName#0,Anitpersonnel Pistol Rounds,طلقات المسدس المضادة للأفراد,خطأ إملائي في المصدر (Antipersonnel)؛ تُرجم القصد
+Gui.int::ProgressBar::ChallengeRoomDecoy#0,The 'I' In Team,الـ«أنا» في الفريق,تلاعب لفظي؛ يحتاج مراجعة بشرية
+Gui.int::ProgressBar::ChallengeRoomElectric#0,A Shocking Turn of Events,منعطف صاعق للأحداث,تلاعب لفظي على shocking؛ يحتاج مراجعة بشرية
+Gui.int::DLCSkins::DLCWeaponSkin1#0,Striking Gold,ذهب لافت,اسم مظهر سلاح؛ ترجمة بالمعنى
+Gui.int::DLCSkins::PauseScreenDLCSkinsBody#1,Timeless Munitions,ذخيرة خالدة,اسم مظهر سلاح؛ ترجمة بالمعنى
+Gui.int::DLCSkins::DLCWeaponSkin2#0,Sunken Six-Shooter,المسدس الغارق,اسم مظهر سلاح؛ كلمة Six لم تُنقل؛ يحتاج مراجعة
+Gui.int::DLCSkins::DLCWeaponSkin3#0,Secession Day,يوم الانفصال,اسم مظهر سلاح؛ ترجمة بالمعنى
+Manual.int::ChemicalThrower::FriendlyName#0,Chemical Thrower,قاذف المواد الكيميائية,اسم سلاح جديد؛ ترجمة بالمعنى
+Manual.int::Crossbow::FriendlyName#0,Crossbow,القوس الآلي,اسم سلاح جديد؛ ترجمة بالمعنى
+Manual.int::Absinthe::FriendlyName#0,Absinthe,أبسنث,اسم مشروب؛ تعريب بالحروف
+Manual.int::ChemicalThrower::Entry#2,Napalm,نابالم,ذخيرة أساسية؛ تعريب بالحروف
+Manual.int::Crossbow::Entry#2,Standard Bolt,سهم قياسي,ذخيرة أساسية للقوس الآلي
+Manual.int::Crossbow::Entry#3,Incendiary Bolt,سهم حارق,ذخيرة متقدمة للقوس الآلي
+Manual.int::Crossbow::Entry#4,Trap Bolt,سهم فخ,ذخيرة قابلة للتصنيع للقوس الآلي
+Manual.int::ChemicalThrower::Entry#3,Liquid Nitrogen,نيتروجين سائل,ذخيرة متقدمة للقاذف
+Manual.int::ChemicalThrower::Entry#4,Electric Gel,جل كهربائي,ذخيرة قابلة للتصنيع للقاذف
+Manual.int::AmmoVending::FriendlyName#0,Ammo Vending Machines,آلات بيع الذخيرة,مصطلح جديد؛ لا مقابل في المسرد
+Gui.int::PCWeaponSelection::abilityName#0,Do Not Translate,Do Not Translate,نص مطوّر يطلب عدم الترجمة؛ أُبقي كما هو؛ يحتاج تأكيد هل يظهر في اللعبة
+Gui.int::PCWeaponSelection::myTextBox#0,mein Textkasten,صندوق نصي,نص ألماني تجريبي في المصدر؛ يحتاج تأكيد هل يظهر للاعب
+Gui.int::PCWeaponSelection::AreaNameText#0,TEST STRING,نص اختبار,نص تجريبي في المصدر؛ يحتاج تأكيد هل يظهر للاعب

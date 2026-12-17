@@ -1,0 +1,2879 @@
+[
+{
+"key": "ShockDesignerClasses.int::Hyd_At_PrepAmbush::FriendlyName#0",
+"source": "Care Package",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_SealedDoor::Entry#0",
+"source": "Did you get that door closed? Good. That should buy some time.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_SealedDoor::RelevantLevel#0",
+"source": "Arcadia -- Farmer's Market",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_SealedDoor::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_SealedDoor::FriendlyName#0",
+"source": "Door Sealed",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_StartAmbush::Entry#0",
+"source": "Ryan's got your number. No doubt he'll be sending company. Best to head back to the lab entrance and seal her up...might be the only way to keep the splicers out.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_StartAmbush::RelevantLevel#0",
+"source": "Arcadia -- Farmer's Market",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_StartAmbush::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_StartAmbush::FriendlyName#0",
+"source": "Seal Lab Door",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_UsedMPR::Entry#0",
+"source": "Ah, listen to that damn thing gurgle and crank. How long is it going to take?",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_UsedMPR::RelevantLevel#0",
+"source": "Arcadia -- Farmer's Market",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_UsedMPR::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_UsedMPR::FriendlyName#0",
+"source": "How Long For Vector?",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Cf_FlavorA::Entry#0",
+"source": "I couldn't believe how much things had changed since I left Dr. Steinman's office. It's like I don't even recognize Rapture no more. I hear they've been rounding up people in 'pollo Square... I asked Ryan how could he do such things to innocents. He said, 'Innocents? If they haven't chosen to defend Rapture, they've chosen to side with Atlas and his bandits. So there are no innocents. There are heroes, and there are criminals.'",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Cf_FlavorA::RelevantLevel#0",
+"source": "Arcadia -- Farmer's Market",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Cf_FlavorA::CreatorFriendlyName#0",
+"source": "Diane McClintock",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Cf_FlavorA::FriendlyName#0",
+"source": "Heroes and Criminals",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Gm_Tryst::Entry#0",
+"source": "What a night I got lined up. Everything's ready. Flowers, bottle of wine, even two tickets to the Tea Garden. Nothing gets the betties in the mood like nighttime in Arcadia. Now I just gotta stop by the Thrifty Care to pick up a med hypo, just to be safe. Word is this ain't Angelina's first visit to the Tea Garden... ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Gm_Tryst::RelevantLevel#0",
+"source": "Arcadia -- Farmer's Market",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Gm_Tryst::CreatorFriendlyName#0",
+"source": "Dieter Sonnekalb",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Gm_Tryst::FriendlyName#0",
+"source": "Big Night Out",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Md_SeeingGhosts::Entry#0",
+"source": "Seems like some poor blighters have started seeing ghosts. Ghosts! Ryan tells me it's a side effect of this plasmid business. One poor sod's memories getting passed on to another through genetic sampling. Leaks. Lunatics. Rebellion. And now bleeding ghosts. Ain't life in Rapture grand?",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Md_SeeingGhosts::RelevantLevel#0",
+"source": "Arcadia -- Farmer's Market",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Md_SeeingGhosts::CreatorFriendlyName#0",
+"source": "McDonagh",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Md_SeeingGhosts::FriendlyName#0",
+"source": "Seeing Ghosts",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Ml_FlavorF::Entry#0",
+"source": "The minute we came here, Masha started screaming, 'Mama! Mama! What is that!? What is that!?' I thought she was having some kind of seizure and then I realized...trees...trees! Never saw one before, thought they were monsters. Oh, Sammy, maybe we never should have come to this place...",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Ml_FlavorF::RelevantLevel#0",
+"source": "Arcadia -- Farmer's Market",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Ml_FlavorF::CreatorFriendlyName#0",
+"source": "Mariska Lutz",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Ml_FlavorF::FriendlyName#0",
+"source": "Shouldn't Have Come",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Pb_RecipeHintC::Entry#0",
+"source": "In ten years in this dump, I've come to accept a very low standard of life. But even at the bottom of this fish tank, a man must have standards. The pathetic trou du cul down at Worley Winery has started putting water to his terrible wine...water!!! When I confronted him with this fact, he tells me, 'Pierre, this is not to worry, the water, she is distilled. It could be worse...I could take it right from the ocean...'",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Pb_RecipeHintC::RelevantLevel#0",
+"source": "Arcadia -- Farmer's Market",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Pb_RecipeHintC::CreatorFriendlyName#0",
+"source": "Pierre Gobbi",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Pb_RecipeHintC::FriendlyName#0",
+"source": "Water in Wine",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Pf_Cultists::Entry#0",
+"source": "They dress up in leaves and call themselves the Saturnine. Please. They drink human blood, and chant- 'Harness the flame, Harness the mist!' and believe they are touched by the ancient gods. Hah. An aging bunch of frat boys, tilting back goblets of plasmids and calling it ambrosia. ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Pf_Cultists::RelevantLevel#0",
+"source": "Arcadia -- Farmer's Market",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Pf_Cultists::CreatorFriendlyName#0",
+"source": "Langford",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Pf_Cultists::FriendlyName#0",
+"source": "The Saturnine",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Pf_LVIntroA::Entry#0",
+"source": "I've been killing trees for twenty-five years. At Berkeley, back in the 20's. On the Japs at Iwo Jima. But I never brought one back from the grave before. I did, Becky. Momma's gonna build her first damn Frankentree. I'm gonna call my little creation 'The Lazarus Vector.' Maybe it'll bring the old gal's career back from the dead as well...",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Pf_LVIntroA::RelevantLevel#0",
+"source": "Arcadia -- Farmer's Market",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Pf_LVIntroA::CreatorFriendlyName#0",
+"source": "Langford",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Pf_LVIntroA::FriendlyName#0",
+"source": "The Lazarus Vector",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Pf_LanBioA::Entry#0",
+"source": "Today Arcadia was closed off to all but paying customers. The man hires me to build a forest at the bottom of the ocean, and then turns a walk in the woods into a luxury. Ryan asked 'Should a farmer not be able to sell his food?' 'Is a potter not entitled to a profit from his pots?' I started to argue with the man and then I remembered who signed my checks. Only thing worse than a hypocrite is an unemployed one.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Pf_LanBioA::RelevantLevel#0",
+"source": "Arcadia -- Farmer's Market",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Pf_LanBioA::CreatorFriendlyName#0",
+"source": "Langford",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Pf_LanBioA::FriendlyName#0",
+"source": "Arcadia Closed",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Pf_LanBioB::Entry#0",
+"source": "Now I'm a woman of science, but I'm also a woman who's not afraid of turning a buck or two. Ryan said if I could boost profits in Arcadia, part of the up would ride on my hip. So I get to thinking, we're paying for oxygen when we got photosynthesizing trees...Hell, we can even sell the extra to the rest of the city and undercut the other guys. Ryan will like that for sure- Fontaine's people have moved into the O2 biz tooth and claw.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Pf_LanBioB::RelevantLevel#0",
+"source": "Arcadia -- Farmer's Market",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Pf_LanBioB::CreatorFriendlyName#0",
+"source": "Langford",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Pf_LanBioB::FriendlyName#0",
+"source": "Arcadia And Oxygen",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Pf_LanBioC::Entry#0",
+"source": "Who says you can't teach an old hound new tricks? This batty plant woman spends four years coming up with ways to defoliate trees in the Pacific to scare out the Japs and now here I am down at the bottom of the Atlantic trying to figure out how to do the same thing in reverse. Adam, Adam, Adam... It's bathtub gin, times the atom bomb, times Eve with the serpent. Let's go see what it can do. ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Pf_LanBioC::RelevantLevel#0",
+"source": "Arcadia -- Farmer's Market",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Pf_LanBioC::CreatorFriendlyName#0",
+"source": "Langford",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Pf_LanBioC::FriendlyName#0",
+"source": "Teaching An Old Hound",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Pf_Recipe::Entry#0",
+"source": "What's the point of being a damn genius if the only ones around to appreciate it are bunch of spliced up morons? I've cracked the Vector, or at least I'm 99% certain I have. I just need a bud of Rosa Gallica to confirm my analysis. Distilled water, a bit of chlorophyll, and enyzmes extracted from Apis Mellifera. That's right, sweethearts: honeybee spit.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Pf_Recipe::RelevantLevel#0",
+"source": "Arcadia -- Farmer's Market",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Pf_Recipe::CreatorFriendlyName#0",
+"source": "Langford",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Pf_Recipe::FriendlyName#0",
+"source": "Lazarus Vector Formula",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Pf_RecipeHintA::Entry#0",
+"source": "Isn't there anything in this damn place those pagans won't steal? Paper towels, ink pots, witch hazel, chlorophyll solution, even my back issues of National Geographic. They're feathering their disgusting little shrines with it, I suppose. Sick bastards.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Pf_RecipeHintA::RelevantLevel#0",
+"source": "Arcadia -- Farmer's Market",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Pf_RecipeHintA::CreatorFriendlyName#0",
+"source": "Langford",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Pf_RecipeHintA::FriendlyName#0",
+"source": "What Won't They Steal?",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Pf_Roses::Entry#0",
+"source": "Yes yes yes. I KNOW about the lockdown. It's absurd. Just give me a minute! The early Lazarus tests are very promising. If the Rosa Gallica bloom, then by God I'll know we're in business...<p>    'Hurry! The lockdown!!'<p>    Hm? Oh all right! I'm leaving! But somebody has to find a way to come back to check on these samples. They're very important!",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Pf_Roses::RelevantLevel#0",
+"source": "Arcadia -- Farmer's Market",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Pf_Roses::CreatorFriendlyName#0",
+"source": "Langford",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Pf_Roses::FriendlyName#0",
+"source": "Early Tests Promising",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Ry_AmbushVictory::Entry#0",
+"source": "Why are you so resistant to the traditional methods of separating a man from his soul? You're not CIA, are you...you belong to Atlas. The one roach I can't seem to exterminate. Don't worry. I just need time to find the proper poison.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Ry_AmbushVictory::RelevantLevel#0",
+"source": "Arcadia -- Farmer's Market",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Ry_AmbushVictory::CreatorFriendlyName#0",
+"source": "Andrew Ryan",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Ry_AmbushVictory::FriendlyName#0",
+"source": "The Proper Poison",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Ry_ArcadiaIntro::Entry#0",
+"source": "On the surface, I once bought a forest. The Parasites claimed that the land belonged to God, and demanded that I establish a public park there. Why? So the rabble could stand slack-jawed under the canopy, and pretend that it was Paradise earned. When Congress moved to nationalize my forest, I burnt it to the ground. God did not plant the seeds of this Arcadia. I did. ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Ry_ArcadiaIntro::RelevantLevel#0",
+"source": "Arcadia -- Farmer's Market",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Ry_ArcadiaIntro::CreatorFriendlyName#0",
+"source": "Andrew Ryan",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Ry_ArcadiaIntro::FriendlyName#0",
+"source": "Planting Arcadia",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Ry_EnterArcadia::Entry#0",
+"source": "I came to this place to build the impossible. You came to rob what you could never build, a Hun gaping at the gates of Rome. Even the air you breathe is sponged from my account. Well, breathe deep...so later you might remember the taste.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Ry_EnterArcadia::RelevantLevel#0",
+"source": "Arcadia -- Farmer's Market",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Ry_EnterArcadia::CreatorFriendlyName#0",
+"source": "Andrew Ryan",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Ry_EnterArcadia::FriendlyName#0",
+"source": "A Hun At Rome's Gates",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Ry_FlavorB::Entry#0",
+"source": "There has been tremendous pressure to regulate this plasmid business. There have been side effects: blindness, insanity, death. But what use is our ideology if it is not tested? The market does not respond like an infant, shrieking at the first sign of displeasure. The market is patient, and we must be too.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Ry_FlavorB::RelevantLevel#0",
+"source": "Arcadia -- Farmer's Market",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Ry_FlavorB::CreatorFriendlyName#0",
+"source": "Andrew Ryan",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Ry_FlavorB::FriendlyName#0",
+"source": "The Market Is Patient",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Ry_FlavorC::Entry#0",
+"source": "I believe in no God, no invisible man in the sky. But there is something more powerful than each of us, a combination of our efforts, a Great Chain of industry that unites us. But it is only when we struggle in our own interest that the chain pulls society in the right direction. The chain is too powerful and too mysterious for any government to guide. Any man who tells you different either has his hand in your pocket, or a pistol to your neck.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Ry_FlavorC::RelevantLevel#0",
+"source": "Arcadia -- Farmer's Market",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Ry_FlavorC::CreatorFriendlyName#0",
+"source": "Andrew Ryan",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Ry_FlavorC::FriendlyName#0",
+"source": "The Great Chain",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Ry_FlavorD::Entry#0",
+"source": "The children with their very long needles, their tuneless songs, their ghastly errands. Their ghoulish, Frankenstein fathers. But, we've all placed our hand on the Great Chain of endeavor. My hand is on it, Fontaine's is on it- We all pull it and are pulled by it. Yes, these children are an abomination. But it is not my hand alone on the chain that created them. No. Their little fingers were right there, next to mine.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Ry_FlavorD::RelevantLevel#0",
+"source": "Arcadia -- Farmer's Market",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Ry_FlavorD::CreatorFriendlyName#0",
+"source": "Andrew Ryan",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Ry_FlavorD::FriendlyName#0",
+"source": "Pulling Together",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Ry_FlavorE::Entry#0",
+"source": "Gregory, don't come whining to me about market forces. And don't expect me to punish citizens for showing a little initiative. If you don't like what Fontaine is doing, well, I suggest you find a way to offer a better product. ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Ry_FlavorE::RelevantLevel#0",
+"source": "Arcadia -- Farmer's Market",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Ry_FlavorE::CreatorFriendlyName#0",
+"source": "Andrew Ryan",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Ry_FlavorE::FriendlyName#0",
+"source": "Offer A Better Product",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Ry_FlavorG::Entry#0",
+"source": "All citizens are reminded that public gatherings of more than four people now require a permit. Gathering Permits can be obtained from 9-10 AM at the Permitting counter in Central Administration.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Ry_FlavorG::RelevantLevel#0",
+"source": "Arcadia -- Farmer's Market",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Ry_FlavorG::CreatorFriendlyName#0",
+"source": "Andrew Ryan",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Ry_FlavorG::FriendlyName#0",
+"source": "Gathering Permits",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Ry_MindControlBadGood::Entry#0",
+"source": "Doctor Suchong, frankly, I'm shocked by your proposal. If we were to modify the structure of our commercial plasmid line as you propose, to have them make the user vulnerable to mental suggestion through pheromones, would we not be able to effectively control the actions of the citizens of Rapture? Free will is the cornerstone of this city. The thought of sacrificing it is abhorrent. However...we are indeed in a time of war. If Atlas and his bandits have their way, will they not turn us into slaves? And what will become of free will then? Desperate times call for desperate measures. ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Ry_MindControlBadGood::RelevantLevel#0",
+"source": "Arcadia -- Farmer's Market",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Ry_MindControlBadGood::CreatorFriendlyName#0",
+"source": "Andrew Ryan",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Ry_MindControlBadGood::FriendlyName#0",
+"source": "Desperate Times",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Ry_StartAmbush::Entry#0",
+"source": "It seems Julie's death didn't provide a clear enough lesson to you. Perhaps this will suffice.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Ry_StartAmbush::RelevantLevel#0",
+"source": "Arcadia -- Farmer's Market",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Ry_StartAmbush::CreatorFriendlyName#0",
+"source": "Andrew Ryan",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Ry_StartAmbush::FriendlyName#0",
+"source": "A Lesson",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Ry_TauntA::Entry#0",
+"source": "Don't fight the inevitable. You'll run out of oxygen soon, and then you'll just go to sleep. ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Ry_TauntA::RelevantLevel#0",
+"source": "Arcadia -- Farmer's Market",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Ry_TauntA::CreatorFriendlyName#0",
+"source": "Andrew Ryan",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Ry_TauntA::FriendlyName#0",
+"source": "Go To Sleep",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Td_RecipeHintB::Entry#0",
+"source": "Julie, my dear, I am trying to run a business here. You wanna spend time with my honey bees, well, I'm gonna have to start charging you for the pleasure. If I come out one more time and find you lolling out there amongst my hives, I'm grabbing my shotgun. As to your question, yes, my days in beekeeping school are a blur, but I do seem to remember something about that enzyme you keep blabbing on about.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Td_RecipeHintB::RelevantLevel#0",
+"source": "Arcadia -- Farmer's Market",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Td_RecipeHintB::CreatorFriendlyName#0",
+"source": "Tasha Denu",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Td_RecipeHintB::FriendlyName#0",
+"source": "Bee Enzyme",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Tn_AdamExplanation::Entry#0",
+"source": "Adam acts like a benign cancer, destroying native cells and replacing them with unstable stem versions. While this very instability is what gives it its amazing properties, it is also what causes the cosmetic and mental damage. You need more and more Adam just to keep back the tide. From a medical standpoint, this is catastrophic. From a business standpoint, well...Fontaine sees the possibilities...",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Tn_AdamExplanation::RelevantLevel#0",
+"source": "Arcadia -- Farmer's Market",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Tn_AdamExplanation::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Tn_AdamExplanation::FriendlyName#0",
+"source": "Adam Explained",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Tn_TenStoryA::Entry#0",
+"source": "The augmentation procedure is a success. The slugs alone could not provide enough Adam for serious work. But combined with the host...now we have something. The slug is embedded in the lining of the host's stomach and after the host feeds we induce regurgitation, and then we have twenty, thirty times yield of usable Adam. The problem now is the shortage of hosts. Fontaine says, 'Patience, Tenenbaum. Soon the first home for Little Sisters will open, and that problem will be solved... ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Tn_TenStoryA::RelevantLevel#0",
+"source": "Arcadia -- Farmer's Market",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Tn_TenStoryA::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Tn_TenStoryA::FriendlyName#0",
+"source": "Mass Producing Adam",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Tn_TenStoryB::Entry#0",
+"source": "What makes something like me? I look at genes all day long, and never do I see the blueprint of sin. I could blame the Germans, but in truth, I did not find tormentors in the Prison Camp, but kindred spirits. These children I brutalized have awoken something inside that for most is beautiful and natural, but in me, is an abomination...my maternal instinct.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Tn_TenStoryB::RelevantLevel#0",
+"source": "Arcadia -- Farmer's Market",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Tn_TenStoryB::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Tn_TenStoryB::FriendlyName#0",
+"source": "Maternal Instinct",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Tn_TenStoryC::Entry#0",
+"source": "One of the children came and sat in my lap. I push her off, I shout, 'Get away from me!' I can see the Adam oozing out of the corner of her mouth, thick and green. Her filthy hair hanging in her face, dirty clothes, and that dead glow in her eye... I feel ...hatred, like I never felt before, in my chest. Bitter, burning, fury. I can barely breathe. And suddenly, I know, it is not this child I hate.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Tn_TenStoryC::RelevantLevel#0",
+"source": "Arcadia -- Farmer's Market",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Tn_TenStoryC::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Tn_TenStoryC::FriendlyName#0",
+"source": "Hatred",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Tn_TenStoryD::Entry#0",
+"source": "The children must remain functional to be effective producers of Adam. I had hoped we place them into vegetative state, so they would be more pliable. I find being around them very uncomfortable. Even with those things implanted in their bellies, they are still children. They play, and sing. Sometimes they look at me, and they don't stop. Sometimes they smile.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Tn_TenStoryD::RelevantLevel#0",
+"source": "Arcadia -- Farmer's Market",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Tn_TenStoryD::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_Tn_TenStoryD::FriendlyName#0",
+"source": "Functional Children",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::IcicleAssaultThree::FlavorDescription#0",
+"source": "Freeze even the toughest foe in his tracks with Winter Blast 3, the ultimate in stopping power!",
+"file": "ShockDesignerClasses.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::IcicleAssaultThree::Description#0",
+"source": "The ultimate in FREEZING attacks.\\nLasts longer than any other.",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::IcicleAssaultThree::FriendlyName#0",
+"source": "Winter Blast 3",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::IcicleAssaultTwo::FlavorDescription#0",
+"source": "Foes coming out of deep freeze? Make sure they stay on ice with Winter Blast 2!",
+"file": "ShockDesignerClasses.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::IcicleAssaultTwo::Description#0",
+"source": "FREEZES for longer.\\nGives more time to shatter the frozen enemy.",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::IcicleAssaultTwo::FriendlyName#0",
+"source": "Winter Blast 2",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::IncinerationThree::FlavorDescription#0",
+"source": "Incineration 3: The hottest plasmid of the year!",
+"file": "ShockDesignerClasses.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::IncinerationThree::Description#0",
+"source": "The HOTTEST incinerate of all.  Repeated use increases heat. \\nSpicy!",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::IncinerationThree::FriendlyName#0",
+"source": "Incinerate! 3",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::IncinerationTwo::FlavorDescription#0",
+"source": "Incineration 2: Make your hotfoot even hotter!",
+"file": "ShockDesignerClasses.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::IncinerationTwo::Description#0",
+"source": "Sets objects and creatures ON FIRE.  Repeated use increases heat.\\nEXTRA HOT!",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::IncinerationTwo::FriendlyName#0",
+"source": "Incinerate! 2",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::IncinerationZero::Description#0",
+"source": "<b>Use: </b>Sets objects and creatures on fire, and does 60 points of heat damage.\\n<b>EVE cost:</b> 12\\n\\nIncineration: when it absolutely positively has to erupt in flames, don't wait -- Incinerate!",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::IncinerationZero::FriendlyName#0",
+"source": "Temporary Incinerate!",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::IncineratorSwitch::FriendlyName#0",
+"source": "Furnace Control",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::InsectSwarmPlasmidThree::FlavorDescription#0",
+"source": "Insect Swarm 3-It stings! (Warning: not recommended for users with allergies, asthma, or heart conditions.)",
+"file": "ShockDesignerClasses.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::InsectSwarmPlasmidThree::Description#0",
+"source": "The most dangerous INSECT SWARM of all.",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::InsectSwarmPlasmidThree::FriendlyName#0",
+"source": "Insect Swarm 3",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::InsectSwarmPlasmidTwo::FlavorDescription#0",
+"source": "Insect Swarm 2, with more bite for the buck! (Warning: not recommended for users with allergies or asthma.)",
+"file": "ShockDesignerClasses.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::InsectSwarmPlasmidTwo::Description#0",
+"source": "A more dangerous INSECT SWARM. ",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::InsectSwarmPlasmidTwo::FriendlyName#0",
+"source": "Insect Swarm 2",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::IonicGelCan::FriendlyName#0",
+"source": "Quarter-Can of Ionic Gel",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::IonicGelChemicalFormula::Entry#0",
+"source": "This is the formula for electric gel chemical ammo.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::IonicGelChemicalFormula::FriendlyName#0",
+"source": "Electric Gel Chemical Formula",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::IonicGelChemicalFormulaDLC::Entry#0",
+"source": "This is the formula for electric gel chemical ammo.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::IonicGelChemicalFormulaDLC::FriendlyName#0",
+"source": "Electric Gel Chemical Formula",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::IonicGelChemicalFormulaDLC2::Entry#0",
+"source": "This is the formula for electric gel chemical ammo.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::IonicGelChemicalFormulaDLC2::FriendlyName#0",
+"source": "Electric Gel Chemical Formula",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::IonicPickup::FriendlyName#0",
+"source": "Quarter-Can of Ionic Gel",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::KeroseneComponent::FriendlyName#0",
+"source": "Kerosene",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::KeyToVentControl::FriendlyName#0",
+"source": "Vent Control Key",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::KeyToVentControlPickup::FriendlyName#0",
+"source": "Key To Ventilation Control",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::KeypadWallsafe::FriendlyName#0",
+"source": "Wall Safe",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::LangfordPainting::FriendlyName#0",
+"source": "Botanical Illustration",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::LangfordRose::FriendlyName#0",
+"source": "Rose",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::LangfordRosePickup::FriendlyName#0",
+"source": "Rose",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::LangfordRosePickup::UseVerbText#0",
+"source": "PICK UP",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::LangfordRoseTube::FriendlyName#0",
+"source": "Pneumo Tube",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::LangfordRoseTube::UseVerbText#0",
+"source": "SEND ROSE",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::LangfordRosebush::FriendlyName#0",
+"source": "Rosebush",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::LangfordRosebush::UseVerbText#0",
+"source": "PICK UP",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::LifeDrainThree::Description#0",
+"source": "<b>Use: </b>Fires an energy bolt that damages enemies and heals you.\\n<b>EVE cost:</b> 2\\n\\n\\nParasitic Healing:  His pain, your gain!",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::LifeDrainThree::FriendlyName#0",
+"source": "Parasitic Healing 3",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::LifeDrainTwo::Description#0",
+"source": "<b>Use: </b>Fires an energy bolt that damages enemies and heals you.\\n<b>EVE cost:</b> 2\\n\\n\\nParasitic Healing:  His pain, your gain!",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::LifeDrainTwo::FriendlyName#0",
+"source": "Parasitic Healing 2",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::LockIndicator::FriendlyName#0",
+"source": "Lock Indicator",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::LogPickup::FriendlyName#0",
+"source": "Diary",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::LysergicAcid::FriendlyName#0",
+"source": "Lot 192",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::MPRFormula::Entry#0",
+"source": "This is the formula for the Miracle Plant Restoration Formula.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::MPRFormula::FriendlyName#0",
+"source": "Lazarus Vector",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::MachineBullyTwo::FlavorDescription#0",
+"source": "Machines are getting redesigned every day. If you want to be able to beat them, you'll need to redesign your own genes. Machine Buster Two lets you put those bots back in their place.",
+"file": "ShockDesignerClasses.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::MachineBullyTwo::Description#0",
+"source": "Greatly increases DAMAGE you deal to CAMERAS, BOTS and TURRETS.",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::MachineBullyTwo::FriendlyName#0",
+"source": "Machine Buster 2",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::MachineGunAndStandardBullet::FriendlyName#0",
+"source": "Machine Gun",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::MachineGunPickupItem::FriendlyName#0",
+"source": "Machine Gun",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::MailTube::FriendlyName#0",
+"source": "Pneumo Tube",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::MailTube::Container11.EmptyString#0",
+"source": "Empty",
+"file": "ShockDesignerClasses.int",
+"name": "Container11.EmptyString",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::MailTube::Container11.SearchedString#0",
+"source": "Searched",
+"file": "ShockDesignerClasses.int",
+"name": "Container11.SearchedString",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::MaintenanceHallKey::FriendlyName#0",
+"source": "Storage Closet Key",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::MarketAlarmSpeaker::FriendlyName#0",
+"source": "Speaker",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::MarketKey::FriendlyName#0",
+"source": "Market Key",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::MedCabinet::FriendlyName#0",
+"source": "Cabinet",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::MedHackableOverrideMachine::HackingSuccessFeedbackText#0",
+"source": "RESULT OF SUCCESSFUL HACK: Access to Medical Pavilion now open!",
+"file": "ShockDesignerClasses.int",
+"name": "HackingSuccessFeedbackText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::MedHackableOverrideMachine::FriendlyName#0",
+"source": "Electrical Override Circuit",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::MedHypoOmnisynthesisTwo::FlavorDescription#0",
+"source": "Get more EVE with every First Aid Kit by using new EVE Link Two!",
+"file": "ShockDesignerClasses.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::MedHypoOmnisynthesisTwo::Description#0",
+"source": "FIRST AID Kits also give you a large amount of EVE.",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::MedHypoOmnisynthesisTwo::FriendlyName#0",
+"source": "EVE Link 2",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_AdamIntro::Entry#0",
+"source": "Those Little Sisters, they carry Adam- the genetic material that keeps the wheels of Rapture turning. Everybody wants it. Everybody needs it.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_AdamIntro::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_AdamIntro::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_AdamIntro::FriendlyName#0",
+"source": "Little Sisters Carry Adam",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_AdamLesson::Entry#0",
+"source": "If you cross paths with another of them Gatherer's Garden machines, make sure you pick up a new plasmid or two. That's if the price ain't too dear, of course...",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_AdamLesson::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_AdamLesson::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_AdamLesson::FriendlyName#0",
+"source": "Get New Plasmids",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_BackUpAmmo::Entry#0",
+"source": "Christ, who do you think you are? Annie Oakley? I'm sending you a couple more rounds through the pneumo tube. ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_BackUpAmmo::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_BackUpAmmo::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_BackUpAmmo::FriendlyName#0",
+"source": "A Few More Rounds",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_BoltTurrets::Entry#0",
+"source": "Use your Electro Bolt on those turrets!",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_BoltTurrets::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_BoltTurrets::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_BoltTurrets::FriendlyName#0",
+"source": "Electro Bolt On Turrets",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_CollapsingHeadRight::Entry#0",
+"source": "Sounds like another tunnel collapse. Welcome to Rapture, the world's fastest growing pile of junk.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_CollapsingHeadRight::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_CollapsingHeadRight::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_CollapsingHeadRight::FriendlyName#0",
+"source": "Tunnel Collapse",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_ComeToPortNeptune::Entry#0",
+"source": "I don't know how you managed it, but you did. Come through to Port Neptune now. I'm looking forward to shaking your hand.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_ComeToPortNeptune::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_ComeToPortNeptune::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_ComeToPortNeptune::FriendlyName#0",
+"source": "Come To Port Neptune",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_Congrats::Entry#0",
+"source": "Are you almost back to Emergency Access? Come through as soon as you get there. You got Ryan's eye now. You won't hear him coming...but he'll be there before you know it.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_Congrats::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_Congrats::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_Congrats::FriendlyName#0",
+"source": "Got Ryan's Attention",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_DoorLockBusted::Entry#0",
+"source": "The lady with the hooks and that flying machine must seem right out of some fairy tale. You'll get used to things to like that down here soon enough.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_DoorLockBusted::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_DoorLockBusted::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_DoorLockBusted::FriendlyName#0",
+"source": "Getting Used To Rapture",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_ElectroBoltLesson::Entry#0",
+"source": "Remember, all them machines will short out right and proper if you hit them with Electro Bolt! ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_ElectroBoltLesson::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_ElectroBoltLesson::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_ElectroBoltLesson::FriendlyName#0",
+"source": "Shorting Out Machines",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_ElectroBoltWater::Entry#0",
+"source": "Splicer! Give 'em the combo- zap 'em then whack 'em. One-two punch! Remember, the one-two punch!",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_ElectroBoltWater::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_ElectroBoltWater::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_ElectroBoltWater::FriendlyName#0",
+"source": "One Two Punch",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_FightBouncer::Entry#0",
+"source": "But you're going to need the Adam the Sisters are carrying. More Adam, more plasmids. You think that old Electro Bolt is something? You ain't seen nothing yet.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_FightBouncer::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_FightBouncer::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_FightBouncer::FriendlyName#0",
+"source": "Need Adam",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_FindCover::Entry#0",
+"source": "Me wife, Moira- she's a right pain in the neck. But she's a beauty and she means the world to me. I can't help but feel God's punishing me for bringing her and Patrick to this place. I thought this would be a better life for us. Can you imagine a bigger fool than that?",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_FindCover::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_FindCover::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_FindCover::FriendlyName#0",
+"source": "My Wife Moira",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_FindWeapon::Entry#0",
+"source": "Now would you kindly find a crowbar or something? Bloody splicers sealed Johnny in before they...goddamn splicers.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_FindWeapon::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_FindWeapon::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_FindWeapon::FriendlyName#0",
+"source": "Find A Weapon",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_FitIn::Entry#0",
+"source": "You're gonna fit in just fine down here.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_FitIn::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_FitIn::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_FitIn::FriendlyName#0",
+"source": "You're Gonna Fit In",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_GatherersMakeAdam::Entry#0",
+"source": "But before you even dream of toeing it with a Big Daddy, we're gonna need to toughen you up.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_GatherersMakeAdam::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_GatherersMakeAdam::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_GatherersMakeAdam::FriendlyName#0",
+"source": "NEEDS FRIENDLY NAME!",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_GetGathererAdam::Entry#0",
+"source": "There's nothing you can do for that Little Sister. But there's one who can.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_GetGathererAdam::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_GetGathererAdam::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_GetGathererAdam::FriendlyName#0",
+"source": "Nothing You Can Do",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_GoEasy::Entry#0",
+"source": "Easy now, Doctor...He's just looking for a wee bit of Adam, just enough to get by... ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_GoEasy::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_GoEasy::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_GoEasy::FriendlyName#0",
+"source": "NEEDS FRIENDLY NAME!",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_GotQuarKey::Entry#0",
+"source": "You all right? It was time somebody took care of that sick bastard. Make sure you get the key off Steinman and head back to Emergency Access. I'm working my way to the back side of Port Neptune meself. We'll get there soon enough.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_GotQuarKey::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_GotQuarKey::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_GotQuarKey::FriendlyName#0",
+"source": "Back To Emergency Access",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_GotWrench::Entry#0",
+"source": "That'll turn a bolt or crack a skull. Not much else to do down here anymore. Jesus wept. ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_GotWrench::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_GotWrench::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_GotWrench::FriendlyName#0",
+"source": "The Wrench",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_GrenadeCatchLesson::Entry#0",
+"source": "I can hear that splicer sounding off like it's the 4th of July. Explosives are hard to come by down here, but if you get your hands on one of them telekinesis plasmids, you could catch the damn firebombs and toss it right back in his gob...or anything else that might be standing in your way.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_GrenadeCatchLesson::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_GrenadeCatchLesson::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_GrenadeCatchLesson::FriendlyName#0",
+"source": "Catch Explosives?",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_GrenadeCatchLessonB::Entry#0",
+"source": "I can hear that splicer sounding off like it's the 4th of July. Explosives are hard to come by down here...if only you could get your hands on some of them bombs he's tossing... Things like that could help you turn the tables, or clear a path.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_GrenadeCatchLessonB::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_GrenadeCatchLessonB::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_GrenadeCatchLessonB::FriendlyName#0",
+"source": "Getting Explosives",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_GuyWithBombs::Entry#0",
+"source": "You'll have to find some way to get through to surgery...and Steinman. Chin up, now. The Lord hates a quitter. ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_GuyWithBombs::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_GuyWithBombs::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_GuyWithBombs::FriendlyName#0",
+"source": "Find A Way To Surgery",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_HackThis::Entry#0",
+"source": "You're gonna have to hack this thing if you ever wanna see the inside of that Medical Pavilion. ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_HackThis::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_HackThis::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_HackThis::FriendlyName#0",
+"source": "Hack To Get In",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_HackWin::Entry#0",
+"source": "Now you've rattled the monkey cage. Here they come.  ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_HackWin::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_HackWin::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_HackWin::FriendlyName#0",
+"source": "Rattled The Monkey Cage",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_HesGotPlasmids::Entry#0",
+"source": "Imagine if you could be smarter, stronger, healthier. What if you could even have amazing powers, light fires with your mind...That's what Plasmids do for a man.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_HesGotPlasmids::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_HesGotPlasmids::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_HesGotPlasmids::FriendlyName#0",
+"source": "Plasmids And Gene Tonic",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_HigherGround::Entry#0",
+"source": "Hold on now...I'll see if I can do something to keep your head above water!",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_HigherGround::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_HigherGround::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_HigherGround::FriendlyName#0",
+"source": "Hold On",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_InstalledGeneticMod::Entry#0",
+"source": "Steady now! Your genetic code is being rewritten- just hold on and everything will be fine!  ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_InstalledGeneticMod::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_InstalledGeneticMod::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_InstalledGeneticMod::FriendlyName#0",
+"source": "Genetic Code Rewritten",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_KeepALowProfile::Entry#0",
+"source": "Now you've met Andrew Ryan, the bloody King of Rapture. Now find your way to Emergency Access.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_KeepALowProfile::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_KeepALowProfile::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_KeepALowProfile::FriendlyName#0",
+"source": "Keep A Low Profile",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_KeepMoving::Entry#0",
+"source": "We're gonna need to draw her out of hiding. But you're gonna have to trust me.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_KeepMoving::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_KeepMoving::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_KeepMoving::FriendlyName#0",
+"source": "Draw Her Out",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_KillBouncer::Entry#0",
+"source": "Hold on now. You stay away from that Big Daddy. You hear me? You're no match for him. You don't bother him, and he won't bother you.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_KillBouncer::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_KillBouncer::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_KillBouncer::FriendlyName#0",
+"source": "Stay Away From Big Daddy",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_KilledGatherer::Entry#0",
+"source": "That Adam should do the trick. You did the right thing. Just remember: them things aren't people no more. And it's Dr. Tenenbaum they've got to thank for it.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_KilledGatherer::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_KilledGatherer::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_KilledGatherer::FriendlyName#0",
+"source": "You Did The Right Thing",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_LeaveSphere::Entry#0",
+"source": "Take a deep breath and step out of the bathysphere. I won't leave you twisting in the wind.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_LeaveSphere::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_LeaveSphere::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_LeaveSphere::FriendlyName#0",
+"source": "Leave The Bathysphere",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_LittleSisters::Entry#0",
+"source": "You think that's a child down there? Don't be fooled. She's a Little Sister now. Somebody went and turned a sweet baby girl into a monster. Whatever you thought about right and wrong on the surface, well that don't count for much down in Rapture. Those Little Sisters, they carry Adam- the genetic material that keeps the wheels of Rapture turning. Everybody wants it. Everybody needs it.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_LittleSisters::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_LittleSisters::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_LittleSisters::FriendlyName#0",
+"source": "Little Sisters",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_LockGone::Entry#0",
+"source": "That's the Big Daddy. She gathers Adam, he keeps her safe.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_LockGone::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_LockGone::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_LockGone::FriendlyName#0",
+"source": "Big Daddy",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_LowerWeapon::Entry#0",
+"source": "Careful now...would you kindly lower that weapon for a minute?",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_LowerWeapon::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_LowerWeapon::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_LowerWeapon::FriendlyName#0",
+"source": "Lower Weapon",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_MedDoorLocked::Entry#0",
+"source": "Ah, Christ! You're trapped...gonna try to override the exit from here!",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_MedDoorLocked::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_MedDoorLocked::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_MedDoorLocked::FriendlyName#0",
+"source": "Override Exit",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_MedDoorUnlocked::Entry#0",
+"source": "I got it...get out of there...get out now!!!",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_MedDoorUnlocked::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_MedDoorUnlocked::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_MedDoorUnlocked::FriendlyName#0",
+"source": "Get Out Of There!",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_NeedFindWeapon::Entry#0",
+"source": "See if you can find a weapon nearby. Trust me, you'll be needing it.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_NeedFindWeapon::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_NeedFindWeapon::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_NeedFindWeapon::FriendlyName#0",
+"source": "NEEDS FRIENDLY NAME!",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_NotAChild::Entry#0",
+"source": "It's okay, lad. That's not a child, not anymore it ain't. Dr. Tenenbaum saw to that.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_NotAChild::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_NotAChild::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_NotAChild::FriendlyName#0",
+"source": "NEEDS FRIENDLY NAME!",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_NotStrongEnough::Entry#0",
+"source": "I warned you to stay away from them behemoths. Wait until you're strong enough. ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_NotStrongEnough::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_NotStrongEnough::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_NotStrongEnough::FriendlyName#0",
+"source": "NEEDS FRIENDLY NAME!",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_OutOfEve::Entry#0",
+"source": "Looks like you've run out of Eve, the juice that powers all your plasmids. I'll send you some backup in the pneumo tube.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_OutOfEve::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_OutOfEve::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_OutOfEve::FriendlyName#0",
+"source": "Run Out Of Eve",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_OutOfEveAgain::Entry#0",
+"source": "You all tapped out again? All right, sending you some more Eve in the penumo.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_OutOfEveAgain::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_OutOfEveAgain::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_OutOfEveAgain::FriendlyName#0",
+"source": "Tapped Out Again?",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_OutOfHere::Entry#0",
+"source": "All roads in Rapture lead to Ryan. The security, the splicers, the Big Daddies, the Little Sisters: he pumps some kind of chemical scent in the air, pheromones they call it, makes them all dance to his tune. ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_OutOfHere::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_OutOfHere::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_OutOfHere::FriendlyName#0",
+"source": "All Roads Lead To Ryan",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_PickUpRadio::Entry#0",
+"source": "I don't know how you survived that plane crash, but I've never been one to question Providence. I'm Atlas, and I aim to keep you alive. Now keep on moving...we're gonna have to get you to higher ground.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_PickUpRadio::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_PickUpRadio::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_PickUpRadio::FriendlyName#0",
+"source": "Move To Higher Ground",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_PlasmidMachineLesson::Entry#0",
+"source": "That funhouse contraption doles out those Plasmids. WIth them, you can become damn near unstoppable.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_PlasmidMachineLesson::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_PlasmidMachineLesson::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_PlasmidMachineLesson::FriendlyName#0",
+"source": "NEEDS FRIENDLY NAME!",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_RuleBook::Entry#0",
+"source": "You remember what I said about right and wrong?",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_RuleBook::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_RuleBook::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_RuleBook::FriendlyName#0",
+"source": "Right And Wrong?",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_RyanIntro::Entry#0",
+"source": "It's Ryan! Goddamn Andrew Ryan! He found us! Damnit! He's shut off access to Neptune...there's another way to get there...head to Medical! What are you waiting for? Go!",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_RyanIntro::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_RyanIntro::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_RyanIntro::FriendlyName#0",
+"source": "Andrew Ryan",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_SecurityCameraLesson::Entry#0",
+"source": "Security cameras. I can hear the infernal things all around you. Ryan's eyes and ears.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_SecurityCameraLesson::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_SecurityCameraLesson::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_SecurityCameraLesson::FriendlyName#0",
+"source": "Security Cameras",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_Sermon::Entry#0",
+"source": "Aye, that's a pretty sermon coming from the ghoul who cooked up them creatures in the first place. Took fine little girls and turned them into that, didn't you? Listen to me, boyo: you won't survive without the Adam those...things...are carrying. Are you prepared to trade your life, the lives of my wife and child for Tenenbaum's little Frankensteins?",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_Sermon::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_Sermon::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_Sermon::FriendlyName#0",
+"source": "NEEDS FRIENDLY NAME!",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_ShockWater::Entry#0",
+"source": "If you spot a splicer in the water, hit 'em with the Electro Bolt.    ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_ShockWater::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_ShockWater::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_ShockWater::FriendlyName#0",
+"source": "Electro Bolt In Water",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_SmileCamera::Entry#0",
+"source": "Just a bit further... how do you like that, sister?",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_SmileCamera::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_SmileCamera::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_SmileCamera::FriendlyName#0",
+"source": "Smile For The Camera",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_SoftTouch::Entry#0",
+"source": "Tenenbaum's playing you for a sap. Those things may look like wee little girls, but looks don't make it so. You'll need all the Adam you can get to survive. ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_SoftTouch::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_SoftTouch::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_SoftTouch::FriendlyName#0",
+"source": "Played For A Sap",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_SoonerOrLater::Entry#0",
+"source": "I told you, boyo, you're gonna need to go after one of them hulking Big Daddys sooner rather than later. Once you defeat one, their little sister and the precious Adam they're carrying will be yours for the taking.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_SoonerOrLater::RelevantLevel#0",
+"source": "Welcome To Rapture -- Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Med_At_SoonerOrLater::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+}
+]

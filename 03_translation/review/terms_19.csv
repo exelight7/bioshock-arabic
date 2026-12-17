@@ -1,0 +1,24 @@
+key,source,proposed,note
+ShockGame.int::SubtitleManager::Subtitles#1625,Plasmid Machine,آلة البلازميدات,اسم متحدث/جهاز بيع البلازميدات؛ يتكرر في الدفعة 19 (1625، 1661، 1781)
+ShockGame.int::SubtitleManager::Subtitles#1654,Great Chain,السلسلة العظيمة,تعارض: الدفعة 03 (#391) تقترح السلسلة العظمى وهنا العظيمة (انظر Eng_Pt_Assassin)؛ يحتاج توحيداً
+ShockGame.int::SubtitleManager::Subtitles#1656,PlasmiQuik / Plasmi Quick,بلازمي كويك,اسم علامة تجارية داخل اللعبة؛ يُعرَّب بالحروف ويتكرر في إعلان واحد
+ShockGame.int::SubtitleManager::Subtitles#1684,Tsar,القيصر,لقب حاكم روسيا؛ ترجمة بالمعنى
+ShockGame.int::SubtitleManager::Subtitles#1687,Doubters,المشككين,فئة أيديولوجية عند رايان؛ يحتاج تثبيتاً في المسرد مع الطفيليين
+ShockGame.int::SubtitleManager::Subtitles#1717,Fortune Teller,العرّافة,لقب شخصية؛ الجنس غير محدد في الأصل، اختيرت المؤنث، يُراجَع
+ShockGame.int::SubtitleManager::Subtitles#1752,Amazing Grace,النعمة العجيبة,ترنيمة معروفة؛ مقاطعها الأربعة مترجمة كعناوين لا كنص أغنية، والمراجعة البشرية لازمة
+ShockGame.int::SubtitleManager::Subtitles#1774,Quarter to Nine,أغنية الثامنة والربع,أغنية؛ ترجمة معنى بإيقاع تقريبي وتُعلَّم للمراجعة البشرية
+ShockGame.int::SubtitleManager::Subtitles#1838,Mr. Bubbles,السيد بابلز,اسم علم في أغنية أطفال؛ يُكتب بالحروف، وأغنية الدفعة (1838 إلى 1840) للمراجعة البشرية
+ShockGame.int::SubtitleManager::Subtitles#1818,Ryan's Raiders,مغيرو رايان,اسم فريق داخل اللعبة؛ ترجمة بالمعنى
+ShockGame.int::SubtitleManager::Subtitles#1809,Jim,جيم,اسم شخصية في حوار الراديو؛ جديد، يُكتب بالحروف
+ShockGame.int::SubtitleManager::Subtitles#1959,Frank (customer),فرانك,زبون عادي بالاسم فرانك، ليس فرانك فونتين؛ تمييز لازم عن المسرد
+ShockGame.int::SubtitleManager::Subtitles#1955,SportsBoost,سبورتس بوست,اسم سلسلة بلازميدات تجارية؛ يُعرَّب بالحروف
+ShockGame.int::SubtitleManager::Subtitles#1961,Genetic Horizons,آفاق جينية,اسم شركة داخل اللعبة؛ ترجمة بالمعنى
+ShockGame.int::SubtitleManager::Subtitles#1961,Fresh Hair,فريش هير,اسم منتج داخل اللعبة؛ يُعرَّب بالحروف
+ShockGame.int::SubtitleManager::Subtitles#1965,Why Even Ask,ولماذا السؤال أصلاً,اسم ألبوم؛ ترجمة بالمعنى، تُراجَع الصياغة للنغمة
+ShockGame.int::SubtitleManager::Subtitles#1969,Central Council,المجلس المركزي,اسم هيئة حاكمة في رابتشر؛ يحتاج تثبيتاً في المسرد
+ShockGame.int::SubtitleManager::Subtitles#1851,Ryan Corp,شركة رايان,اسم شركة في الحوار؛ يختلف عن صناعات رايان (Ryan Industries) في المسرد
+ShockGame.int::SubtitleManager::Subtitles#1867,Mama Tenenbaum,ماما تينينباوم,لقب تينينباوم عند الأخوات الصغيرات؛ يتكرر في 1867 و1885
+ShockGame.int::SubtitleManager::Subtitles#1913,"Rise, Rapture Rise (anthem)",انهضي يا رابتشر (نشيد),نشيد مدينة؛ ترجمة معنى بإيقاع تقريبي وتُعلَّم للمراجعة البشرية، والقافية كلها (1913 و1915) تحتاج مراجعة
+ShockGame.int::SubtitleManager::Subtitles#1915,Poseidon,نبتون (في قاع نبتون),الصيغة الموجودة في المسرد للاسم نبتون؛ استُعملت هنا بدل بوسيدون لتتوافق مع ميناء نبتون
+ShockGame.int::ThoroughScavenger::FriendlyName#0,Scrounger,المنقّب,اسم قدرة/مقوٍّ جيني (Splicing Scrounger)؛ ترجمة بالمعنى
+ShockGame.int::SuperHeated::FriendlyName#0,Human Inferno,الجحيم البشري,تعارض: الاسم نفسه مستعمل في الدفعة 03 مقوياً جينياً؛ هنا بلازميد. يُوحَّد الاسم، والمسرد يحتاج تأكيداً

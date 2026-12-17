@@ -1,0 +1,14 @@
+key,source,proposed,note
+Core.int::General::Product#0,Unreal,Unreal,اسم المحرك علامة تجارية؛ يبقى لاتينياً
+Core.int::General::Engine#0,Unreal Engine,Unreal Engine,يبقى لاتينياً مثل اسم المحرك
+Core.int::Language::Language#0,English (International),English (International),اسم لغة في قائمة اللغات؛ ترك كما هو ويحتاج قراراً
+Engine.int::Mutator::FriendlyName#0,Mutator,المعدل,مصطلح محرك يعدل قواعد اللعب؛ المقابل مقترح
+Engine.int::PCOptionsData::DifficultyModes#3,Survivor,الناجي,اسم مستوى صعوبة؛ المقابل مقترح
+Engine.int::PCOptionsData::ArtSubtitles#0,Art Subtitles,ترجمة النصوص الفنية,المقصود بكلمة Art غير واضح من النص؛ يحتاج تحققاً من اللعبة
+Engine.int::PCOptionsData::HorizontalFOVLock#0,Expanded FOV,توسيع مجال الرؤية,خيار الشاشة العريضة؛ المعنى يحتاج تحققاً
+Engine.int::PCOptionsData::AdaptiveTraining#0,Adaptive Training,التدريب التكيفي,اسم ميزة؛ المقابل مقترح
+Engine.int::PlayerController::GamePlusSavePrefix#0,Game Plus:,لعبة+:,بادئة اسم حفظ وضع اللعب المتقدم؛ المقابل مقترح
+Engine.int::GameMessage::OvertimeMessage#0,Score tied at the end of regulation. Sudden Death Overtime!!!,الوقت الإضافي بالموت المفاجئ!!!,قاعدة تعادل؛ المقابل مقترح
+Gui.int::CombatComicContainer::CombatText1#0,Sander Cohen's Chamber Of Thrills!,غرفة الإثارة لساندر كوهين!,عنوان مشهد كوميكس؛ ترجمة بالمعنى
+Gui.int::CombatComicContainer::CombatText4#0,The Eight Doors of Doom!!!,الأبواب الثمانية للهلاك!!!,عنوان مشهد كوميكس؛ ترجمة بالمعنى
+Engine.int::Pawn::NameArticle#0," a ",,أداة التعريف a لا مقابل لها في العربية؛ تركت فارغة

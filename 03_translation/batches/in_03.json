@@ -1,0 +1,2879 @@
+[
+{
+"key": "Gui.int::ControlsContainer::UsePlasmid#0",
+"source": "FIRE PLASMID",
+"file": "Gui.int",
+"name": "UsePlasmid",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ControlsContainer::SwitchToPlasmid#0",
+"source": "SWITCH PLASMID\\r(HOLD TO ACTIVATE SELECTION RADIAL)",
+"file": "Gui.int",
+"name": "SwitchToPlasmid",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ControlsContainer::Player#0",
+"source": "MAP / GOALS / MESSAGES / HELP",
+"file": "Gui.int",
+"name": "Player",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ControlsContainer::Jump#0",
+"source": "JUMP",
+"file": "Gui.int",
+"name": "Jump",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ControlsContainer::FirstAid#0",
+"source": "USE FIRST AID",
+"file": "Gui.int",
+"name": "FirstAid",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ControlsContainer::Ammo#0",
+"source": "CHANGE AMMO",
+"file": "Gui.int",
+"name": "Ammo",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ControlsContainer::Interact#0",
+"source": "INTERACT",
+"file": "Gui.int",
+"name": "Interact",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ControlsContainer::Reload#0",
+"source": "RELOAD",
+"file": "Gui.int",
+"name": "Reload",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ControlsContainer::ExitAdjustment#0",
+"source": "Exit Screen",
+"file": "Gui.int",
+"name": "ExitAdjustment",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ControlsContainer::Pause#0",
+"source": "PAUSE",
+"file": "Gui.int",
+"name": "Pause",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::craftingStation::HackText#0",
+"source": "Preview",
+"file": "Gui.int",
+"name": "HackText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::craftingStation::BackLabel#0",
+"source": "Back",
+"file": "Gui.int",
+"name": "BackLabel",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::craftingStation::SelectText#0",
+"source": "Select",
+"file": "Gui.int",
+"name": "SelectText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::craftingStation::TonicsActive#0",
+"source": "Tonics Active",
+"file": "Gui.int",
+"name": "TonicsActive",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::craftingStation::SelectOne#0",
+"source": "Select An Upgrade\\r(This machine will be disabled after the upgrade is applied)",
+"file": "Gui.int",
+"name": "SelectOne",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::craftingStation::PlayerMaxLabel#0",
+"source": "YOU HAVE:",
+"file": "Gui.int",
+"name": "PlayerMaxLabel",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::craftingStation::UInventRequires#0",
+"source": "Requires",
+"file": "Gui.int",
+"name": "UInventRequires",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::craftingStation::UInventInventory#0",
+"source": "Inventory",
+"file": "Gui.int",
+"name": "UInventInventory",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::craftingStationPC::HackText#0",
+"source": "Hack",
+"file": "Gui.int",
+"name": "HackText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::craftingStationPC::BackLabel#0",
+"source": "Close",
+"file": "Gui.int",
+"name": "BackLabel",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::craftingStationPC::SelectText#0",
+"source": "Select",
+"file": "Gui.int",
+"name": "SelectText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::craftingStationPC::TonicsActive#0",
+"source": "Tonics Active",
+"file": "Gui.int",
+"name": "TonicsActive",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::craftingStationPC::SelectOne#0",
+"source": "Select An Upgrade\\r(This machine will be disabled after the upgrade is applied)",
+"file": "Gui.int",
+"name": "SelectOne",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::craftingStationPC::PlayerMaxLabel#0",
+"source": "YOU HAVE:",
+"file": "Gui.int",
+"name": "PlayerMaxLabel",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::craftingStationPC::UInventRequires#0",
+"source": "Requires",
+"file": "Gui.int",
+"name": "UInventRequires",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::craftingStationPC::UInventInventory#0",
+"source": "Inventory",
+"file": "Gui.int",
+"name": "UInventInventory",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::DecoyComicContainer::DecoyText1#0",
+"source": "Sander Cohen's Chamber Of Thrills!",
+"file": "Gui.int",
+"name": "DecoyText1",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::DecoyComicContainer::DecoyText2#0",
+"source": "Big Daddy",
+"file": "Gui.int",
+"name": "DecoyText2",
+"kind": "quoted"
+},
+{
+"key": "Gui.int::DecoyComicContainer::DecoyText3#0",
+"source": "Little Sister",
+"file": "Gui.int",
+"name": "DecoyText3",
+"kind": "quoted"
+},
+{
+"key": "Gui.int::DecoyComicContainer::DecoyText4#0",
+"source": "without a weapon!?!",
+"file": "Gui.int",
+"name": "DecoyText4",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ElectricComicContainer::ElectricText1#0",
+"source": "Sander Cohen's Chamber Of Thrills!",
+"file": "Gui.int",
+"name": "ElectricText1",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ElectricComicContainer::ElectricText2#0",
+"source": "Little Sister",
+"file": "Gui.int",
+"name": "ElectricText2",
+"kind": "quoted"
+},
+{
+"key": "Gui.int::ElectricComicContainer::ElectricText3#0",
+"source": "Can you save her...",
+"file": "Gui.int",
+"name": "ElectricText3",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ElectricComicContainer::ElectricText4#0",
+"source": "before it's too late!?!",
+"file": "Gui.int",
+"name": "ElectricText4",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::EndingMovieHarvestedGatherers::BadEnding1#0",
+"source": "They offered you everything, yes?",
+"file": "Gui.int",
+"name": "BadEnding1",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::EndingMovieHarvestedGatherers::BadEnding2#0",
+"source": "And in the end you gave them what you always did... brutality.",
+"file": "Gui.int",
+"name": "BadEnding2",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::EndingMovieHarvestedGatherers::BadEnding3#0",
+"source": "You took what you wanted. All the ADAM, all the power.",
+"file": "Gui.int",
+"name": "BadEnding3",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::EndingMovieHarvestedGatherers::BadEnding4#0",
+"source": "And Rapture trembled, but in the end even Rapture was not enough for you.",
+"file": "Gui.int",
+"name": "BadEnding4",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::EndingMovieHarvestedGatherers::BadEnding5#0",
+"source": "Your father was terrified the world would try to steal the secrets of his city.",
+"file": "Gui.int",
+"name": "BadEnding5",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::EndingMovieHarvestedGatherers::BadEnding6#0",
+"source": "But not you.",
+"file": "Gui.int",
+"name": "BadEnding6",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::EndingMovieHarvestedGatherers::BadEnding7#0",
+"source": "For now you have stolen...",
+"file": "Gui.int",
+"name": "BadEnding7",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::EndingMovieHarvestedGatherers::BadEnding8#0",
+"source": "the terrible secrets of the world.",
+"file": "Gui.int",
+"name": "BadEnding8",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::EndingMovieSavedGatherers::GoodEnding1#0",
+"source": "They offered you the city...",
+"file": "Gui.int",
+"name": "GoodEnding1",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::EndingMovieSavedGatherers::GoodEnding2#0",
+"source": "and you refused it.",
+"file": "Gui.int",
+"name": "GoodEnding2",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::EndingMovieSavedGatherers::GoodEnding3#0",
+"source": "And what did you do instead?",
+"file": "Gui.int",
+"name": "GoodEnding3",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::EndingMovieSavedGatherers::GoodEnding4#0",
+"source": "What I have come to expect of you.",
+"file": "Gui.int",
+"name": "GoodEnding4",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::EndingMovieSavedGatherers::GoodEnding5#0",
+"source": "You saved them.",
+"file": "Gui.int",
+"name": "GoodEnding5",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::EndingMovieSavedGatherers::GoodEnding6#0",
+"source": "You gave them the one thing that was stolen from them.",
+"file": "Gui.int",
+"name": "GoodEnding6",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::EndingMovieSavedGatherers::GoodEnding7#0",
+"source": "A chance.",
+"file": "Gui.int",
+"name": "GoodEnding7",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::EndingMovieSavedGatherers::GoodEnding8#0",
+"source": "A chance to learn.",
+"file": "Gui.int",
+"name": "GoodEnding8",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::EndingMovieSavedGatherers::GoodEnding9#0",
+"source": "To find love.",
+"file": "Gui.int",
+"name": "GoodEnding9",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::EndingMovieSavedGatherers::GoodEnding10#0",
+"source": "To live.",
+"file": "Gui.int",
+"name": "GoodEnding10",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::EndingMovieSavedGatherers::GoodEnding11#0",
+"source": "And in the end what was your reward?",
+"file": "Gui.int",
+"name": "GoodEnding11",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::EndingMovieSavedGatherers::GoodEnding12#0",
+"source": "You never said.",
+"file": "Gui.int",
+"name": "GoodEnding12",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::EndingMovieSavedGatherers::GoodEnding13#0",
+"source": "But I think I know...",
+"file": "Gui.int",
+"name": "GoodEnding13",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::EndingMovieSavedGatherers::GoodEnding14#0",
+"source": "A family.",
+"file": "Gui.int",
+"name": "GoodEnding14",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::GeneBankPC::PlasmidName#0",
+"source": "Organic Camouflage",
+"file": "Gui.int",
+"name": "PlasmidName",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::GeneBankPC::DescriptionPlasmids#0",
+"source": "Plasmids give you the power to change the world\\r\\rClick to review the ones you have currently equipped.",
+"file": "Gui.int",
+"name": "DescriptionPlasmids",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::GeneBankPC::HeaderPlasmids#0",
+"source": "Plasmids",
+"file": "Gui.int",
+"name": "HeaderPlasmids",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::GeneBankPC::SelectedTrack#0",
+"source": "Selected Track:",
+"file": "Gui.int",
+"name": "SelectedTrack",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::GeneBankPC::HeaderPhysical#0",
+"source": "Physical\\rTonics",
+"file": "Gui.int",
+"name": "HeaderPhysical",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::GeneBankPC::DescriptionPhysical#0",
+"source": "Physical Tonics make you stronger and more powerful.\\r\\rClick to review the ones you have currently equipped.",
+"file": "Gui.int",
+"name": "DescriptionPhysical",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::GeneBankPC::HeaderEngineering#0",
+"source": "Engineering\\rTonics",
+"file": "Gui.int",
+"name": "HeaderEngineering",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::GeneBankPC::DescriptionEngineering#0",
+"source": "Engineering Tonics improve your ability to interact with machines.\\r\\rClick to review the ones you have currently equipped.",
+"file": "Gui.int",
+"name": "DescriptionEngineering",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::GeneBankPC::HeaderCombat#0",
+"source": "Combat\\rTonics",
+"file": "Gui.int",
+"name": "HeaderCombat",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::GeneBankPC::DescriptionCombat#0",
+"source": "Combat Tonics improve your ability to deal and resist damage.\\r\\rClick to review the ones you have currently equipped.",
+"file": "Gui.int",
+"name": "DescriptionCombat",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::GeneBankPC::HeaderPlasmids1#0",
+"source": "Plasmids",
+"file": "Gui.int",
+"name": "HeaderPlasmids1",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::GeneBankPC::DescriptionPlasmids1#0",
+"source": "These are your installed Plasmids. \\r\\rClick to view your Gene Bank and make a swap.",
+"file": "Gui.int",
+"name": "DescriptionPlasmids1",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::GeneBankPC::HeaderPhysical2#0",
+"source": "Physical\\rTonics",
+"file": "Gui.int",
+"name": "HeaderPhysical2",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::GeneBankPC::DescriptionPhysical2#0",
+"source": "These are your installed Physical Tonics.\\r\\rClick to view your Gene Bank and make a swap.",
+"file": "Gui.int",
+"name": "DescriptionPhysical2",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::GeneBankPC::HeaderEngineering2#0",
+"source": "Engineering\\rTonics",
+"file": "Gui.int",
+"name": "HeaderEngineering2",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::GeneBankPC::DescriptionEngineering2#0",
+"source": "These are your installed Engineering Tonics. \\r\\rClick to view your Gene Bank and make a swap.",
+"file": "Gui.int",
+"name": "DescriptionEngineering2",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::GeneBankPC::HeaderCombat2#0",
+"source": "Combat\\rTonics",
+"file": "Gui.int",
+"name": "HeaderCombat2",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::GeneBankPC::DescriptionCombat2#0",
+"source": "These are your installed Combat Tonics.\\r\\rClick to view your Gene Bank and make a swap.",
+"file": "Gui.int",
+"name": "DescriptionCombat2",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::GeneBankPC::EmptyText#0",
+"source": "Empty Slot",
+"file": "Gui.int",
+"name": "EmptyText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::GeneBankPC::LockedText#0",
+"source": "Locked Slot",
+"file": "Gui.int",
+"name": "LockedText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::GeneBankPC::Step1Header#0",
+"source": "-STEP 1-",
+"file": "Gui.int",
+"name": "Step1Header",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::GeneBankPC::Step1#0",
+"source": "Select A Track",
+"file": "Gui.int",
+"name": "Step1",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::GeneBankPC::Step2Header#0",
+"source": "-STEP 2-",
+"file": "Gui.int",
+"name": "Step2Header",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::GeneBankPC::Step2#0",
+"source": "Drag And Drop To Equip",
+"file": "Gui.int",
+"name": "Step2",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::GeneBankPC::Step3Header#0",
+"source": "-STEP 3-",
+"file": "Gui.int",
+"name": "Step3Header",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::GeneBankPC::Step3#0",
+"source": "Select A Replacement",
+"file": "Gui.int",
+"name": "Step3",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::GeneBankPC::windowMessage#0",
+"source": "You do not have enough GUPS to purchase",
+"file": "Gui.int",
+"name": "windowMessage",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hacking::BaseText#0",
+"source": "Swap the pieces to divert the flow to the green Goal, completing the hack.\\r\\rAvoid Alarms and Overloads. If the flow ends at any point other than the Goal or End, the machine will Short Circuit.",
+"file": "Gui.int",
+"name": "BaseText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hacking::BaseHeader#0",
+"source": "Reach Goal",
+"file": "Gui.int",
+"name": "BaseHeader",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hacking::BaseObjectiveText#0",
+"source": "Objective:",
+"file": "Gui.int",
+"name": "BaseObjectiveText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hacking::AlarmText#0",
+"source": " Alarm tiles will end the hack,  and trigger the Security System. \\rAvoid at all costs!",
+"file": "Gui.int",
+"name": "AlarmText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hacking::AlarmHeader#0",
+"source": "Alarm",
+"file": "Gui.int",
+"name": "AlarmHeader",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hacking::CurrentTileText#0",
+"source": "SELECTED TILE",
+"file": "Gui.int",
+"name": "CurrentTileText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hacking::OverloadText#0",
+"source": "Overloads will cause a short circuit that delivers a massive, damaging shock. Avoid at all costs!",
+"file": "Gui.int",
+"name": "OverloadText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hacking::OverloadHeader#0",
+"source": "Overload",
+"file": "Gui.int",
+"name": "OverloadHeader",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hacking::StraightText#0",
+"source": "Basic tile. Causes the flow to move straight ahead at a normal rate.",
+"file": "Gui.int",
+"name": "StraightText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hacking::StraightHeader#0",
+"source": "Straight",
+"file": "Gui.int",
+"name": "StraightHeader",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hacking::ElbowText#0",
+"source": "Elbow tiles cause the flow to turn to a new direction, at the normal flow speed.",
+"file": "Gui.int",
+"name": "ElbowText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hacking::ElbowHeader#0",
+"source": "Elbow",
+"file": "Gui.int",
+"name": "ElbowHeader",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hacking::ResistorText#0",
+"source": "Resistors will cause the flow to slow down, buying you precious seconds to complete the hack.",
+"file": "Gui.int",
+"name": "ResistorText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hacking::ResistorHeader#0",
+"source": "Resistor",
+"file": "Gui.int",
+"name": "ResistorHeader",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hacking::AcceleratorText#0",
+"source": "Accelerator Tiles increase the flow speed. Avoid using if possible!",
+"file": "Gui.int",
+"name": "AcceleratorText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hacking::AcceleratorHeader#0",
+"source": "Accelerator",
+"file": "Gui.int",
+"name": "AcceleratorHeader",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hacking::HiddenText#0",
+"source": "Reveal hidden tiles by selecting them and pressing <img src=Button_A>. Once revealed, tiles can be swapped by pressing <img src=Button_A> again.",
+"file": "Gui.int",
+"name": "HiddenText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hacking::HiddenHeader#0",
+"source": "Hidden",
+"file": "Gui.int",
+"name": "HiddenHeader",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hacking::gameOverMessage#0",
+"source": "Hack Failure!",
+"file": "Gui.int",
+"name": "gameOverMessage",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hacking::RemainingText#0",
+"source": "Remaining",
+"file": "Gui.int",
+"name": "RemainingText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hacking::HelpLabel#0",
+"source": "Help",
+"file": "Gui.int",
+"name": "HelpLabel",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hacking::HackEndingClose#0",
+"source": "Close",
+"file": "Gui.int",
+"name": "HackEndingClose",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hacking::Button_StartHackText#0",
+"source": "START HACK",
+"file": "Gui.int",
+"name": "Button_StartHackText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hacking::Button_DoNotHackText#0",
+"source": "DO NOT HACK",
+"file": "Gui.int",
+"name": "Button_DoNotHackText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hacking::Button_AutoHText#0",
+"source": "AUTOHACK (1 REMAINING)",
+"file": "Gui.int",
+"name": "Button_AutoHText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hacking::Button_AutoHText2#0",
+"source": "AUTOHACK (2 REMAINING)",
+"file": "Gui.int",
+"name": "Button_AutoHText2",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hacking::Button_AutoHText3#0",
+"source": "AUTOHACK (3 REMAINING)",
+"file": "Gui.int",
+"name": "Button_AutoHText3",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hacking::Button_AutoHText4#0",
+"source": "AUTOHACK (4 REMAINING)",
+"file": "Gui.int",
+"name": "Button_AutoHText4",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hacking::Button_AutoHText5#0",
+"source": "AUTOHACK (5 REMAINING)",
+"file": "Gui.int",
+"name": "Button_AutoHText5",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hacking::Button_AutoHText6#0",
+"source": "AUTOHACK (6 REMAINING)",
+"file": "Gui.int",
+"name": "Button_AutoHText6",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hacking::Button_AutoHText7#0",
+"source": "AUTOHACK (7 REMAINING)",
+"file": "Gui.int",
+"name": "Button_AutoHText7",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hacking::Button_AutoHText8#0",
+"source": "AUTOHACK (8 REMAINING)",
+"file": "Gui.int",
+"name": "Button_AutoHText8",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hacking::Button_AutoHText9#0",
+"source": "AUTOHACK (9+ REMAINING)",
+"file": "Gui.int",
+"name": "Button_AutoHText9",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hacking::BuyoutDollarsText#0",
+"source": "DOLLARS",
+"file": "Gui.int",
+"name": "BuyoutDollarsText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hacking::BuyoutText#0",
+"source": "BUYOUT ",
+"file": "Gui.int",
+"name": "BuyoutText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hacking::BackLabel#0",
+"source": "Back",
+"file": "Gui.int",
+"name": "BackLabel",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hacking::step1_text#0",
+"source": "Find pipe segments by revealing hidden tiles.",
+"file": "Gui.int",
+"name": "step1_text",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hacking::step1_header#0",
+"source": "Reveal Tiles",
+"file": "Gui.int",
+"name": "step1_header",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hacking::CloseButton#0",
+"source": "Close",
+"file": "Gui.int",
+"name": "CloseButton",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hacking::step2_header#0",
+"source": "Swap Pipes",
+"file": "Gui.int",
+"name": "step2_header",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hacking::step2_text#0",
+"source": "Pick up pipes and swap them with other pipes to create a connected line.",
+"file": "Gui.int",
+"name": "step2_text",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hacking::step3_header#0",
+"source": "Make a Chain to the Exit Pipe",
+"file": "Gui.int",
+"name": "step3_header",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hacking::step3_text#0",
+"source": "Guide the flow of metallic liquid to the Exit Pipe. \\rThis new circut will rewire the machine for desired effects.",
+"file": "Gui.int",
+"name": "step3_text",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hacking::SwapText#0",
+"source": "Swap",
+"file": "Gui.int",
+"name": "SwapText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hacking::HiddenText2#0",
+"source": "Reveal hidden tiles by selecting them and pressing <img src=Button_A>. Once revealed, tiles can be swapped by pressing <img src=Button_A> again.",
+"file": "Gui.int",
+"name": "HiddenText2",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hackingPC::BaseText#0",
+"source": "Swap the pieces to divert the flow to the green Goal, completing the hack.\\r\\rAvoid Alarms and Overloads. If the flow ends at any point other than the Goal or End, the machine will Short Circuit.",
+"file": "Gui.int",
+"name": "BaseText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hackingPC::BaseHeader#0",
+"source": "Reach Goal",
+"file": "Gui.int",
+"name": "BaseHeader",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hackingPC::BaseObjectiveText#0",
+"source": "Objective:",
+"file": "Gui.int",
+"name": "BaseObjectiveText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hackingPC::AlarmText#0",
+"source": " Alarm tiles will end the hack, and trigger the Security System. Avoid at all costs!",
+"file": "Gui.int",
+"name": "AlarmText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hackingPC::AlarmHeader#0",
+"source": "Alarm",
+"file": "Gui.int",
+"name": "AlarmHeader",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hackingPC::CurrentTileText#0",
+"source": "SELECTED TILE",
+"file": "Gui.int",
+"name": "CurrentTileText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hackingPC::OverloadText#0",
+"source": "Overloads will cause a short circuit that delivers a massive, damaging shock. Avoid at all costs!",
+"file": "Gui.int",
+"name": "OverloadText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hackingPC::OverloadHeader#0",
+"source": "Overload",
+"file": "Gui.int",
+"name": "OverloadHeader",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hackingPC::StraightText#0",
+"source": "Basic tile. Causes the flow to move straight ahead at a normal rate.",
+"file": "Gui.int",
+"name": "StraightText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hackingPC::StraightHeader#0",
+"source": "Straight",
+"file": "Gui.int",
+"name": "StraightHeader",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hackingPC::ElbowText#0",
+"source": "Elbow tiles cause the flow to turn to a new direction, at the normal flow speed.",
+"file": "Gui.int",
+"name": "ElbowText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hackingPC::ElbowHeader#0",
+"source": "Elbow",
+"file": "Gui.int",
+"name": "ElbowHeader",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hackingPC::ResistorText#0",
+"source": "Resistors will cause the flow to slow down, buying you precious seconds to complete the hack.",
+"file": "Gui.int",
+"name": "ResistorText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hackingPC::ResistorHeader#0",
+"source": "Resistor",
+"file": "Gui.int",
+"name": "ResistorHeader",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hackingPC::AcceleratorText#0",
+"source": "Accelerator Tiles increase the flow speed. Avoid using if possible!",
+"file": "Gui.int",
+"name": "AcceleratorText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hackingPC::AcceleratorHeader#0",
+"source": "Accelerator",
+"file": "Gui.int",
+"name": "AcceleratorHeader",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hackingPC::HiddenText#0",
+"source": "Reveal hidden tiles by selecting them and pressing <img src=Button_A>. Once revealed, tiles can be swapped by pressing <img src=Button_A> again.",
+"file": "Gui.int",
+"name": "HiddenText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hackingPC::HiddenHeader#0",
+"source": "Hidden",
+"file": "Gui.int",
+"name": "HiddenHeader",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hackingPC::SpeedFlowText#0",
+"source": "Finished",
+"file": "Gui.int",
+"name": "SpeedFlowText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hackingPC::SwapText#0",
+"source": "Swap",
+"file": "Gui.int",
+"name": "SwapText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hackingPC::gameOverMessage#0",
+"source": "Hack Failure!",
+"file": "Gui.int",
+"name": "gameOverMessage",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hackingPC::RemainingText#0",
+"source": "Remaining",
+"file": "Gui.int",
+"name": "RemainingText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hackingPC::CloseButton#0",
+"source": "Close",
+"file": "Gui.int",
+"name": "CloseButton",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hackingPC::Button_StartHackText#0",
+"source": "START HACK",
+"file": "Gui.int",
+"name": "Button_StartHackText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hackingPC::Button_DoNotHackText#0",
+"source": "DO NOT HACK",
+"file": "Gui.int",
+"name": "Button_DoNotHackText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hackingPC::Button_AutoHText#0",
+"source": "AUTOHACK (1 REMAINING)",
+"file": "Gui.int",
+"name": "Button_AutoHText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hackingPC::Button_AutoHText2#0",
+"source": "AUTOHACK (2 REMAINING)",
+"file": "Gui.int",
+"name": "Button_AutoHText2",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hackingPC::Button_AutoHText3#0",
+"source": "AUTOHACK (3 REMAINING)",
+"file": "Gui.int",
+"name": "Button_AutoHText3",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hackingPC::Button_AutoHText4#0",
+"source": "AUTOHACK (4 REMAINING)",
+"file": "Gui.int",
+"name": "Button_AutoHText4",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hackingPC::Button_AutoHText5#0",
+"source": "AUTOHACK (5 REMAINING)",
+"file": "Gui.int",
+"name": "Button_AutoHText5",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hackingPC::Button_AutoHText6#0",
+"source": "AUTOHACK (6 REMAINING)",
+"file": "Gui.int",
+"name": "Button_AutoHText6",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hackingPC::Button_AutoHText7#0",
+"source": "AUTOHACK (7 REMAINING)",
+"file": "Gui.int",
+"name": "Button_AutoHText7",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hackingPC::Button_AutoHText8#0",
+"source": "AUTOHACK (8 REMAINING)",
+"file": "Gui.int",
+"name": "Button_AutoHText8",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hackingPC::Button_AutoHText9#0",
+"source": "AUTOHACK (9+ REMAINING)",
+"file": "Gui.int",
+"name": "Button_AutoHText9",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hackingPC::HelpLabel#0",
+"source": "HELP",
+"file": "Gui.int",
+"name": "HelpLabel",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hackingPC::BuyoutDollarsText#0",
+"source": "DOLLARS",
+"file": "Gui.int",
+"name": "BuyoutDollarsText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hackingPC::BuyoutText#0",
+"source": "BUYOUT ",
+"file": "Gui.int",
+"name": "BuyoutText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hackingPC::AutohackText#0",
+"source": "Use Autohack",
+"file": "Gui.int",
+"name": "AutohackText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hackingPC::step1_text#0",
+"source": "Find pipe segments by revealing hidden tiles.",
+"file": "Gui.int",
+"name": "step1_text",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hackingPC::step1_header#0",
+"source": "Reveal Tiles",
+"file": "Gui.int",
+"name": "step1_header",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hackingPC::step2_header#0",
+"source": "Swap Pipes",
+"file": "Gui.int",
+"name": "step2_header",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hackingPC::step2_text#0",
+"source": "Pick up pipes and swap them with other pipes to create a connected line.",
+"file": "Gui.int",
+"name": "step2_text",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hackingPC::step3_header#0",
+"source": "Make a Chain to the Exit Pipe",
+"file": "Gui.int",
+"name": "step3_header",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hackingPC::step3_text#0",
+"source": "Guide the flow of metallic liquid to the Exit Pipe. \\rThis new circut will rewire the machine for desired effects.",
+"file": "Gui.int",
+"name": "step3_text",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hackingPC::HiddenText_PC#0",
+"source": "Reveal and swap hidden tiles with Left Mouse.",
+"file": "Gui.int",
+"name": "HiddenText_PC",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::hackingPC::BackLabel#0",
+"source": "Back",
+"file": "Gui.int",
+"name": "BackLabel",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDPC::myTextBox#0",
+"source": "mein Textkasten",
+"file": "Gui.int",
+"name": "myTextBox",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDPC::HUDHack#0",
+"source": "HACK",
+"file": "Gui.int",
+"name": "HUDHack",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDPC::AreaNameText#0",
+"source": "TEST STRING",
+"file": "Gui.int",
+"name": "AreaNameText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDPC::HelpText#0",
+"source": "WHAT IS THIS?",
+"file": "Gui.int",
+"name": "HelpText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDPC::actionText#0",
+"source": "HACK",
+"file": "Gui.int",
+"name": "actionText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDPC::focusText#0",
+"source": "Container",
+"file": "Gui.int",
+"name": "focusText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDPC::focusNoUseText#0",
+"source": "Container\\r\\r",
+"file": "Gui.int",
+"name": "focusNoUseText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDPC::HUDTake#0",
+"source": "<Mapping=Use> TAKE/CLOSE",
+"file": "Gui.int",
+"name": "HUDTake",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDPC::HUDTake_console#0",
+"source": "TAKE/CLOSE",
+"file": "Gui.int",
+"name": "HUDTake_console",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDPC::HUDSearchAgain#0",
+"source": "SEARCH AGAIN (Default: R)",
+"file": "Gui.int",
+"name": "HUDSearchAgain",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDPC::HUDSave#0",
+"source": "Collect",
+"file": "Gui.int",
+"name": "HUDSave",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDPC::HUDMurder#0",
+"source": "CLICK TO HARVEST",
+"file": "Gui.int",
+"name": "HUDMurder",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDPC::SecurityAlert#0",
+"source": "Security Alert\\r",
+"file": "Gui.int",
+"name": "SecurityAlert",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDPC::Enemy Triggered#0",
+"source": "Enemy Triggered \\r",
+"file": "Gui.int",
+"name": "Enemy Triggered",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDPC::SecurityShutdown#0",
+"source": "Security Shutdown\\r",
+"file": "Gui.int",
+"name": "SecurityShutdown",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDPC::creatorName#0",
+"source": "TENENBAUM",
+"file": "Gui.int",
+"name": "creatorName",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDPC::HUDAdam#0",
+"source": "ADAM",
+"file": "Gui.int",
+"name": "HUDAdam",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDPC::HUDCredits#0",
+"source": "DOLLARS",
+"file": "Gui.int",
+"name": "HUDCredits",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDPC::UnreadLogsText#0",
+"source": "New Diary",
+"file": "Gui.int",
+"name": "UnreadLogsText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDPC::HoldText#0",
+"source": "Press\\r(Default)",
+"file": "Gui.int",
+"name": "HoldText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDPC::ChatMovieText#0",
+"source": "TEST STRING",
+"file": "Gui.int",
+"name": "ChatMovieText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDPC::importantBox#0",
+"source": "TEST STRING\\rTEST STRING\\rTEST STRING",
+"file": "Gui.int",
+"name": "importantBox",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDPC::SelectAbilityText#0",
+"source": "SELECT PLASMID",
+"file": "Gui.int",
+"name": "SelectAbilityText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDPC::SelectWeaponText#0",
+"source": "SELECT WEAPON",
+"file": "Gui.int",
+"name": "SelectWeaponText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDPC::HUDResearchProgress#0",
+"source": "Research Progress",
+"file": "Gui.int",
+"name": "HUDResearchProgress",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDPC::AClose#0",
+"source": "Press Any Key To Close",
+"file": "Gui.int",
+"name": "AClose",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDPC::AClose_console#0",
+"source": "Close",
+"file": "Gui.int",
+"name": "AClose_console",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDPC::AtlasLocalized#0",
+"source": "Atlas",
+"file": "Gui.int",
+"name": "AtlasLocalized",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDPC::AtlasAdam#0",
+"source": "Fontaine's Adam",
+"file": "Gui.int",
+"name": "AtlasAdam",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDPC::DeadText#0",
+"source": "YOU HAVE DIED",
+"file": "Gui.int",
+"name": "DeadText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDPC::ReloadSaveText#0",
+"source": "Load Last Saved Game",
+"file": "Gui.int",
+"name": "ReloadSaveText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDPC::MainMenuText#0",
+"source": "Return To Main Menu",
+"file": "Gui.int",
+"name": "MainMenuText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDPC::HoldText_Console#0",
+"source": "Hold",
+"file": "Gui.int",
+"name": "HoldText_Console",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDPC::KeyENTER#0",
+"source": "ENTER",
+"file": "Gui.int",
+"name": "KeyENTER",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDPC::KeyNum#0",
+"source": "NUM",
+"file": "Gui.int",
+"name": "KeyNum",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDPC::KeyLock#0",
+"source": "LOCK",
+"file": "Gui.int",
+"name": "KeyLock",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDPC::KeyTab#0",
+"source": "TAB",
+"file": "Gui.int",
+"name": "KeyTab",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDPC::KeySpace#0",
+"source": "SPACE",
+"file": "Gui.int",
+"name": "KeySpace",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDPC::KeyShift#0",
+"source": "SHIFT",
+"file": "Gui.int",
+"name": "KeyShift",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDPC::KeyPage#0",
+"source": "PAGE",
+"file": "Gui.int",
+"name": "KeyPage",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDPC::KeyDown#0",
+"source": "DOWN",
+"file": "Gui.int",
+"name": "KeyDown",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDPC::KeyInsert#0",
+"source": "INS",
+"file": "Gui.int",
+"name": "KeyInsert",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDPC::KeyHome#0",
+"source": "HOME",
+"file": "Gui.int",
+"name": "KeyHome",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDPC::KeyEscape#0",
+"source": "ESC",
+"file": "Gui.int",
+"name": "KeyEscape",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDPC::KeyEND#0",
+"source": "END",
+"file": "Gui.int",
+"name": "KeyEND",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDPC::KeyDelete#0",
+"source": "DELETE",
+"file": "Gui.int",
+"name": "KeyDelete",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDPC::KeyCTRL#0",
+"source": "CTRL",
+"file": "Gui.int",
+"name": "KeyCTRL",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDPC::KeyCaps#0",
+"source": "CAPS ",
+"file": "Gui.int",
+"name": "KeyCaps",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDPC::KeyBackspace#0",
+"source": "BACKSPACE",
+"file": "Gui.int",
+"name": "KeyBackspace",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDPC::KeyALT#0",
+"source": "ALT",
+"file": "Gui.int",
+"name": "KeyALT",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDRadial::myTextBox#0",
+"source": "mein Textkasten",
+"file": "Gui.int",
+"name": "myTextBox",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDRadial::HUDHack#0",
+"source": "HACK",
+"file": "Gui.int",
+"name": "HUDHack",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDRadial::AreaNameText#0",
+"source": "TEST STRING",
+"file": "Gui.int",
+"name": "AreaNameText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDRadial::actionText#0",
+"source": "HACK",
+"file": "Gui.int",
+"name": "actionText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDRadial::focusText#0",
+"source": "Container",
+"file": "Gui.int",
+"name": "focusText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDRadial::focusNoUseText#0",
+"source": "Container\\r\\r",
+"file": "Gui.int",
+"name": "focusNoUseText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDRadial::HelpText#0",
+"source": "WHAT IS THIS?",
+"file": "Gui.int",
+"name": "HelpText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDRadial::HUDTake#0",
+"source": "TAKE/CLOSE",
+"file": "Gui.int",
+"name": "HUDTake",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDRadial::HUDSearchAgain#0",
+"source": "SEARCH AGAIN",
+"file": "Gui.int",
+"name": "HUDSearchAgain",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDRadial::HUDSave#0",
+"source": "Save",
+"file": "Gui.int",
+"name": "HUDSave",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDRadial::HUDMurder#0",
+"source": "HARVEST",
+"file": "Gui.int",
+"name": "HUDMurder",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDRadial::SecurityAlert#0",
+"source": "Security Alert\\r",
+"file": "Gui.int",
+"name": "SecurityAlert",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDRadial::Enemy Triggered#0",
+"source": "Enemy Triggered \\r",
+"file": "Gui.int",
+"name": "Enemy Triggered",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDRadial::SecurityShutdown#0",
+"source": "Security Shutdown\\r",
+"file": "Gui.int",
+"name": "SecurityShutdown",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDRadial::creatorName#0",
+"source": "TENENBAUM",
+"file": "Gui.int",
+"name": "creatorName",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDRadial::HUDAdam#0",
+"source": "ADAM",
+"file": "Gui.int",
+"name": "HUDAdam",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDRadial::HUDCredits#0",
+"source": "DOLLARS",
+"file": "Gui.int",
+"name": "HUDCredits",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDRadial::ChatMovieText#0",
+"source": "TEST STRING",
+"file": "Gui.int",
+"name": "ChatMovieText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDRadial::importantBox#0",
+"source": "TEST STRING\\rTEST STRING\\rTEST STRING",
+"file": "Gui.int",
+"name": "importantBox",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDRadial::SelectAbilityText#0",
+"source": "SELECT PLASMID",
+"file": "Gui.int",
+"name": "SelectAbilityText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDRadial::SelectWeaponText#0",
+"source": "SELECT WEAPON",
+"file": "Gui.int",
+"name": "SelectWeaponText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDRadial::HUDResearchProgress#0",
+"source": "Research Progress",
+"file": "Gui.int",
+"name": "HUDResearchProgress",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDRadial::AClose#0",
+"source": "Close",
+"file": "Gui.int",
+"name": "AClose",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDRadial::AtlasLocalized#0",
+"source": "Atlas",
+"file": "Gui.int",
+"name": "AtlasLocalized",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDRadial::AtlasAdam#0",
+"source": "Fontaine's Adam",
+"file": "Gui.int",
+"name": "AtlasAdam",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDRadial::TextBox#0",
+"source": "Text Text Text Text",
+"file": "Gui.int",
+"name": "TextBox",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDRadial::NewResearch#0",
+"source": "NEW RESEARCH \\rLEVEL REACHED!",
+"file": "Gui.int",
+"name": "NewResearch",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDRadial::PlasmidReplacement#0",
+"source": "NEW AND IMPROVED!",
+"file": "Gui.int",
+"name": "PlasmidReplacement",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDRadial::NewPlasmid#0",
+"source": "NEW PLASMID - ",
+"file": "Gui.int",
+"name": "NewPlasmid",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDRadial::NewPhysicalTonic#0",
+"source": "NEW PHYSICAL TONIC - ",
+"file": "Gui.int",
+"name": "NewPhysicalTonic",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDRadial::NewEngineeringTonic#0",
+"source": "NEW ENGINEERING \\rTONIC -",
+"file": "Gui.int",
+"name": "NewEngineeringTonic",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDRadial::NewCombatTonic#0",
+"source": "NEW COMBAT TONIC - ",
+"file": "Gui.int",
+"name": "NewCombatTonic",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDRadial::TextBoxNewSlot#0",
+"source": "Use your newly purchased slot to equip something you previously had to keep in storage!",
+"file": "Gui.int",
+"name": "TextBoxNewSlot",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDRadial::NewActive#0",
+"source": "NEW PLASMID SLOT UNLOCKED!",
+"file": "Gui.int",
+"name": "NewActive",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDRadial::NewPhysicalTonicSlot#0",
+"source": "NEW PHYSICAL TONIC SLOT UNLOCKED!",
+"file": "Gui.int",
+"name": "NewPhysicalTonicSlot",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDRadial::NewEngineeringSlot#0",
+"source": "NEW ENGINEERING TONIC SLOT UNLOCKED!",
+"file": "Gui.int",
+"name": "NewEngineeringSlot",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDRadial::NewCombatSlot#0",
+"source": "NEW COMBAT TONIC SLOT UNLOCKED!",
+"file": "Gui.int",
+"name": "NewCombatSlot",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDRadial::HealthTextBox#0",
+"source": "Your maximum health has been increased, allowing you to take more hits without being sent to a Resurrection Station.",
+"file": "Gui.int",
+"name": "HealthTextBox",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDRadial::HealthUpgrade#0",
+"source": "HEALTH UPGRADED!",
+"file": "Gui.int",
+"name": "HealthUpgrade",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDRadial::EveTextBox#0",
+"source": "You can now carry more Eve in your body, allowing you to use more Plasmids before having to reload with an Eve Hypo.",
+"file": "Gui.int",
+"name": "EveTextBox",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDRadial::EveUpgraded#0",
+"source": "EVE UPGRADED!",
+"file": "Gui.int",
+"name": "EveUpgraded",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDRadial::HackSuccessful#0",
+"source": "HACK SUCCESSFUL!",
+"file": "Gui.int",
+"name": "HackSuccessful",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDRadial::DeadText#0",
+"source": "YOU HAVE DIED",
+"file": "Gui.int",
+"name": "DeadText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDRadial::ReloadSaveText#0",
+"source": "Load Last Saved Game",
+"file": "Gui.int",
+"name": "ReloadSaveText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDRadial::MainMenuText#0",
+"source": "Return To Main Menu",
+"file": "Gui.int",
+"name": "MainMenuText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::HUDRadial::HoldText_Console#0",
+"source": "Hold",
+"file": "Gui.int",
+"name": "HoldText_Console",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ingamemanual::logName#0",
+"source": "TEXT TEXT TEXT TEXT TEXT TEXT TEXT TEXT TEXT TEXT TEXT TEXT",
+"file": "Gui.int",
+"name": "logName",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ingamemanual::ScrollText#0",
+"source": "Scroll Text",
+"file": "Gui.int",
+"name": "ScrollText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ingamemanual::descriptionTitle#0",
+"source": "TEXT TEXT TEXT TEXT TEXT TEXT ",
+"file": "Gui.int",
+"name": "descriptionTitle",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ingamemanual::ManualDescription#0",
+"source": "TEXT",
+"file": "Gui.int",
+"name": "ManualDescription",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ingamemanual::ManualGoalsText#0",
+"source": "GOALS",
+"file": "Gui.int",
+"name": "ManualGoalsText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ingamemanual::SelectedTabText#0",
+"source": "SELECTED TAB:",
+"file": "Gui.int",
+"name": "SelectedTabText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ingamemanual::ManualMessagesText#0",
+"source": "MESSAGES",
+"file": "Gui.int",
+"name": "ManualMessagesText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ingamemanual::ManualJournalText#0",
+"source": "HELP",
+"file": "Gui.int",
+"name": "ManualJournalText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ingamemanual::ManuaMapText#0",
+"source": "MAP",
+"file": "Gui.int",
+"name": "ManuaMapText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ingamemanual::Back#0",
+"source": "BACK",
+"file": "Gui.int",
+"name": "Back",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ingamemanualPC::logName#0",
+"source": "TEXT TEXT TEXT TEXT TEXT TEXT TEXT TEXT TEXT TEXT TEXT TEXT",
+"file": "Gui.int",
+"name": "logName",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ingamemanualPC::BackLabel#0",
+"source": "Close",
+"file": "Gui.int",
+"name": "BackLabel",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ingamemanualPC::ScrollText#0",
+"source": "Scroll Text",
+"file": "Gui.int",
+"name": "ScrollText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ingamemanualPC::descriptionTitle#0",
+"source": "TEXT TEXT TEXT TEXT TEXT TEXT ",
+"file": "Gui.int",
+"name": "descriptionTitle",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ingamemanualPC::ManualDescription#0",
+"source": "Descipription. Words words words words words blah blah text text text Desci\bription. Words words words words words blah blah text text text Desci\bription. Words words words words words blah blah text text text\\r\\r\\rDesci\bription. Words words words words words blah blah text text textDesci\bription. Words words words words words blah blah text text text",
+"file": "Gui.int",
+"name": "ManualDescription",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ingamemanualPC::ButtonSelect#0",
+"source": "Select",
+"file": "Gui.int",
+"name": "ButtonSelect",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ingamemanualPC::ButtonShowDirectional#0",
+"source": "Make Active Goal",
+"file": "Gui.int",
+"name": "ButtonShowDirectional",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ingamemanualPC::ButtonHideDirectional#0",
+"source": "Hide Directional Arrow",
+"file": "Gui.int",
+"name": "ButtonHideDirectional",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ingamemanualPC::ButtonShowParent#0",
+"source": "Up Level",
+"file": "Gui.int",
+"name": "ButtonShowParent",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ingamemanualPC::ManualGoalsText#0",
+"source": "GOALS",
+"file": "Gui.int",
+"name": "ManualGoalsText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ingamemanualPC::SelectedTabText#0",
+"source": "SELECTED TAB:",
+"file": "Gui.int",
+"name": "SelectedTabText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ingamemanualPC::GoalsHeaderText#0",
+"source": "GOALS",
+"file": "Gui.int",
+"name": "GoalsHeaderText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ingamemanualPC::ManualMessagesText#0",
+"source": "MESSAGES",
+"file": "Gui.int",
+"name": "ManualMessagesText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ingamemanualPC::MessagesHeaderText#0",
+"source": "MESSAGES",
+"file": "Gui.int",
+"name": "MessagesHeaderText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ingamemanualPC::ManualJournalText#0",
+"source": "HELP",
+"file": "Gui.int",
+"name": "ManualJournalText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ingamemanualPC::HelpHeaderText#0",
+"source": "HELP",
+"file": "Gui.int",
+"name": "HelpHeaderText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ingamemanualPC::ManuaMapText#0",
+"source": "MAP",
+"file": "Gui.int",
+"name": "ManuaMapText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::ingamemanualPC::MapHeaderText#0",
+"source": "MAP",
+"file": "Gui.int",
+"name": "MapHeaderText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::GoalText#0",
+"source": "GOAL",
+"file": "Gui.int",
+"name": "GoalText",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::7-Science_ScienceSouthLibrary#0",
+"source": "MENDEL FAMILY LIBRARY",
+"file": "Gui.int",
+"name": "7-Science_ScienceSouthLibrary",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::7-Science_ScienceSouthHalls#0",
+"source": "FAILSAFE ARMORED ESCORTS",
+"file": "Gui.int",
+"name": "7-Science_ScienceSouthHalls",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::7-Science_ScienceProtectorLab#0",
+"source": "SUIT ASSEMBLY\\rUPPER FLOOR",
+"file": "Gui.int",
+"name": "7-Science_ScienceProtectorLab",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::7-Science_ScienceNorthLibrary#0",
+"source": "LIBRARY",
+"file": "Gui.int",
+"name": "7-Science_ScienceNorthLibrary",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::7-Science_ScienceNorthHalls#0",
+"source": "OPTIMIZED EUGENICS",
+"file": "Gui.int",
+"name": "7-Science_ScienceNorthHalls",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::7-Science_SScienceGathererObservation#0",
+"source": "LITTLE\\rWONDERS",
+"file": "Gui.int",
+"name": "7-Science_SScienceGathererObservation",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::7-Science_ScienceAtriumBalcony#0",
+"source": "ATRIUM BALCONY",
+"file": "Gui.int",
+"name": "7-Science_ScienceAtriumBalcony",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::7-Science_ScienceAtrium#0",
+"source": "ATRIUM",
+"file": "Gui.int",
+"name": "7-Science_ScienceAtrium",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::7-Science_ScienceCatalystLab#0",
+"source": "LIVE SUBJECT TESTING",
+"file": "Gui.int",
+"name": "7-Science_ScienceCatalystLab",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::7-Science_ScienceBathysphereStation#0",
+"source": "BATHYSPHERE STATION",
+"file": "Gui.int",
+"name": "7-Science_ScienceBathysphereStation",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::Gauntlet_SouthWing#0",
+"source": "SOUTH WING",
+"file": "Gui.int",
+"name": "Gauntlet_SouthWing",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::Gauntlet_NorthWing#0",
+"source": "NORTH WING",
+"file": "Gui.int",
+"name": "Gauntlet_NorthWing",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::Gauntlet_Lobby#0",
+"source": "LOBBY",
+"file": "Gui.int",
+"name": "Gauntlet_Lobby",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::Gauntlet_GiftShop#0",
+"source": "GIFT SHOP",
+"file": "Gui.int",
+"name": "Gauntlet_GiftShop",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::7-Gauntlet_Exit#0",
+"source": "EXIT",
+"file": "Gui.int",
+"name": "7-Gauntlet_Exit",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::Gauntlet_Atrium#0",
+"source": "CENTRAL\\rATRIUM",
+"file": "Gui.int",
+"name": "Gauntlet_Atrium",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::7-BossFight_BossFightArena#0",
+"source": "FONTAINE'S LAIR",
+"file": "Gui.int",
+"name": "7-BossFight_BossFightArena",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::6-Slums_HestiaBordelloUp#0",
+"source": "HESTIA\\rFIFTH FLOOR",
+"file": "Gui.int",
+"name": "6-Slums_HestiaBordelloUp",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::6-Slums_HestiaBordelloDown#0",
+"source": "HESTIA\\rFOURTH FLOOR",
+"file": "Gui.int",
+"name": "6-Slums_HestiaBordelloDown",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::6-Slums_HestiaBoilerRoom#0",
+"source": "BOILER ROOM",
+"file": "Gui.int",
+"name": "6-Slums_HestiaBoilerRoom",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::6-Slums_HestiaAtrium#0",
+"source": "HESTIA CHAMBERS",
+"file": "Gui.int",
+"name": "6-Slums_HestiaAtrium",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::6-Slums_Hestia3rdFloorApartment#0",
+"source": "HESTIA\\rTHIRD FLOOR",
+"file": "Gui.int",
+"name": "6-Slums_Hestia3rdFloorApartment",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::6-Slums_Hestia2ndFloorApartment#0",
+"source": "HESTIA\\rSECOND FLOOR",
+"file": "Gui.int",
+"name": "6-Slums_Hestia2ndFloorApartment",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::6-Slums_Bathy#0",
+"source": "BATHYSPHERE STATION",
+"file": "Gui.int",
+"name": "6-Slums_Bathy",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::6-Slums_ArtemisLevel3#0",
+"source": "ARTEMIS\\rTHIRD FLOOR",
+"file": "Gui.int",
+"name": "6-Slums_ArtemisLevel3",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::6-Slums_ArtemisLevel2#0",
+"source": "ARTEMIS\\rSECOND FLOOR",
+"file": "Gui.int",
+"name": "6-Slums_ArtemisLevel2",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::6-Slums_ArtemisLevel1#0",
+"source": "ARTEMIS\\rFIRST FLOOR",
+"file": "Gui.int",
+"name": "6-Slums_ArtemisLevel1",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::6-Slums_ArtemisAtrium#0",
+"source": "ARTEMIS SUITES",
+"file": "Gui.int",
+"name": "6-Slums_ArtemisAtrium",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::6-Resi_MercuryFontaineDown#0",
+"source": "FONTAINE'S APARTMENT",
+"file": "Gui.int",
+"name": "6-Resi_MercuryFontaineDown",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::6-Resi_MercuryTenenbaumUp#0",
+"source": "TENENBAUM'S APARTMENT",
+"file": "Gui.int",
+"name": "6-Resi_MercuryTenenbaumUp",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::6-Resi_Sewers#0",
+"source": "SEWERS",
+"file": "Gui.int",
+"name": "6-Resi_Sewers",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::6-Resi_MercurySuChongDown#0",
+"source": "SUCHONG'S APARTMENT",
+"file": "Gui.int",
+"name": "6-Resi_MercurySuChongDown",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::6-Resi_MercurySuites#0",
+"source": "TO MERCURY SUITES",
+"file": "Gui.int",
+"name": "6-Resi_MercurySuites",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::6-Resi_MercuryLobby#0",
+"source": "MERCURY SUITES",
+"file": "Gui.int",
+"name": "6-Resi_MercuryLobby",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::6-Resi_MercuryCulpepperdown#0",
+"source": "CULPEPPER'S APARTMENT",
+"file": "Gui.int",
+"name": "6-Resi_MercuryCulpepperdown",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::6-Resi_MercuryCohenDown#0",
+"source": "COHEN'S APARTMENT",
+"file": "Gui.int",
+"name": "6-Resi_MercuryCohenDown",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::6-Resi_Safehouse#0",
+"source": "SAFEHOUSE",
+"file": "Gui.int",
+"name": "6-Resi_Safehouse",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::5-Ryan_RyanHQ#0",
+"source": "RYAN'S OFFICE",
+"file": "Gui.int",
+"name": "5-Ryan_RyanHQ",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::5-Ryan_ControlChamber#0",
+"source": "CONTROL\\rROOM",
+"file": "Gui.int",
+"name": "5-Ryan_ControlChamber",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::5-Hephaestus_UpperWorkshops#0",
+"source": "UPPER WORKSHOPS",
+"file": "Gui.int",
+"name": "5-Hephaestus_UpperWorkshops",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::5-Hephaestus_Workshopslower#0",
+"source": "LOWER WORKSHOPS",
+"file": "Gui.int",
+"name": "5-Hephaestus_Workshopslower",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::5-Hephaestus_Kyburz#0",
+"source": "KYBURZ'S OFFICE",
+"file": "Gui.int",
+"name": "5-Hephaestus_Kyburz",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::5-Hephaestus_HeatLossUpper#0",
+"source": "UPPER HEAT LOSS MONITORING",
+"file": "Gui.int",
+"name": "5-Hephaestus_HeatLossUpper",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::5-Hephaestus_HeatLossLower#0",
+"source": "LOWER HEAT LOSS MONITORING",
+"file": "Gui.int",
+"name": "5-Hephaestus_HeatLossLower",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::5-Hephaestus_GeothermalOuter#0",
+"source": "GEOTHERMAL CONTROL",
+"file": "Gui.int",
+"name": "5-Hephaestus_GeothermalOuter",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::5-Hephaestus_Core#0",
+"source": "CORE",
+"file": "Gui.int",
+"name": "5-Hephaestus_Core",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::5-Hephaestus_CentralControl#0",
+"source": "CENTRAL CONTROL",
+"file": "Gui.int",
+"name": "5-Hephaestus_CentralControl",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::5-Hephaestus_Bathysphere#0",
+"source": "BATHYSPHERE STATION",
+"file": "Gui.int",
+"name": "5-Hephaestus_Bathysphere",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::4-Recreation_RecTheLounge#0",
+"source": "COCKTAIL\\rLOUNGE",
+"file": "Gui.int",
+"name": "4-Recreation_RecTheLounge",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::4-Recreation_RecTheaterProjection#0",
+"source": "PROJECTION BOOTH",
+"file": "Gui.int",
+"name": "4-Recreation_RecTheaterProjection",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::4-Recreation_RecTheater#0",
+"source": "FLEET\\rHALL\\rTHEATER",
+"file": "Gui.int",
+"name": "4-Recreation_RecTheater",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::4-Recreation_RecSirPrizeMainUpper#0",
+"source": "SIR\\rPRIZE",
+"file": "Gui.int",
+"name": "4-Recreation_RecSirPrizeMainUpper",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::4-Recreation_RecStephensons#0",
+"source": "POSEIDON",
+"file": "Gui.int",
+"name": "4-Recreation_RecStephensons",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::4-Recreation_RecRecordStoeBig#0",
+"source": "RAPTURE\\rRECORDS",
+"file": "Gui.int",
+"name": "4-Recreation_RecRecordStoeBig",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::4-Recreation_RecLeMarque#0",
+"source": "LE MARQUIS\\rD'EPOQUE",
+"file": "Gui.int",
+"name": "4-Recreation_RecLeMarque",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::4-Recreation_RecFrozenLair#0",
+"source": "FROZEN TUNNEL",
+"file": "Gui.int",
+"name": "4-Recreation_RecFrozenLair",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::4-Recreation_RecEvesLower#0",
+"source": "EVE'S GARDEN",
+"file": "Gui.int",
+"name": "4-Recreation_RecEvesLower",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::4-Recreation_RecCasionoLower#0",
+"source": "PHARAOH'S\\rFORTUNE",
+"file": "Gui.int",
+"name": "4-Recreation_RecCasionoLower",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::4-Recreation_RecBathysphere1#0",
+"source": "BATHYSPHERE STATION",
+"file": "Gui.int",
+"name": "4-Recreation_RecBathysphere1",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::4-Recreation_RecAtriumUpper#0",
+"source": "UPPER\\rATRIUM",
+"file": "Gui.int",
+"name": "4-Recreation_RecAtriumUpper",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::4-Recreation_RecAtriumLower#0",
+"source": "LOWER\\rATRIUM",
+"file": "Gui.int",
+"name": "4-Recreation_RecAtriumLower",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::3-Market_Winery#0",
+"source": "WINERY",
+"file": "Gui.int",
+"name": "3-Market_Winery",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::3-Market_Market#0",
+"source": "MARKET",
+"file": "Gui.int",
+"name": "3-Market_Market",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::3-Market_ToArcadia#0",
+"source": "TO ARCADIA",
+"file": "Gui.int",
+"name": "3-Market_ToArcadia",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::3-Market_CellarLower#0",
+"source": "WINERY CELLAR BOTTOM FLOOR",
+"file": "Gui.int",
+"name": "3-Market_CellarLower",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::3-Market_CellarUpper#0",
+"source": "WINERY CELLAR TOP FLOOR",
+"file": "Gui.int",
+"name": "3-Market_CellarUpper",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::3-Market_Apiary#0",
+"source": "APIARY",
+"file": "Gui.int",
+"name": "3-Market_Apiary",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::3-Arcadia_TreeFarm#0",
+"source": "TREE FARM",
+"file": "Gui.int",
+"name": "3-Arcadia_TreeFarm",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::3-Arcadia_TeaGarden#0",
+"source": "TEA\\rGARDEN",
+"file": "Gui.int",
+"name": "3-Arcadia_TeaGarden",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::3-Arcadia_LangfordsOffice#0",
+"source": "LANGFORD'S\\rOFFICE",
+"file": "Gui.int",
+"name": "3-Arcadia_LangfordsOffice",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::3-Arcadia_Labs#0",
+"source": "RESEARCH LABORATORIES",
+"file": "Gui.int",
+"name": "3-Arcadia_Labs",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::3-Arcadia_HillsWest#0",
+"source": "LOWER\\rROLLING HILLS",
+"file": "Gui.int",
+"name": "3-Arcadia_HillsWest",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::3_Arcadia_RollingHillsUpper#0",
+"source": "UPPER ROLLING HILLS",
+"file": "Gui.int",
+"name": "3_Arcadia_RollingHillsUpper",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::3-Arcadia_WaterfallGrotto#0",
+"source": "WATERFALL\\rGROTTO",
+"file": "Gui.int",
+"name": "3-Arcadia_WaterfallGrotto",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::3-Arcadia_LowerConcourse#0",
+"source": "LOWER CONCOURSE",
+"file": "Gui.int",
+"name": "3-Arcadia_LowerConcourse",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::3-Arcadia_StorageRoom#0",
+"source": "STORAGE\\rROOM",
+"file": "Gui.int",
+"name": "3-Arcadia_StorageRoom",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::3-Arcadia_BathyStation#0",
+"source": "BATHYSPHERE\\rSTATION",
+"file": "Gui.int",
+"name": "3-Arcadia_BathyStation",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::3-Arcadia_ToFarmersMarket#0",
+"source": "TO FARMER'S\\rMARKET",
+"file": "Gui.int",
+"name": "3-Arcadia_ToFarmersMarket",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::2-SubBay_SubmarineBay#0",
+"source": "SUBMARINE BAY",
+"file": "Gui.int",
+"name": "2-SubBay_SubmarineBay",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::2-SubBay_ToNeptune#0",
+"source": "TO NEPTUNE'S BOUNTY",
+"file": "Gui.int",
+"name": "2-SubBay_ToNeptune",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::2-SubBay_StorageCave#0",
+"source": "STORAGE\\rCAVE",
+"file": "Gui.int",
+"name": "2-SubBay_StorageCave",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::2-SubBay_FloodedCave#0",
+"source": "FLOODED\\rCAVE",
+"file": "Gui.int",
+"name": "2-SubBay_FloodedCave",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::2-SubBay_LedgePath#0",
+"source": "LEDGE\\rPATH",
+"file": "Gui.int",
+"name": "2-SubBay_LedgePath",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::2-SubBay_ControlRoom#0",
+"source": "CONTROL ROOM",
+"file": "Gui.int",
+"name": "2-SubBay_ControlRoom",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::2-SubBay_MaintenanceTunnel#0",
+"source": "MAINTENANCE\\rTUNNEL",
+"file": "Gui.int",
+"name": "2-SubBay_MaintenanceTunnel",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::2-Fisheries_UpperWharf#0",
+"source": "UPPER\\rWHARF",
+"file": "Gui.int",
+"name": "2-Fisheries_UpperWharf",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::2-Fisheries_Harbormaster#0",
+"source": "WHARFMASTER",
+"file": "Gui.int",
+"name": "2-Fisheries_Harbormaster",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::2-Fisheries_McDonagh#0",
+"source": "FIGHTING MCDONAGH",
+"file": "Gui.int",
+"name": "2-Fisheries_McDonagh",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::2-Fisheries_UpperMcDonagh#0",
+"source": "MCDONAGH\\rTOP FLOOR",
+"file": "Gui.int",
+"name": "2-Fisheries_UpperMcDonagh",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::2-Fisheries_JetPostal#0",
+"source": "JET POSTAL",
+"file": "Gui.int",
+"name": "2-Fisheries_JetPostal",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::2-Fisheries_LowerWharf#0",
+"source": "LOWER\\rWHARF",
+"file": "Gui.int",
+"name": "2-Fisheries_LowerWharf",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::2-Fisheries_UpperFreezer#0",
+"source": "FREEZER BOTTOM FLOOR",
+"file": "Gui.int",
+"name": "2-Fisheries_UpperFreezer",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::2-Fisheries_FontainesFisheries#0",
+"source": "FONTAINE\\rFISHERIES",
+"file": "Gui.int",
+"name": "2-Fisheries_FontainesFisheries",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::2-Fisheries_Bathysphere#0",
+"source": "BATHYSPHERE STATION",
+"file": "Gui.int",
+"name": "2-Fisheries_Bathysphere",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::1-Welcome_TransitHub#0",
+"source": "TRANSIT HUB",
+"file": "Gui.int",
+"name": "1-Welcome_TransitHub",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::1-Welcome_TransitUpper#0",
+"source": "TRANSIT HUB TOP FLOOR",
+"file": "Gui.int",
+"name": "1-Welcome_TransitUpper",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::1-Welcome_Footlight#0",
+"source": "FOOTLIGHT\\rTHEATER",
+"file": "Gui.int",
+"name": "1-Welcome_Footlight",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::1-Welcome_FootlightLower#0",
+"source": "FOOTLIGHT BOTTOM FLOOR",
+"file": "Gui.int",
+"name": "1-Welcome_FootlightLower",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::1-Welcome_ToMed#0",
+"source": "TO MEDICAL PAVILION",
+"file": "Gui.int",
+"name": "1-Welcome_ToMed",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::1-Welcome_KashmirRes#0",
+"source": "KASHMIR RESTAURANT",
+"file": "Gui.int",
+"name": "1-Welcome_KashmirRes",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::1-Welcome_KashmirLower#0",
+"source": "KASHMIR\\rBOTTOM FLOOR",
+"file": "Gui.int",
+"name": "1-Welcome_KashmirLower",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::1-Welcome_Elevators#0",
+"source": "ELEVATORS",
+"file": "Gui.int",
+"name": "1-Welcome_Elevators",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::1-Welcome_Lounge#0",
+"source": "LOUNGE",
+"file": "Gui.int",
+"name": "1-Welcome_Lounge",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::1-Welcome_BathyStation#0",
+"source": "BATHYSPHERE STATION",
+"file": "Gui.int",
+"name": "1-Welcome_BathyStation",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::1-Medical_TwilightFields#0",
+"source": "TWILIGHT FIELDS",
+"file": "Gui.int",
+"name": "1-Medical_TwilightFields",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::1-Medical_Surgery#0",
+"source": "SURGERY",
+"file": "Gui.int",
+"name": "1-Medical_Surgery",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::1-Medical_SurgeryFoyer#0",
+"source": "SURGERY FOYER",
+"file": "Gui.int",
+"name": "1-Medical_SurgeryFoyer",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::1-Medical_QC#0",
+"source": "EMERGENCY ACCESS",
+"file": "Gui.int",
+"name": "1-Medical_QC",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::1-Medical_PainlessDental#0",
+"source": "PAINLESS DENTAL",
+"file": "Gui.int",
+"name": "1-Medical_PainlessDental",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::1-Medical_Lounge#0",
+"source": "LOUNGE",
+"file": "Gui.int",
+"name": "1-Medical_Lounge",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::1-Medical_Foyer#0",
+"source": "FOYER",
+"file": "Gui.int",
+"name": "1-Medical_Foyer",
+"kind": "unquoted"
+},
+{
+"key": "Gui.int::maps::1-Medical_KureAll#0",
+"source": "KURE-ALL",
+"file": "Gui.int",
+"name": "1-Medical_KureAll",
+"kind": "unquoted"
+}
+]

@@ -1,0 +1,422 @@
+[
+{
+"key": "ShockGame.int::ShockPlayer::GoldMedalInChallengeRoomSuccessText#0",
+"source": "Your speed is bioShocking! CHANGE MY TEXT in ShockPawn.ini",
+"file": "ShockGame.int",
+"name": "GoldMedalInChallengeRoomSuccessText",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::GoldMedalInChallengeRoomFailureText#0",
+"source": "A little sister can go faster than you! CHANGE MY TEXT in ShockPawn.ini",
+"file": "ShockGame.int",
+"name": "GoldMedalInChallengeRoomFailureText",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::NoPhotoSubjectOnScreenMessage#0",
+"source": "No Subject in view. Photo not taken.",
+"file": "ShockGame.int",
+"name": "NoPhotoSubjectOnScreenMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::NoPhotoSubjectInFrameMessage#0",
+"source": "Subject was mostly out of frame. Photo not taken.",
+"file": "ShockGame.int",
+"name": "NoPhotoSubjectInFrameMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::NoEnemyPhotoSubjectMessage#0",
+"source": "Subject is friendly. Photo not taken.",
+"file": "ShockGame.int",
+"name": "NoEnemyPhotoSubjectMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::LowScoreMessage#0",
+"source": "Score too low. Photo not taken.",
+"file": "ShockGame.int",
+"name": "LowScoreMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchCompleteMessage#0",
+"source": "Subject research complete. Photo not taken",
+"file": "ShockGame.int",
+"name": "ResearchCompleteMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchTrackData#0",
+"source": "Thuggish Splicer",
+"file": "ShockGame.int",
+"name": "ResearchTrackData",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchTrackData#1",
+"source": "Leadhead Splicer",
+"file": "ShockGame.int",
+"name": "ResearchTrackData",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchTrackData#2",
+"source": "Nitro Splicer",
+"file": "ShockGame.int",
+"name": "ResearchTrackData",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchTrackData#3",
+"source": "Spider Splicer",
+"file": "ShockGame.int",
+"name": "ResearchTrackData",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchTrackData#4",
+"source": "Houdini Splicer",
+"file": "ShockGame.int",
+"name": "ResearchTrackData",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchTrackData#5",
+"source": "Bouncer",
+"file": "ShockGame.int",
+"name": "ResearchTrackData",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchTrackData#6",
+"source": "Rosie",
+"file": "ShockGame.int",
+"name": "ResearchTrackData",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchTrackData#7",
+"source": "Security Bot",
+"file": "ShockGame.int",
+"name": "ResearchTrackData",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchTrackData#8",
+"source": "Little Sister",
+"file": "ShockGame.int",
+"name": "ResearchTrackData",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchTrackData#9",
+"source": "Turret",
+"file": "ShockGame.int",
+"name": "ResearchTrackData",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchTrackData#10",
+"source": "Security Camera",
+"file": "ShockGame.int",
+"name": "ResearchTrackData",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#0",
+"source": "THUGGISH SPLICER Research Bonus:\\n\\nIncreased Damage +\\n\\nThuggish Splicers vulnerable to antipersonnel rounds.",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#1",
+"source": "Melee Aggressor ExtendedText for Level 1",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#2",
+"source": "THUGGISH SPLICER Research Bonus:\\n\\nAcquired Combat Tonic: SportBoost.",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#3",
+"source": "Melee Aggressor ExtendedText for Level 2",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#4",
+"source": "THUGGISH SPLICER Research Bonus:\\n\\nIncreased Damage ++",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#5",
+"source": "Melee Aggressor ExtendedText for Level 3",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#6",
+"source": "THUGGISH SPLICER Research Bonus:\\n\\nAcquired Combat Tonic: SportBoost 2.",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#7",
+"source": "Melee Aggressor ExtendedText for Level 4",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#8",
+"source": "THUGGISH SPLICER Research Bonus:\\n\\nIncreased Damage +++",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#9",
+"source": "Melee Aggressor ExtendedText for Level 5",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#10",
+"source": "LEADHEAD SPLICER Research Bonus\\n\\nIncreased Damage +\\n\\nLeadhead Splicers are vulnerable to antipersonnel rounds.",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#11",
+"source": "Machine Gun Mutant ExtendedText for Level 1",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#12",
+"source": "LEADHEAD SPLICER Research Bonus:\\n\\n¬quired Physical Tonic: Scrounger",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#13",
+"source": "Melee Aggressor ExtendedText for Level 2",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#14",
+"source": "LEADHEAD SPLICER Research Bonus\\n\\nIncreased Damage ++",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#15",
+"source": "Machine Gun Mutant ExtendedText for Level 3",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#16",
+"source": "LEADHEAD SPLICER Research Bonus:\\n\\nAcquired Combat Tonic: Charged Bursts 2",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#17",
+"source": "Machine Gun Mutant ExtendedText for Level 4",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#18",
+"source": "LEADHEAD SPLICER Research Bonus:\\n\\nIncreased Damage +++",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#19",
+"source": "Machine Gun Mutant ExtendedText for Level 5",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#20",
+"source": "NITRO SPLICER Research Bonus:\\n\\nIncreased Damage +\\n\\nNitro Splicers are vulnerable to antipersonnel rounds.",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#21",
+"source": "Grenadier ExtendedText for Level 1",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#22",
+"source": "NITRO SPLICER Research Bonus:\\n\\nPermanent 15% chance that any enemy grenade will be a dud.",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#23",
+"source": "Grenadier ExtendedText for Level 2",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#24",
+"source": "NITRO SPLICER Research Bonus:\\n\\nIncreased Damage ++",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#25",
+"source": "Grenadier ExtendedText for Level 3",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#26",
+"source": "NITRO SPLICER Research Bonus:\\n\\nPermanent 35% chance that any enemy grenade will be a dud.",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#27",
+"source": "Grenadier ExtendedText for Level 4",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#28",
+"source": "NITRO SPLICER Research Bonus:\\n\\nIncreased Damage +++",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#29",
+"source": "Grenadier ExtendedText for Level 5",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#30",
+"source": "SPIDER SPLICER Research Bonus:\\n\\nIncreased Damage +\\n\\nSpider Splicers are vulnerable to antipersonnel rounds.",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#31",
+"source": "Ceiling Crawler ExtendedText for Level 1",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#32",
+"source": "SPIDER SPLICER Research Bonus:\\n\\nSpider Splicer Organs can be used like first aid kits",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#33",
+"source": "Ceiling Crawler ExtendedText for Level 2",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#34",
+"source": "SPIDER SPLICER Research Bonus:\\n\\nIncreased Damage ++",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#35",
+"source": "Ceiling Crawler ExtendedText for Level 3",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#36",
+"source": "SPIDER SPLICER Research Bonus:\\n\\nAcquired Plasmid: Extra Nutrition 3",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#37",
+"source": "Ceiling Crawler ExtendedText for Level 4",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#38",
+"source": "SPIDER SPLICER Research Bonus:\\n\\nIncreased Damage +++",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#39",
+"source": "Ceiling Crawler ExtendedText for Level 5",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#40",
+"source": "HOUDINI SPLICER Research Bonus:\\n\\nIncreased Damage +\\n\\nHoudini Splicers are vulnerable to antipersonnel rounds",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ShockPlayer::ResearchLevels#41",
+"source": "Assassin ExtendedText for Level 1",
+"file": "ShockGame.int",
+"name": "ResearchLevels",
+"kind": "quoted"
+}
+]

@@ -1,0 +1,2879 @@
+[
+{
+"key": "ShockDesignerClasses.int::Rec_Pd_MeatballBeat::Entry#0",
+"source": "I worked the meatball beat in Little Italy, and even I'm shocked at the cold blood that oozes out of these artistic types. This broad Culpepper and that fruitjob Cohen are in some kind of feud, and Cohen's lookin' for MY security detail to pick sides. The next thing I know I get called into Ryan's office to talk about the whole mess. Goddamn nutjob artist.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Pd_MeatballBeat::RelevantLevel#0",
+"source": "Fort Frolic",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Pd_MeatballBeat::CreatorFriendlyName#0",
+"source": "Sullivan",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Pd_MeatballBeat::FriendlyName#0",
+"source": "Artists' Feud",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Po_Hallucination::Entry#0",
+"source": "You think you gonna finish me in here, you old fruit? The other saps you tossed in this meat locker all panicked like rabbits. I just watched and waited. And when they started to kick, I started to scavenge. Made myself a little splicer cocktail I did. If you can't come in from the cold, then you gotta grow ice over your heart. And the iceman cometh, Sander baby. The iceman fucking cometh.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Po_Hallucination::RelevantLevel#0",
+"source": "Fort Frolic",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Po_Hallucination::CreatorFriendlyName#0",
+"source": "Martin Finnegan",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Po_Hallucination::FriendlyName#0",
+"source": "The Iceman Cometh",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Pq_Art::Entry#0",
+"source": "You know what? Art...music...poetry...It's all grift. Cohen's got Ryan wrapped around his lil' pinky...and why? Because he tells him what he wants to hear. 'Rise, Rapture, Rise!' Nuts! That stuff was stale before it came out Cohen's pen. I'm through with the whole pinata. Let's see that old fruit try an' keep me here...",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Pq_Art::RelevantLevel#0",
+"source": "Fort Frolic",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Pq_Art::CreatorFriendlyName#0",
+"source": "Rodriguez",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Pq_Art::FriendlyName#0",
+"source": "It's All Grift",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Pr_Collection::Entry#0",
+"source": "My collection is almost complete. Then we'll see who the REAL artist is down here. ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Pr_Collection::RelevantLevel#0",
+"source": "Recreation",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Pr_Collection::CreatorFriendlyName#0",
+"source": "Cobb",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Pr_Collection::FriendlyName#0",
+"source": "NEEDS FRIENDLY NAME!",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Pr_GoRecordStore::Entry#0",
+"source": "You wanna lock us in, old man? Oh, that's fine with Cobbsie. I used to love you. I used you to think you were a musical genius. You know why? Because you paid my rent, you ancient hack! Come on to the record store, I'll show you what I think of your plinkity, plink, plink!",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Pr_GoRecordStore::RelevantLevel#0",
+"source": "Fort Frolic",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Pr_GoRecordStore::CreatorFriendlyName#0",
+"source": "Cobb",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Rec_Pr_GoRecordStore::FriendlyName#0",
+"source": "Come To The Record Store",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::RechargeableTwo::Description#0",
+"source": "When you stand still, your body regenerates 0.12 EVE per second.\\n\\nEveryone wishes they had more EVE, and now you can replenish your supply without lifting a finger.  With EVE Regen spliced, you'll regain EVE without even trying.  Stop.  Think.  Regenerate!",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::RechargeableTwo::FriendlyName#0",
+"source": "EVE Regeneration v.2",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::RecordPlayer::FriendlyName#0",
+"source": "Record Player",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::RecyclingExpertTwo::Description#0",
+"source": "When you recycle, the ADAM you earn is increased by 30%.\\n\\nWho in Rapture doesn't find themselves with an unwanted surplus now and again?  When turning your excess baggage to ADAM, splice in Recycling Expert and marvel at the bounty of ADAM you'll receive.",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::RecyclingExpertTwo::FriendlyName#0",
+"source": "Recycling Expert v.2",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::RedFridge::FriendlyName#0",
+"source": "Refrigerator",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::RedFridge::Container1.EmptyString#0",
+"source": "Empty",
+"file": "ShockDesignerClasses.int",
+"name": "Container1.EmptyString",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::RedFridge::Container1.SearchedString#0",
+"source": "Searched",
+"file": "ShockDesignerClasses.int",
+"name": "Container1.SearchedString",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Cf_Lives::Entry#0",
+"source": "I bribed one of the gorillas at the gate to let me in. It's awful in here...to my right, I can see a dead woman lying in the street...everybody's just walking by her, like she isn't there. But I noticed something, spray-painted everywhere...'Atlas lives.' I don't know what it means, but something tells me it's important to these people...",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Cf_Lives::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Cf_Lives::CreatorFriendlyName#0",
+"source": "Diane McClintock",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Cf_Lives::FriendlyName#0",
+"source": "Atlas Lives",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Cf_Raid::Entry#0",
+"source": "We went on a raid outside the wire today. We snagged 31 rounds of buckshot, 4 frag grenades, a shotgun, and 34 Adam. We lost McGee, Epstein and Vallette. We got one of those goddamn Big Daddies in the bargain, though. It was something awful what they had to do to that little girl to get the Adam, but we didn't start this thing. Ryan did. I can't wait to tell Atlas. He'll be so pleased...",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Cf_Raid::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Cf_Raid::CreatorFriendlyName#0",
+"source": "Diane McClintock",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Cf_Raid::FriendlyName#0",
+"source": "Today's Raid",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Cf_SoAngry::Entry#0",
+"source": "I was so angry when I came down here, but...my god...I had no idea...there's armed men all over the place...I saw a woman climb over the fence trying to escape...one of Ryan's guards pointed at her, and she lit on fire...just like that. What's happening here?",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Cf_SoAngry::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Cf_SoAngry::CreatorFriendlyName#0",
+"source": "Diane McClintock",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Cf_SoAngry::FriendlyName#0",
+"source": "What's Happening Here?",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Cf_TheyTrustMe::Entry#0",
+"source": "The people here have grown to trust me...Ryan's mistress, and still they take me in! They finally brought me to Atlas. Without him, the people of 'pollo Square would give up. I asked him if he was going to lead the people in some kind of uprising against Ryan. He sighed and said, 'I am not a liberator. Liberators do not exist. These people will liberate themselves.' I thought Andrew Ryan was a great man. I was a fool. ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Cf_TheyTrustMe::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Cf_TheyTrustMe::CreatorFriendlyName#0",
+"source": "Diane McClintock",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Cf_TheyTrustMe::FriendlyName#0",
+"source": "Meeting Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Co_ComingDown::Entry#0",
+"source": "When will you ever learn to take instruction? I'm coming down there, little moth...coming down to teach you to dance.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Co_ComingDown::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Co_ComingDown::CreatorFriendlyName#0",
+"source": "Sander Cohen",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Co_ComingDown::FriendlyName#0",
+"source": "Coming Down",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Co_InMyHome::Entry#0",
+"source": "I hear your wings flapping in my home...flip flap flip flap flip flap. Come into the light, little moth, come in... ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Co_InMyHome::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Co_InMyHome::CreatorFriendlyName#0",
+"source": "Sander Cohen",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Co_InMyHome::FriendlyName#0",
+"source": "Hear Your Wings",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Co_StayIfYouWish::Entry#0",
+"source": "I see you're still testing your wings, little moth. Stay and enjoy the dance, if you wish...but don't dare rattle their rhythm. ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Co_StayIfYouWish::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Co_StayIfYouWish::CreatorFriendlyName#0",
+"source": "Sander Cohen",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Co_StayIfYouWish::FriendlyName#0",
+"source": "Stay If You Wish",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_Charity::Entry#0",
+"source": "Made Ryan good and mad when I started playing the charity angle. Fontaine's Home for the Poor. 'Fore I knew it, I was calling myself Atlas and leading an army. Ryan and his precious Rapture. You don't have to build a city to make people worship you...just make the chumps believe they're worth a nickel.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_Charity::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_Charity::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_Charity::FriendlyName#0",
+"source": "Charity Angle",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_ExplainA::Entry#0",
+"source": "I'm gonna miss this place. Rapture was a candy store for a guy like me. Guys who thought they knew it all. Dames who thought they'd SEEN it all. Give me a smart mark over a dumb one every time.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_ExplainA::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_ExplainA::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_ExplainA::FriendlyName#0",
+"source": "Give Me A Smart Mark",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_HammerA::Entry#0",
+"source": "You think you're some kind of hero? I ordered you up from Suchong like a Chinese dinner, a little from column A, a little from column B. What do you plan on going back to? Your fake family? Your phony dreams? Putting you out of your misery will be the nicest thing anyone's ever done for you.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_HammerA::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_HammerA::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_HammerA::FriendlyName#0",
+"source": "Some Kind Of Hero?",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_HammerB::Entry#0",
+"source": "I don't like this any more than you do, kid. But you gotta understand where I'm coming from... I've got twelve years down here...big investment. Man can't walk away from a long con like that...",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_HammerB::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_HammerB::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_HammerB::FriendlyName#0",
+"source": "A Big Investment",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_HammerC::Entry#0",
+"source": "Kills me to turn my fist to you, but business is business. Don't let it get you down...won't make a difference when this whole place is fish food.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_HammerC::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_HammerC::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_HammerC::FriendlyName#0",
+"source": "Won't Make A Difference",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_HammerD::Entry#0",
+"source": "Hate to see you this way, kid. Hell, I was there when you were born. You ever have a dog you gotta put down? Breaks your heart.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_HammerD::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_HammerD::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_HammerD::FriendlyName#0",
+"source": "Breaks The Heart",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_HammerE::Entry#0",
+"source": "Whoops! It's not looking too good for you there. You're almost out of stuff. Sorry about that. But I can't have you running around here with a full tank. If it's any consolation, I don't bother icing people who I don't consider a threat.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_HammerE::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_HammerE::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_HammerE::FriendlyName#0",
+"source": "Not Looking Too Good",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_HammerF::Entry#0",
+"source": "Ryan's flesh and blood. Why'd I go to the trouble? Otherwise, you'd have been cut in two by the first security bot you crossed paths with. But not Ryan...he made it so his security would recognize his genetic structure. With half his genes, you ain't immune, but you got just enough to throw them metallic mooks off their game.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_HammerF::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_HammerF::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_HammerF::FriendlyName#0",
+"source": "Ryan's Flesh And Blood",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_HammerG::Entry#0",
+"source": "Adam's the ultimate score, kid. No more grifts. No more scams. A monopoly on Adam makes Standard Oil look like the Piggly Wiggly. All that's left is burying the bodies...and when they're already six miles under the Atlantic, you got one helluva head start!",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_HammerG::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_HammerG::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_HammerG::FriendlyName#0",
+"source": "The Ultimate Score",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_HammerH::Entry#0",
+"source": "That's it, kid. You're busto. My new friends will catch up with you soon... ah, kid... I hope they make it quick...",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_HammerH::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_HammerH::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_HammerH::FriendlyName#0",
+"source": "I Hope They Make It Quick",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_IntroE1a::Entry#0",
+"source": "And now you've got hooked up with Tenenbaum, huh, kid? She's a regular Mother Goose. All right, fun's fun, kid, but now...go get stepped on by a Big Daddy, would you kindly?",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_IntroE1a::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_IntroE1a::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_IntroE1a::FriendlyName#0",
+"source": "Go Get Stepped On",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_IntroE2a::Entry#0",
+"source": "Huh? I says, would you kindly go get stepped on by a Big Daddy?",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_IntroE2a::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_IntroE2a::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_IntroE2a::FriendlyName#0",
+"source": "Huh?",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_IntroE3a::Entry#0",
+"source": "Ah. Seems like Mother Goose has been playing around in your egg salad. If you won't dance to that tune, I got others. 'Code Yellow'.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_IntroE3a::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_IntroE3a::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_IntroE3a::FriendlyName#0",
+"source": "Code Yellow",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_IntroF::Entry#0",
+"source": "I just told your brain to tell your heart to stop beating. Not right off the bat, mind you. The heart's a stubborn muscle. But it ain't that stubborn.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_IntroF::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_IntroF::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_IntroF::FriendlyName#0",
+"source": "A Stubborn Muscle",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_LongCon::Entry#0",
+"source": "Frank Fontaine: Never play a man for the short con when you can play 'em for the long one. Atlas is the longest con of all. Ryan wanted Frank Fontaine dead, I just gave him what he wanted. As Atlas, I got a new face, a clean record, and a fresh start. Now it's time to take back Rapture and-<p>    Diane McClintock: ...Ryan did. I can't wait to tell Atlas. He'll be so pleased...<p>    Frank Fontaine: Uhh, Miss McClintock...what are you doing here? Let me just turn this off...",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_LongCon::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_LongCon::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_LongCon::FriendlyName#0",
+"source": "The Longest Con",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_NotSoQuick::Entry#0",
+"source": "Not so quick, kid. I still got enough of a leash on that brain of yours to keep you from getting any closer to my roost. ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_NotSoQuick::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_NotSoQuick::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_NotSoQuick::FriendlyName#0",
+"source": "Not So Quick",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_NowWhat::Entry#0",
+"source": "You broke the spell?! But layin' all your chips on Mother Goose- it's not like you never been double-crossed before, you know what I'm sayin'? Hoof it to Point Prometheus. We'll discuss this like men. You, me, a submarine topside, and more Adam than you could possibly imagine...",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_NowWhat::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_NowWhat::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_NowWhat::FriendlyName#0",
+"source": "Broke The Mind Control",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_Ransack::Entry#0",
+"source": "What you take me for, some kind of mental incompetent? We tossed Mother Goose's roost the moment she decided to grow a conscience. You won't find nothing here, kid, 'cept maybe her memories. And trust me on this: you don't want 'em.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_Ransack::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_Ransack::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_Ransack::FriendlyName#0",
+"source": "Tossed Tenenbaum's Roost",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_Reveal::Entry#0",
+"source": "That Tenenbaum ain't what you think. Florence Nightengale, huh? That'll all come crashing down 'fore you can say canned tomatoes. I've seen good bunco, and I've seen great bunco, but when you waltz through Rapture and World War Two without even a scratch? You got more than leprechauns watching over you.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_Reveal::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_Reveal::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_Reveal::FriendlyName#0",
+"source": "More Than Leprechauns",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_SadSaps::Entry#0",
+"source": "These sad saps. They come to Rapture, thinking they're gonna be captains of industry. But they all forget that somebody's gotta scrub the toilets. What an angle they gave me- I hand these mugs a cot and a bowl of soup, and they give me their lives. Who needs an army when I got Fontaine's Home for the Poor?",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_SadSaps::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_SadSaps::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Ft_SadSaps::FriendlyName#0",
+"source": "Sad Saps",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Pd_ArtistWoman::Entry#0",
+"source": "When it was done with Culpepper, I left her as she was in the bathroom. I seen she had a blanket half-knitted by her bed. It was nice, you know, black and red, real pretty. So I took it, so I could, you know, have somebody finish it. So it could be of use to someone. It just didn't seem right to leave it lying there, lying there all by itself.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Pd_ArtistWoman::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Pd_ArtistWoman::CreatorFriendlyName#0",
+"source": "Sullivan",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Pd_ArtistWoman::FriendlyName#0",
+"source": "Artist Woman",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Sg_AboutChild::Entry#0",
+"source": "All those years we thought we were making progress: with our Skinner boxes and our electric shocks... what a waste of time. Until Adam, you could no more domesticate a child than a boa constrictor... Fontaine gives Suchong history for child that he wants to imprint into child head. Kid not a person, he jukebox, ready to play whatever tune Fontaine wants to hear.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Sg_AboutChild::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Sg_AboutChild::CreatorFriendlyName#0",
+"source": "Suchong",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Sg_AboutChild::FriendlyName#0",
+"source": "Fontaine's Human Jukebox",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Sg_AboutTenenbaum::Entry#0",
+"source": "That's quite a little monster Fontaine's dug up. When she does speak, which is almost never, her accent is thick and grating. Her hair is filthy and she seems to wear the same mustard-stained jumper day after day. But I've got to hand it to Frank: Tenenbaum is the all-time diamond in the rough. No formal training, no experience... but put her in front of a gene sequence, and she's Mozart at the harpsichord. ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Sg_AboutTenenbaum::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Sg_AboutTenenbaum::CreatorFriendlyName#0",
+"source": "Suchong",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Sg_AboutTenenbaum::FriendlyName#0",
+"source": "Mozart Of Genetics",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Sg_FirstQuestTarget::Entry#0",
+"source": "Fontaine's become some kind of boogeyman in Rapture, that myth gives him power. But peel back flim-flam and the humbug, he's just another con man. And like all con men, he worries he'll end up on the wrong side of grift. That's why he commissioned Lot 192 - the antidote to the mental control plasmid. Fontaine said I better not tell anybody about the antidote, not even Tenenbaum. And Suchong is inclined to listen. ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Sg_FirstQuestTarget::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Sg_FirstQuestTarget::CreatorFriendlyName#0",
+"source": "Suchong",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Sg_FirstQuestTarget::FriendlyName#0",
+"source": "Mind Control Antidote",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Sg_ProtectionBond::Entry#0",
+"source": "Suchong: Clinical Trial Protector System Plasmid Lot 255 Dr. Suchong/Client Ryan Industries. Very frustrating day. I can't seem to get the damn Big Daddies to imprint on the little brats. The protection bond is just not forming...<p>    Gatherer: Papa Suchong!<p>    Suchong: Get away...maybe if I modify the genetic sequence to...<p>    Gatherer: Papa Suchong!<p>    Suchong: Shoo...sequence to allow for...<p>    Gatherer: Papa Suchong! Papa Suchong!<p>    Suchong: Get away, you filthy little shit! ...What? What are you doing? Get back...get back!!! Argh!<p>",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Sg_ProtectionBond::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Sg_ProtectionBond::CreatorFriendlyName#0",
+"source": "Suchong",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Sg_ProtectionBond::FriendlyName#0",
+"source": "Protection Bond",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_FindPlasmiQuik::Entry#0",
+"source": "Yes! The compound is taking hold. The effects of the mental suggestion are now gone, but there will certainly be side effects.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_FindPlasmiQuik::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_FindPlasmiQuik::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_FindPlasmiQuik::FriendlyName#0",
+"source": "Survey The Damage",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_FindSome::Entry#0",
+"source": "Now hold there for a moment...there is that drug again. Did we not see that at Fontaine's flat? We'll find some at Suchong's lab as well.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_FindSome::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_FindSome::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_FindSome::FriendlyName#0",
+"source": "Drug At Suchong's Flat",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_FirstQuest::Entry#0",
+"source": "We made your mind with many locks and keys. Fontaine has most of those keys, but not all. Suchong designed your mind, taught Fontaine to control you. You might find answers in Suchong's flat in Mercury Suites. ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_FirstQuest::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_FirstQuest::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_FirstQuest::FriendlyName#0",
+"source": "Go To Suchong's Flat",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_FirstQuestB::Entry#0",
+"source": "Once you are free of Fontaine's control, then you can have your revenge...and we can keep my Little Ones out of his filthy hands.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_FirstQuestB::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_FirstQuestB::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_FirstQuestB::FriendlyName#0",
+"source": "Out Of His Hands",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_IntroA::Entry#0",
+"source": "Welcome back, child. Welcome to the city where you were born.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_IntroA::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_IntroA::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_IntroA::FriendlyName#0",
+"source": "Welcome Back",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_IntroB::Entry#0",
+"source": "You are angry at Fontaine, yes? Now you know the truth. You are his tool. Brought back to Rapture to save him.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_IntroB::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_IntroB::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_IntroB::FriendlyName#0",
+"source": "Angry At Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_IntroCEvil::Entry#0",
+"source": "So many innocents, and their blood is on your hands. I too know this shame. How will we ever account for our sins? But we must now set all of this aside, there is work to be done.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_IntroCEvil::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_IntroCEvil::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_IntroCEvil::FriendlyName#0",
+"source": "Blood On Your Hands",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_IntroCGood::Entry#0",
+"source": "They say to save one life is to save the world entire. I made a place for the children here, but it is you who are their savior. Will you stop here, or will you deliver them from this terrible city at long last?",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_IntroCGood::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_IntroCGood::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_IntroCGood::FriendlyName#0",
+"source": "Saved The Children",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_IntroD::Entry#0",
+"source": "While you sleep, I undo some of Fontaine's mental conditioning. His control is no longer complete, but he can still pull some very unpleasant strings.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_IntroD::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_IntroD::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_IntroD::FriendlyName#0",
+"source": "Mind Control Weakened",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_IntroEEvil::Entry#0",
+"source": "You've committed many sins. But perhaps you can redeem yourself.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_IntroEEvil::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_IntroEEvil::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_IntroEEvil::FriendlyName#0",
+"source": "Redeem Yourself",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_IntroEGood::Entry#0",
+"source": "You have saved many of my Little Ones. I owe you a debt.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_IntroEGood::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_IntroEGood::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_IntroEGood::FriendlyName#0",
+"source": "I Owe You A Debt",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_MakeDo::Entry#0",
+"source": "It is too dangerous to re-engineer your plasmids in the state Fontaine has put you in. You'll just have to make do with what you have.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_MakeDo::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_MakeDo::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_MakeDo::FriendlyName#0",
+"source": "Making Do",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_MoreLot192a::Entry#0",
+"source": "Gut. Now go and pick up the trail in Mercury Suites. No doubt there we will find more of this Lot 192. ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_MoreLot192a::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_MoreLot192a::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_MoreLot192a::FriendlyName#0",
+"source": "Head To Mercury Suites",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_SecondQuest::Entry#0",
+"source": "I knew there was something to that. Always secrets with Suchong, always secrets. He must have this Lot 192 in his labs near Apollo Square. But, I once in secret stole a dose and brought it to my flat on the second floor. I never knew what it was for, but I figured if that bastard was doing something in the shadows, on this I keep my eye.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_SecondQuest::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_SecondQuest::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_SecondQuest::FriendlyName#0",
+"source": "Find Lot 192",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_SecondQuestB::Entry#0",
+"source": "Always secrets when with Suchong, always secrets. He must have this Lot 192 in his labs near Apollo Square. I once stole a dose and brought it to my flat on the second floor, but those apes would have taken it back to Fontaine's penthouse upstairs. I never knew what Lot 192 was for, but if Suchong was doing something in secret, on this I keep my eye. ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_SecondQuestB::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_SecondQuestB::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_SecondQuestB::FriendlyName#0",
+"source": "Suchong's Secrets",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_TakeTheFight::Entry#0",
+"source": "Good! Now you can use the gene bank again. It is time to, oh how do you say? To take the fight to that son of ze bitch.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_TakeTheFight::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_TakeTheFight::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_TakeTheFight::FriendlyName#0",
+"source": "Take Fight To Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_TenenbaumHome::Entry#0",
+"source": "Look at my home, torn apart by Fontaine and his pigs. Why? Who knows, but I am sure there is answer in Suchong's flat. You will not believe me, but there was a time when this was all so beautiful..",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_TenenbaumHome::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_TenenbaumHome::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_TenenbaumHome::FriendlyName#0",
+"source": "Home Torn Apart",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_ThirdQuest::Entry#0",
+"source": "Look at my home, torn apart by Fontaine and his pigs. No doubt he had the samples of Lot 192 taken to his penthouse. Entrance is in lobby, but the damn thing is always locked. You will not believe me, but there was a time when this place was all so beautiful..",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_ThirdQuest::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_ThirdQuest::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_ThirdQuest::FriendlyName#0",
+"source": "Samples In Penthouse",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_ThirdQuestDone::Entry#0",
+"source": "Now you are having freedom. Suchong's drugs should have no hold on you. Take the bathysphere to Point Prometheus. It is time for this matter to be settled.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_ThirdQuestDone::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_ThirdQuestDone::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_ThirdQuestDone::FriendlyName#0",
+"source": "Freed From Drugs",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_ThirdQuestHalf::Entry#0",
+"source": "Lot 192 has reorganized your entire plasmid structure. I should have known you would need a larger dosage. You'll have to locate another dosage to fully remove the effects.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_ThirdQuestHalf::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_ThirdQuestHalf::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_ThirdQuestHalf::FriendlyName#0",
+"source": "Need Another Dose",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_ThirdQuestHalfB::Entry#0",
+"source": "Gut. Now go and find Suchong's lab in Artemis Suites. In there no doubt there will be more of this Lot 192.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_ThirdQuestHalfB::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_ThirdQuestHalfB::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Tn_ThirdQuestHalfB::FriendlyName#0",
+"source": "To Suchong's Lab",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Zi_FontCode::Entry#0",
+"source": "Looks like things have gone busto between Fontaine and his little German beanpole. Why a guy like Fontaine would waste his time with that spooky Kraut when he could be gettin' the gravy from any dish he chooses is beyond the understanding of this paparazzi. Even reset the door code to 5744, maybe to be double-sure that beanpole don't sprout up in his yard again...",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Zi_FontCode::RelevantLevel#0",
+"source": "Olympus Heights -- Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Zi_FontCode::CreatorFriendlyName#0",
+"source": "Paparazzi",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Res_Zi_FontCode::FriendlyName#0",
+"source": "Fontaine's Breakup",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ResearchCameraAndFilm::FriendlyName#0",
+"source": "Camera",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ResearchCameraPickup::FriendlyName#0",
+"source": "Research Camera",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ResearchCameraPickupItem::FriendlyName#0",
+"source": "Camera",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ResiSewerGateButton::FriendlyName#0",
+"source": "Sewer Gate Control",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ResiSewerGateButton::UseVerbText#0",
+"source": "OPEN GATE",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::RubberHoseComponent::FriendlyName#0",
+"source": "Rubber Hose",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_BetterOrWorse::Entry#0",
+"source": "I really wound you up with that wife and child bit...Oh, me poor Moira...Ay, me wee baby Patrick. Maybe one day I'll get me a real family...they play well with the suckers.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_BetterOrWorse::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_BetterOrWorse::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_BetterOrWorse::FriendlyName#0",
+"source": "Moira and Patrick",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Final1a::Entry#0",
+"source": "I remember when me and the Kraut put you in that sub. You were no more than two. You were my ace in the hole, but you were also the closest thing I ever had to a son. And that's why this hurts. Betrayal, kid. Life ain't strictly business. ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Final1a::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Final1a::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Final1a::FriendlyName#0",
+"source": "Ain't Strictly Business",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Final2a::Entry#0",
+"source": "I had you built! I sent you top side! I called you back, showed you what you was, what you was capable of! Even that life you thought you had, that was something I dreamed up and had tattooed inside your head. Now, if you don't call that family, I don't know what is. And now-",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Final2a::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Final2a::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Final2a::FriendlyName#0",
+"source": "NEEDS FRIENDLY NAME!",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Flee0a::Entry#0",
+"source": "You're playing a bad hand, kid! You're just too spliced to smell it! Roll on back to Mother Goose now, or everything's gonna go busto!",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Flee0a::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Flee0a::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Flee0a::FriendlyName#0",
+"source": "Playing A Bad Hand",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_GauntletTaunt1a::Entry#0",
+"source": "All right, all right, you looking to slug it out? I'm game. But I've got all the Adam in the city, pal. And now, I'm jake to take her out for a spin... ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_GauntletTaunt1a::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_GauntletTaunt1a::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_GauntletTaunt1a::FriendlyName#0",
+"source": "Take Her Out For A Spin",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_GauntletTaunt2a::Entry#0",
+"source": "(exhilarated) Don't know what I was thinking...never spliced up once the whole time I was down here in this aquarium...figured it was bad to mix business with pleasure, but, whew!!! Forget all the nose candy and floor polish I've been wasting time with- This stuff is the mother's milk...",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_GauntletTaunt2a::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_GauntletTaunt2a::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_GauntletTaunt2a::FriendlyName#0",
+"source": "The Mother's Milk",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_GauntletTaunt3a::Entry#0",
+"source": "-Hah! That might be plenty for the working scrubs and the pencil-pushers, but I need more, more...I want to splice 'til there ain't nothing left to splice with!",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_GauntletTaunt3a::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_GauntletTaunt3a::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_GauntletTaunt3a::FriendlyName#0",
+"source": "Need More",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_HelmetsHere::Entry#0",
+"source": "I'd turn tail if I were you, kid. Ain't nothin' here for you but tears.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_HelmetsHere::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_HelmetsHere::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_HelmetsHere::FriendlyName#0",
+"source": "Nothing But Tears",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_LongRoad::Entry#0",
+"source": "That's it, kid. It's been a long road. You don't even remember most of it. Put you on a sub when you were just a sprout. ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_LongRoad::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_LongRoad::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_LongRoad::FriendlyName#0",
+"source": "A Long Road",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Taunt10a::Entry#0",
+"source": "You know, you should be THANKING me! I brought you here! I showed you who you are! Nobody never told you nothing but lies till I come along!",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Taunt10a::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Taunt10a::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Taunt10a::FriendlyName#0",
+"source": "You Should Thank Me",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Taunt1a::Entry#0",
+"source": "Shame things turned out this way, kid. You and me coulda run the table in this place. Now there's nothing left for you but a long cold nothing.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Taunt1a::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Taunt1a::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Taunt1a::FriendlyName#0",
+"source": "Coulda Run The Table",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Taunt2a::Entry#0",
+"source": "Look around you, kid. You think two-bit heroics count for a fig in this pit? You're staring down the puke stain of Ryan's busted dream. You think there's something worth saving down here? Then you deserve to gargle with the rest of these scrubs.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Taunt2a::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Taunt2a::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Taunt2a::FriendlyName#0",
+"source": "Ryan's Busted Dream",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Taunt3a::Entry#0",
+"source": "Has Mother Goose really got her hooks into you. You can knock Ryan all you want, but the old man was bingo on one point of fact: you won't even walk till somebody says 'go'!",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Taunt3a::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Taunt3a::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Taunt3a::FriendlyName#0",
+"source": "Hooks In You",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Taunt4a::Entry#0",
+"source": "You think turning yourself into one of those tin men is a two-way street? The Kraut's holding auditions for the Frankenstein parade and you're first in line!",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Taunt4a::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Taunt4a::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Taunt4a::FriendlyName#0",
+"source": "The Frankenstein Parade",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Taunt6a::Entry#0",
+"source": "I've got Rapture now! I've got the Adam now! You think that tin suit's even half enough to put the scare in me?",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Taunt6a::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Taunt6a::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Taunt6a::FriendlyName#0",
+"source": "Tin Suit",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Taunt7a::Entry#0",
+"source": "Where you gonna go? Your life? Your family? They're a fairy-tale, kid. No more real than something you read about in the Saturday Evening Post. Poor bastard...a motherless freak whipped up in a half-baked science experiment.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Taunt7a::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Taunt7a::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Taunt7a::FriendlyName#0",
+"source": "Poor Bastard",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Taunt8a::Entry#0",
+"source": "You pushed me too far, kid. When you're cold and stiff, I'm going over to Mother Goose's house, and I'm going to take it apart piece by piece, and brat by brat. Consider it your legacy.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Taunt8a::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Taunt8a::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Taunt8a::FriendlyName#0",
+"source": "Your Legacy",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Taunt9a::Entry#0",
+"source": "Look around you! There's nothing to save! Rapture's a mausoleum, a god damn cemetery funhouse. And you and the Kraut is just ghosts...just a matter time till you realize it.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Taunt9a::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Taunt9a::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ft_Taunt9a::FriendlyName#0",
+"source": "Rapture's A Mausoleum",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_GeneratorSwitch::FriendlyName#0",
+"source": "Temporary Generator Override",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ry_LittleGirls::Entry#0",
+"source": "I'll admit Fontaine showed some foresight when he built up the plasmid business, but the man really never understood sales. Hiding those little girls beneath a bushel. I've just seen the preliminary design work on the new plasmid machines, and they're exactly what I wanted. Mark my words- presented properly, those little sisters are marketing gold.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ry_LittleGirls::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ry_LittleGirls::CreatorFriendlyName#0",
+"source": "Andrew Ryan",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ry_LittleGirls::FriendlyName#0",
+"source": "Marketing Gold",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ry_Mistakes::Entry#0",
+"source": "Could I have made mistakes? One does not build cities if one is guided by doubt. But can one govern in absolute certainty? I know that my beliefs have elevated me, just as I know that the things I have rejected would have destroyed me. But the city...it is collapsing before my...have I become so convinced by my own beliefs that I have stopped seeing the truth? Perhaps. But Atlas is out there, and he aims to destroy me, and destroy my city. To question is to surrender. I will not question.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ry_Mistakes::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ry_Mistakes::CreatorFriendlyName#0",
+"source": "Andrew Ryan",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Ry_Mistakes::FriendlyName#0",
+"source": "Mistakes",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Sg_BootsMissingLog::Entry#0",
+"source": "Goddamnit! The Big Daddy boots need to be shipped here, not to damn library! What kind of idiots is Ryan hiring nowadays? This kind of bullshit never happen under Fontaine.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Sg_BootsMissingLog::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Sg_BootsMissingLog::CreatorFriendlyName#0",
+"source": "Suchong",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Sg_BootsMissingLog::FriendlyName#0",
+"source": "Missing Boots",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Sg_ExtraMunitions::Entry#0",
+"source": "Ryan sent over extra munitions. He must've suspected trouble. I've locked them up near the Protector Labs and set the code to 1921. I don't expect we'll ever be needing them though. Once Big Daddy is ready, nobody cross the Big Daddy.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Sg_ExtraMunitions::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Sg_ExtraMunitions::CreatorFriendlyName#0",
+"source": "Suchong",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Sg_ExtraMunitions::FriendlyName#0",
+"source": "Extra Munitions",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Sg_GoodForSuchong::Entry#0",
+"source": "Fontaine is dead. Hmmm. Bad for Fontaine. Good for Suchong. Play hard to get for a bit, then Mr. Ryan get hungry for me. Tenenbaum gone, Fontaine gone, Suchong only one who know all about Little Sisters. Like I said, this very good for Suchong.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Sg_GoodForSuchong::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Sg_GoodForSuchong::CreatorFriendlyName#0",
+"source": "Suchong",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Sg_GoodForSuchong::FriendlyName#0",
+"source": "Changing Employers",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Sg_OneUseSuits::Entry#0",
+"source": "Fontaine scary son of a bitch, but Ryan cheap son of a bitch. You can no reuse protector suit. Take a man, graft skin and organs straight into suit, otherwise suit not work. Ryan say Big Daddy too expensive. Ryan can go suck egg.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Sg_OneUseSuits::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Sg_OneUseSuits::CreatorFriendlyName#0",
+"source": "Suchong",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Sg_OneUseSuits::FriendlyName#0",
+"source": "Cheap Son Of A Bitch",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Sg_Opium::Entry#0",
+"source": "War a terrible thing. Japanese kill every man in my city, except for Suchong. Suchong have opium. Very good opium. This war, terrible thing, too, but not for Suchong. Everyone scared now. Everyone need Adam. More than Little Sisters can make. Good news is war makes lots of corpses. Suchong knows way to recycle Adam from corpse. But can't send Little Sister out to street unprotected. Suchong must think on this.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Sg_Opium::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Sg_Opium::CreatorFriendlyName#0",
+"source": "Suchong",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Sg_Opium::FriendlyName#0",
+"source": "Protecting Little Ones",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Sg_Stink::Entry#0",
+"source": "Big Daddy make a terrible stink, very smelly. Maybe something can be done, but Little Sisters seem to like odor. Now we have to find recruits...you become Big Daddy, it's a one way street. But Ryan says, don't worry, recruits will be no problem. That Ryan- he's a good guy.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Sg_Stink::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Sg_Stink::CreatorFriendlyName#0",
+"source": "Suchong",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Sg_Stink::FriendlyName#0",
+"source": "Protector Smell",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_AlmostReady::Entry#0",
+"source": "Good. I hear the squawk of the voice box, and I can only imagine how you must smell with those awful pheromones. Once you find those Frankenstein boots, you will be ready.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_AlmostReady::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_AlmostReady::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_AlmostReady::FriendlyName#0",
+"source": "Need To Find Boots",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_BecomeAProtector::Entry#0",
+"source": "You see the Suit Control System? Sehr Gut. Get it. That is step one of turning you into one of those disgusting Big Daddys. The only way to get through that door Fontaine went through is to have a Little One open it for you. And they'll only trust you if you look like, sound like, and even smell like one of those big stinking brutes...",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_BecomeAProtector::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_BecomeAProtector::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_BecomeAProtector::FriendlyName#0",
+"source": "Becoming A Big Daddy",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_BootsMissing::Entry#0",
+"source": "<concerned> The boots! I was sure the boots would be here! Schiesse!",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_BootsMissing::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_BootsMissing::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_BootsMissing::FriendlyName#0",
+"source": "Where Are The Boots?",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_Chase::Entry#0",
+"source": "<agitated> What is this you wait for? Go and get this idiot...",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_Chase::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_Chase::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_Chase::FriendlyName#0",
+"source": "Get Fontaine!",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_DrainFontaine::Entry#0",
+"source": "There, you must use the needle of the Little Sister to drain Fontaine of his Adam...it is the only way to defeat him. ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_DrainFontaine::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_DrainFontaine::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_DrainFontaine::FriendlyName#0",
+"source": "Draining Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_EnoughSamples::Entry#0",
+"source": "<pleased> Gut, gut. Now you must go to the Autopsy Room and inject yourself.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_EnoughSamples::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_EnoughSamples::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_EnoughSamples::FriendlyName#0",
+"source": "NEEDS FRIENDLY NAME!",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_EnteringGathererLabs::Entry#0",
+"source": "We bred Little Ones to imprint to certain smells, the pheromones. But this is not like putting on aftershave...you'll need three industrial applications of this stuff...and then the Little Ones will be drawn to you like a bee to honey... You will have to gather three pheromones here, so that you smell disgusting, just like a Big Daddy.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_EnteringGathererLabs::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_EnteringGathererLabs::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_EnteringGathererLabs::FriendlyName#0",
+"source": "Need Pheromones",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_EnteringPlasmidLabs::Entry#0",
+"source": "Here is where you be finding the voicebox to have sound like one of those Big Daddies. Repulsive creatures...",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_EnteringPlasmidLabs::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_EnteringPlasmidLabs::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_EnteringPlasmidLabs::FriendlyName#0",
+"source": "Voicebox In Plasmid Labs",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_EnteringProtectorLabs::Entry#0",
+"source": "After Ryan takes this place, here is where they build their filthy golems, their Frankensteins. <dark> Find the pieces of the suit. Guide the Little Ones.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_EnteringProtectorLabs::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_EnteringProtectorLabs::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_EnteringProtectorLabs::FriendlyName#0",
+"source": "Protector Labs",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_ExplainNoScavengingSui::Entry#0",
+"source": "<sharp> No. Always trying the simple way, but it is not so simple is it? The Big Daddy, the suit, is, ah, it is- it's 'fused'. Once you become Big Daddy, you are always Big Daddy.. So.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_ExplainNoScavengingSui::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_ExplainNoScavengingSui::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_ExplainNoScavengingSui::FriendlyName#0",
+"source": "NEEDS FRIENDLY NAME!",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_FirstPheromoneSplash::Entry#0",
+"source": "I can only be glad I am nowhere near you and that awful stink...why the Little Ones are drawn to the smell of those pheromones is beyond anything I can understand.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_FirstPheromoneSplash::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_FirstPheromoneSplash::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_FirstPheromoneSplash::FriendlyName#0",
+"source": "Awful Stink",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GathererFlavorText::Entry#0",
+"source": "Better for the girls to be with you, better with you than alone, alone in the crawling darkness.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GathererFlavorText::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GathererFlavorText::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GathererFlavorText::FriendlyName#0",
+"source": "Better To Be With You",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GathererFlavorText2a::Entry#0",
+"source": "Und bitte. It would mean very much to me if you will be gentle with the girls. Mein kleines maedchen.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GathererFlavorText2a::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GathererFlavorText2a::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GathererFlavorText2a::FriendlyName#0",
+"source": "Mein Kleines Maedchen",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntDoor::Entry#0",
+"source": "Only the Little Ones can open these doors. You must protect them. ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntDoor::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntDoor::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntDoor::FriendlyName#0",
+"source": "Opening The Doors",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+}
+]

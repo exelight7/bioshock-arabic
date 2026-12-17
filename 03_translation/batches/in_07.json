@@ -1,0 +1,2879 @@
+[
+{
+"key": "Manual.int::FlameChemical::TopicType#0",
+"source": "Ammo",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::FlameChemical::FriendlyName#0",
+"source": "Napalm",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::FlameChemical::Entry#0",
+"source": "Napalm is the base ammunition for the chemical thrower.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::FlameChemical::Entry#1",
+"source": "\\nNapalm is particularly effective against targets vulnerable to fire, and will set things on fire if continuously applied.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::FragGrenade::TopicType#0",
+"source": "Ammo",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::FragGrenade::FriendlyName#0",
+"source": "Frag Grenade",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::FragGrenade::Entry#0",
+"source": "Frag Grenades are the base ammunition for the grenade launcher.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::FragGrenade::Entry#1",
+"source": "\\nThese basic frag grenades are massively damaging, and have a significant blast radius.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::FreezeChemical::TopicType#0",
+"source": "Ammo",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::FreezeChemical::FriendlyName#0",
+"source": "Liquid Nitrogen",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::FreezeChemical::Entry#0",
+"source": "Liquid Nitrogen is the advanced ammunition for the chemical thrower.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::FreezeChemical::Entry#1",
+"source": "\\nLiquid Nitrogen is particularly effective against targets vulnerable to cold, and will freeze creatures if continuously applied.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Gatherer::TopicType#0",
+"source": "Enemies",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Gatherer::FriendlyName#0",
+"source": "Little Sister",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Gatherer::Entry#0",
+"source": "The Little Sisters move through Rapture and collect ADAM from corpses.  After collecting ADAM, they return to their vents.  ",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Gatherer::Entry#1",
+"source": "\\nThe ADAM from Little Sisters is necessary for improving your character, so you'll have to either rescue or harvest them to improve. Unfortunately, this cannot be done without first disposing of their Big Daddy...",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Gin::TopicType#0",
+"source": "Snacks and Medicinals",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Gin::FriendlyName#0",
+"source": "Gin",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Gin::Entry#0",
+"source": "A bottle of gin will restore a small amount of Health, but drain a small amount of EVE.  Like all food and drink, it is consumed immediately when picked up.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::GrenadeLauncher::TopicType#0",
+"source": "Weapons",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::GrenadeLauncher::FriendlyName#0",
+"source": "Grenade Launcher",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::GrenadeLauncher::Entry#0",
+"source": "Press <img src=Button_RT> to fire.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::GrenadeLauncher::Entry#1",
+"source": "\\nLaunches a variety of grenades.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::GrenadeLauncher::Entry#2",
+"source": "\\nBase ammo: Fragmentation Grenade -- Large amount of piercing damage in a radius.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::GrenadeLauncher::Entry#3",
+"source": "\\nAdvanced ammo: Proximity Mine -- A proximity mine that does a large amount of piercing damage in a radius when triggered.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::GrenadeLauncher::Entry#4",
+"source": "\\nInventable ammo: Heat-seeking Rocket-propelled Grenade -- A guided rocket that does a large amount of heat damage in a radius.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::GrenadeLauncher::EntryPC#0",
+"source": "Press <Mapping=Fire> to fire.",
+"file": "Manual.int",
+"name": "EntryPC",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::GrenadeLauncher::EntryPC#1",
+"source": "\\nLaunches a variety of grenades.",
+"file": "Manual.int",
+"name": "EntryPC",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::GrenadeLauncher::EntryPC#2",
+"source": "\\nBase ammo: Fragmentation Grenade -- Large amount of piercing damage in a radius.",
+"file": "Manual.int",
+"name": "EntryPC",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::GrenadeLauncher::EntryPC#3",
+"source": "\\nAdvanced ammo: Proximity Mine -- A proximity mine that does a large amount of piercing damage in a radius when triggered.",
+"file": "Manual.int",
+"name": "EntryPC",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::GrenadeLauncher::EntryPC#4",
+"source": "\\nInventable ammo: Heat-seeking Rocket-propelled Grenade -- A guided rocket that does a large amount of heat damage in a radius.",
+"file": "Manual.int",
+"name": "EntryPC",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Grenadier::TopicType#0",
+"source": "Enemies",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Grenadier::FriendlyName#0",
+"source": "Nitro Splicer",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Grenadier::Entry#0",
+"source": "Nitro Splicers are so-named because of the grenades they use in combat.  Some use conventional frag grenades, while others use incendiary grenades.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Grenadier::Entry#1",
+"source": "\\n",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Grenadier::Entry#2",
+"source": " is a term for the inhabitants of Rapture who lost their humanity from using too many Plasmids.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::GrowthStation::TopicType#0",
+"source": "World of Rapture",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::GrowthStation::FriendlyName#0",
+"source": "Gatherer's Garden",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::GrowthStation::Entry#0",
+"source": "A Gatherer's Garden is where you spend your ADAM to improve your character.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::GrowthStation::Entry#1",
+"source": "\\nEach Gatherer's Garden offers upgrades to your maximum Health and EVE, as well as additional slots in which you can install Plasmids and Gene Tonics.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::GrowthStation::Entry#2",
+"source": "\\nMost Gatherer's Gardens also offer specific Plasmids and Tonics.  Some of these are new, and others are upgrades of existing powers. ",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::GrowthStation::Entry#3",
+"source": "\\nAt any specific Gatherer's Garden, each item for sale may only be purchased once.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::HackingSecurity::TopicType#0",
+"source": "Security System",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::HackingSecurity::FriendlyName#0",
+"source": "Hacking Security",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::HackingSecurity::Entry#0",
+"source": "\\nHacking a Security Camera or a Turret makes it react to other creatures as intruders.  It will no longer care about you.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::HackingSecurity::Entry#1",
+"source": "\\nHacking a Security Bot makes it an ally, which will then follow you around and attack your enemies.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Health::TopicType#0",
+"source": "World of Rapture",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Health::FriendlyName#0",
+"source": "Health Stations",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Health::Entry#0",
+"source": "Health stations cost a significant amount of money but completely refill your health bar when used.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Health::Entry#1",
+"source": "\\nSuccessfully hacking a health station lowers the price of healing, and will cause that particular station to deal damage to Splicers who try to use it.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Health::Entry#2",
+"source": "\\nDestroying a Health Station may cause some First Aid Kits to spill out, but the station itself will become unusable.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::HighExplosiveBuckshot::TopicType#0",
+"source": "Ammo",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::HighExplosiveBuckshot::FriendlyName#0",
+"source": "Exploding Buck",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::HighExplosiveBuckshot::Entry#0",
+"source": "Exploding Buck is the Inventable ammunition for the shotgun.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::HighExplosiveBuckshot::Entry#1",
+"source": "\\nThis powerful buckshot explodes on contact with a target, dealing extra damage to all targets and sometimes setting them on fire.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::IonicBuckshot::TopicType#0",
+"source": "Ammo",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::IonicBuckshot::FriendlyName#0",
+"source": "Electric Buck",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::IonicBuckshot::Entry#0",
+"source": "Electric Buck is the advanced ammunition for the shotgun.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::IonicBuckshot::Entry#1",
+"source": "\\nElectric buckshot is particularly effective against targets vulnerable to electricity.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::IonicChemical::TopicType#0",
+"source": "Ammo",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::IonicChemical::FriendlyName#0",
+"source": "Electric Gel",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::IonicChemical::Entry#0",
+"source": "Electric Gel is the inventable ammunition for the chemical thrower.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::IonicChemical::Entry#1",
+"source": "\\nElectric Gel deals electric damage to targets, and may send them into shocked convulsions.  It is also good for temporarily disabling machines.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Log::TopicType#0",
+"source": "World of Rapture",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Log::FriendlyName#0",
+"source": "Diaries",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Log::Entry#0",
+"source": "Diaries are messages recorded by the people of Rapture, either as notes for themselves or as messages for other residents.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Log::Entry#1",
+"source": "\\nHold <img src=Button_A> to play the last diary you picked up.  You can access a full list of diary messages from the HELP menu, from which you can play back diaries that you've previously acquired.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Log::EntryPC#0",
+"source": "Diaries are messages recorded by the people of Rapture, either as notes for themselves or as messages for other residents.",
+"file": "Manual.int",
+"name": "EntryPC",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Log::EntryPC#1",
+"source": "\\nPress <Mapping=PlayOldestUnreadLog> to play the last diary you picked up.  You can access a full list of diary messages from the MESSAGES tab, from which you can play back diaries that you've previously acquired.",
+"file": "Manual.int",
+"name": "EntryPC",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::MachineGun::TopicType#0",
+"source": "Weapons",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::MachineGun::FriendlyName#0",
+"source": "Machine Gun",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::MachineGun::Entry#0",
+"source": "Press and hold <img src=Button_RT> to fire.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::MachineGun::Entry#1",
+"source": "\\nFires a rapid spray of bullets. Very effective against groups or at close range.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::MachineGun::Entry#2",
+"source": "\\nBase ammo: Machine Gun Rounds -- Small amount of piercing damage.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::MachineGun::Entry#3",
+"source": "\\nAdvanced ammo: Antipersonnel Auto Rounds -- Small amount of antipersonnel damage.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::MachineGun::Entry#4",
+"source": "\\nInventable ammo: Armor-piercing Auto Rounds -- Small amount of armor-piercing damage.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::MachineGun::EntryPC#0",
+"source": "Press <Mapping=Fire> to fire.",
+"file": "Manual.int",
+"name": "EntryPC",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::MachineGun::EntryPC#1",
+"source": "\\nFires a rapid spray of bullets. Very effective against groups or at close range.",
+"file": "Manual.int",
+"name": "EntryPC",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::MachineGun::EntryPC#2",
+"source": "\\nBase ammo: Machine Gun Rounds -- Small amount of piercing damage.",
+"file": "Manual.int",
+"name": "EntryPC",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::MachineGun::EntryPC#3",
+"source": "\\nAdvanced ammo: Antipersonnel Auto Rounds -- Small amount of antipersonnel damage.",
+"file": "Manual.int",
+"name": "EntryPC",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::MachineGun::EntryPC#4",
+"source": "\\nInventable ammo: Armor-piercing Auto Rounds -- Small amount of armor-piercing damage.",
+"file": "Manual.int",
+"name": "EntryPC",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::MachineGunArmorPiercingBullet::TopicType#0",
+"source": "Ammo",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::MachineGunArmorPiercingBullet::FriendlyName#0",
+"source": "Armor-piercing Auto Rounds",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::MachineGunArmorPiercingBullet::Entry#0",
+"source": ".45 caliber armor-piercing rounds are the Inventable ammunition for the machine gun.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::MachineGunArmorPiercingBullet::Entry#1",
+"source": "\\nThese bullets are particularly effective against metal or armored targets, like turrets, security bots and Big Daddies.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::MachineGunBullet::TopicType#0",
+"source": "Ammo",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::MachineGunBullet::FriendlyName#0",
+"source": "Machine Gun Rounds",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::MachineGunBullet::Entry#0",
+"source": ".45 caliber rounds are the base ammunition for the machine gun.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::MachineGunBullet::Entry#1",
+"source": "\\nThese bullets will do the job you want, if the job is spraying death at your enemies.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::MachineGunFrozenBullet::TopicType#0",
+"source": "Ammo",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::MachineGunFrozenBullet::FriendlyName#0",
+"source": "Antipersonnel Auto Rounds",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::MachineGunFrozenBullet::Entry#0",
+"source": ".45 caliber antipersonnel rounds are the advanced ammunition for the machine gun.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::MachineGunFrozenBullet::Entry#1",
+"source": "\\nThese bullets are specially designed to neutralize non-armored targets -- like Splicers.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Machines::TopicType#0",
+"source": "World of Rapture",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Machines::FriendlyName#0",
+"source": "Machines",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Machines::Entry#0",
+"source": "Machines in BioShock do various things.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::MedHypo::TopicType#0",
+"source": "World of Rapture",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::MedHypo::FriendlyName#0",
+"source": "First Aid Kit",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::MedHypo::Entry#0",
+"source": "A First Aid Kit instantly restores some of your health when used, filling up some or all of your red health bar depending on how badly you've been hurt.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::MedHypo::Entry#1",
+"source": "\\nThe number of First Aid Kits you have remaining is displayed along with the red bar at the top of the screen.  Press <img src=Button_B> to use a First Aid Kit at any time.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::MedHypo::EntryPC#0",
+"source": "A First Aid Kit instantly restores some of your health when used, filling up some or all of your red health bar depending on how badly you've been hurt.",
+"file": "Manual.int",
+"name": "EntryPC",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::MedHypo::EntryPC#1",
+"source": "\\nThe number of First Aid Kits you have remaining is displayed along with the red bar at the top of the screen.\\nPress <Mapping=MedHypo> to use a First Aid Kit at any time.",
+"file": "Manual.int",
+"name": "EntryPC",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::MeleeThug::TopicType#0",
+"source": "Enemies",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::MeleeThug::FriendlyName#0",
+"source": "Thuggish Splicer",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::MeleeThug::Entry#0",
+"source": "Thuggish Splicers rely on brute force, bashing their enemies with heavy metal pipes.  Keep them at a distance!",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::MeleeThug::Entry#1",
+"source": "\\n",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::MeleeThug::Entry#2",
+"source": " is a term for the inhabitants of Rapture who lost their humanity from using too many Plasmids.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Money::TopicType#0",
+"source": "World of Rapture",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Money::FriendlyName#0",
+"source": "Money",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Money::Entry#0",
+"source": "Money is used primarily to purchase items at Vending Machines, but it can also be used to automatically succeed at hacking, get health from Health Stations, and turn off Security Alarms at Security Shutdown Panels.  There may be other uses for money as well.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::PhysicalPlasmidOverview::TopicType#0",
+"source": "World of Rapture",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::PhysicalPlasmidOverview::FriendlyName#0",
+"source": "Physical Gene Tonics",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::PhysicalPlasmidOverview::Entry#0",
+"source": "Physical Tonics alter your genes to improve your physical abilities.  Like all Gene Tonics, Physical Tonics are PASSIVE, meaning they have their effect automatically when installed.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::PhysicalPlasmidOverview::Entry#1",
+"source": "\\nYou can increase the number of Physical Tonics available to you at once, by buying Physical Tonic Slots at a Gatherer's Garden using ADAM from LITTLE SISTERS.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::PhysicalPlasmidOverview::Entry#2",
+"source": "\\nIf you install multiple versions of a Physical Tonic, their effects will be cumulative.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Pistol::TopicType#0",
+"source": "Weapons",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Pistol::FriendlyName#0",
+"source": "Pistol",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Pistol::Entry#0",
+"source": "Press <img src=Button_RT> to fire.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Pistol::Entry#1",
+"source": "\\nBase ammo: .38 caliber rounds -- Moderate amount of piercing damage.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Pistol::Entry#2",
+"source": "\\nAdvanced ammo: .38 caliber armor-piercing rounds -- Moderate amount of armor-piercing damage.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Pistol::Entry#3",
+"source": "\\nInventable ammo: .38 caliber antipersonnel rounds -- Moderate amount of antipersonnel damage.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Pistol::EntryPC#0",
+"source": "Press <Mapping=Fire> to fire.",
+"file": "Manual.int",
+"name": "EntryPC",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Pistol::EntryPC#1",
+"source": "\\nBase ammo: .38 caliber rounds -- Moderate amount of piercing damage.",
+"file": "Manual.int",
+"name": "EntryPC",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Pistol::EntryPC#2",
+"source": "\\nAdvanced ammo: .38 caliber armor-piercing rounds -- Moderate amount of armor-piercing damage.",
+"file": "Manual.int",
+"name": "EntryPC",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Pistol::EntryPC#3",
+"source": "\\nInventable ammo: .38 caliber antipersonnel rounds -- Moderate amount of antipersonnel damage.",
+"file": "Manual.int",
+"name": "EntryPC",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::PlasmidEquip::TopicType#0",
+"source": "World of Rapture",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::PlasmidEquip::FriendlyName#0",
+"source": "Gene Bank",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::PlasmidEquip::Entry#0",
+"source": "A Gene Bank is used for swapping out PLASMIDS and GENE TONICS and replacing them with others.  Any PLASMID or GENE TONIC you've collected thus far will be available for swapping.  You can also use the Gene Bank simply to review your collection of PLASMIDS and GENE TONICS.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::PlasmidEquip::Entry#1",
+"source": "\\nThere are four different tracks: Plasmids, Physical Tonics, Engineering Tonics, and Combat Tonics.  To review your Plasmids and Tonics or to swap one in or out, first select the track you're interested in.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::PlasmidEquip::Entry#2",
+"source": "\\nNext, select the Plasmid or Tonic that you'd like to swap out.  Finally, review your list of collected Plasmids or Tonics for that track, and select the one you'd like to swap in.  You can always reinstall the one you just removed, if you still like that one best.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::PlasmidPack1::TopicType#0",
+"source": "Gene Tonics Unlocked!",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::PlasmidPack1::FriendlyName#0",
+"source": "(Downloaded Content)",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::PlasmidPack1::Entry#0",
+"source": "\\nNEW FROM RYAN INDUSTRIES! ",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::PlasmidPack1::Entry#1",
+"source": "\\nHaving concluded clinical trials on four new Genetic Improvements, Ryan Industries is proud to announce the general release of their newest products: ",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::PlasmidPack1::Entry#2",
+"source": "\\nMachine Buster",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::PlasmidPack1::Entry#3",
+"source": "Vending Expert",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::PlasmidPack1::Entry#4",
+"source": "Sonic Boom",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::PlasmidPack1::Entry#5",
+"source": "EVE Saver",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::PlasmidPack1::Entry#6",
+"source": "\\nLook for them at a Gatherer's Garden near you!",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Powerbar::TopicType#0",
+"source": "Snacks and Medicinals",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Powerbar::FriendlyName#0",
+"source": "Pep Bar",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Powerbar::Entry#0",
+"source": "A tasty Pep Bar will replenish small amounts of Health and EVE.  Like all food and drink, it is consumed immediately when picked up.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Present::TopicType#0",
+"source": "World of Rapture",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Present::FriendlyName#0",
+"source": "Reward from Tenenbaum",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Present::Entry#0",
+"source": "These pink teddy bears contain gifts for saving Little Sisters, placed on Tenenbaum's behalf.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Protector::TopicType#0",
+"source": "Enemies",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Protector::FriendlyName#0",
+"source": "Big Daddy",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Protector::Entry#0",
+"source": "Big Daddies are the powerful bodyguards of the Little Sisters.  When the Little Sisters are threatened, the Big Daddy will defend her with all of his formidable strength.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Protector::Entry#1",
+"source": "\\nThere are two kinds of Big Daddies: the Bouncer, who has a powerful punch, and the Rosie, who fires hot chunks of metal from a rivet gun.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::ProximityGrenade::TopicType#0",
+"source": "Ammo",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::ProximityGrenade::FriendlyName#0",
+"source": "Proximity Mine",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::ProximityGrenade::Entry#0",
+"source": "Proximity Mines are the advanced ammunition for the grenade launcher.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::ProximityGrenade::Entry#1",
+"source": "\\nThese are effectively used as land-mines, staying primed and ready until an unwitting victim walks too close.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::RPG::TopicType#0",
+"source": "Ammo",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::RPG::FriendlyName#0",
+"source": "Heat-seeking RPG",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::RPG::Entry#0",
+"source": "Heat-seeking RPGs are the Inventable ammunition for the grenade launcher.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::RPG::Entry#1",
+"source": "\\nThese homing missiles are the perfect solution for moving targets, delivering a devastating payload even around corners!",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Radio::TopicType#0",
+"source": "World of Rapture",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Radio::FriendlyName#0",
+"source": "Radio",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Radio::Entry#0",
+"source": "The Radio is the means by which your friend Atlas communicates with you inside Rapture.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::RangedAggressor::TopicType#0",
+"source": "Enemies",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::RangedAggressor::FriendlyName#0",
+"source": "Leadhead Splicer",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::RangedAggressor::Entry#0",
+"source": "Leadhead Splicers use pistols or tommy guns as their weapons of choice.  You'll recognize them by the flying lead.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::RangedAggressor::Entry#1",
+"source": "\\n",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::RangedAggressor::Entry#2",
+"source": " is a term for the inhabitants of Rapture who lost their humanity from using too many Plasmids.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Research::TopicType#0",
+"source": "Notes",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Research::FriendlyName#0",
+"source": "Research",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Research::Entry#0",
+"source": "You can research enemies and gain a variety of bonuses by using the Research Camera.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Research::Entry#1",
+"source": "The Camera is equipped and used like a weapon, and takes Film as ",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Research::Entry#2",
+"source": ".",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Research::Entry#3",
+"source": "Better quality pictures advance your research more -- keep your subject well-centered and at a pleasing distance.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Research::Entry#4",
+"source": "Quality is also increased for action shots and pictures with multiple subjects.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Research::Entry#5",
+"source": "Pictures are worth less if the subject is dead, or you're taking multiple photos of the same creature.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Research::Entry#6",
+"source": "Each type of enemy has a unique set of bonuses. Research as many as you can!",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::ResearchCamera::TopicType#0",
+"source": "Weapons",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::ResearchCamera::FriendlyName#0",
+"source": "Research Camera",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::ResearchCamera::Entry#0",
+"source": "Press <img src=Button_RT> to take pictures.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::ResearchCamera::Entry#1",
+"source": "\\nUsed to take pictures of the various creatures of Rapture.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::ResearchCamera::Entry#2",
+"source": "\\nTaking enough pictures will give you various bonuses against the type of creature you're photographing.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::ResearchCamera::Entry#3",
+"source": "\\nThe Research Camera requires film, in the same way that weapons require ammunition.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::ResearchCamera::EntryPC#0",
+"source": "Press <Mapping=Fire> to take pictures.",
+"file": "Manual.int",
+"name": "EntryPC",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::ResearchCamera::EntryPC#1",
+"source": "\\nUsed to take pictures of the various creatures of Rapture.",
+"file": "Manual.int",
+"name": "EntryPC",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::ResearchCamera::EntryPC#2",
+"source": "\\nTaking enough pictures will give you various bonuses against the type of creature you're photographing.",
+"file": "Manual.int",
+"name": "EntryPC",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::ResearchCamera::EntryPC#3",
+"source": "\\nThe Research Camera requires film, in the same way that weapons require ammunition.",
+"file": "Manual.int",
+"name": "EntryPC",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Resurrection::TopicType#0",
+"source": "World of Rapture",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Resurrection::FriendlyName#0",
+"source": "Vita-Chamber",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Resurrection::Entry#0",
+"source": "If you are killed by the hostile denizens of Rapture, you will be revived live and whole at the last Vita-Chamber you passed.  Some of your health will be restored, and you will always have at least a small amount of EVE.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Resurrection::Entry#1",
+"source": "\\nVita-Chambers work automatically -- there is no need to use or activate them.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::SearingBolt::TopicType#0",
+"source": "Ammo",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::SearingBolt::FriendlyName#0",
+"source": "Incendiary Bolt",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::SearingBolt::Entry#0",
+"source": "Incendiary Bolts are the advanced ammunition for the crossbow.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::SearingBolt::Entry#1",
+"source": "\\nThese bolts are particularly effective against targets vulnerable to fire.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Security::TopicType#0",
+"source": "World of Rapture",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Security::FriendlyName#0",
+"source": "Bot Shutdown Panel",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Security::Entry#0",
+"source": "Bot Shutdown Panels are used to cancel active Security Alarms and shut down any Security Bots that have been summoned by the alarm.  Using a Bot Shutdown Panel costs 20 dollars.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::SecurityBot::TopicType#0",
+"source": "Security System",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::SecurityBot::FriendlyName#0",
+"source": "Security Bots",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::SecurityBot::Entry#0",
+"source": "Security Bots are the muscle of the security system.  When an alarm sounds they will go to the location where the camera last saw you.  You can hide from them, but cameras will tell them where you are if you are seen again during an active alarm.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::SecurityBot::Entry#1",
+"source": "\\nIf you cancel an alarm early with a Security Shutdown Panel, the bot is instantly shut down and goes into a dormant state.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::SecurityBot::Entry#2",
+"source": "\\nWhen dormant, bots can be hacked.  If you successfully hack a dormant Security Bot, it will reactivate and follow you around, helping fight your enemies.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::SecurityBot::Entry#3",
+"source": "\\nHacked Security Bots will not attack your enemies unprovoked, but will join in attacking any target you yourself have attacked.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::SecurityCamera::TopicType#0",
+"source": "Security System",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::SecurityCamera::FriendlyName#0",
+"source": "Security Camera",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::SecurityCamera::Entry#0",
+"source": "Security Cameras are the eyes of the security system.  If you are spotted by a Security Camera and stay in its field of vision for a few seconds, it will sound an alarm and summon Security Bots to attack.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::SecurityCamera::Entry#1",
+"source": "\\nIf you successfully hack a Security Camera, it will ignore you and start looking for enemies.  If an enemy stays in its field of vision for long enough, the alarm will sound and Security Bots will come to attack it!",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::SecurityOverview::TopicType#0",
+"source": "Security System",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::SecurityOverview::FriendlyName#0",
+"source": "Security System Overview",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::SecurityOverview::Entry#0",
+"source": "When a Security Camera emits a bright cone of white light, it has caught a glimpse of you and is trying to focus on you. If you stay in its field of view for a few seconds it will see you clearly and sound an alarm.  If you duck out of sight before the light turns red, the camera will soon return to its unalerted state.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::SecurityOverview::Entry#1",
+"source": "\\nWhile the alarm is on, Security Bots will seek you out and try to kill you.  Alarms typically last for a while, but can be manually turned off at a Security Shutdown Panel.  If you shut off the system at a Shutdown Panel the bots go dormant and can then be hacked.  When the alarm ends, any active Security Bots fly away.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::SecurityOverview::Entry#2",
+"source": "\\nCameras can be destroyed with your weapons. Armor-Piercing or Electrical attacks are most effective.  The Security Bullseye Plasmid can turn Security Cameras to your advantage, so you may want to think twice about destroying them!",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::SecurityOverview::Entry#3",
+"source": "\\nSecurity systems are localized within relatively small regions.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Shotgun::TopicType#0",
+"source": "Weapons",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Shotgun::FriendlyName#0",
+"source": "Shotgun",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Shotgun::Entry#0",
+"source": "Press <img src=Button_RT> to fire.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Shotgun::Entry#1",
+"source": "\\nFires a wide burst of pellets, most effective at short range.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Shotgun::Entry#2",
+"source": "\\nBase ammo: 00 Buck -- Moderate amount of piercing damage.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Shotgun::Entry#3",
+"source": "\\nAdvanced ammo: Electric Buck -- Moderate amount of electrical damage.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Shotgun::Entry#4",
+"source": "\\nInventable ammo: Exploding Buck -- Large amount of combined piercing and heat damage.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Shotgun::EntryPC#0",
+"source": "Press <Mapping=Fire> to fire.",
+"file": "Manual.int",
+"name": "EntryPC",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Shotgun::EntryPC#1",
+"source": "\\nFires a wide burst of pellets, most effective at short range.",
+"file": "Manual.int",
+"name": "EntryPC",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Shotgun::EntryPC#2",
+"source": "\\nBase ammo: 00 Buck -- Moderate amount of piercing damage.",
+"file": "Manual.int",
+"name": "EntryPC",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Shotgun::EntryPC#3",
+"source": "\\nAdvanced ammo: Electric Buck -- Moderate amount of electrical damage.",
+"file": "Manual.int",
+"name": "EntryPC",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Shotgun::EntryPC#4",
+"source": "\\nInventable ammo: Exploding Buck -- Large amount of combined piercing and heat damage.",
+"file": "Manual.int",
+"name": "EntryPC",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::StandardBolt::TopicType#0",
+"source": "Ammo",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::StandardBolt::FriendlyName#0",
+"source": "Steel-Tip Bolt",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::StandardBolt::Entry#0",
+"source": "Steel-Tip Bolts are the base ammunition for the crossbow.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::StandardBolt::Entry#1",
+"source": "\\nThese bolts fly true even at long ranges.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::StandardBuckshot::TopicType#0",
+"source": "Ammo",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::StandardBuckshot::FriendlyName#0",
+"source": "00 Buck",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::StandardBuckshot::Entry#0",
+"source": "00 Buck is the base ammunition for the shotgun.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::StandardBuckshot::Entry#1",
+"source": "\\nThis basic buckshot for the shotgun provides a devastating blast at short range.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::StandardBullet::TopicType#0",
+"source": "Ammo",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::StandardBullet::FriendlyName#0",
+"source": "Pistol Rounds",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::StandardBullet::Entry#0",
+"source": ".38 caliber rounds are the base ammunition for the pistol.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::StandardBullet::Entry#1",
+"source": "\\nThese bullets are a reliable way to deal moderate damage to almost anything.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::TrapBolt::TopicType#0",
+"source": "Ammo",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::TrapBolt::FriendlyName#0",
+"source": "Trap Bolt",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::TrapBolt::Entry#0",
+"source": "Trap Bolts are the Inventable ammunition for the crossbow.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::TrapBolt::Entry#1",
+"source": "\\nThese ingenious bolts shoot out an electrified tripwire when fired into a wall.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Turret::TopicType#0",
+"source": "Security System",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Turret::FriendlyName#0",
+"source": "Turrets",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Turret::Entry#0",
+"source": "Security turrets are gun emplacements that protect areas of Rapture.  They will attack you on sight regardless of whether a security alarm is sounding.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Turret::Entry#1",
+"source": "\\nTurrets can be hacked when they are unaware of you, or when Shocked or Frozen.  When you successfully hack a turret, it will thereafter ignore you and attack your enemies instead.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Twinkie::TopicType#0",
+"source": "Snacks and Medicinals",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Twinkie::FriendlyName#0",
+"source": "Creme-filled Cake",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Twinkie::Entry#0",
+"source": "This delicious creme-filled cake will give you a small amount of Health.  Like all food and drink, it is consumed immediately when picked up.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::UsingAbilities::TopicType#0",
+"source": "Notes",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::UsingAbilities::FriendlyName#0",
+"source": "Using Your Active Plasmid.",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::UsingAbilities::Entry#0",
+"source": "While in Plasmid Mode, press <img src=Button_LT> to use your current ability.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::UsingAbilities::EntryPC#0",
+"source": "While in Plasmid Mode, press <Mapping=Fire> to use your current ability.",
+"file": "Manual.int",
+"name": "EntryPC",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Vending::TopicType#0",
+"source": "World of Rapture",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Vending::FriendlyName#0",
+"source": "Vending Machines",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Vending::Entry#0",
+"source": "A Vending Machine offers a variety of items for sale, often including ammunition, first aid kits and EVE hypos.  Each machine will offer a different selection of items.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Vending::Entry#1",
+"source": "\\nMost Vending Machines have items at the bottom that will only become available if you successfully hack the machine.  A successful hack will also reduce the prices of all available goods.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Vodka::TopicType#0",
+"source": "Snacks and Medicinals",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Vodka::FriendlyName#0",
+"source": "Vodka",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Vodka::Entry#0",
+"source": "A bottle of vodka will restore a small amount of Health, but drain a small amount of EVE.  Like all food and drink, it is consumed immediately when picked up.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::WeaponUpgrade::TopicType#0",
+"source": "World of Rapture",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::WeaponUpgrade::FriendlyName#0",
+"source": "Weapon Upgrade Machines",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::WeaponUpgrade::Entry#0",
+"source": "The Power to the People machines allow you to upgrade your weapons.  Each such machine can only be used ONE time, to acquire ONE of the listed upgrades.  There are two upgrades for each weapon.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::WeaponsPlasmidOverview::TopicType#0",
+"source": "World of Rapture",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::WeaponsPlasmidOverview::FriendlyName#0",
+"source": "Combat Gene Tonics",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::WeaponsPlasmidOverview::Entry#0",
+"source": "Combat Tonics alter your genes to improve your abilities in combat.  Like all Gene Tonics, Combat Tonics are PASSIVE, meaning they have their effect automatically when installed.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::WeaponsPlasmidOverview::Entry#1",
+"source": "\\nYou can increase the number of Combat Tonics available to you at once, by buying Combat Tonic Slots at a Gatherer's Garden using ADAM from LITTLE SISTERS.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::WeaponsPlasmidOverview::Entry#2",
+"source": "\\nIf you install multiple versions of a Combat Tonic, their effects will be cumulative.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Whiskey::TopicType#0",
+"source": "Snacks and Medicinals",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Whiskey::FriendlyName#0",
+"source": "Whiskey",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Whiskey::Entry#0",
+"source": "A bottle of Old Tom Whiskey will restore a small amount of Health, but drain a small amount of EVE.  Like all food and drink, it is consumed immediately when picked up.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Wine::TopicType#0",
+"source": "Snacks and Medicinals",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Wine::FriendlyName#0",
+"source": "Wine",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Wine::Entry#0",
+"source": "A bottle of Merlot will restore a small amount of Health, but drain a small amount of EVE.  Like all food and drink, it is consumed immediately when picked up.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Wrench::TopicType#0",
+"source": "Weapons",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Wrench::FriendlyName#0",
+"source": "Wrench",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Wrench::Entry#0",
+"source": "Press <img src=Button_RT> to swing.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Wrench::Entry#1",
+"source": "\\nDoes a small amount of bludgeoning damage.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Wrench::Entry#2",
+"source": "\\nDoes bonus damage if your target has been Stunned with electricity.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Wrench::EntryPC#0",
+"source": "Press <Mapping=Fire> to swing.",
+"file": "Manual.int",
+"name": "EntryPC",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Wrench::EntryPC#1",
+"source": "\\nDoes a small amount of bludgeoning damage.",
+"file": "Manual.int",
+"name": "EntryPC",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::Wrench::EntryPC#2",
+"source": "\\nDoes bonus damage if your target has been Stunned with electricity.",
+"file": "Manual.int",
+"name": "EntryPC",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::bandages::TopicType#0",
+"source": "Snacks and Medicinals",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::bandages::FriendlyName#0",
+"source": "Bandages",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::bandages::Entry#0",
+"source": "Applying a roll of bandages to your wounds will provide a modest boost in Health.  They are used immediately when picked up.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::brandy::TopicType#0",
+"source": "Snacks and Medicinals",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::brandy::FriendlyName#0",
+"source": "Brandy",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::brandy::Entry#0",
+"source": "A bottle of brandy will restore a small amount of Health, but drain a small amount of EVE.  Like all food and drink, it is consumed immediately when picked up.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::chips::TopicType#0",
+"source": "Snacks and Medicinals",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::chips::FriendlyName#0",
+"source": "Chips",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::chips::Entry#0",
+"source": "A bag of delicious potato chips will give you a small amount of Health.  Like all food and drink, they are consumed immediately when picked up.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::cigarettes::TopicType#0",
+"source": "Snacks and Medicinals",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::cigarettes::FriendlyName#0",
+"source": "Cigarettes",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::cigarettes::Entry#0",
+"source": "A pack of cigarettes will give you a very small boost of EVE.  WARNING:  May cause health complications. ",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::cigarettes::Entry#1",
+"source": "\\nThey are consumed immediately when picked up.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::safe::TopicType#0",
+"source": "World of Rapture",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::safe::FriendlyName#0",
+"source": "Safes",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::safe::Entry#0",
+"source": "Safes are securely-locked containers.  The only way to open them is to hack them, but they always contain valuable items.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::safe::Entry#1",
+"source": "\\nSafes typically present the most difficult hacks in the world of Rapture.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::scotch::TopicType#0",
+"source": "Snacks and Medicinals",
+"file": "Manual.int",
+"name": "TopicType",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::scotch::FriendlyName#0",
+"source": "Scotch",
+"file": "Manual.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Manual.int::scotch::Entry#0",
+"source": "A bottle of scotch will restore a small amount of Health, but drain a small amount of EVE.  Like all food and drink, it is consumed immediately when picked up.",
+"file": "Manual.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "MA_plasmidgrowth.int::gatherer_plasmidgrowth_diff_shader::Subtitle#0",
+"source": "Gatherer's Garden",
+"file": "MA_plasmidgrowth.int",
+"name": "Subtitle",
+"kind": "quoted"
+},
+{
+"key": "MA_plasmidgrowth.int::shader_door::Subtitle#0",
+"source": "Gatherer's Garden",
+"file": "MA_plasmidgrowth.int",
+"name": "Subtitle",
+"kind": "quoted"
+},
+{
+"key": "MA_plasmidgrowth.int::vend_diffuse_shader::Subtitle#0",
+"source": "Gatherer's Garden",
+"file": "MA_plasmidgrowth.int",
+"name": "Subtitle",
+"kind": "quoted"
+},
+{
+"key": "MA_plasmidgrowth.int::vendneon_diffuse_shader::Subtitle#0",
+"source": "Gatherer's Garden",
+"file": "MA_plasmidgrowth.int",
+"name": "Subtitle",
+"kind": "quoted"
+},
+{
+"key": "MA_plasmidgrowth.int::vendsign_diffuse_shader::Subtitle#0",
+"source": "Gatherer's Garden",
+"file": "MA_plasmidgrowth.int",
+"name": "Subtitle",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::AirBlastTwoAbility::FriendlyName#0",
+"source": "Sonic Boom 2",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::BioAmmoHypo::Description#0",
+"source": "An EVE hypo immediately restores your EVE to your current maximum capacity.",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::BioAmmoHypo::FriendlyName#0",
+"source": "EVE Hypo",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ChargedBurstsTwo::FlavorDescription#0",
+"source": "Is your old Static Discharge not slowing them down enough? Upgrade to new Static Discharge Two, today! (A Ryan Industries gene tonic.)",
+"file": "ShockDesignerClasses.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ChargedBurstsTwo::Description#0",
+"source": "You emit a huge burst of ELECTRICITY when struck, damaging all around you.",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ChargedBurstsTwo::FriendlyName#0",
+"source": "Static Discharge 2",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ElectricBoltThreeAbility::FriendlyName#0",
+"source": "Electro Bolt 3",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ElectricBoltTwoAbility::FriendlyName#0",
+"source": "Electro Bolt 2",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ElectricBoltZeroAbility::FriendlyName#0",
+"source": "Temporary Electro Bolt",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::EyeForDetailTwo::FlavorDescription#0",
+"source": "Everyone has a hidden weakness -- but with Photographer's Eye Two, they won't stay hidden for long!",
+"file": "ShockDesignerClasses.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::EyeForDetailTwo::Description#0",
+"source": "Greatly increases RESEARCH scores from taking pictures.",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::EyeForDetailTwo::FriendlyName#0",
+"source": "Photographer's Eye 2",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::FastTwitchTwo::CurrentEffectString#0",
+"source": "\\n\\nCurrent speed: {GroundSpeed_Bonus,0} units/s",
+"file": "ShockDesignerClasses.int",
+"name": "CurrentEffectString",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::FastTwitchTwo::FlavorDescription#0",
+"source": "Tired of being outrun by your neighbor with SportBoost installed? Get new SportBoost Two, and outrun HIM!",
+"file": "ShockDesignerClasses.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::FastTwitchTwo::Description#0",
+"source": "You move and SWING the wrench MUCH FASTER.",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::FastTwitchTwo::FriendlyName#0",
+"source": "SportBoost 2",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::HealthyConsumerThree::FlavorDescription#0",
+"source": "The latest in the Extra Nutrition line makes food taste twice as good as it used to. Try it today!",
+"file": "ShockDesignerClasses.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::HealthyConsumerThree::Description#0",
+"source": "You gain a great deal of HEALTH from SNACKS and BANDAGES.",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::HealthyConsumerThree::FriendlyName#0",
+"source": "Extra Nutrition 3",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::IcicleAssaultThreeAbility::FriendlyName#0",
+"source": "Winter Blast 3",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::IcicleAssaultTwoAbility::FriendlyName#0",
+"source": "Winter Blast 2",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::IncinerationThreeAbility::FriendlyName#0",
+"source": "Incinerate! 3",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::IncinerationTwoAbility::FriendlyName#0",
+"source": "Incinerate! 2",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::IncinerationZeroAbility::FriendlyName#0",
+"source": "Temporary Incinerate!",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::InsectSwarmThreeAbility::FriendlyName#0",
+"source": "Insect Swarm 3",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::InsectSwarmTwoAbility::FriendlyName#0",
+"source": "Insect Swarm 2",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Lockbox::FriendlyName#0",
+"source": "Lockbox",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::MedHypo::Description#0",
+"source": "A first aid kit contains a variety of healing agents designed to regenerate tissue at the genetic level.  ",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::MedHypo::FriendlyName#0",
+"source": "First Aid Kit",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::MeleeMasterTwo::FlavorDescription#0",
+"source": "When your opponent has Wrench Jockey, how can you hope to beat him in a fight? By installing new Wrench Jockey Two, of course! Don't get caught with last year's model, upgrade today!",
+"file": "ShockDesignerClasses.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::MeleeMasterTwo::Description#0",
+"source": "Greatly increases WRENCH damage.",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::MeleeMasterTwo::FriendlyName#0",
+"source": "Wrench Jockey 2",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::SecuritySystemsExpertTwo::FlavorDescription#0",
+"source": "Your enemies have been upgrading their security -- so YOU need to upgrade your hacking ability! Get Security Expert Two, the latest from HackSmart.",
+"file": "ShockDesignerClasses.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::SecuritySystemsExpertTwo::Description#0",
+"source": "Greatly reduces DIFFICULTY when HACKING turrets, bots and cameras.",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::SecuritySystemsExpertTwo::FriendlyName#0",
+"source": "Security Expert 2",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::SpringBoardTrapTwoAbility::FriendlyName#0",
+"source": "Cyclone Trap 2",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::SummonProtectorTwoAbility::FriendlyName#0",
+"source": "Hypnotize Big Daddy 2",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::13thMuseKey::FriendlyName#0",
+"source": "Key to the 13th Muse",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Absinthe::Description#0",
+"source": "A bottle of absinthe will restore a small amount of Health, but drain a small amount of EVE.",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Absinthe::FriendlyName#0",
+"source": "Moonbeam Absinthe",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::AbsinthePickup::UseVerbText#0",
+"source": "Drink",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::AcidVial::FriendlyName#0",
+"source": "Lysergic Acid",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::AcidVialB::FriendlyName#0",
+"source": "Bandages",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::AcidVialBPickup::FriendlyName#0",
+"source": "Lysergic Acid Solution",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::AcidVialPickup::FriendlyName#0",
+"source": "Lysergic Acid Solution",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ActivePlasmidPickup::UseVerbText#0",
+"source": "Power Up",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::AdamPickup::FriendlyName#0",
+"source": "Money",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::AirBlastTwo::FlavorDescription#0",
+"source": "Sonic Boom not strong enough to push people around any more? Try our new version, with even more BOOM! Sonic Boom 2 -- when you need that extra push.",
+"file": "ShockDesignerClasses.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::AirBlastTwo::Description#0",
+"source": "Hurls creatures and objects BACK with a POWERFUL BLAST of force.",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::AirBlastTwo::FriendlyName#0",
+"source": "Sonic Boom 2",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::AlarmExpertTwo::FlavorDescription#0",
+"source": "Are your hacks still being interrupted by Alarms? Then you need Alarm Expert Two, today! (A HackSmart gene tonic.)",
+"file": "ShockDesignerClasses.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::AlarmExpertTwo::Description#0",
+"source": "4 fewer ALARM tiles when HACKING.",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::AlarmExpertTwo::FriendlyName#0",
+"source": "Alarm Expert 2",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::AlcoholComponent::FriendlyName#0",
+"source": "Alcohol",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::All_At_ComingApart::Entry#0",
+"source": "Everything all right there? Sounds like the whole world's coming apart!",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::All_At_ComingApart::RelevantLevel#0",
+"source": "Rapture",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::All_At_ComingApart::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::All_At_ComingApart::FriendlyName#0",
+"source": "World Coming Apart?",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::All_At_HitWithElectro::Entry#0",
+"source": "That door just needs some juice and she'll open right up. Hit her with the electro bolt.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::All_At_HitWithElectro::RelevantLevel#0",
+"source": "Rapture",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::All_At_HitWithElectro::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::All_At_HitWithElectro::FriendlyName#0",
+"source": "Hit Door With ElectroBolt",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::All_At_HitWithElectroB::Entry#0",
+"source": "Now go on, son. Hit the door with the electro bolt...you wanna live down here?",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::All_At_HitWithElectroB::RelevantLevel#0",
+"source": "Rapture",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::All_At_HitWithElectroB::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::All_At_HitWithElectroB::FriendlyName#0",
+"source": "Go On, Hit Door",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::All_At_NastyThingsStirring::Entry#0",
+"source": "Sounds like nasty things are stirring. You keep a watch out, now.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::All_At_NastyThingsStirring::RelevantLevel#0",
+"source": "Rapture",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::All_At_NastyThingsStirring::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::All_At_NastyThingsStirring::FriendlyName#0",
+"source": "Nasty Things Stirring",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::All_At_OutroUseB::Entry#0",
+"source": "So here's the deal. You're gonna put the genetic key you just fished off the human golf ball into that machine. When that happens, I'm gonna run this place, tits to toes. Then I'm gonna have you waxed. Now pop that key in, would you kindly. You been a pal, but you know what they say about mixing business and friendship. Always leaves a bad taste.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::All_At_OutroUseB::RelevantLevel#0",
+"source": "Rapture",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::All_At_OutroUseB::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::All_At_OutroUseB::FriendlyName#0",
+"source": "The Genetic Key",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::All_Tn_GathererFlu::Entry#0",
+"source": "They're all dying. For months, they are fine, and then...poof. And from what? Influenza. The goddamned flu. The little things are virtually indestructible. A bullet, they heal. Fire, they heal. But if they catch the bug, boom, they are gone in days. Something about the implantation process. Only one of them remains, und she must be resistant to this particular strain. This one little girl. One set of genes. Even if all the others die, it will be enough to save the program from extinction.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::All_Tn_GathererFlu::RelevantLevel#0",
+"source": "Rapture",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::All_Tn_GathererFlu::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::All_Tn_GathererFlu::FriendlyName#0",
+"source": "The Gatherer Flu",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::All_Tn_Gathererreward1a::Entry#0",
+"source": "You have shown kindness to my Little Ones...but are you really a friend to us? Regardless, a Little One brings you a gift to demonstrate our appreciation. ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::All_Tn_Gathererreward1a::RelevantLevel#0",
+"source": "Rapture",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::All_Tn_Gathererreward1a::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::All_Tn_Gathererreward1a::FriendlyName#0",
+"source": "Kindness To Little Ones",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::All_Tn_Gathererreward2a::Entry#0",
+"source": "Even in the gathering dark, you light a candle. You have saved the Little Ones when you might have shown your cruelty. I'm sending something your way to demonstrate our thanks.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::All_Tn_Gathererreward2a::RelevantLevel#0",
+"source": "Rapture",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::All_Tn_Gathererreward2a::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::All_Tn_Gathererreward2a::FriendlyName#0",
+"source": "Saved The Little Ones",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::All_Tn_Gathererreward3a::Entry#0",
+"source": "The Little Ones have never had anyone to look to...except for me...and I am not much to speak of. You give them hope. And for this, I am grateful. I'll send something to demonstrate that gratitude.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::All_Tn_Gathererreward3a::RelevantLevel#0",
+"source": "Rapture",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::All_Tn_Gathererreward3a::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::All_Tn_Gathererreward3a::FriendlyName#0",
+"source": "Demonstrating Gratitude",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::All_Tn_Gathererreward4a::Entry#0",
+"source": "I've seen such terrible things. And done worse myself. Thank you for reminding me that the light of the world has not yet been snuffed out. I'm sending a Little One to help you on your way.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::All_Tn_Gathererreward4a::RelevantLevel#0",
+"source": "Rapture",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::All_Tn_Gathererreward4a::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::All_Tn_Gathererreward4a::FriendlyName#0",
+"source": "Light Of The World",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::All_Tn_Gathererreward5a::Entry#0",
+"source": "Adam improved every aspect of man...except his character. Perhaps there is a plasmid that can grow the spirit. Perhaps in your DNA this secret lies. I've sent a Little One with some goodies to help ease your burden. ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::All_Tn_Gathererreward5a::RelevantLevel#0",
+"source": "Rapture",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::All_Tn_Gathererreward5a::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::All_Tn_Gathererreward5a::FriendlyName#0",
+"source": "Some Goodies",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::All_Tn_Gathererreward6a::Entry#0",
+"source": "What can I really do for these Little Ones? I am tainted by sins. But you...perhaps you unlock a future for them that I cannot even imagine. A Little One heads your way with a gift ...please, be careful.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::All_Tn_Gathererreward6a::RelevantLevel#0",
+"source": "Rapture",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::All_Tn_Gathererreward6a::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::All_Tn_Gathererreward6a::FriendlyName#0",
+"source": "A Gift",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::All_Tn_Gathererreward7a::Entry#0",
+"source": "It's a wounded world, is it not? How can I thank you for this kindness. I send another Little One with a token of our appreciation.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::All_Tn_Gathererreward7a::RelevantLevel#0",
+"source": "Rapture",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::All_Tn_Gathererreward7a::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::All_Tn_Gathererreward7a::FriendlyName#0",
+"source": "Token of Appreciation",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::AnimatedSlotMachine::FriendlyName#0",
+"source": "Slot Machine",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+}
+]

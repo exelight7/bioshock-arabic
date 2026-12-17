@@ -1,0 +1,36 @@
+key,source,proposed,note
+ShockDesignerClasses.int::Med_Sg_ClinicalTrail::Entry#0,Roland Wallace,رولاند والاس,اسم علم؛ موجود في المخرجات الأخرى
+ShockDesignerClasses.int::Med_Sg_ClinicalTrail::Entry#0,Enrage,إنراج,اسم رمزي وقدرة؛ موجود في المخرجات الأخرى
+ShockDesignerClasses.int::Med_St_Aphrodite::Entry#0,Aphrodite,أفروديت,اسم علم؛ موجود في المخرجات الأخرى
+ShockDesignerClasses.int::Med_St_RantD::Entry#0,Picasso,بيكاسو,اسم علم؛ موجود في المخرجات الأخرى
+ShockDesignerClasses.int::Med_Sg_TelekinesisProgress::Entry#0,Telekinesis,تيليكينيسيس,بلازميد؛ تعريب بالحروف (D-003)
+ShockDesignerClasses.int::Rec_Co_ComeIn::Entry#0,Fleet Hall,قاعة فليت,اسم مكان في حصن فرولك
+ShockDesignerClasses.int::Rec_Co_DoorOpenA::Entry#0,Poseidon Plaza,ميدان بوسيدون,مكان؛ يوازي ميدان أبولو في المسرد
+ShockDesignerClasses.int::Rec_Co_Doubters::Entry#0,Doubters,المشككون,فصيل معارض لكوهين؛ ترجمة بالمعنى
+ShockDesignerClasses.int::Rec_Co_FindThem::Entry#0,Quadtych,اللوحة الرباعية,مصطلح فني؛ ترجمة بالمعنى، يقابل triptych
+ShockDesignerClasses.int::Rec_Co_GoingToHell::Entry#0,SoHo,سوهو,اسم حي
+ShockDesignerClasses.int::Rec_Co_GoingToHell::Entry#0,Lyceum,الليسيوم,اسم مكان
+ShockDesignerClasses.int::Rec_Co_LocOfFinnegan::Entry#0,Marseilles,مرسيليا,اسم مدينة
+ShockDesignerClasses.int::Rec_Co_DoneB::FriendlyName#0,Rodriguez,رودريغيز,اسم علم
+ShockDesignerClasses.int::Rec_Al_FancyCiggies::CreatorFriendlyName#0,Milonakis,ميلوناكيس,اسم علم (ألبرت ميلوناكيس)
+ShockDesignerClasses.int::Rec_Al_FancyCiggies::Entry#0,Betty,بيتي,اسم علم
+ShockDesignerClasses.int::Rec_Al_FancyCiggies::Entry#0,Nico Time,نيكو تايم,علامة تجارية للسجائر؛ يحتاج تأكيداً
+ShockDesignerClasses.int::Rec_Al_FancyCiggies::Entry#0,Oxford Club,أوكسفورد كلوب,علامة تجارية للسجائر؛ يحتاج تأكيداً
+ShockDesignerClasses.int::Rec_At_GoToEng::FriendlyName#0,Bathysphere,كرة الغوص,وسيلة نقل تحت البحر؛ ترجمة بالمعنى
+ShockDesignerClasses.int::QuarantineControlKeyPickup::FriendlyName#0,Chompers,تشومبرز,اسم علامة أو طبيب أسنان
+ShockDesignerClasses.int::ProtectorHelmetBouncer::FriendlyName#0,Bouncer,بونسر,نوع من الآباء الكبار
+ShockDesignerClasses.int::ProtectorHelmetRosie::FriendlyName#0,Rosie,روزي,نوع من الآباء الكبار
+ShockDesignerClasses.int::ProtectorHelmetSPF::FriendlyName#0,Cannoneer,كانونير,نوع من الآباء الكبار
+ShockDesignerClasses.int::Rec_Co_LocOfFinnegan::Entry#0,Finnegan,فينيغان,اسم علم؛ الاسم الكامل مارتن فينيغان في المسرد
+ShockDesignerClasses.int::Rec_Md_DoneOver::CreatorFriendlyName#0,McDonagh,ماكدوناغ,اسم علم
+ShockDesignerClasses.int::Rec_Md_GunsBlazing::Entry#0,Wayne,جون واين,اسم ممثل حقيقي في المصدر (John bloody Wayne)؛ يحتاج تأكيداً
+ShockDesignerClasses.int::Rec_Co_PianoFupTwo::Entry#0,Allegro,أليغرو,مصطلح موسيقي
+ShockDesignerClasses.int::Med_Tn_Wunderkind::Entry#0,Wunderkind,داس فوندركيند,لقب بالألمانية؛ تعريب بالحروف
+ShockDesignerClasses.int::Rec_Co_TakeTheEarsOff::Entry#0,Wild Bunny,الأرنب البري,عنوان أغنية أو شخصية؛ للمراجعة البشرية
+ShockDesignerClasses.int::MedicineFriendlyThree::FlavorDescription#0,Medical Expert,خبير الطب,اسم ترقية طبية (2 و3)
+ShockDesignerClasses.int::MedicineFriendlyThree::Description#0,First Aid Kits,حقائب الإسعافات الأولية,اسم عنصر
+ShockDesignerClasses.int::NearSightedCamerasTwo::FlavorDescription#0,Security Evasion,التهرب الأمني,اسم ترقية
+ShockDesignerClasses.int::PlaceableCraftingStation::FriendlyName#0,U-INVENT,محطة الابتكار,اسم محطة صناعة
+ShockDesignerClasses.int::Nitroglycerin::FriendlyName#0,Nitroglycerin,نيتروغليسرين,اسم مادة
+ShockDesignerClasses.int::Med_Sg_ClinicalTrail::Entry#0,Lot,الدفعة,رقم دفعة أو تجربة؛ يطابق الصيغة في المخرجات الأخرى
+ShockDesignerClasses.int::MistingMachine::FriendlyName#0,Misting Machine,آلة الرذاذ,جهاز؛ ترجمة بالمعنى

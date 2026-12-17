@@ -1,0 +1,42 @@
+key,source,proposed,note
+6-resi.int::LevelInfo0::MapHUDRegions#0,Safehouse,ملاذ آمن,ترجمة معنوية؛ الاسم الكامل: الملاذ الآمن لتينينباوم
+6-resi.int::LevelInfo0::MapHUDRegions#4,Yi,يي,الاسم الأول للدكتور سوتشونغ؛ غير موجود في المسرد
+6-resi.int::LevelInfo0::MapHUDRegions#7,Bridgette,بريدجيت,اسم أول جديد
+1-Medical.int::LevelInfo0::MapHUDRegions#3,Dandy,داندي,اسم علامة/مكان جديد
+1-Medical.int::LevelInfo0::MapHUDRegions#5,Chompers,تشومبرز,اسم علامة جديد
+1-welcome.int::LevelInfo0::MapHUDRegions#0,Kashmir,كشمير,اسم مكان جديد
+1-welcome.int::LevelInfo0::MapHUDRegions#1,Footlight,فوتلايت,اسم مكان جديد
+2-Fisheries.int::LevelInfo0::MapHUDRegions#2,Mcdonagh's,ماكدوناغ,اسم جديد
+2-Fisheries.int::LevelInfo0::MapHUDRegions#3,Jet Postal,جت بوستال,اسم مكان جديد
+3-market.int::LevelInfo0::MapHUDRegions#1,Silverwing,سيلفرينغ,اسم مكان جديد
+3-market.int::LevelInfo0::MapHUDRegions#2,Worley,ورلي,اسم مكان جديد
+4-recreation.int::LevelInfo0::MapHUDRegions#10,Sinclair,سينكلير,اسم متجر جديد
+4-recreation.int::LevelInfo0::MapHUDRegions#11,Robertson's,روبرتسون,اسم متجر جديد
+4-recreation.int::LevelInfo0::MapHUDRegions#4,Sophia,صوفيا,اسم مكان جديد
+4-recreation.int::LevelInfo0::MapHUDRegions#6,Le Marquis D'Epoque,لو ماركيز إيبوك,اسم متجر جديد؛ التهجئة اجتهادية
+4-recreation.int::LevelInfo0::MapHUDRegions#7,Fleet Hall,فليت هول,اسم مكان جديد
+4-recreation.int::LevelInfo0::MapHUDRegions#9,Poseidon,بوسيدون,اسم علم يوناني جديد؛ يقابل نبتون في المسرد
+4-recreation.int::LevelInfo0::MapHUDRegions#13,Pharaoh's Fortune Casino,كازينو حظ الفرعون,اسم مكان جديد
+4-recreation.int::LevelInfo0::MapHUDRegions#12,Eve's Garden,حديقة إيف,متسق مع EVE=إيف في المسرد
+4-recreation.int::LevelInfo0::MapHUDRegions#15,Sir-Prize,سير برايز,تلاعب لفظي على Surprise؛ القرار: تعريب الاسم بالحروف وفقدان النكتة
+1-Medical.int::LevelInfo0::MapHUDRegions#9,Kure All,شافي الكل,تلاعب لفظي على Cure All؛ القرار: ترجمة المعنى وفقدان النكتة
+challengeroomdecoy.int::LevelInfo0::Title#0,The 'I' in Team,الـ'أنا' في الفريق,تلاعب لفظي؛ القرار: ترجمة المعنى، يحتاج مراجعة
+6-slums.int::LevelInfo0::MapHUDRegions#1,Artemis,أرتميس,اسم علم يوناني جديد؛ متسق مع أجنحة ميركوري
+7-science.int::LevelInfo0::MapHUDRegions#2,Mendel,مندل,اسم علم جديد
+challengeroomcombat.int::LevelInfo0::MapHUDRegions#5,Houdini,هوديني,اسم علم جديد
+4-recreation.int::CohenFriend1::friendlyname#0,Silas,سايلاس,اسم أول جديد
+4-recreation.int::CohenFriend2::friendlyname#0,Kyle,كايل,اسم أول جديد
+4-recreation.int::CohenFriend4::friendlyname#0,Hector Rodriguez,هيكتور رودريغيز,اسمان جديدان
+2-Fisheries.int::TurnstileCoinslot1::UseVerbText#0,Credits,عملات,عملة اللعب؛ غير موجودة في المسرد، تحتاج تأكيد
+challengeroomcombat.int::LevelInfo0::Title#0,Worlds of Hurt,عوالم الألم,عنوان مرحلة؛ ترجمة معنوية
+challengeroomelectric.int::DelaySwitch0::FriendlyName#0,Ferris Wheel,الدولاب الدوار,ترجمة معنوية
+7-science.int::LevelInfo0::MapHUDRegions#6,Little Wonders,العجائب الصغيرة,اسم مؤسسة تعليمية؛ ترجمة معنوية
+7-science.int::LevelInfo0::MapHUDRegions#5,Failsafe,الاحتياطية,ترجمة معنوية
+4-recreation.int::health_station_ad_lit_shader::Subtitle#0,Prime,الفائقة,ترجمة معنوية؛ يحتاج تأكيد
+4-recreation.int::Speedboost_Plasmid_Lit_Shader::Subtitle#0,Speedbooster,معزِّز السرعة,شارة/قدرة؛ ترجمة معنوية
+7-science.int::LevelInfo0::MapHUDRegions#3,Eugenics,تحسين النسل,مصطلح علمي؛ ترجمة معنوية
+7-science.int::ActionPrintClientMessage0::MessageText#0,Pheremone,فيرومون,الأصل Pheremone، على الأرجح خطأ إملائي لـPheromone؛ اعتُمدت التهجئة الصحيحة
+4-recreation.int::Eve_hypo_lit_local_shader::Subtitle#0,Empy,الفراغ,على الأرجح خطأ إملائي لـEmpty؛ ترجمة معنوية
+6-slums.int::LevelInfo0::MapHUDRegions#3,Home for the Poor,دار للفقراء,ترجمة معنوية
+Bioshock.int::General::Start#0,Legacy Edition states,جارٍ البدء؛ جارٍ الإغلاق؛ قيد التشغيل,حالات نص غير واضحة الاستخدام؛ يُتحقق هل تظهر للاعب
+1-Medical.int::ActionDisplayMapHUDRegion1::MapHUDRegionDescription#0,Get Message Value,,عقدة Kismet تقنية وليست نصاً للاعب؛ تُركت فارغة (15 صفاً)

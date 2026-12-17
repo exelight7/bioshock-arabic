@@ -1,0 +1,2767 @@
+[
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#15",
+"source": "You have hidden from the SECURITY CAMERA.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#16",
+"source": "ALARM activated!",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#17",
+"source": "Cancel the alarm at a BOT SHUTDOWN MACHINE.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#18",
+"source": "Pull <img src=Button_RT> to swing your WRENCH.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#19",
+"source": "Press <Mapping=Fire> to swing your WRENCH.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#20",
+"source": "Press <img src=Button_RB> for NEXT WEAPON.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#21",
+"source": "Use <Mapping=NextWeaponOrPlasmid> to select NEXT WEAPON.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#22",
+"source": "Hold <img src=Button_RB> to CHOOSE WEAPON from menu.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#23",
+"source": "Press <Mapping=LaunchPCWeaponSelection> to CHOOSE WEAPON from menu.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#24",
+"source": "Press <img src=Button_X> to LOAD your weapon.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#25",
+"source": "Press <Mapping=Reload> to LOAD your weapon.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#26",
+"source": "Use <img src=Button_DPad> to CHANGE AMMO when in WEAPON MODE.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#27",
+"source": "Use <Mapping=AmmoSelectionUp> and <Mapping=AmmoSelectionDown> to CHANGE AMMO when in WEAPON MODE.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#28",
+"source": "Click <img src=Button_RS> to ZOOM.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#29",
+"source": "Press <Mapping=ZoomCycle> to ZOOM.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#30",
+"source": "Click <img src=Button_RS> to EXIT ZOOM.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#31",
+"source": "Press <Mapping=ZoomCycle> to EXIT ZOOM.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#32",
+"source": "Press <img src=Button_RB> to EQUIP WEAPON.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#33",
+"source": "Press <Mapping=SwitchWeaponsOrPlasmids> to EQUIP WEAPON.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#34",
+"source": "OUT of AMMO (press <img src=Button_RB> for NEXT WEAPON)",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#35",
+"source": "OUT of AMMO (use <Mapping=NextWeaponOrPlasmid> to select NEXT WEAPON)",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#36",
+"source": "\\n\\nYou got SPECIAL AMMO!\\n\\nPress <img src=Button_DPad> to CHANGE AMMO type.\\n\\nPick the right ammo for the right enemy!",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#37",
+"source": "\\n\\nYou got SPECIAL AMMO!\\n\\nUse <Mapping=AmmoSelectionUp> and <Mapping=AmmoSelectionDown> to CHANGE AMMO type.\\n\\nPick the right ammo for the right enemy!",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#38",
+"source": "This GRENADE can only be fired from a GRENADE LAUNCHER.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#39",
+"source": "Use Armor Piercing Pistol ammo against armored targets.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#40",
+"source": "Use Antipersonnel Pistol ammo against unarmored targets.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#41",
+"source": "Use Electric Buck Shotgun ammo\\nagainst targets vulnerable to electricity.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#42",
+"source": "Use Exploding Buck Shotgun ammo to damage multiple targets.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#43",
+"source": "Use Trap Bolt Crossbow ammo to set electrified tripwires.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#44",
+"source": "Use Incendiary Crossbow ammo against targets vulnerable to fire.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#45",
+"source": "Use Heat-Seeking Grenade ammo against moving targets.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#46",
+"source": "Use Proximity Mine Grenade ammo to mine an area.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#47",
+"source": "Use Liquid Nitrogen Chemical Thrower ammo\\nagainst targets vulnerable to cold.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#48",
+"source": "Use Electric Gel Chemical Thrower ammo\\nagainst targets vulnerable to electricity.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#49",
+"source": "Use Antipersonnel Machine Gun ammo against unarmored targets.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#50",
+"source": "Use Armor Piercing Machine Gun ammo against armored targets.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#51",
+"source": "ELECTRO bolt STUNS but does NO DAMAGE.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#52",
+"source": "Hit WATER with ELECTRO bolt to FRY anyone in it!",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#53",
+"source": "Equip and fire weapon (hold <img src=Button_RT>) to kill a STUNNED enemy.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#54",
+"source": "Equip and fire weapon (press <Mapping=Fire>) to kill a STUNNED enemy.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#55",
+"source": "Equip and fire weapon (hold <img src=Button_RT>) to kill a STUNNED enemy.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#56",
+"source": "Equip and fire weapon (press <Mapping=Fire>) to kill a STUNNED enemy.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#57",
+"source": "SHATTER enemies QUICKLY before they THAW.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#58",
+"source": "Target already FROZEN.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#59",
+"source": "FROZEN enemies can be easily killed, but they SHATTER leaving no loot.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#60",
+"source": "Target already ON FIRE.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#61",
+"source": "DON'T enrage SOLITARY enemies.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#62",
+"source": "Target already ENRAGED.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#63",
+"source": "Press <img src=Button_RB> to equip a WEAPON.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#64",
+"source": "Press <Mapping=SwitchWeaponsOrPlasmids> to equip a WEAPON.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#65",
+"source": "Pull <img src=Button_RT> to kill the STUNNED enemy.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#66",
+"source": "Press <Mapping=Fire> to kill the STUNNED enemy.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#67",
+"source": "Pull <img src=Button_LT> to STUN the enemy.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#68",
+"source": "Press <Mapping=Fire> to STUN the enemy.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#69",
+"source": "If your plasmids are losing effectiveness against tougher enemies,\\nfind the improved versions of those Plasmids.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#70",
+"source": "Hold <img src=Button_LB> to CHOOSE PLASMID from menu.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#71",
+"source": "Press <Mapping=LaunchPCWeaponSelection> to CHOOSE PLASMID from menu.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#72",
+"source": "Pull <img src=Button_LT> to use PLASMID.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#73",
+"source": "Press <Mapping=Fire> to use PLASMID.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#74",
+"source": "Press <img src=Button_LB> to EQUIP PLASMID.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#75",
+"source": "Press <Mapping=SwitchWeaponsOrPlasmids> to EQUIP PLASMID.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#76",
+"source": "Press <img src=Button_LB> for NEXT PLASMID.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#77",
+"source": "Use <Mapping=NextWeaponOrPlasmid> to select NEXT PLASMID.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#78",
+"source": "NO PLASMIDS to equip.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#79",
+"source": "\\n\\nHold <img src=Button_LT> to GRAB objects.\\n\\nRelease <img src=Button_LT> to THROW them or press <img src=Button_X> to DROP.\\n\\nHold <img src=Button_LT> to CATCH grenades or tennis balls.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#80",
+"source": "\\n\\nHold <Mapping=Fire> to GRAB objects.\\n\\nRelease <Mapping=Fire>\\nto THROW them or press <Mapping=Hack> to DROP.\\n\\nHold <Mapping=Fire> to CATCH grenades or tennis balls.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#81",
+"source": "Hold <img src=Button_LT> to MARK your location.\\n\\nPress <img src=Button_LT> to RETURN to it.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#82",
+"source": "Hold <Mapping=Fire> to MARK your location.\\n\\nPress <Mapping=Fire> to RETURN to it.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#83",
+"source": "WARNING: you have EMPTY Gene Tonic Slots.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#84",
+"source": "WARNING: You have an EMPTY SLOT that you could put\\na PLASMID or GENE TONIC into.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#85",
+"source": "The enemy is already tagged with SECURITY BULLSEYE.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#86",
+"source": "This Big Daddy is already your friend.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#87",
+"source": "Befriend will only work on a Big Daddy.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#88",
+"source": "You got a FIRST AID kit. When hurt, press <img src=Button_B> to use it to HEAL.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#89",
+"source": "You got a FIRST AID kit. When hurt, press <Mapping=MedHypo> to use it to HEAL.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#90",
+"source": "Press <img src=Button_B> to use FIRST AID.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#91",
+"source": "Press <Mapping=MedHypo> to use FIRST AID.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#92",
+"source": "You are WOUNDED! Find a FIRST AID kit.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#93",
+"source": "You are WOUNDED! Find a HEALTH STATION.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#94",
+"source": "Out of EVE. Press <img src=Button_RB> to EQUIP WEAPON.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#95",
+"source": "Out of EVE. Press <Mapping=SwitchWeaponsOrPlasmids> to EQUIP WEAPON.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#96",
+"source": "HEALTH LOST but EVE GAINED from smoking.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#97",
+"source": "HEALTH GAINED from cake.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#98",
+"source": "HEALTH GAINED from chips.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#99",
+"source": "HEALTH GAINED but EVE LOST from drinking.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#100",
+"source": "EVE GAINED from coffee.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#101",
+"source": "HEALTH and EVE GAINED from Pep Bar.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#102",
+"source": "HEALTH GAINED from bandages.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#103",
+"source": "SEARCH containers for LOOT.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#104",
+"source": "SEARCH corpses for LOOT.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#105",
+"source": "You got an AUTO HACK TOOL. Use it to HACK FOR FREE!",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#106",
+"source": "Spend your MONEY at a VENDING station.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#107",
+"source": "You are low on health but wealthy.\\nBuy some FIRST AID at a VENDING station.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#108",
+"source": "You are low on EVE but wealthy.\\nBuy some EVE HYPOS at a VENDING station.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#109",
+"source": "You are low on AMMO but wealthy.\\nBuy some AMMO at a VENDING station.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#110",
+"source": "You are low on FILM. Buy more FILM\\nat a VENDING station.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#111",
+"source": "Switch between weapons and plasmids using <img src=Button_LB> and <img src=Button_RB>.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#112",
+"source": "Switch between weapons and plasmids using <Mapping=SwitchWeaponsOrPlasmids>.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#113",
+"source": "The machine you just damaged\\nis HACKED and FRIENDLY to you.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#114",
+"source": "Spend ADAM for new POWERS at a GATHERER'S GARDEN!",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#115",
+"source": "The TEDDY BEAR is not EMPTY yet! Check it again.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#116",
+"source": "LITTLE SISTERS cannot be harvested while the BIG DADDY is alive.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#117",
+"source": "You can only RESCUE or HARVEST the LITTLE SISTER.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#118",
+"source": "\\nYou have not RESCUED or HARVESTED\\nany LITTLE SISTERS on this deck.\\n\\nYou need ADAM from them to become\\nmore powerful.\\n\\nYou should NOT leave without getting more ADAM.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#119",
+"source": "\\nYou have not RESCUED or HARVESTED\\nall the LITTLE SISTERS on this deck.\\n\\nYou need ADAM from them to become\\nmore powerful.\\n\\nIt will be very DIFFICULT to survive\\nwithout getting more ADAM.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#120",
+"source": "\\n\\n\\nTenenbaum wants to reward you.\\n\\nThe reward will be inside a TEDDY BEAR\\nat a GATHERER'S GARDEN.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#121",
+"source": "Your reward will be inside a TEDDY BEAR at a GATHERER'S GARDEN.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#122",
+"source": "\\n\\n\\nCongratulations!\\n\\nYou have found your first REWARD from Tenenbaum for SAVING LITTLE SISTERS.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#123",
+"source": "\\n\\n\\n\\nYou are being REVIVED at a Vita-Chamber.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#124",
+"source": "BEWARE! A splicer is trying to HEAL at a Health Station!",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#125",
+"source": "Don't forget to RESEARCH enemies with your CAMERA.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#126",
+"source": "If you have trouble defeating an enemy, RESEARCH them to get combat bonuses.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#127",
+"source": "You got a Component! Collect components\\nto make things at a U-Invent.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#128",
+"source": "You have enough components to INVENT an item.\\nFind a U-Invent machine.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#129",
+"source": "LAZARUS VECTOR now inventable.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#130",
+"source": "ANTIPERSONNEL bullets now inventable.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#131",
+"source": "HIGH EXPLOSIVE ammo now inventable.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#132",
+"source": "IONIC GEL now inventable.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#133",
+"source": "TRAP BOLTS now inventable.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#134",
+"source": "ROCKET PROPELLED grenades now inventable.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#135",
+"source": "ARMOR-PIERCING bullets now inventable.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#136",
+"source": "AUTO-HACK device now inventable.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#137",
+"source": "BLOODLUST gene tonic now inventable.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#138",
+"source": "BOOZEHOUND gene tonic now inventable.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#139",
+"source": "HACKER'S DELIGHT gene tonic now inventable.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#140",
+"source": "Press <img src=Button_Start> to SAVE your game.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#141",
+"source": "Press <Mapping=SecondaryAliasPauseGame> to SAVE your game.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#142",
+"source": "Press <img src=Button_Back> to check your MAP and get hints for your ACTIVE GOAL.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#143",
+"source": "Press <Mapping=ShowContextHelp> to check your MAP and get hints for your ACTIVE GOAL.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#144",
+"source": "\\nYou got an OPTIONAL GOAL.\\n\\nYou can review your GOALS by pressing <img src=Button_Back>\\nand going to the GOALS tab.\\n\\nIf you want to pursue another GOAL,\\nyou can set it to be ACTIVE on the GOALS tab.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#145",
+"source": "\\nYou got an OPTIONAL GOAL.\\n\\nYou can review your GOALS by pressing <Mapping=ShowContextHelp>.\\n\\nIf you want to pursue another GOAL,\\nyou can set it to be ACTIVE on the GOALS tab.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#146",
+"source": "Change your difficulty at any time in the OPTIONS.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#147",
+"source": "\\nYou have a MULTI-PART GOAL.\\n\\nPress <img src=Button_Back> and go to the GOAL tab to see all parts of the goal and switch which one is ACTIVE.\\n\\nThe ARROW and MAP will\\nguide you to your ACTIVE goal.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#148",
+"source": "\\nYou have a MULTI-PART GOAL.\\n\\nPress <Mapping=ShowContextHelp> to see all parts of the goal and switch which one is ACTIVE.\\n\\nThe ARROW and MAP will\\nguide you to your ACTIVE goal.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#149",
+"source": "This door is locked from the other side.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#150",
+"source": "You can override a hack with money, or use an auto-hack tool.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#151",
+"source": "Hold <img src=Button_Dpad_Right> to get a hint if you are stuck.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#152",
+"source": "Hold <Mapping=HintButtonAlias> to get a hint if you are stuck.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#153",
+"source": "Pick up the RADIO.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#154",
+"source": "Pick up the RADIO from the slot on the wall.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#155",
+"source": "FIND a WEAPON. Look near the broken door.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#156",
+"source": "SMASH the DEBRIS blocking the door.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#157",
+"source": "The BLOCKED DOOR is near where you picked up the WRENCH. Smash the DEBRIS to move on.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#158",
+"source": "Press <img src=Button_LB> to EQUIP PLASMID.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#159",
+"source": "Press <Mapping=SwitchWeaponsOrPlasmids> to EQUIP PLASMID.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#160",
+"source": "Use ELECTRO BOLT on the door SWITCH to OVERRIDE it.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#161",
+"source": "EVE is used to power PLASMIDS. Find an Eve HYPO.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#162",
+"source": "Find an EVE HYPO to power your PLASMID.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#163",
+"source": "EVE is used to power PLASMIDS. Search the PNEUMO TUBE for an EVE HYPO.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#164",
+"source": "This lock is too strong to break with your wrench.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#165",
+"source": "Find AMMO for your pistol.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#166",
+"source": "Follow the compass ARROW to your GOAL.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#167",
+"source": "Find a back way through the restaurant to continue.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#168",
+"source": "Gather money to unlock the toilet stall in the men's room.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#169",
+"source": "Shoot the lock to proceed downstairs.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#170",
+"source": "Go down the corridor marked Medical Pavilion.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#171",
+"source": "Spend your money at the bathroom stall to move on.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#172",
+"source": "Not enough money to open stall.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#173",
+"source": "Use your Telekinesis Plasmid to catch grenades and throw them at the blocked door.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#174",
+"source": "CHOOSE whether to RESCUE the Little Sister\\nor HARVEST her.\\n\\nIf you harvest her, you get MAXIMUM ADAM to spend on plasmids, but she will NOT SURVIVE the process.\\n\\nIf you rescue her, you get LESS ADAM, but Tenenbaum has promised to make it\\nWORTH YOUR WHILE.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#175",
+"source": "\\n\\n\\nThere is another LITTLE SISTER ahead.\\n\\nTo get the ADAM from her,\\nyou must deal with her BIG DADDY first.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#176",
+"source": "HACK this TURRET to make it your ALLY.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#177",
+"source": "HACK a SHOCKED machine while it is disabled.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#178",
+"source": "INCINERATE the nearby OIL SLICK.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#179",
+"source": "You need the CHOMPERS DENTAL OFFICE KEY.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#180",
+"source": "Seek Fontaine Fisheries to find the hidden Sub Bay.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#181",
+"source": "Press <img src=Button_A> to knock on the door.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#182",
+"source": "Press <Mapping=Use> to knock on the door.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#183",
+"source": "Find the Camera in the Harbor Master's office.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#184",
+"source": "Use the Camera to take pictures of Splicers.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#185",
+"source": "Remember to take photos of splicers to complete your goal.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#186",
+"source": "You can buy more film in the 13th Muse.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#187",
+"source": "Return to Fontaine Fisheries with the Splicer research.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#188",
+"source": "Icy blockages can be melted by heat sources.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#189",
+"source": "Use Incinerate to melt icy blockages.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#190",
+"source": "You need film to take pictures. Try looking for more in the desk.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#191",
+"source": "Take pictures of enemies with the Camera\\nto RESEARCH them.\\n\\nEach type of enemy has a unique set\\nof research BONUSES.\\n\\nTry TAKING A PICTURE of the splicer\\non the other side of the window,\\nkeeping the subject centered and nearby.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#192",
+"source": "\\n\\nTAKE A PICTURE of the splicer\\non the other side of the window.\\n\\nThe nearer the subject and the closer\\nto the centre of the frame, the better the picture.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#193",
+"source": "Only the first photo of any enemy gives research benefits, so find another enemy to photograph now.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#194",
+"source": "You can take photos of DEAD ENEMIES,\\nbut you'll earn fewer research points.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#195",
+"source": "You now have no weapons except your wrench.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#196",
+"source": "Go to a U-Invent to craft the Lazarus Vector.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#197",
+"source": "You have all the components needed to craft the Lazarus Vector at a U-Invent machine.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#198",
+"source": "Take the Bathysphere to Hephaestus.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#199",
+"source": "Seek out Sander Cohen.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#200",
+"source": "Check out Cohen's Gallery.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#201",
+"source": "Find Cohen's friends.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#202",
+"source": "Take a picture of the corpse of Cohen's friend.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#203",
+"source": "Find one of Cohen's picture frames.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#204",
+"source": "Swap your pictures for Cohen's artwork.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#205",
+"source": "Check out Cohen's Gallery.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#206",
+"source": "Go to the Projection Booth of the Theater.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#207",
+"source": "Flip the switch to unlock the bathysphere to Hephaestus.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#208",
+"source": "Pick up the crossbow Cohen has rewarded you with.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#209",
+"source": "Make your way to Ryan in Central Control.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#210",
+"source": "Search for a clue how to get through Ryan's door.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#211",
+"source": "Find Pablo's workspace in Heat Loss Monitoring.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#212",
+"source": "Find Pablo's EMP Bomb.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#213",
+"source": "Find and install the parts needed to complete the EMP Bomb.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#214",
+"source": "Pump the Magma Control Lever to clear the flood.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#215",
+"source": "Bring the completed EMP Bomb to the Core.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#216",
+"source": "Pick up the completed EMP Bomb.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#217",
+"source": "You do not have the necessary components. The items you need are listed in your journal.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#218",
+"source": "The device seems incomplete. Find a diary that explains how to complete it.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#219",
+"source": "Fontaine's influence has lowered your maximum HEALTH.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#220",
+"source": "Fontaine's influence has lowered your maximum EVE.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#221",
+"source": "\\n\\nLot 192 has caused some SIDE EFFECTS.\\n\\nYour plasmids have become UNSTABLE\\nand you are temporarily unable to choose\\nwhich one you have EQUIPPED.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#222",
+"source": "The gate control is incomplete. Find the missing component.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#223",
+"source": "\\n\\n\\n\\nThis bathysphere is temporarily unavailable,\\nplease try again later.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#224",
+"source": "Search the body of the Big Daddy near the door to the Proving Grounds.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#225",
+"source": "You need to find Gatherer Pheromone Samples.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#226",
+"source": "Use the Pheromone Injector Machine in the Autopsy Room.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#227",
+"source": "Find the Voicebox Modification Machine in Live Subject Testing.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#228",
+"source": "Find the pieces of a Big Daddy Suit.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#229",
+"source": "Find a pair of Big Daddy Boots.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#230",
+"source": "Search the libraries for a pair of Big Daddy Boots.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#231",
+"source": "Search Failsafe Armored Escorts for a Bodysuit.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#232",
+"source": "\\n\\n\\nThe Big Daddy bodysuit gives you\\na 25% resistance to all damage!\\n\\nSomething tells you that you'll need it.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#233",
+"source": "Search Failsafe Armored Escorts for a Helmet.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#234",
+"source": "Go to the Little Wonders Educational Facility to modify your smell.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#235",
+"source": "Go to Optimized Eugenics to modify your voice.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#236",
+"source": "Go to Failsafe Armored Escorts to get an armored suit.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#237",
+"source": "Return to the Proving Grounds entrance.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#238",
+"source": "Bang on the nearby vent with your Wrench to summon a Little Sister.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#239",
+"source": "Go to any glowing vent and bang your Wrench on it to summon a new Little Sister.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#240",
+"source": "You have already summoned a Little Sister. Protect her!",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#241",
+"source": "This vent has not yet been activated by a Little Sister. Go back to a glowing vent to summon a new Little Sister.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#242",
+"source": "Take the ADAM Harvesting Tool. You will need it to defeat Fontaine!",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#243",
+"source": "Take the elevator up to confront Fontaine!",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#244",
+"source": "Atlas is vulnerable in his chair. Drain ADAM from him NOW!",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#245",
+"source": "You are now unable to Save the game and there are no Vita-Chambers nearby.  If you die, you must Continue from saved progress.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#246",
+"source": "Medical Foyer",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#247",
+"source": "Emergency Access",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#248",
+"source": "Surgical Foyer",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#249",
+"source": "Surgical Savings",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#250",
+"source": "Aesthetic Ideals",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#251",
+"source": "Kure All",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#252",
+"source": "Dandy Dental",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#253",
+"source": "Painless Dental",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#254",
+"source": "Eternal Flame",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#255",
+"source": "Twilight Fields",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#256",
+"source": "Vita-Chambers are always active in the puzzle rooms.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#257",
+"source": "\\n\\nYou've beaten your first challenge, but the next one is harder. You now have all your weapons, but you'll need to buy some ammunition.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#258",
+"source": "\\n\\n\\nYou can attempt the remaining arenas in any order you like. Some are more difficult than others.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#259",
+"source": "\\n\\nHacking an enemy counts as defeating it for purposes of this Challenge Room.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#260",
+"source": "\\n\\nAlas, you've squandered too much electricity to get the Little Sister down safely now.\\n\\nPlease restart, load a save or press <img src=Button_A> to continue exploring.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#261",
+"source": "You can only have one Target Dummy at a time.  If you make a new one, the existing one will be destroyed.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#262",
+"source": "Press <img src=Button_X> to DROP an object held with Telekinesis.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#263",
+"source": "\\n\\nThis Vita-Chamber will not be present in the final level.  Please load a save game to continue.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#264",
+"source": "If you are having trouble hacking, try purchasing Tonics to help you at the Gatherer's Garden.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#265",
+"source": "\\nThe Little Sister wants to be rescued, but this area is crawling with hostile creatures! Clear out all eight combat arenas and she will let you in.\\n\\nNo puzzles here, and no Vita-Chamber - it's kill or be killed!",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#266",
+"source": "\\nThe Little Sister is trapped at the top of a malfunctioning Ferris wheel!   To bring her down safely, you will need to find ways to electrify the Ferris wheel controls.\\n\\nCan you solve this shocking puzzle?",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingMessages#267",
+"source": "\\nRescuing the Little Sister means eliminating her Big Daddy - but how?\\n\\nWith no weapons or damage-dealing plasmids, it'll take cunning and creativity to solve this puzzle.",
+"file": "ShockGame.int",
+"name": "TrainingMessages",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#0",
+"source": "You can SAVE your game at any time\\nfrom the PAUSE menu.",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#1",
+"source": "CM1",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#2",
+"source": "Use <Mapping=Fire>\\nto fire a WEAPON or use a PLASMID.",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#3",
+"source": "CM2",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#4",
+"source": "Use <Mapping=SwitchWeaponsOrPlasmids>\\nto toggle between WEAPONS and PLASMIDS.",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#5",
+"source": "Press <img src=Button_Back> to see your GOAL and the MAP.\\nYou can also get a HINT if you're stuck.",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#6",
+"source": "Press <Mapping=ShowContextHelp> to see your GOAL and the MAP.\\nYou can also get a HINT if you're stuck.",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#7",
+"source": "Hit WATER with an ELECTRIC attack to FRY everyone in the water.",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#8",
+"source": "Press <img src=Button_X> to use an EVE hypo.",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#9",
+"source": "With a PLASMID equipped,\\npress <Mapping=Reload> to use an EVE hypo.",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#10",
+"source": "Aim for the head! You will do more damage.",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#11",
+"source": "Press <img src=Button_Y> button to JUMP.",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#12",
+"source": "Press <Mapping=Jump> button to JUMP.",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#13",
+"source": "Click <img src=Button_LS> to CROUCH.\\nCrouching makes it easier to SNEAK up on enemies.",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#14",
+"source": "Press <Mapping=Duck> to CROUCH.\\nCrouching makes it easier to SNEAK up on enemies.",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#15",
+"source": "AVOID enemies by hiding in the SHADOWS.",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#16",
+"source": "If LOW ON AMMO, remember to use your PLASMIDS.",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#17",
+"source": "'Splicer' is the term used to describe inhabitants of Rapture whose excessive use of Plasmids has wrecked their minds.",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#18",
+"source": "HOLD a trigger down\\nto equip and fire a PLASMID or WEAPON.",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#19",
+"source": "Press <Mapping=SwitchWeaponsOrPlasmids> to switch between PLASMIDS and WEAPONS.",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#20",
+"source": "Press <img src=Button_Back> to view your current GOAL\\nin the Goals tab. The compass ARROW will guide you to it if possible.",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#21",
+"source": "Press <Mapping=ShowContextHelp> to view your current GOAL\\nin the Goals tab. The compass ARROW will guide you to it if possible.",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#22",
+"source": "Press <img src=Button_Back> and go to the MESSAGES tab\\nto replay radio messages and diaries.",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#23",
+"source": "Press <Mapping=ShowContextHelp> and go to the MESSAGES tab\\nto replay radio messages and diaries.",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#24",
+"source": "HACK a turret to make it shoot enemies instead of you!",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#25",
+"source": "HACK a VENDING machine to get better prices\\nand special items!",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#26",
+"source": "HACK a security CAMERA to send BOTS against enemies instead of you!",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#27",
+"source": "HACK a Health Station to reduce its COST and HURT splicers who try to heal from it!",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#28",
+"source": "Spend your MONEY at a VENDING machine to get AMMO, FIRST-AID KITS, HYPOS and other items.",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#29",
+"source": "Spend money to HEAL yourself at any HEALTH station.",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#30",
+"source": "FIRE can SPREAD to nearby objects and enemies.",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#31",
+"source": "ANTIPERSONNEL ammo does\\nEXTRA DAMAGE against Splicers.",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#32",
+"source": "ARMOR PIERCING ammo does extra damage against BIG DADDIES, TURRETS, CAMERAS and SECURITY BOTS.",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#33",
+"source": "Wounded Splicers can HEAL at a Health Station.",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#34",
+"source": "Enemies who are FROZEN can be SHATTERED if you damage them before they THAW.",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#35",
+"source": "If you SHATTER a FROZEN enemy, they will leave behind no body for you to LOOT.",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#36",
+"source": "Use TELEKINESIS to throw gas cylinders\\nand other EXPLOSIVE OBJECTS at your enemies.",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#37",
+"source": "When LOW ON AMMO, you can always use TELEKINESIS to throw objects at your enemies.",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#38",
+"source": "Many GENE TONICS are scattered around Rapture\\nand can be picked up for free.",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#39",
+"source": "After shutting down a Security Alarm, you can hack the disabled Security Bots to be friendly to you.",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#40",
+"source": "Don't shoot Security CAMERAS - make them work for you with the SECURITY BULLSEYE Plasmid\\nor by HACKING them.",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#41",
+"source": "Take photos and RESEARCH tough enemies\\nfor COMBAT BONUSES against them.",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#42",
+"source": "You get more RESEARCH points for good PHOTOS.\\nA good photo has the subject CENTERED\\nand fully VISIBLE.",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#43",
+"source": "Upgrade your weapons\\nat a POWER TO THE PEOPLE station.",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#44",
+"source": "FREEZE something which can be HACKED, to slow down the fluid, making the HACK EASIER.",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#45",
+"source": "Destroy a HEALTH station\\nand you will get a free Health Pack!",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#46",
+"source": "You can walk through your own PROXIMITY MINES\\nwithout setting them off.",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#47",
+"source": "You can splice MULTIPLE VERSIONS of the same\\ngene tonic to get BOOSTED EFFECTS.",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#48",
+"source": "Taking close-up pictures of enemies earns you more RESEARCH POINTS. Pictures of enemies in combat\\nearn extra points.",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#49",
+"source": "Taking Research Photos can give you\\npermanent damage bonuses, unique Gene Tonics,\\nand other rewards.",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#50",
+"source": "Some enemies are IMMUNE to some attacks. Match the right attacks to the right enemies.",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#51",
+"source": "You can change the game's DIFFICULTY\\nat any time in the OPTIONS.",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#52",
+"source": "Use U-Invent Stations to make\\nSPECIAL AMMO and new TONICS.",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#53",
+"source": "HACK a U-Invent to reduce the number\\nof components required to invent items!",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#54",
+"source": "Only use ENRAGE on a group of enemies.\\nA solo enemy will just attack you!",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#55",
+"source": "You can use TELEKINESIS to CATCH FIREBALLS\\nand throw them back.",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#56",
+"source": "You can equip MULTIPLES of the same GENE TONIC.",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#57",
+"source": "TRAP BOLTS can be disarmed using TELEKINESIS,\\nor detonated with explosives.",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#58",
+"source": "You can turn off TRAINING messages\\nin the OPTIONS.",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#59",
+"source": "If your plasmids are losing effectiveness against tougher enemies, find the improved versions of those Plasmids.",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#60",
+"source": "Click <img src=Button_RS> to zoom with\\nthe Pistol, Machine Gun and Crossbow.",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#61",
+"source": "Press <Mapping=ZoomCycle> to zoom with\\nthe Pistol, Machine Gun and Crossbow.",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#62",
+"source": "''A city in the ocean's deep, a promise we will\\nalways keep... so, rise! Rise! Rise!''\\n- Lyrics to Sander Cohen's Rise Rapture, Rise!",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#63",
+"source": "''A gun in every home, peace on every street.''\\n- Frank Fontaine at the installation of the first\\nPower to the People machine, 1/22/57",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#64",
+"source": "''It was not impossible to build Rapture at the bottom of the sea. It was impossible to build it anywhere else.''\\n- Andrew Ryan ",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#65",
+"source": "''This city is not built with concrete and steel...\\nit is built with ideas!''\\n- Anton Kinkaide, Founder, Rapture Metro",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#66",
+"source": "''A star, mama! Mr. Ryan said\\nhe's going to make me a star!''\\n- Mary-Catherine (Jasmine) Jolene",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#67",
+"source": "''Adam is the canvas of genetic modification...\\nbut plasmids are the paint.''\\n- Dr. Suchong",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#68",
+"source": "''Commerce is the life blood of the City. If we are not careful, government will become the cancer.''\\n- Andrew Ryan",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#69",
+"source": "''Darling, you really MUST go see Steinman...\\neveryone goes to Steinman!''\\n- Marianne Dellahunt, Resident, Mercury Suites",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#70",
+"source": "''Do we gouge the suckers a little? Maybe.\\nBut where else they gonna go?''\\n- Lloyd Webster, President, Circus of Values Vending",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#71",
+"source": "''In Washington you can see them everywhere:\\nthe Parasites and baby Stalins sucking the life\\nout of a once-great nation.'' - Andrew Ryan",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#72",
+"source": "''It's like I don't even recognize Rapture no more. I hear they've been rounding up people in Apollo Square...''\\n- Diane McClintock",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#73",
+"source": "''Leaks. Lunatics. Rebellion. And now bleeding ghosts. Ain't life in Rapture grand?''\\n- Bill McDonagh",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#74",
+"source": "''Me? They brought me down to this here utopia to cook hamburgers. Even supermen gotta eat, right?''\\n- Albert Milonakis",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#75",
+"source": "''My city was betrayed by the weak...''\\n- Andrew Ryan",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#76",
+"source": "''Now the eggs are in the scramble. Ryan'll be taking down Fontaine, or Fontaine'll be taking down Ryan.''\\n- Security Chief Sullivan",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#77",
+"source": "''Fontaine fellow... he's a crook... but he's got the ADAM, and that makes him the guv'nor.''\\n- Bill McDonagh",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#78",
+"source": "''Ryan takes down smuggling operation...\\nFontaine and thugs killed in fiery shootout!''\\n- Headline, Rapture Standard, 9/12/58",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#79",
+"source": "''Sander Cohen is two parts suck-up\\nand ten parts hack. And that's being charitable.''\\n- Anna Culpepper",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#80",
+"source": "''Sure, the boys in Ryan's labs can make it hack-proof. But that don't mean we ain't gonna hack it.''\\n- Pablo Navarro",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#81",
+"source": "''Until Adam, you could no more\\ndomesticate a child than a boa constrictor...''\\n- Dr. Suchong",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#82",
+"source": "''We laid the foundations of Rapture at the end of\\nthe last war... but before the final, terrible war\\nthat is to come...'' - Andrew Ryan",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#83",
+"source": "''What would the Russian Bear and the American Eagle do if they discovered our paradise? Our secrecy\\nis our shield!'' - Andrew Ryan",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#84",
+"source": "''Why children take so long to grow? They eat and drink like pig and give nothing back. Must find way to accelerate process...'' - Dr. Suchong",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#85",
+"source": "''Who can forget their first view of the city?  Amazing what a man can create once he gets government\\nand God off his back.'' - Bill McDonagh",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#86",
+"source": "''Why not spend your holiday in Arcadia?\\nFun for the whole family!''\\n- Ad in the Rapture Standard, 9/1/53.",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#87",
+"source": "''Why worship a flag or a God, when we can worship\\nthat which is best in us: our will to be great.''\\n- Andrew Ryan ",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#88",
+"source": "''Yeah, Rapture's full of fancy pants and lots of other stuffed shirts. But so long as they tip all right, I'm happy to rub elbows with 'em.'' - Albert Milonakis",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#89",
+"source": "''You know that nine out of ten ladies\\nprefer the athletic man?''\\n- Advertisement, SportBoost Gene Tonic",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#90",
+"source": "CM1",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#91",
+"source": "CM2",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#92",
+"source": "If you are having difficulty in one arena, consider trying another one.",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#93",
+"source": "If your weapons aren't getting the job done, try using plasmids.",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#94",
+"source": "If your plasmids aren't getting the job done, try using weapons.",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#95",
+"source": "Save your game often, using different slots.",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#96",
+"source": "If your current strategy isn't working, consider trying something else.",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#97",
+"source": "There are many different ways to defeat each arena.",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#98",
+"source": "If you're having trouble with hacking, try buying some Engineering tonics.",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#99",
+"source": "The Research Camera can make many fights easier.",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#100",
+"source": "Scouting an arena from above may suggest useful tactics.",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#101",
+"source": "Remember to upgrade your weapons.",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#102",
+"source": "Sometimes turning your enemies against each other is the best strategy.",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrainingMessageManager::TrainingTips#103",
+"source": "When you are approaching the last arena, spend all your resources. There's no more point in saving them!",
+"file": "ShockGame.int",
+"name": "TrainingTips",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrapBoltProjectile::ArmedFriendlyName#0",
+"source": "Trap Bolt (Armed)",
+"file": "ShockGame.int",
+"name": "ArmedFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::TrapBoltProjectile::UnarmedFriendlyName#0",
+"source": "Trap Bolt (Unarmed)",
+"file": "ShockGame.int",
+"name": "UnarmedFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::VendingExpert::FlavorDescription#0",
+"source": "With the Vending Expert plasmid altering your EM signature, you can fool the pricing circuits at any vending machine. Known to our customers as ",
+"file": "ShockGame.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::VendingExpert::FlavorDescription#1",
+"source": " Vending Expert will pay for itself in no time!",
+"file": "ShockGame.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::VendingExpert::Description#0",
+"source": "Reduces PRICES in VENDING Machines.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::VendingExpert::FriendlyName#0",
+"source": "Vending Expert",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::VendingStation::VendingExpertMessage#0",
+"source": "Vending Expert: Prices reduced by 8%",
+"file": "ShockGame.int",
+"name": "VendingExpertMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::VendingStation::VendingExpertTwoMessage#0",
+"source": "Vending Expert v2: Prices reduced by 12%",
+"file": "ShockGame.int",
+"name": "VendingExpertTwoMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::VendingStation::DiscountedMessage#0",
+"source": "(HACK ONLY) ",
+"file": "ShockGame.int",
+"name": "DiscountedMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::VendingStation::HackingSuccessFeedbackText#0",
+"source": "RESULT OF SUCCESSFUL HACK:  More items available, and all prices reduced.",
+"file": "ShockGame.int",
+"name": "HackingSuccessFeedbackText",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::VendingStation::FriendlyName#0",
+"source": "Vending Station",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Weapon::FriendlyName#0",
+"source": "The 'FriendlyName' field needs to be configured in Weapons.ini for this Weapon",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::WeaponUpgradeStation::HackingSuccessFeedbackText#0",
+"source": "Succesfully hacking this station will cause all upgrades to be cheaper.",
+"file": "ShockGame.int",
+"name": "HackingSuccessFeedbackText",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::WeaponUpgradeStation::FriendlyName#0",
+"source": "Weapon Upgrade Station",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::WeaponUpgradeStation::DormantFriendlyName#0",
+"source": "Closed Weapon Upgrade Station",
+"file": "ShockGame.int",
+"name": "DormantFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::WeaponsGeneticSlotUpgrade::Description#0",
+"source": "Unlock a COMBAT TONIC SLOT.\\n\\nCombat Tonics help you deal and resist damage, and more Slots allow you to use more of them.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::WeaponsGeneticSlotUpgrade::FriendlyName#0",
+"source": "Combat Tonic Slot",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Wrench::FriendlyName#0",
+"source": "Wrench",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "Startup.int::General::Run#0",
+"source": "Run!",
+"file": "Startup.int",
+"name": "Run",
+"kind": "unquoted"
+},
+{
+"key": "Startup.int::General::FirstTime#0",
+"source": "Unreal Engine First-Time Configuration",
+"file": "Startup.int",
+"name": "FirstTime",
+"kind": "unquoted"
+},
+{
+"key": "Startup.int::General::SafeMode#0",
+"source": "Unreal Engine Safe Mode",
+"file": "Startup.int",
+"name": "SafeMode",
+"kind": "unquoted"
+},
+{
+"key": "Startup.int::General::RecoveryMode#0",
+"source": "Unreal Engine Recovery Mode",
+"file": "Startup.int",
+"name": "RecoveryMode",
+"kind": "unquoted"
+},
+{
+"key": "Startup.int::General::Detecting#0",
+"source": "Detecting 3D video devices, please wait...",
+"file": "Startup.int",
+"name": "Detecting",
+"kind": "unquoted"
+},
+{
+"key": "Startup.int::IDDIALOG_ConfigPageDetail::IDC_DetailPrompt#0",
+"source": "Based on your computer's speed, memory, and video card, the Unreal Engine has selected the following detail options in order to optimize performance.",
+"file": "Startup.int",
+"name": "IDC_DetailPrompt",
+"kind": "unquoted"
+},
+{
+"key": "Startup.int::IDDIALOG_ConfigPageDetail::IDC_DetailNote#0",
+"source": "Preferences",
+"file": "Startup.int",
+"name": "IDC_DetailNote",
+"kind": "quoted"
+},
+{
+"key": "Startup.int::IDDIALOG_ConfigPageFirstTime::IDC_Prompt#0",
+"source": "Programs / Unreal Tournament",
+"file": "Startup.int",
+"name": "IDC_Prompt",
+"kind": "quoted"
+},
+{
+"key": "Startup.int::IDDIALOG_ConfigPageFirstTime::IDC_Prompt#1",
+"source": "Start",
+"file": "Startup.int",
+"name": "IDC_Prompt",
+"kind": "quoted"
+},
+{
+"key": "Startup.int::IDDIALOG_ConfigPageSafeMode::IDC_SafeModePrompt#0",
+"source": "The previous time the Unreal Engine was run, it was not shut down properly.  In case the shut down was caused by a problem, you may use the options below for recovery.",
+"file": "Startup.int",
+"name": "IDC_SafeModePrompt",
+"kind": "unquoted"
+},
+{
+"key": "Startup.int::IDDIALOG_ConfigPageSafeMode::IDC_SafeModePrompt2#0",
+"source": "Unreal Engine safe mode options: If you are experiencing problems, you may use the options below for recovery.",
+"file": "Startup.int",
+"name": "IDC_SafeModePrompt2",
+"kind": "unquoted"
+},
+{
+"key": "Startup.int::IDDIALOG_ConfigPageSafeMode::IDC_Run#0",
+"source": "Run Unreal Engine",
+"file": "Startup.int",
+"name": "IDC_Run",
+"kind": "unquoted"
+},
+{
+"key": "Startup.int::IDDIALOG_ConfigPageSafeMode::IDC_SafeMode#0",
+"source": "Run Unreal Engine in safe mode - for troubleshooting",
+"file": "Startup.int",
+"name": "IDC_SafeMode",
+"kind": "unquoted"
+},
+{
+"key": "Startup.int::IDDIALOG_ConfigPageSafeMode::IDC_Web#0",
+"source": "Visit our Web site for troubleshooting tips",
+"file": "Startup.int",
+"name": "IDC_Web",
+"kind": "unquoted"
+},
+{
+"key": "Startup.int::IDDIALOG_ConfigPageSafeOptions::IDC_SafeOptions#0",
+"source": "Safe mode options, for diagnosing problems",
+"file": "Startup.int",
+"name": "IDC_SafeOptions",
+"kind": "unquoted"
+},
+{
+"key": "Startup.int::IDDIALOG_ConfigPageSafeOptions::IDC_NoSound#0",
+"source": "Disable all sound",
+"file": "Startup.int",
+"name": "IDC_NoSound",
+"kind": "unquoted"
+},
+{
+"key": "Startup.int::IDDIALOG_ConfigPageSafeOptions::IDC_Res#0",
+"source": "Run in standard 640x480 resolution",
+"file": "Startup.int",
+"name": "IDC_Res",
+"kind": "unquoted"
+},
+{
+"key": "Startup.int::IDDIALOG_ConfigPageSafeOptions::IDC_ResetConfig#0",
+"source": "Reset all configuration options to defaults",
+"file": "Startup.int",
+"name": "IDC_ResetConfig",
+"kind": "unquoted"
+},
+{
+"key": "Startup.int::IDDIALOG_ConfigPageSafeOptions::IDC_NoProcessor#0",
+"source": "Disable Pentium III/3DNow processor extensions",
+"file": "Startup.int",
+"name": "IDC_NoProcessor",
+"kind": "unquoted"
+},
+{
+"key": "Startup.int::IDDIALOG_ConfigPageSafeOptions::IDC_NoJoy#0",
+"source": "Disable joystick support",
+"file": "Startup.int",
+"name": "IDC_NoJoy",
+"kind": "unquoted"
+}
+]

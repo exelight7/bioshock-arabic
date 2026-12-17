@@ -1,0 +1,49 @@
+key,source,proposed,note
+ShockDesignerClasses.int::ChompersDentalKey::FriendlyName#0,Chompers,تشومبرز,اسم علامة جديد؛ موجود بالتهجئة نفسها في terms_01.csv
+ShockDesignerClasses.int::Eng_Md_FlavourA::CreatorFriendlyName#0,McDonagh,ماكدوناه,اسم علم جديد (كاتب السجل الصوتي)
+ShockDesignerClasses.int::Eng_Md_FlavourB::Entry#0,Janey,جانيي,اسم علم جديد في عبارة Johnny and Janey Citizen
+ShockDesignerClasses.int::Eng_Sg_VitaChamber::Entry#0,Sinclair,سنكلير,اسم علم جديد (عالم)
+ShockDesignerClasses.int::Eng_Sg_VitaChamber::Entry#0,Alexander,ألكسندر,اسم علم جديد (عالم)
+ShockDesignerClasses.int::Eng_Sg_PuppyScene::Entry#0,Little Boy,الصبي الصغير,شخصية بلا اسم في المشهد؛ قارن بالطفل الصغير في المسرد
+ShockDesignerClasses.int::Eng_Sg_PuppyScene::Entry#0,Papa,بابا,لقب في عبارة Papa Suchong
+ShockDesignerClasses.int::Fis_At_FoundCamera::Entry#0,Peachy,بيتشي,لقب تحبّب لـ Peach Wilkins؛ يتكرر في FriendlyName
+ShockDesignerClasses.int::Beer::FriendlyName#0,Harbinger,هاربنجر,اسم علامة تجارية داخل اللعبة
+ShockDesignerClasses.int::BathysphereSwitch::FriendlyName#0,Bathysphere,باثيسفير,اسم جهاز غواصة؛ البديل المعنوي كرة الأعماق
+ShockDesignerClasses.int::FirstPlasmidMachine::FriendlyName#0,Plasmi-Quik,بلازمي-كويك,اسم علامة آلة تبديل الجينات
+ShockDesignerClasses.int::ElectronicsExpertTwo::FlavorDescription#0,HackSmart,هاك سمارت,اسم شركة داخل اللعبة
+ShockDesignerClasses.int::CohenBox::FriendlyName#0,Muse,ملهمة,جزء من اسم صندوق كوهين؛ ترجمة بالمعنى
+ShockDesignerClasses.int::CoreBombPlatform::FriendlyName#0,EMP,EMP,اختصار أبقيته لاتينياً؛ البديل نبضة كهرومغناطيسية والقرار للمراجع
+ShockDesignerClasses.int::Eng_At_GoToGeo::Entry#0,Geothermal Control,التحكم الجيوحراري,اسم قسم في المستوى
+ShockDesignerClasses.int::Eng_Pt_GoToHeatLoss::Entry#0,Heat Loss,فقدان الحرارة,اسم قسم في المستوى؛ يتكرر في FriendlyName
+ShockDesignerClasses.int::Eng_Pt_GoToHeatLoss::Entry#0,Harmonic Core #3,النواة التوافقية #3,عنصر في القصة
+ShockDesignerClasses.int::Eng_Pt_GoToHeatLoss::Entry#0,sympathetic overload,الحمل الزائد التوافقي,مصطلح هندسي
+ShockDesignerClasses.int::Eng_At_GeoVictory::Entry#0,the Core,المركز,مكان القلب الطاقي في رابتشر؛ يتكرر في عدة مفاتيح ويحتاج تثبيتاً في المسرد
+ShockDesignerClasses.int::Eng_Pt_Assassin::Entry#0,Great Chain,السلسلة العظيمة,مفهوم فلسفي في رابتشر؛ يتكرر في عدة مفاتيح ويحتاج تثبيتاً في المسرد
+ShockDesignerClasses.int::Eng_Ry_ComeToDaddy::Entry#0,Parasites,الطفيليون,مصطلح أيديولوجي عند رايان؛ يتكرر كثيراً ويحتاج تثبيتاً في المسرد
+ShockDesignerClasses.int::Eng_Ry_Speech2A::FriendlyName#0,Would You Kindly,هل تتفضل,عبارة مميزة لرايان وفونتين وسوتشونغ؛ يتكرر في عدة مفاتيح ويحتاج تثبيتاً
+ShockDesignerClasses.int::Eng_Pu_KyburzCodeHint::Entry#0,Australia Day,يوم أستراليا,عيد وطني يُترجم بالمعنى
+ShockDesignerClasses.int::Eng_At_NearGeoQuest::FriendlyName#0,Redirect Valve,صمام إعادة التوجيه,اسم عنصر في اللعبة
+ShockDesignerClasses.int::Eng_Pv_BombRecipe::Entry#0,Ionic Gel,الهلام الأيوني,مادة في وصفة القنبلة
+ShockDesignerClasses.int::Eng_Pu_RecipeHint::Entry#0,R-34,R-34,رمز مادة أبقيته كما هو
+ShockDesignerClasses.int::Eng_Md_FlavourA::FriendlyName#0,Ryan Takes F Futuristics,رايان يستحوذ على فيوتريستيكس,حرف F يشير إلى فونتين واختُصر في العنوان
+ShockDesignerClasses.int::Eng_Ry_NearGeoQuest::Entry#0,Mozart,موتسارت,اسم علم معروف
+ShockDesignerClasses.int::Eng_Ry_OnRaptureB::Entry#0,Versailles,فرساي,اسم مكان معروف
+ShockDesignerClasses.int::AsbestosBodyTwo::FriendlyName#0,Heat Sink,مبدد الحرارة,مقوٍّ جيني (Gene Tonic) يُترجم بالمعنى؛ وImproved Heat Sink تصبح مبدد الحرارة المحسّن
+ShockDesignerClasses.int::ArmoredBodyTwo::FriendlyName#0,Armored Shell,الدرع الصدفي,مقوٍّ جيني يُترجم بالمعنى
+ShockDesignerClasses.int::ChemosynthesisTwo::FriendlyName#0,Iron Gut,المعدة الحديدية,مقوٍّ جيني يُترجم بالمعنى
+ShockDesignerClasses.int::ElectricBodyTwo::FriendlyName#0,Electric Flesh,اللحم الكهربائي,مقوٍّ جيني يُترجم بالمعنى
+ShockDesignerClasses.int::EVEEfficiency::FriendlyName#0,EVE Efficient,كفاءة الإيف,مقوٍّ جيني يُترجم بالمعنى
+ShockDesignerClasses.int::ElectronicsExpertTwo::FriendlyName#0,Focused Hacker,المخترق المركّز,مقوٍّ جيني يُترجم بالمعنى
+ShockDesignerClasses.int::ExtendedShutdownTwo::FriendlyName#0,Shutdown Expert,خبير الإيقاف,مقوٍّ جيني يُترجم بالمعنى
+ShockDesignerClasses.int::DeepResearcherTwo::FriendlyName#0,Damage Research,أبحاث الضرر,مقوٍّ جيني يُترجم بالمعنى
+ShockDesignerClasses.int::ElectricBoltTwo::FriendlyName#0,Electro Bolt,إلكترو بولت,اسم بلازميد يُعرّب بالحروف؛ يتكرر في عدة مفاتيح
+ShockDesignerClasses.int::BloodlustPlasmidFormula::FriendlyName#0,Bloodlust,بلودلاست,اسم بلازميد يُعرّب بالحروف
+ShockDesignerClasses.int::BerserkRagePlasmidFormula::FriendlyName#0,Berserk Rage,بيرسيرك راج,اسم بلازميد يُعرّب بالحروف
+ShockDesignerClasses.int::BoozeHoundPlasmidFormula::FriendlyName#0,Booze Hound,بوز هاوند,اسم بلازميد يُعرّب بالحروف
+ShockDesignerClasses.int::ChameleonBloodPlasmidFormula::FriendlyName#0,Organic Camouflage,أورغانيك كاموفلاج,اسم بلازميد يُعرّب بالحروف
+ShockDesignerClasses.int::BerserkRageNonBallisticAbility::FriendlyName#0,Enrage!,إنراج!,اسم قدرة يُعرّب بالحروف
+ShockDesignerClasses.int::BioAmmoPoolBoostThree::FriendlyName#0,EVE-Up!,إيف-أب!,اسم بلازميد يُعرّب بالحروف
+ShockDesignerClasses.int::CrossbowAndStandardBolt::FriendlyName#0,Crossbow,قوس النشاب,اسم سلاح
+ShockDesignerClasses.int::ChemicalThrowerAndNapalm::FriendlyName#0,Chemical Thrower,رامي المواد الكيميائية,اسم سلاح
+ShockDesignerClasses.int::BioWeaponPickup::FriendlyName#0,Experimental BioWeapon,سلاح بيولوجي تجريبي,اسم عنصر
+ShockDesignerClasses.int::CentralControlSwitch::FriendlyName#0,Circuit Breaker,قاطع الدائرة,اسم جهاز؛ يتكرر في عدة مفاتيح

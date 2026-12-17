@@ -1,0 +1,422 @@
+[
+{
+"key": "ShockGame.int::Container::EmptyString#0",
+"source": "Empty",
+"file": "ShockGame.int",
+"name": "EmptyString",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Container::SearchedString#0",
+"source": "Searched",
+"file": "ShockGame.int",
+"name": "SearchedString",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::CraftingStation::EfficientCrafterMessage#0",
+"source": "Efficient Crafter: 50% Fewer Components Required",
+"file": "ShockGame.int",
+"name": "EfficientCrafterMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::CraftingStation::ProlificCrafterMessage#0",
+"source": "Prolific Crafter: Crafted Items Doubled",
+"file": "ShockGame.int",
+"name": "ProlificCrafterMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::CraftingStation::HackingSuccessFeedbackText#0",
+"source": "RESULT OF SUCCESSFUL HACK:  Inventions require fewer components.",
+"file": "ShockGame.int",
+"name": "HackingSuccessFeedbackText",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::CraftingStation::FriendlyName#0",
+"source": "Crafting Station",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Credits::AtFullCreditsMessage#0",
+"source": "Wallet Already Full",
+"file": "ShockGame.int",
+"name": "AtFullCreditsMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Credits::JustFilledCreditsMessage#0",
+"source": "Wallet Filled To Full",
+"file": "ShockGame.int",
+"name": "JustFilledCreditsMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Credits::FriendlyName#0",
+"source": "Dollars",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Crossbow::FriendlyName#0",
+"source": "Crossbow",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::CrossbowProjectile::UseVerbText#0",
+"source": "PICK UP",
+"file": "ShockGame.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Crossbow_Bolt::Description#0",
+"source": "Steel-Tip Bolts for the crossbow.\\n\\nThese bolts fly true even at long ranges.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Crossbow_Bolt::FriendlyName#0",
+"source": "Steel-Tip Bolt",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Crossbow_SuperHeatedBolt::Description#0",
+"source": "Incendiary Bolts for the crossbow.\\n\\nThese bolts are particularly effective against targets vulnerable to fire.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Crossbow_SuperHeatedBolt::FriendlyName#0",
+"source": "Incendiary Bolt",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Crossbow_TrapBolt::Description#0",
+"source": "Inventable Item: 2 Battery, 3 Glue, 1 Alcohol\\n\\nTripwire bolts for the crossbow.\\n\\nThese ingenious bolts shoot out an electrified tripwire when fired into a wall.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Crossbow_TrapBolt::FriendlyName#0",
+"source": "Trap Bolt",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::DeadBodyContainer::FriendlyName#0",
+"source": "Corpse",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::DecoyHuman::FlavorDescription#0",
+"source": "Enemies on your back? Distract their attention with a helpful decoy. They take the heat...so you don't have to!",
+"file": "ShockGame.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::DecoyHuman::Description#0",
+"source": "Creates a DECOY that draws attacks away from you.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::DecoyHuman::FriendlyName#0",
+"source": "Target Dummy",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::DecoyHumanAbility::FriendlyName#0",
+"source": "Target Dummy",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::DeepResearcher::FlavorDescription#0",
+"source": "Get more bang for your Research buck with Damage Research. Carry your analysis further than you ever thought possible!",
+"file": "ShockGame.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::DeepResearcher::Description#0",
+"source": "Increases DAMAGE bonuses gained from RESEARCH.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::DeepResearcher::FriendlyName#0",
+"source": "Damage Research",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::DoorButtonControl::FriendlyName#0",
+"source": "Button",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::DoorButtonControl::UseVerbText#0",
+"source": "PRESS",
+"file": "ShockGame.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::DoorKeypadControl::HackingSuccessFeedbackText#0",
+"source": "Successfully hacking this door will unlock it.",
+"file": "ShockGame.int",
+"name": "HackingSuccessFeedbackText",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::DoorKeypadControl::FriendlyName#0",
+"source": "Keypad",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::DoorKeypadControl::UseVerbText#0",
+"source": "ENTER CODE",
+"file": "ShockGame.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::DoorKeypadControl::KeypadFailureText#0",
+"source": "Incorrect code entered.",
+"file": "ShockGame.int",
+"name": "KeypadFailureText",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::EfficientCrafter::FlavorDescription#0",
+"source": "U-Invent Stations truly are a marvel of modern engineering, and now you'll need fewer raw materials to make what you want. It's not witchcraft -- it's Clever Inventor!",
+"file": "ShockGame.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::EfficientCrafter::Description#0",
+"source": "INVENTING items requires 1 fewer of each COMPONENT (minimum of 1).",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::EfficientCrafter::FriendlyName#0",
+"source": "Clever Inventor",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ElectricBody::FlavorDescription#0",
+"source": "Supercharge your body with Electric Flesh, the ultimate in electricity enhancements. Insulate yourself from harm with new EF!",
+"file": "ShockGame.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ElectricBody::Description#0",
+"source": "You take less DAMAGE from ELECTRICITY.\\nYou deal more DAMAGE when you use ELECTRICAL attacks.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ElectricBody::FriendlyName#0",
+"source": "Electric Flesh",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ElectricBolt::FlavorDescription#0",
+"source": "Don't be a dolt -- use Electro Bolt!",
+"file": "ShockGame.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ElectricBolt::Description#0",
+"source": "A bolt of ELECTRICITY that STUNS both man and machine.\\nDEVASTATING against enemies in WATER.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ElectricBolt::FriendlyName#0",
+"source": "Electro Bolt",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ElectricBoltAbility::FriendlyName#0",
+"source": "Electro Bolt",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ElectronicsExpert::FlavorDescription#0",
+"source": "Another favorite in the HackSmart line of gene tonics, Focused Hacker defuses overload traps in secure systems. Fewer fried circuits guaranteed or your money back!",
+"file": "ShockGame.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ElectronicsExpert::Description#0",
+"source": "2 fewer OVERLOAD tiles when HACKING.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ElectronicsExpert::FriendlyName#0",
+"source": "Focused Hacker",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::EngineeringGeneticSlotUpgrade::Description#0",
+"source": "Unlock an ENGINEERING TONIC SLOT.\\n\\nEngineering Tonics improve your ability to HACK or use machines, and more Slots allow you to use more of them.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::EngineeringGeneticSlotUpgrade::FriendlyName#0",
+"source": "Engineering Tonic Slot",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ExtendedShutdown::FlavorDescription#0",
+"source": "Shutdown Expert gives you more freedom from odious security systems, once you've hacked into their controls.  Now you see them, now they don't!",
+"file": "ShockGame.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ExtendedShutdown::Description#0",
+"source": "HACKED TURRETS and CAMERAS remain hacked for an additional minute.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ExtendedShutdown::FriendlyName#0",
+"source": "Shutdown Expert",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::EyeForDetail::FlavorDescription#0",
+"source": "Every research photographer wants an edge, and Photographer's Eye is yours. Once you've spliced this invaluable gene tonic, you'll get the picture!",
+"file": "ShockGame.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::EyeForDetail::Description#0",
+"source": "Increases RESEARCH scores from taking pictures.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::EyeForDetail::FriendlyName#0",
+"source": "Photographer's Eye",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FastTwitch::FlavorDescription#0",
+"source": "In today's dangerous times, it never hurts to be a little faster, a little quicker on the draw. Remember, you don't have to outrun the crazed Splicer -- just your neighbor!",
+"file": "ShockGame.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FastTwitch::Description#0",
+"source": "You MOVE and swing the WRENCH FASTER.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FastTwitch::FriendlyName#0",
+"source": "SportBoost",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Film::Description#0",
+"source": "Film for the research camera.\\n\\nEach unit of film is good for a single research photograph.",
+"file": "ShockGame.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Film::FriendlyName#0",
+"source": "Film",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::OnText#0",
+"source": "On",
+"file": "ShockGame.int",
+"name": "OnText",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::OffText#0",
+"source": "Off",
+"file": "ShockGame.int",
+"name": "OffText",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::FlashStrings::Low#0",
+"source": "Easy",
+"file": "ShockGame.int",
+"name": "Low",
+"kind": "quoted"
+}
+]

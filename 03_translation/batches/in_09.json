@@ -1,0 +1,2879 @@
+[
+{
+"key": "ShockDesignerClasses.int::Fis_At_GoBuyFilm::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_GoBuyFilm::FriendlyName#0",
+"source": "First Date",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_GoodNews::Entry#0",
+"source": "Good news. I managed to track down one of Peach's hooligans. And wouldn't you know it, the man had your pistol on him...sending it to you at the nearest pneumo.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_GoodNews::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_GoodNews::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_GoodNews::FriendlyName#0",
+"source": "Sending Your Pistol",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_HeadBackToFontaines::Entry#0",
+"source": "Sounds like that should about do it. Head on back to Fontaine Fisheries when you're ready, would you kindly?",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_HeadBackToFontaines::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_HeadBackToFontaines::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_HeadBackToFontaines::FriendlyName#0",
+"source": "Back To Fontaine's",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_HearFamily::Entry#0",
+"source": "Can you hear me family in the sub? Are they making any noise at all?",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_HearFamily::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_HearFamily::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_HearFamily::FriendlyName#0",
+"source": "Hear My Family?",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_HiddenSubmarine::Entry#0",
+"source": "Now you've had the pleasure of Andrew Ryan's company. He's the one who built this place, and he's the one who run it into the ground. Nobody knows exactly what happened. Maybe he went mad. Maybe the power got to him. Maybe he just decided he didn't like people. Whichever way you slice it, good men died. Me family's in a submarine hidden in the foundation of Fontaine Fisheries. I'll meet you there.  ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_HiddenSubmarine::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_HiddenSubmarine::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_HiddenSubmarine::FriendlyName#0",
+"source": "Andrew Ryan's Company",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_HitSwitch::Entry#0",
+"source": "Hit the switch up there in the control booth, and let me in. I think it's time to shake hands and get acquainted.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_HitSwitch::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_HitSwitch::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_HitSwitch::FriendlyName#0",
+"source": "Time To Shake Hands",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_HoldFamily::Entry#0",
+"source": "They're everywhere! I can't hold 'em, got to fall back! Get me family out and we'll regroup as soon as we can!",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_HoldFamily::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_HoldFamily::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_HoldFamily::FriendlyName#0",
+"source": "Get Family And Regroup",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_HopeFamily::Entry#0",
+"source": "The thought of my wife and child hiding in that filthy submarine makes me blood boil. Help me get them to safety and I'll be in your debt for life.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_HopeFamily::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_HopeFamily::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_HopeFamily::FriendlyName#0",
+"source": "In Your Debt",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_IncomingBot::Entry#0",
+"source": "I think I can manage a 'bot for you, but that's about all I can do...",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_IncomingBot::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_IncomingBot::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_IncomingBot::FriendlyName#0",
+"source": "Incoming Bot",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_LookForCamera::Entry#0",
+"source": "The research camera looks just like one you'd see topside. According to this magazine article I scrounged up, it can also 'analyze genetic information, parse biological structures' and lots of other five dollar words.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_LookForCamera::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_LookForCamera::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_LookForCamera::FriendlyName#0",
+"source": "The Research Camera",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_MeetAtSubbay::Entry#0",
+"source": "The submarine bay was only used by smugglers and thieves. More than likely, the entrance will be hidden- better to keep the coppers off the scent.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_MeetAtSubbay::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_MeetAtSubbay::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_MeetAtSubbay::FriendlyName#0",
+"source": "Sub Bay Entrance Hidden",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_MeltIce::Entry#0",
+"source": "You got it! Should be smooth sailing from here. I'll meet you up ahead!",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_MeltIce::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_MeltIce::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_MeltIce::FriendlyName#0",
+"source": "Smooth Sailing",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_NiceWorkBackToFontaine::Entry#0",
+"source": "Before you head into the Fisheries, a word to the wise. Ol' Peachy seems about as straight as a dog's hind leg. You keep your eyes open.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_NiceWorkBackToFontaine::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_NiceWorkBackToFontaine::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_NiceWorkBackToFontaine::FriendlyName#0",
+"source": "Watch Out For Peach",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_PatrickNo::Entry#0",
+"source": "The sub! Noooo!",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_PatrickNo::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_PatrickNo::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_PatrickNo::FriendlyName#0",
+"source": "Moira And Patrick",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_PayIt::Entry#0",
+"source": "If that's his price, you're gonna have to pay it. But he can't very well take your plasmids away, now can he?",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_PayIt::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_PayIt::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_PayIt::FriendlyName#0",
+"source": "Can't Take Away Plasmids",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_ReachedFisheries::Entry#0",
+"source": "I'm right outside the submarine bay, but I can't get in. I'll need you for that. My family can't be more than a hundred yards away.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_ReachedFisheries::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_ReachedFisheries::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_ReachedFisheries::FriendlyName#0",
+"source": "Right Outside",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_WhereToGetCamera::Entry#0",
+"source": "Seems like ol' Peach knows where to find a research camera. He seems a decent enough sort. No doubt he'll wait until after you've done his errands to stick a shiv in your belly.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_WhereToGetCamera::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_WhereToGetCamera::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_At_WhereToGetCamera::FriendlyName#0",
+"source": "Where To Get Camera",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Ft_FonMadScience::Entry#0",
+"source": "Spent the morning jawing with that Kraut scientist. She's damaged goods, all right. Just like all those chumps they scraped out of them prison camps. But she's no crackpot...she's gonna make me the kinda scratch that'll have Ryan look like he's runnin' a paper route. She just needs some supplies to get the ball rolling...and a friend to watch her back. ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Ft_FonMadScience::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Ft_FonMadScience::CreatorFriendlyName#0",
+"source": "Frank Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Ft_FonMadScience::FriendlyName#0",
+"source": "Kraut Scientist",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Md_FontaineFuturisticsLog::Entry#0",
+"source": "Mr. Ryan ... I believe in Rapture. But that doesn't mean we always win. Fontaine Futuristics is the biggest thing going in Rapture. So let me be plain: when we arrest that toerag Fontaine for his thieving and smuggling, we must make it clear that we won't touch his business interests. We sit on the council because these poor sods trust us...not because God gave us a chair.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Md_FontaineFuturisticsLog::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Md_FontaineFuturisticsLog::CreatorFriendlyName#0",
+"source": "McDonagh",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Md_FontaineFuturisticsLog::FriendlyName#0",
+"source": "Arresting Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Md_LeakyEden::Entry#0",
+"source": "If things weren't bad enough, it seems that even our water system's sprung a leak. Yep, that's right. The irrigation system in Arcadia is taking on sea water. I told Mr. Ryan when we were building this place that either you build her like a bath tub, or she's gonna turn into a sewer. No, McDonagh, he said, we're not gonna build no bathtub...we're gonna build Eden. ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Md_LeakyEden::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Md_LeakyEden::CreatorFriendlyName#0",
+"source": "McDonagh",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Md_LeakyEden::FriendlyName#0",
+"source": "Eden Leaking",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Md_RyanPlumbing::Entry#0",
+"source": "I met Ryan the day me and the lads were installing the bathroom plumbing up in his posh Park Avenue digs. 'Oi!' says he, 'what's with all the brass fittings? General contractor had me down for the tin.' 'Well,' I says, 'I suppose it's the contractor then who'll be bailing out your loo once a fortnight, is it? If it's price you're worried about, I'll be picking up the brass, so not to worry, squire.' 'And why would you be doing that,' says he? 'Well, Mr. Ryan, profit or not, no man bails water out of privies built by Bill McDonagh.' The next day I finds out, I'm Ryan's new general contractor.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Md_RyanPlumbing::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Md_RyanPlumbing::CreatorFriendlyName#0",
+"source": "McDonagh",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Md_RyanPlumbing::FriendlyName#0",
+"source": "Meeting Ryan",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Md_WoodWolves::Entry#0",
+"source": "Rapture's changing, but Ryan can't see the wolves in the woods. This Fontaine fellow...he's a crook and a proper tea leaf, but he's got the ADAM, and that makes him the guv'nor. He's sinking the profits back into bigger and better plasmids, and building them Fontaine Poorhouses...more like Fontaine recruiting centers...'Fore we know it, bloke's gonna have an army of splicers, and we're gonna have ourselves a whole heap of miseries.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Md_WoodWolves::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Md_WoodWolves::CreatorFriendlyName#0",
+"source": "McDonagh",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Md_WoodWolves::FriendlyName#0",
+"source": "Rapture Changing",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Ml_BarelyRecognized::Entry#0",
+"source": "We saw our Masha today. We barely recognized her. That's her, Sam said. You're crazy, I told him. That thing? That, that is our Masha? But he was right. She was drawing blood out of a corpse by Fontaine Fisheries, and then when she was done, she walked off hand in hand with one of those awful golems. Masha!",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Ml_BarelyRecognized::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Ml_BarelyRecognized::CreatorFriendlyName#0",
+"source": "Mariska Lutz",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Ml_BarelyRecognized::FriendlyName#0",
+"source": "Saw Masha Today",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Ml_ComeTo::Entry#0",
+"source": "Darling Masha- We don't know what has happened to you...Ryan's men have taken you away and said you are needed to save Rapture. Who needs a child to save a city? But I see these little girls crawling out of these vents, and I only wonder if you might one day crawl out of this vent and find this note. We look for you, but if you find this, come to us at the Fighting McDonaghs in room #7. The code to our room is 7533. We miss you, our darling child. ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Ml_ComeTo::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Ml_ComeTo::CreatorFriendlyName#0",
+"source": "Mariska Lutz",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Ml_ComeTo::FriendlyName#0",
+"source": "Masha Come Home",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_BetweenHerEyes::Entry#0",
+"source": "Friend, here's a present for that bitch. Put it between her eyes.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_BetweenHerEyes::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_BetweenHerEyes::CreatorFriendlyName#0",
+"source": "Peach Wilkins",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_BetweenHerEyes::FriendlyName#0",
+"source": "Put It Between Her Eyes",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_BringPics::Entry#0",
+"source": "Now you ever bringing old Peach them snappies? Or are you just sight seein'?",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_BringPics::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_BringPics::CreatorFriendlyName#0",
+"source": "Peach Wilkins",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_BringPics::FriendlyName#0",
+"source": "Bring Peach Pictures",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_CarryingHeatA::Entry#0",
+"source": "Nobody walks into my swampy carrying the heat. Put your weapons in the pneumo, and then I'll let you in.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_CarryingHeatA::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_CarryingHeatA::CreatorFriendlyName#0",
+"source": "Peach Wilkins",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_CarryingHeatA::FriendlyName#0",
+"source": "Put Weapons In The Pneumo",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_CarryingHeatB::Entry#0",
+"source": "Nobody walks into my swampy carrying heat. Put your weapons on the conveyor belt, and then I'll let you in.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_CarryingHeatB::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_CarryingHeatB::CreatorFriendlyName#0",
+"source": "Peach Wilkins",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_CarryingHeatB::FriendlyName#0",
+"source": "NEEDS FRIENDLY NAME!",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_DirtyWork::Entry#0",
+"source": "Now, I bet when your boss weggled out of hell he done told the Devil he'd be right back and the Devil said, sure thing Mr. Fontaine, I'll hold you a spot. Ryan promised Fontaine was dust, and now here you are, doing his dirty...I guess that makes Ryan a bum, and you a-",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_DirtyWork::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_DirtyWork::CreatorFriendlyName#0",
+"source": "Peach Wilkins",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_DirtyWork::FriendlyName#0",
+"source": "Fontaine And The Devil",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_DontTrust::Entry#0",
+"source": "Just remember, sonny friend: I smell an ounce of Fontaine on you, and I'll have you in a box! Atlas gives you the vouch, but I ain't turning my eye just on his say so!",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_DontTrust::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_DontTrust::CreatorFriendlyName#0",
+"source": "Peach Wilkins",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_DontTrust::FriendlyName#0",
+"source": "Ain't Turning My Eye",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_GetTheKerosene::Entry#0",
+"source": "Deals a deal. I've sent you something cherry at the Jet Postal. You'll find it in the pneumo, right and ready.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_GetTheKerosene::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_GetTheKerosene::CreatorFriendlyName#0",
+"source": "Peach Wilkins",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_GetTheKerosene::FriendlyName#0",
+"source": "Present at Jet Postal",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_GettingReady::Entry#0",
+"source": "The wharf rat didn't get himself et. You got something for me and my crew, or are you just looking to get criticized? You set here a spell, I needs to set on some coffee, maybe puts on silverware and the like.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_GettingReady::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_GettingReady::CreatorFriendlyName#0",
+"source": "Peach Wilkins",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_GettingReady::FriendlyName#0",
+"source": "Wait Just A Minute",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_GoDownEasy::Entry#0",
+"source": "They sure go down easy once you research them up right.. Come on in and show us those snappy snappies.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_GoDownEasy::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_GoDownEasy::CreatorFriendlyName#0",
+"source": "Peach Wilkins",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_GoDownEasy::FriendlyName#0",
+"source": "Come On In",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_GotCameraB::Entry#0",
+"source": "Good, you got the camera. Now get me some snap snaps on those spider splicers! And don't come back down here 'til you got my research!",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_GotCameraB::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_GotCameraB::CreatorFriendlyName#0",
+"source": "Peach Wilkins",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_GotCameraB::FriendlyName#0",
+"source": "Got The Camera",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_HoldTight::Entry#0",
+"source": "You hold tightly. I'm sending something fierce to watch your back.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_HoldTight::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_HoldTight::CreatorFriendlyName#0",
+"source": "Peach Wilkins",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_HoldTight::FriendlyName#0",
+"source": "Sending Something Fierce",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_NeedPictures::Entry#0",
+"source": "Pictures! I need me the dope on them splicers! I don't want to see you back here 'til you've got them, or you're in forty baby bits. Now hop it! ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_NeedPictures::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_NeedPictures::CreatorFriendlyName#0",
+"source": "Peach Wilkins",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_NeedPictures::FriendlyName#0",
+"source": "Need The Pictures",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_NeedResearchPoints::Entry#0",
+"source": "Atlas tells me you got hold of the camera. I had you figured for modern art by now. Well, here's the deal. I'm looking to get out of this place, but I don't like my chances with all these characters around. You get me enough research on them splicers out there, I'll let you into the Fisheries. With your help, we both might have a hen's chance out there in that swampy.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_NeedResearchPoints::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_NeedResearchPoints::CreatorFriendlyName#0",
+"source": "Peach Wilkins",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_NeedResearchPoints::FriendlyName#0",
+"source": "Get Splicer Research",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_NoSnappies::Entry#0",
+"source": "Ain't you supposed to be taking the snappy snappies?",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_NoSnappies::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_NoSnappies::CreatorFriendlyName#0",
+"source": "Peach Wilkins",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_NoSnappies::FriendlyName#0",
+"source": "Take Some Pictures",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_OfferedADeal::Entry#0",
+"source": "The Irish porkpie offered me a deal. I flip 'em Fontaine, and I walk out of here. That simple. How do I know that fat fuck isn't Fontaine's guy? How do I know they're not all Fontaine's guy? Fontaine's got Adam and everybody wants it. Ryan's got a whole lot of talk and a nice suit. Even down here, any idiot can see which way the wind is blowing.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_OfferedADeal::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_OfferedADeal::CreatorFriendlyName#0",
+"source": "Peach Wilkins",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_OfferedADeal::FriendlyName#0",
+"source": "Offered A Deal",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_OutOfFilmBargain::Entry#0",
+"source": "You meeting the gritty out there? I'd like to help you, but wouldn't be fair now if you didn't help me none on the flipside. How's this for a bargain...you find me some proximity mines, drop 'em in the pneumo at the Jet Postal, and I warm you up with something cherry in the bargain?",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_OutOfFilmBargain::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_OutOfFilmBargain::CreatorFriendlyName#0",
+"source": "Peach Wilkins",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_OutOfFilmBargain::FriendlyName#0",
+"source": "Get Peach Proximity Mines",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_PeachFindCamera::Entry#0",
+"source": "Atlas radioed on ahead, says you were looking for an invite to the fisheries. Nuts, I say. But if'n you heads up to the wharf master's office and find ol' Peach a research camera, maybe I could manage an invite... ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_PeachFindCamera::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_PeachFindCamera::CreatorFriendlyName#0",
+"source": "Peach Wilkins",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_PeachFindCamera::FriendlyName#0",
+"source": "Find A Research Camera",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_PeachPrisonCode::Entry#0",
+"source": "All right, here's the code: 9332. You use it on your cell if you want, but remember this. Once you walk out of that cell, you belong to Fontaine. You're walking out of one jail and into another. Hey, do whatcha want. Just don't kid yourself by thinking you won any kinda freedom.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_PeachPrisonCode::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_PeachPrisonCode::CreatorFriendlyName#0",
+"source": "Peach Wilkins",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_PeachPrisonCode::FriendlyName#0",
+"source": "Jail Cell Code",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_PuttingTheScrewsOn::Entry#0",
+"source": "Fontaine's putting the screws on us, and double. He's squeezing us out of 80 points of our cut with the threat of turning us in to Ryan if we don't play ball. Son of a bitch. Sammy G. comes and tells me he's thinking of going to the constable, and the next day, Sammy G. was found in a sack in the salt pond. We got no choice here. We stay on Fontaine's crew, we're gonna catch the gallows. We take a powder, and we end up like Sammy G. There's gotta be another way...",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_PuttingTheScrewsOn::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_PuttingTheScrewsOn::CreatorFriendlyName#0",
+"source": "Peach Wilkins",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_PuttingTheScrewsOn::FriendlyName#0",
+"source": "Putting The Screws On",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_RyanLikeUs::Entry#0",
+"source": "We all come down here, figured we'd all be part of Ryan's Great Chain. Turns out Ryan's chain is made of gold, and ours are the sort with the big iron ball around your ankle. He's up in Fort Frolic banging fashion models... we're down in this dump yanking guts outta fish. Fontaine's promising something better. He's like one-a us, you know, like he's worked a day in his life. He says meet him at his fish-packing joint at 11. I'll go, bring a couple of guys. Hey, it's not like things could get a lot worse.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_RyanLikeUs::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_RyanLikeUs::CreatorFriendlyName#0",
+"source": "Peach Wilkins",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_RyanLikeUs::FriendlyName#0",
+"source": "Meeting With Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_SmugglingACrime::Entry#0",
+"source": "This started out as simple. Take Fontaine's mini-sub back topside twice a week, pick up some choice goods- you know, beef, real sugar. But now Ryan and his type have up and called smuggling a hanging crime. Hanging! Says any connection to the surface could destroy the city. 'Fore long, only difference between this place and topside is whether or not you can open the damn windows...",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_SmugglingACrime::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_SmugglingACrime::CreatorFriendlyName#0",
+"source": "Peach Wilkins",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_SmugglingACrime::FriendlyName#0",
+"source": "Hanging For Smuggling",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_SoftTouch::Entry#0",
+"source": "That one's too tough for you. Look on the conveyer belt, you'll find something to keep you alive. Now go get that camera and then snapshots of on those that crawls on the ceiling... Then I'll let you in to the fisheries...",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_SoftTouch::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_SoftTouch::CreatorFriendlyName#0",
+"source": "Peach Wilkins",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_SoftTouch::FriendlyName#0",
+"source": "Look On Conveyer",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_WhatWasThat::Entry#0",
+"source": "What was that?",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_WhatWasThat::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_WhatWasThat::CreatorFriendlyName#0",
+"source": "Peach Wilkins",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_WhatWasThat::FriendlyName#0",
+"source": "What Was That?",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_YouAreFucked::Entry#0",
+"source": "My friend, you are fucked. ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_YouAreFucked::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_YouAreFucked::CreatorFriendlyName#0",
+"source": "Peach Wilkins",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pc_YouAreFucked::FriendlyName#0",
+"source": "You Are Fucked",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pd_BathyLockdown::Entry#0",
+"source": "We're putting all the bathyspheres in lockdown until further notice. Ryan had us install some kinda genetic device into the things so only Ryan and his inner circle will be able to use 'em without dispensation. But the boys tell me the keys are pretty unreliable. Sisters, cousins-anybody in the ballpark genetically will be able to come and go as they see fit.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pd_BathyLockdown::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pd_BathyLockdown::CreatorFriendlyName#0",
+"source": "Sullivan",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pd_BathyLockdown::FriendlyName#0",
+"source": "Bathysphere Keys",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pd_HaveMyBadge::Entry#0",
+"source": "Hanging now, is it? That's what we've come to? Now look, I don't make the laws here, I just enforce them. But I didn't come to Rapture to string men up for running contraband. If Ryan and his crew have their law, then they can have my badge.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pd_HaveMyBadge::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pd_HaveMyBadge::CreatorFriendlyName#0",
+"source": "Sullivan",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pd_HaveMyBadge::FriendlyName#0",
+"source": "Have My Badge",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pd_RyanDoesWorse::Entry#0",
+"source": "Sullivan: Mr. Ryan asked me personally to make this clear to you. You give us Fontaine, and this whole filthy ring of his, and you'll be knocking back pints up at the Fighting McDonaghs. But if you prefer to play the mule...we'll treat you like a mule.. Give him a taste, Patrick...<p>    Sullivan: Oh, what's that? Change of heart, Timmy? Timmy? Ready to talk now?<p>    Timmy H: Go on, Sullivan...go on and do your dirty!...whatever Ryan thinks he can do to me, Fontaine can do double!",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pd_RyanDoesWorse::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pd_RyanDoesWorse::CreatorFriendlyName#0",
+"source": "Sullivan",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pd_RyanDoesWorse::FriendlyName#0",
+"source": "Timmy H. Interrogation",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pd_SmugglingRing::Entry#0",
+"source": "I'm closing in on the whole ring. I'd pat myself on the back, but let's face it...these aren't exactly bloodthirsty desperadoes we're talking about. Rapture's full of poets, artists, and tennis players, not hired gorillas. But this leader of theirs, this Fontaine...he seems to know his way around a grift. He keeps his nose clean, but not so clean that the right people don't know he's not to be trifled with...",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pd_SmugglingRing::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pd_SmugglingRing::CreatorFriendlyName#0",
+"source": "Sullivan",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pd_SmugglingRing::FriendlyName#0",
+"source": "Smuggling Ring",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pd_SuvsInteroLog::Entry#0",
+"source": "Now the eggs are in the scramble. We picked up Timmy H. right after midnight. Either Ryan'll be taking down Fontaine, or Fontaine'll be taking down Ryan. We'll be 'interviewing' poor Timmy 'neath Fontaine Fisheries...if you're up for entertainment, the code's 5380.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pd_SuvsInteroLog::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pd_SuvsInteroLog::CreatorFriendlyName#0",
+"source": "Sullivan",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Pd_SuvsInteroLog::FriendlyName#0",
+"source": "Picked up Timmy H.",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Ry_BouncerAndGatherer::Entry#0",
+"source": "On my walk today I had my first encounter with a pair of them...he, a lumbering palooka in a foul smelling diving suit, and she, an unwashed moppet in a filthy pink smock. Her pallor was off, green and morbid, and there was a rather unpleasant aspect to her demeanor, as if she were in an altogether different place than the rest of us ...I understand the need for such creatures. I just wish they could make them more presentable. ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Ry_BouncerAndGatherer::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Ry_BouncerAndGatherer::CreatorFriendlyName#0",
+"source": "Andrew Ryan",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Ry_BouncerAndGatherer::FriendlyName#0",
+"source": "First Encounter",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Ry_CityInUproar::Entry#0",
+"source": "The death penalty in Rapture! Council's in an uproar. Riots in the streets, they say! But this is the time for leadership. Action must be taken against the smugglers. Any contact with the surface exposes Rapture to the very Parasites we fled from. A few stretched necks are a small price to pay for our ideals.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Ry_CityInUproar::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Ry_CityInUproar::CreatorFriendlyName#0",
+"source": "Andrew Ryan",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Ry_CityInUproar::FriendlyName#0",
+"source": "Death Penalty In Rapture",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Ry_DarkAmbush::Entry#0",
+"source": "So dark in here...if only your friend could look up and see you...maybe you could warn him...if only you could do something...anything...except just stand here...and watch him die...",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Ry_DarkAmbush::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Ry_DarkAmbush::CreatorFriendlyName#0",
+"source": "Andrew Ryan",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Ry_DarkAmbush::FriendlyName#0",
+"source": "Watch Him Die",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Ry_FontaineMustGo::Entry#0",
+"source": "Something must be done about Fontaine. While I was buying buildings and fish futures, he was cornering the market on genotypes and nucleotide sequences. <worried> Rapture is transforming before my eyes. The Great Chain is pulling away from me. Perhaps it's time to give it a tug.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Ry_FontaineMustGo::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Ry_FontaineMustGo::CreatorFriendlyName#0",
+"source": "Andrew Ryan",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Ry_FontaineMustGo::FriendlyName#0",
+"source": "Fontaine Must Go",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Ry_HadSomeFun::Entry#0",
+"source": "You've had your fun, but enough is enough... If you press that button, you'll learn what it means to truly be my enemy.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Ry_HadSomeFun::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Ry_HadSomeFun::CreatorFriendlyName#0",
+"source": "Andrew Ryan",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Ry_HadSomeFun::FriendlyName#0",
+"source": "Had Your Fun",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Ry_LikeAnAssassin::Entry#0",
+"source": "You ooze in like an assassin and then you try to sneak out like a thief. You're no CIA spook. Who are you? Why have you come here? There's two ways to deal with a mystery...uncover it, or eliminate it. ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Ry_LikeAnAssassin::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Ry_LikeAnAssassin::CreatorFriendlyName#0",
+"source": "Andrew Ryan",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Ry_LikeAnAssassin::FriendlyName#0",
+"source": "Like An Assassin",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Ry_MenaceFontaine::Entry#0",
+"source": "This Fontaine fellow is somebody to watch. Once, he was just a menace, to be convicted and hung. But he always manages to be where the evidence isn't. He's the most dangerous type of hoodlum...the kind with vision. ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Ry_MenaceFontaine::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Ry_MenaceFontaine::CreatorFriendlyName#0",
+"source": "Andrew Ryan",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Ry_MenaceFontaine::FriendlyName#0",
+"source": "Watch Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Ry_WorkingLate::Entry#0",
+"source": "Diane, my dear I'm sorry but I'll be late again tonight.. Rosenberg is demanding to speak about this Fontaine business. I'm trying to build a proper financial market and this idiot keeps going on about Adam this and genetic modification that. I'll go spend an hour pretending to pay attention to the poor fellow and be home as soon as I can. -Andrei ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Ry_WorkingLate::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Ry_WorkingLate::CreatorFriendlyName#0",
+"source": "Andrew Ryan",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Ry_WorkingLate::FriendlyName#0",
+"source": "Working Late Again",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Th_GoOn::Entry#0",
+"source": "Go on, Sullivan...go on and do your dirty!...whatever Ryan thinks he can do to me, Fontaine can do double! ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Th_GoOn::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Th_GoOn::CreatorFriendlyName#0",
+"source": "Timmy H",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Th_GoOn::FriendlyName#0",
+"source": "NEEDS FRIENDLY NAME!",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Th_Screams::Entry#0",
+"source": "(variety screaming, crying from Timmy H, and end electrocution) ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Th_Screams::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Th_Screams::CreatorFriendlyName#0",
+"source": "Timmy H",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Th_Screams::FriendlyName#0",
+"source": "NEEDS FRIENDLY NAME!",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Tn_TenCrazySlug::Entry#0",
+"source": "This little sea slug has come along and glued together all the crazy ideas I've had since the war... it doesn't just heal damaged cells, it...resurrects them...I can bend the double helix... Black can be reborn white, tall short. Weak, strong...But the slugs alone are not enough...I'll need money...and one other thing...",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Tn_TenCrazySlug::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Tn_TenCrazySlug::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Tn_TenCrazySlug::FriendlyName#0",
+"source": "Adam Discovery",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Tn_TenPigMen::Entry#0",
+"source": "As the respectable labs have all turned me away, I have turned to Fontaine's smugglers in Port Neptune for supplies. Fontaine's men are pigs. They spit, they stink. But they deliver and they don't ask questions. They're all terrified of Fontaine...he reminds me a bit of the Germans-so efficient. It wouldn't surprise me if he were soon running things down here.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Tn_TenPigMen::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Tn_TenPigMen::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Tn_TenPigMen::FriendlyName#0",
+"source": "Fontaine's Smugglers",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Tn_TenSawSmugglers::Entry#0",
+"source": "I saw one of the smugglers having a game of catching on the docks today. And this surprised me, because his hands were crippled during the war. He was unloading the barge the other day when he was bitten from this sea slug. He woke up the next morning and he found he could move his fingers for the first time in years. I asked him if he still had that sea slug. As luck would have it, he did...",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Tn_TenSawSmugglers::RelevantLevel#0",
+"source": "Neptune's Bounty -- Smuggler's Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Tn_TenSawSmugglers::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Fis_Tn_TenSawSmugglers::FriendlyName#0",
+"source": "Finding The Sea Slug",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::FisheriePneumaticTube::FriendlyName#0",
+"source": "Pneumatic Tube",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::FisheriePneumaticTube::UseVerbText#0",
+"source": "Send Proximity Grenades",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::FisheriesClue1::FriendlyName#0",
+"source": "Clue1",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::FisheriesClue2::FriendlyName#0",
+"source": "Clue2",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::FisheriesDeadRosie1::FriendlyName#0",
+"source": "Dead Rosie",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::FisheriesDeadRosie1::UseVerbText#0",
+"source": "Push",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::FisheriesMailTube::FriendlyName#0",
+"source": "Pneumatic Tube",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::FisheriesMailTube::UseVerbText#0",
+"source": "Send Kerosene",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::FisheriesPhotoEvidence::FriendlyName#0",
+"source": "Photographs",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::FisheriesPneumaticTube::FriendlyName#0",
+"source": "Pneumatic Tube",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::FisheriesPneumaticTube::UseVerbText#0",
+"source": "Open",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::FisheriesPneumaticTube::Container2.EmptyString#0",
+"source": "Empty",
+"file": "ShockDesignerClasses.int",
+"name": "Container2.EmptyString",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::FisheriesPneumaticTube::Container2.SearchedString#0",
+"source": "Searched",
+"file": "ShockDesignerClasses.int",
+"name": "Container2.SearchedString",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::FisheriesSlotDoor::FriendlyName#0",
+"source": "Fontaine Fisheries' Entrance",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::FisheriesSlotDoor::UseVerbText#0",
+"source": "Knock",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::FisheriesWeaponCollectTube::UseVerbText#0",
+"source": "Collect Weapons",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::FisheriesWeaponTube::FriendlyName#0",
+"source": "Pneumatic Tube",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::FisheriesWeaponTube::UseVerbText#0",
+"source": "Send Weapons",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::FloorSafe::FriendlyName#0",
+"source": "Safe",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::FortuneTeller::FriendlyName#0",
+"source": "Fortune Teller",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::FortuneTeller::UseVerbText#0",
+"source": "USE  (1 Dollar)",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::FreezingNimbusTwo::FlavorDescription#0",
+"source": "Don't let yourself be frozen out -- get Frozen Field Two today!",
+"file": "ShockDesignerClasses.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::FreezingNimbusTwo::Description#0",
+"source": "You take much less DAMAGE from COLD and can FREEZE enemies when you hit them with the WRENCH.",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::FreezingNimbusTwo::FriendlyName#0",
+"source": "Frozen Field 2",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::GUItar::FriendlyName#0",
+"source": "Guitar",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::GathererPheremoneSample::FriendlyName#0",
+"source": "Big Daddy Pheromone Sample",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::GathererToolItem::FriendlyName#0",
+"source": "ADAM Harvesting Tool",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::GeneticHackerThree::FlavorDescription#0",
+"source": "The ultimate development of the Hacker's Delight line, this will make every hacker a HEALTHY hacker!",
+"file": "ShockDesignerClasses.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::GeneticHackerThree::Description#0",
+"source": "Every time you HACK something, you gain a large amount of HEALTH and EVE.",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::GeneticHackerThree::FriendlyName#0",
+"source": "Hacker's Delight 3",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::GeneticHackerTwo::FlavorDescription#0",
+"source": "Hacker's Delight 2 is even more efficient at converting the altered current from hacking into health for you!",
+"file": "ShockDesignerClasses.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::GeneticHackerTwo::Description#0",
+"source": "Every time you HACK something, you gain HEALTH and EVE.",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::GeneticHackerTwo::FriendlyName#0",
+"source": "Hacker's Delight 2",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::GeneticHackerTwoPlasmidFormula::Entry#0",
+"source": "This is the formula for the Hacker's Delight 2 plasmid.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::GeneticHackerTwoPlasmidFormula::FriendlyName#0",
+"source": "Hacker's Delight 2 Plasmid Formula",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Gin::Description#0",
+"source": "A bottle of gin will restore a small amount of Health, but drain a small amount of EVE.",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Gin::FriendlyName#0",
+"source": "Fine Gin",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::GinPickup::UseVerbText#0",
+"source": "Drink",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::GlueComponent::FriendlyName#0",
+"source": "Glue",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::GrandPiano::FriendlyName#0",
+"source": "Grand Piano",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::GrandPiano::UseVerbText#0",
+"source": "PLAY",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::GrenadeLauncherAndFragGrenades::FriendlyName#0",
+"source": "Grenade Launcher",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::GrenadeLauncherPickup::FriendlyName#0",
+"source": "Grenade Launcher",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::GrenadeLauncherPickupItem::FriendlyName#0",
+"source": "Grenade Launcher",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::HackingExpertTwo::FlavorDescription#0",
+"source": "When Hacking Expert alone isn't enough, you need Hacking Expert Two! From HackSmart -- only the best in hacking gene tonics.",
+"file": "ShockDesignerClasses.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::HackingExpertTwo::Description#0",
+"source": "2 fewer ALARM tiles and 2 fewer OVERLOAD tiles when HACKING.",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::HackingExpertTwo::FriendlyName#0",
+"source": "Hacking Expert 2",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::HealthPoolBoostThree::Description#0",
+"source": "Your maximum health is increased by 60.\\n\\nWhat's more important than your health?  Nothing, of course!  Health-Up! will have you feeling like never before, ready to take on new challenges and rise to new heights.",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::HealthPoolBoostThree::FriendlyName#0",
+"source": "Health-Up! v.3",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::HealthPoolBoostTwo::Description#0",
+"source": "Your maximum health is increased by 45.\\n\\nWhat's more important than your health?  Nothing, of course!  Health-Up! will have you feeling like never before, ready to take on new challenges and rise to new heights.",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::HealthPoolBoostTwo::FriendlyName#0",
+"source": "Health-Up! v.2",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::HealthyConsumerTwo::FlavorDescription#0",
+"source": "Make your food even healthier with new Extra Nutrition Two!",
+"file": "ShockDesignerClasses.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::HealthyConsumerTwo::Description#0",
+"source": "You gain extra HEALTH from SNACKS and BANDAGES.",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::HealthyConsumerTwo::FriendlyName#0",
+"source": "Extra Nutrition 2",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::HighExplosiveBuckshotFormula::Entry#0",
+"source": "This is the formula for explosive buckshot.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::HighExplosiveBuckshotFormula::FriendlyName#0",
+"source": "High Explosive Buckshot Formula",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::HighExplosiveBuckshotFormulaDLC::Entry#0",
+"source": "This is the formula for explosive buckshot.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::HighExplosiveBuckshotFormulaDLC::FriendlyName#0",
+"source": "High Explosive Buckshot Formula",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_AmbushDied::Entry#0",
+"source": "Langford's office is top to tail with skin jobs. Getting back there's gonna be one hell of a mess now...",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_AmbushDied::RelevantLevel#0",
+"source": "Arcadia -- Farmer's Market",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_AmbushDied::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_AmbushDied::FriendlyName#0",
+"source": "Langford's Office Ambush",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_AmbushProgress::Entry#0",
+"source": "For Christ's sake, how long is that damn vector gonna take to cook?",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_AmbushProgress::RelevantLevel#0",
+"source": "Arcadia -- Farmer's Market",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_AmbushProgress::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_AmbushProgress::FriendlyName#0",
+"source": "Waiting For Vector",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_AmbushVictory::Entry#0",
+"source": "Well done, lad. Take a deep breath and enjoy it- and then head over to Rolling Hills and get the baythsphere. Next stop is Ryan's house. It's time for blood.    ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_AmbushVictory::RelevantLevel#0",
+"source": "Arcadia -- Farmer's Market",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_AmbushVictory::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_AmbushVictory::FriendlyName#0",
+"source": "Next Stop: Ryan's House",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_CantLeave::Entry#0",
+"source": "Damn city's built to not let anyone out in the event of this kind of emergency...either we get those trees back...or you're a permanent resident.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_CantLeave::RelevantLevel#0",
+"source": "Arcadia -- Farmer's Market",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_CantLeave::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_CantLeave::FriendlyName#0",
+"source": "Locked In",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_ComponentsDone::Entry#0",
+"source": "Do you have all the components for the Lazarus Vector yet? If you do, best head to a crafting station. Then, head back to Langford's lab and put the whole witch's brew in the mister. That should clear this fog right up. ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_ComponentsDone::RelevantLevel#0",
+"source": "Arcadia -- Farmer's Market",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_ComponentsDone::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_ComponentsDone::FriendlyName#0",
+"source": "All Components",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_CraftLV::Entry#0",
+"source": "Would you kindly get this thing crafted already? Air's only getting thinner down here.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_CraftLV::RelevantLevel#0",
+"source": "Arcadia -- Farmer's Market",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_CraftLV::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_CraftLV::FriendlyName#0",
+"source": "Craft Lazarus Vector",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_DieOff::Entry#0",
+"source": "This isn't right...I'm gonna need you to listen to me. I'm no sort of, botanist, but I think Ryan has just killed Arcadia...the man's put something foul into the air. Bottom of the ocean, boyo. All the oxygen comes from the trees. No trees, no oxygen. Give me a spell to think.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_DieOff::RelevantLevel#0",
+"source": "Arcadia -- Farmer's Market",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_DieOff::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_DieOff::FriendlyName#0",
+"source": "Ryan Killed Arcadia",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_EnterArcadia::Entry#0",
+"source": "Moira... Patrick... Ain't that just like Ryan, waits until we're almost out, and then he pulls the string. We'll find the bastard, we'll find him and we'll tear his heart out.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_EnterArcadia::RelevantLevel#0",
+"source": "Arcadia -- Farmer's Market",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_EnterArcadia::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_EnterArcadia::FriendlyName#0",
+"source": "Heartless Bastard",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_FailedSealDoor::Entry#0",
+"source": "Oh, Christ. Here they come.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_FailedSealDoor::RelevantLevel#0",
+"source": "Arcadia -- Farmer's Market",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_FailedSealDoor::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_FailedSealDoor::FriendlyName#0",
+"source": "Here They Come",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_FindLang::Entry#0",
+"source": "Ryan's woman in Arcadia is an old betty named Langford. An okay sort, but not above doing a dirty job for a dollar. If she's still kicking around, I'm sure she's gonna want to save her trees. After all, she planted the damn things.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_FindLang::RelevantLevel#0",
+"source": "Arcadia -- Farmer's Market",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_FindLang::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_FindLang::FriendlyName#0",
+"source": "Find Langford",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_FindRecipe::Entry#0",
+"source": "Every time we get a yard ahead, Ryan goes and moves the goal line down to the other side of the field.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_FindRecipe::RelevantLevel#0",
+"source": "Arcadia -- Farmer's Market",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_FindRecipe::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_FindRecipe::FriendlyName#0",
+"source": "A Yard Ahead",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_FinishedMPR::Entry#0",
+"source": "What was that? Is the vector ready? What are you waiting for? Hit the damn switch!",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_FinishedMPR::RelevantLevel#0",
+"source": "Arcadia -- Farmer's Market",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_FinishedMPR::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_FinishedMPR::FriendlyName#0",
+"source": "Vector Ready",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_FoundHills::Entry#0",
+"source": "Rolling Hills is over yonder.... And the bathypshere station is as well. And then straight on to Ryan.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_FoundHills::RelevantLevel#0",
+"source": "Arcadia -- Farmer's Market",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_FoundHills::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_FoundHills::FriendlyName#0",
+"source": "Rolling Hills Ahead",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_GoMarket::Entry#0",
+"source": "Arcadia's a big place, but mostly rural. If you're looking for something in particular, I'd start at the Farmer's Market.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_GoMarket::RelevantLevel#0",
+"source": "Arcadia -- Farmer's Market",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_GoMarket::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_GoMarket::FriendlyName#0",
+"source": "Farmer's Market",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_GoToBathy::Entry#0",
+"source": "You get to the Bathysphere in the Rolling Hills. That'll take you straight to the devil himself. And then all debts will be paid in full.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_GoToBathy::RelevantLevel#0",
+"source": "Arcadia -- Farmer's Market",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_GoToBathy::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_GoToBathy::FriendlyName#0",
+"source": "Get To Rolling Hills",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_GoUseMPR::Entry#0",
+"source": "From the sounds of that U-Invent, I'm guessing you're the proud papa of a brand new Lazarus Vector. Now drop the Vector into a gadget called the Central Misting Control. Then we'll be cooking with gas.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_GoUseMPR::RelevantLevel#0",
+"source": "Arcadia -- Farmer's Market",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_GoUseMPR::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_GoUseMPR::FriendlyName#0",
+"source": "Go Use Misting Control",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_HearingThings::Entry#0",
+"source": "You might hear things about me, see my name about. Think what you will. There was a time I cared about politics... But it's just an excuse men use to kill one another. I'm done with all that. I just want to see the sunlight again.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_HearingThings::RelevantLevel#0",
+"source": "Arcadia -- Farmer's Market",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_HearingThings::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_HearingThings::FriendlyName#0",
+"source": "Want To See Sunlight",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_HurryBringRose::Entry#0",
+"source": "Would you kindly find that specimen? And you best be quick about it...unless you're planning on growing gills. ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_HurryBringRose::RelevantLevel#0",
+"source": "Arcadia -- Farmer's Market",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_HurryBringRose::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_HurryBringRose::FriendlyName#0",
+"source": "Find The Rose",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_HurryFinishMPR::Entry#0",
+"source": "The switch! Hit the damn switch!",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_HurryFinishMPR::RelevantLevel#0",
+"source": "Arcadia -- Farmer's Market",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_HurryFinishMPR::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_HurryFinishMPR::FriendlyName#0",
+"source": "Hit The Switch!",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_HurrySealDoor::Entry#0",
+"source": "What are you waiting for boyo? Ryan's lads are on their way...get the lab entrance sealed!",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_HurrySealDoor::RelevantLevel#0",
+"source": "Arcadia -- Farmer's Market",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_HurrySealDoor::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_HurrySealDoor::FriendlyName#0",
+"source": "Ryan's Lads Coming",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_LVProgress::Entry#0",
+"source": "You're about halfway there. Keep your hand on the throttle. Ryan's skin jobs aren't the type to get complacent.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_LVProgress::RelevantLevel#0",
+"source": "Arcadia -- Farmer's Market",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_LVProgress::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_LVProgress::FriendlyName#0",
+"source": "Vector Halfway Done",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_Masks::Entry#0",
+"source": "Why do they wear those masks? Maybe there's a part of them that remembers how they used to be, how they used to look. And they're ashamed.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_Masks::RelevantLevel#0",
+"source": "Arcadia -- Farmer's Market",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_Masks::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_Masks::FriendlyName#0",
+"source": "Splicer Masks",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_PrepAmbush::Entry#0",
+"source": "I've sent you a wee package through the pneumo. It's not much, but every little bit counts.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_PrepAmbush::RelevantLevel#0",
+"source": "Arcadia -- Farmer's Market",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Hyd_At_PrepAmbush::CreatorFriendlyName#0",
+"source": "Atlas",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+}
+]

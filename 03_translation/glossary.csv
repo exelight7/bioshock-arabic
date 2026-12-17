@@ -1,0 +1,122 @@
+﻿source,target,type,gender,forbidden,notes
+Rapture,رابتشر,place,,,المدينة تحت البحر
+Rapture Central Control,مركز التحكم المركزي في رابتشر,place,,,
+Rapture Metro,مترو رابتشر,place,,,
+Welcome To Rapture,أهلاً بك في رابتشر,title,,,عنوان المرحلة الأولى
+Andrew Ryan,أندرو رايان,person,m,,مؤسس رابتشر؛ يُكتب بالكامل بحروف عربية
+Ryan,رايان,person,m,,
+Ryan Industries,صناعات رايان,org,,,
+Atlas,أطلس,person,m,,الشخصية التي تقود جاك؛ هو فرانك فونتين نفسه
+Frank Fontaine,فرانك فونتين,person,m,,
+Fontaine,فونتين,person,m,,
+Fontaine Futuristics,فونتين فيوتريستيكس,org,,,
+Fontaine Fisheries,مصايد فونتين,place,,,
+Sander Cohen,ساندر كوهين,person,m,,
+Cohen,كوهين,person,m,,
+Tenenbaum,تينينباوم,person,f,,الدكتورة
+Suchong,سوتشونغ,person,m,,الدكتور
+Steinman,شتاينمان,person,m,,
+Doctor Steinman,الدكتور شتاينمان,person,m,,
+Dr. Steinman,الدكتور شتاينمان,person,m,,
+Doctor Grossman,الدكتور غروسمان,person,m,,
+Grossman,غروسمان,person,m,,
+Peach Wilkins,بيتش ويلكنز,person,m,,
+Peach,بيتش,person,m,,
+Diane McClintock,ديان ماكلينتوك,person,f,,
+Julie Langford,جولي لانغفورد,person,f,,
+Langford,لانغفورد,person,f,,
+Sullivan,سوليفان,person,m,,
+Kyburz,كيبورز,person,m,,
+Mary,ماري,person,f,,
+Johnny,جوني,person,m,,
+Timmy,تيمي,person,m,,
+Pablo Navarro,بابلو نافارو,person,m,,
+Fitzpatrick,فيتزباتريك,person,m,,
+Cobb,كوب,person,m,,
+Moira,مويرا,person,f,,
+Martin Finnegan,مارتن فينيغان,person,m,,
+Mariska Lutz,ماريسكا لوتز,person,f,,
+Anna Culpepper,آنا كولبيبر,person,f,,
+Anya Andersdotter,آنيا أندرسدوتر,person,f,,
+Rosa Gallica,روزا غاليكا,person,f,,
+Jasmine Jolene,ياسمين جولين,person,f,,
+Brenda,برندا,person,f,,
+Masha,ماشا,person,f,,
+Sammy,سامي,person,m,,
+Patrick,باتريك,person,m,,
+Lazarus Vector,ناقل لازاروس,item,,,
+ADAM,آدم,substance,,,المادة الجينية الثمينة
+Adam,آدم,substance,,,
+EVE,إيف,substance,,,الكيمياء الحيوية للطاقة؛ تُكتب بحروف عربية
+Plasmid,بلازميد,item,,,أسماء القدرات تُعرَّب بالحروف (القرار D-003)
+Plasmids,بلازميدات,item,,,
+Splicer,سبلايسر,enemy,,,
+Female Splicer,سبلايسر أنثى,enemy,f,,
+Male Splicer,سبلايسر ذكر,enemy,m,,
+Splicers,سبلايسرز,enemy,,,
+Big Daddy,الأب الكبير,enemy,m,,حارس الأخوات الصغيرات
+Big Daddies,الآباء الكبار,enemy,m,,
+Little Sister,الأخت الصغيرة,character,f,,
+Little Sisters,الأخوات الصغيرات,character,f,,
+Little One,الصغيرة,character,,,الأخت الصغيرة بنت: مؤنث دائماً؛ النكرة «إحدى الصغيرات»
+Little Ones,الصغيرات,character,,,مؤنث دائماً؛ my Little Ones = صغيراتي
+Gatherer,الأخت الصغيرة,character,,,الاسم الداخلي للأخت الصغيرة؛ حديقة الجامعين مستثناة
+Gatherer's Garden,حديقة الجامعين,place,,,
+Gene Bank,بنك الجينات,place,,,
+Medical Pavilion,جناح الطب,place,,,
+Proving Grounds,ساحات الاختبار,place,,,
+Point Prometheus,نقطة بروميثيوس,place,,,
+Arcadia,أركاديا,place,,,
+Hephaestus,هيفايستوس,place,,,
+Hestia,هستيا,place,,,
+Fort Frolic,حصن فرولك,place,,,
+Farmer's Market,سوق المزارعين,place,,,
+Apollo Square,ميدان أبولو,place,,,
+Olympus Heights,مرتفعات أوليمبوس,place,,,
+Neptune's Bounty,مكافأة نبتون,place,,,
+Port Neptune,ميناء نبتون,place,,,
+Smuggler's Hideout,مخبأ المهرّبين,place,,,
+Mercury Suites,أجنحة ميركوري,place,,,
+Rolling Hills,التلال المتدحرجة,place,,,
+Winter Blast,عاصفة الشتاء,item,,,قدرة؛ تُترجم بالمعنى كاستثناء موثّق
+Security Bots,روبوتات الأمن,enemy,,,
+Vita-Chamber,حجرة الإحياء,place,,,
+Gene Tonic,مقوٍّ جيني,item,,,
+Gene Tonics,مقويات جينية,item,,,
+Director's Commentary,تعليق المخرج,menu,,,
+BioShock,BioShock,title,,,اسم اللعبة يبقى لاتينياً
+Would you kindly,هلا تفضّلتَ,phrase,,,عبارة الحبكة؛ صيغة واحدة حرفياً في كل موضع
+Bathysphere,كرة الأعماق,item,,,
+Emergency Access,مدخل الطوارئ,place,,,
+Great Chain,السلسلة العظيمة,term,,,
+McDonagh,ماكدوناه,person,,,
+Wrench,مفتاح الربط,item,,,
+Crossbow,قوس النشاب,item,,,
+Shotgun,البندقية الخرطوشية,item,,,
+Chemical Thrower,قاذف المواد الكيميائية,item,,,
+Grenade Launcher,قاذفة القنابل,item,,,
+Research Camera,كاميرا البحث,item,,,
+Pneumo Tube,الأنبوب الهوائي,item,,,
+Failsafe Armored Escorts,فيلسايف للحراسة المدرعة,place,,,
+Optimized Eugenics,تحسين النسل الأمثل,place,,,
+Physical Tonics,المقويات الجسدية,item,,,
+Little Moth,فراشتي الصغيرة,phrase,,,نداء كوهين للاعب
+sea slug,الرخويّة البحرية,term,f,,
+Mr. Bubbles,مستر بابلز,phrase,m,,نداء الأخوات الصغيرات للأب الكبير
+Mother Goose,ماما الإوزة,phrase,f,,لقب فونتين الساخر لتينينباوم
+Jet Postal,البريد النفاث,place,,,
+Poseidon Plaza,ساحة بوسيدون,place,,,
+Fighting McDonagh,ماكدوناه المقاتل,place,,,اسم الحانة
+A man chooses,الإنسان يختار,phrase,,,تتمتها: والعبد يطيع
+Incinerate!,أحرِق!,item
+Insect Swarm,سرب الحشرات,item
+Enrage,إنراج!,item
+Armored Shell,الصدفة المدرّعة,item
+SportBoost,دفعة رياضية,item
+Hacker's Delight,متعة المخترق,item
+Scrounger,المنقّب,item
+Vending Expert,خبير آلات البيع,item
+Booze Hound,عاشق الخمر,item
+Bloodlust,شهوة الدم,item
+First Aid Kit,حقيبة الإسعافات الأولية,item
+Wharf Master,مدير الرصيف,item

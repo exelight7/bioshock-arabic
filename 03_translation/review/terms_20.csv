@@ -1,0 +1,68 @@
+key,source,proposed,note
+ShockGame.int::TrainingMessageManager::TrainingMessages#18,WRENCH,مفتاح الربط,سلاح أساسي؛ ترجمة بالمعنى
+ShockGame.int::TrainingMessageManager::TrainingMessages#173,Telekinesis,تيليكينيسيس,بلازميد؛ تعريب بالحروف (D-003)
+ShockGame.int::TrainingMessageManager::TrainingMessages#51,Electro Bolt,إلكترو بولت,بلازميد؛ تعريب بالحروف (D-003)
+ShockGame.int::TrainingMessageManager::TrainingMessages#178,Incinerate,إنسينيريت,بلازميد؛ تعريب بالحروف (D-003)
+ShockGame.int::TrainingMessageManager::TrainingMessages#85,Security Bullseye,سيكيوريتي بولزآي,بلازميد؛ تعريب بالحروف (D-003)
+ShockGame.int::VendingExpert::FlavorDescription#0,Vending Expert,فيندينغ إكسبيرت,بلازميد؛ تعريب بالحروف (D-003)
+ShockGame.int::TrainingMessageManager::TrainingMessages#43,Trap Bolt,سهم الفخ,ذخيرة القوس الآلي؛ ترجمة بالمعنى
+ShockGame.int::TrainingMessageManager::TrainingMessages#179,Chompers Dental Office,عيادة تشومبرز للأسنان,مكان؛ الاسم تعريب
+ShockGame.int::TrainingMessageManager::TrainingMessages#163,Pneumo Tube,أنبوب الهواء المضغوط,نظام نقل داخلي؛ ترجمة بالمعنى
+ShockGame.int::TrainingMessageManager::TrainingMessages#127,U-Invent,يو-إنفنت,جهاز صنع؛ اسم علامة تعريب
+ShockGame.int::TrainingMessageManager::TrainingMessages#198,Bathysphere,الكرة الغواصة,مركبة؛ ترجمة بالمعنى
+ShockGame.int::TrainingMessageManager::TrainingMessages#180,Sub Bay,خليج الغواصات,مكان؛ ترجمة بالمعنى
+ShockGame.int::TrainingMessageManager::TrainingMessages#211,Heat Loss Monitoring,مراقبة فقدان الحرارة,مكان؛ ترجمة بالمعنى
+ShockGame.int::TrainingMessageManager::TrainingMessages#183,Harbor Master,مدير الميناء,لقب مكتب؛ ترجمة بالمعنى
+ShockGame.int::TrainingMessageManager::TrainingMessages#186,13th Muse,الملهمة الثالثة عشرة,متجر؛ ترجمة بالمعنى
+ShockGame.int::TrainingMessageManager::TrainingMessages#225,Gatherer Pheromone Samples,عينات فيرومون الجامعين,مصطلح مقترح لـ Pheromone
+ShockGame.int::TrainingMessageManager::TrainingMessages#226,Pheromone Injector Machine,آلة حقن الفيرومون,جهاز
+ShockGame.int::TrainingMessageManager::TrainingMessages#226,Autopsy Room,غرفة التشريح,مكان؛ ترجمة بالمعنى
+ShockGame.int::TrainingMessageManager::TrainingMessages#227,Voicebox Modification Machine,آلة تعديل الصوت,جهاز
+ShockGame.int::TrainingMessageManager::TrainingMessages#227,Live Subject Testing,اختبارات الخاضعين الأحياء,مكان؛ ترجمة بالمعنى
+ShockGame.int::TrainingMessageManager::TrainingMessages#231,Failsafe Armored Escorts,حراس الأمان المدرّعون,فصيل؛ ترجمة بالمعنى
+ShockGame.int::TrainingMessageManager::TrainingMessages#234,Little Wonders Educational Facility,مرفق العجائب الصغيرة التعليمي,مكان؛ ترجمة بالمعنى
+ShockGame.int::TrainingMessageManager::TrainingMessages#235,Optimized Eugenics,تحسين النسل الأمثل,مكان؛ ترجمة بالمعنى
+ShockGame.int::TrainingMessageManager::TrainingMessages#242,ADAM Harvesting Tool,أداة حصاد آدم,عنصر؛ ADAM من المسرد
+ShockGame.int::TrainingMessageManager::TrainingMessages#221,Lot 192,الدفعة 192,اسم دواء؛ ترجمة بالمعنى
+ShockGame.int::TrainingMessageManager::TrainingMessages#246,Medical Foyer,الردهة الطبية,مكان؛ ترجمة بالمعنى
+ShockGame.int::TrainingMessageManager::TrainingMessages#247,Emergency Access,مدخل الطوارئ,مكان؛ ترجمة بالمعنى
+ShockGame.int::TrainingMessageManager::TrainingMessages#248,Surgical Foyer,ردهة الجراحة,مكان؛ ترجمة بالمعنى
+ShockGame.int::TrainingMessageManager::TrainingMessages#249,Surgical Savings,توفير الجراحة,مكان؛ ترجمة بالمعنى
+ShockGame.int::TrainingMessageManager::TrainingMessages#250,Aesthetic Ideals,المثل الجمالية,مكان؛ ترجمة بالمعنى
+ShockGame.int::TrainingMessageManager::TrainingMessages#251,Kure All,علاج الكل,علامة تجارية؛ ترجمة بالمعنى
+ShockGame.int::TrainingMessageManager::TrainingMessages#252,Dandy Dental,داندي دنتال,علامة تجارية؛ تعريب
+ShockGame.int::TrainingMessageManager::TrainingMessages#253,Painless Dental,طب أسنان بلا ألم,مكان؛ ترجمة بالمعنى
+ShockGame.int::TrainingMessageManager::TrainingMessages#254,Eternal Flame,اللهب الأبدي,مكان؛ ترجمة بالمعنى
+ShockGame.int::TrainingMessageManager::TrainingMessages#255,Twilight Fields,حقول الشفق,مكان؛ ترجمة بالمعنى
+ShockGame.int::TrainingMessageManager::TrainingMessages#200,Cohen's Gallery,معرض كوهين,مكان؛ كوهين من المسرد
+ShockGame.int::TrainingMessageManager::TrainingMessages#101,Pep Bar,بيب بار,علامة حلوى؛ تعريب
+ShockGame.int::TrainingMessageManager::TrainingMessages#108,EVE HYPO,حقنة إيف,عنصر؛ إيف من المسرد
+ShockGame.int::TrainingMessageManager::TrainingMessages#215,the Core,النواة,موقع؛ ترجمة بالمعنى
+ShockGame.int::TrainingMessageManager::TrainingMessages#212,EMP Bomb,قنبلة النبض الكهرومغناطيسي,عنصر؛ ترجمة بالمعنى
+ShockGame.int::TrainingMessageManager::TrainingMessages#214,Magma Control Lever,ذراع التحكم في الماغما,جهاز؛ ترجمة بالمعنى
+ShockGame.int::TrainingMessageManager::TrainingMessages#261,Target Dummy,دمية الاختبار,عنصر؛ ترجمة بالمعنى
+ShockGame.int::TrainingMessageManager::TrainingMessages#87,Befriend,الاستمالة,قدرة؛ ترجمة بالمعنى
+ShockGame.int::TrainingMessageManager::TrainingMessages#115,TEDDY BEAR,الدب الدمية,حاوية المكافأة؛ ترجمة بالمعنى
+ShockGame.int::TrainingMessageManager::TrainingMessages#137,BLOODLUST gene tonic,شهوة الدماء,مقوٍّ جيني؛ ترجمة بالمعنى
+ShockGame.int::TrainingMessageManager::TrainingMessages#138,BOOZEHOUND gene tonic,عاشق الخمر,مقوٍّ جيني؛ ترجمة بالمعنى
+ShockGame.int::TrainingMessageManager::TrainingMessages#139,HACKER'S DELIGHT gene tonic,متعة المخترق,مقوٍّ جيني؛ ترجمة بالمعنى
+ShockGame.int::TrainingMessageManager::TrainingTips#89,SportBoost Gene Tonic,تعزيز الرياضة,مقوٍّ جيني؛ ترجمة بالمعنى
+ShockGame.int::TrainingMessageManager::TrainingTips#43,Power to the People,القوة للشعب,جهاز؛ ترجمة بالمعنى
+ShockGame.int::TrainingMessageManager::TrainingTips#99,Research Camera,كاميرا البحث,أداة؛ ترجمة بالمعنى
+ShockGame.int::TrainingMessageManager::TrainingTips#62,Lyrics to Sander Cohen's Rise Rapture Rise,انهضي يا رابتشر,أغنية؛ مراجعة بشرية مطلوبة
+ShockGame.int::TrainingMessageManager::TrainingTips#73,Bill McDonagh,بيل ماكدونا,اسم علم جديد
+ShockGame.int::TrainingMessageManager::TrainingTips#74,Albert Milonakis,ألبرت ميلوناكيس,اسم علم جديد
+ShockGame.int::TrainingMessageManager::TrainingTips#65,Anton Kinkaide,أنطون كينكايد,اسم علم جديد
+ShockGame.int::TrainingMessageManager::TrainingTips#70,Lloyd Webster,لويد ويبستر,اسم علم جديد
+ShockGame.int::TrainingMessageManager::TrainingTips#69,Marianne Dellahunt,ماريان دلاهانت,اسم علم جديد
+ShockGame.int::TrainingMessageManager::TrainingTips#66,Mary-Catherine (Jasmine) Jolene,ماري-كاثرين (ياسمين) جولين,المسرد فيه Jasmine Jolene = ياسمين جولين
+ShockGame.int::TrainingMessageManager::TrainingTips#70,Circus of Values Vending,سيرك القيم لآلات البيع,اسم شركة؛ ترجمة بالمعنى
+ShockGame.int::TrainingMessageManager::TrainingTips#78,Rapture Standard,رابتشر ستاندرد,صحيفة؛ تعريب
+ShockGame.int::WeaponsGeneticSlotUpgrade::FriendlyName#0,Combat Tonic,مقوٍّ قتالي,نوع مقوٍّ جيني؛ ترجمة بالمعنى
+ShockGame.int::TrainingMessageManager::TrainingTips#1,CM1,,رمز تقني؛ تُرك فارغاً حسب البرومت
+ShockGame.int::TrainingMessageManager::TrainingTips#3,CM2,,رمز تقني؛ تُرك فارغاً حسب البرومت
+ShockGame.int::TrainingMessageManager::TrainingTips#90,CM1,,رمز تقني؛ تُرك فارغاً حسب البرومت
+ShockGame.int::TrainingMessageManager::TrainingTips#91,CM2,,رمز تقني؛ تُرك فارغاً حسب البرومت
+Startup.int::General::FirstTime#0,Unreal Engine,محرك أنريل,اسم محرك؛ تعريب بالحروف
+Startup.int::IDDIALOG_ConfigPageFirstTime::IDC_Prompt#0,Unreal Tournament,أنريل تورنامنت,اسم لعبة؛ تعريب بالحروف
+Startup.int::IDDIALOG_ConfigPageSafeOptions::IDC_NoProcessor#0,Pentium III/3DNow,Pentium III/3DNow,معرّف تقني يبقى كما هو

@@ -1,0 +1,2879 @@
+[
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntFontaine::Entry#0",
+"source": "Fontaine is nearby. You are reaching close now. ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntFontaine::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntFontaine::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntFontaine::FriendlyName#0",
+"source": "Fontaine Is Near",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntHarvest1a::Entry#0",
+"source": "Watch out! For certain their harvesting will draw the attention of the splicers! ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntHarvest1a::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntHarvest1a::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntHarvest1a::FriendlyName#0",
+"source": "Splicer Attack!",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntHarvest2a::Entry#0",
+"source": "Keep an eye opening for the splicers! ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntHarvest2a::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntHarvest2a::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntHarvest2a::FriendlyName#0",
+"source": "Another Splicer Attack!",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntHarvest3a::Entry#0",
+"source": "Hurry! The harvesting will draw the attention of the splicers! ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntHarvest3a::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntHarvest3a::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntHarvest3a::FriendlyName#0",
+"source": "More Splicers!",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntHarvest4a::Entry#0",
+"source": "Watch out! For certain more splicers will come now! ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntHarvest4a::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntHarvest4a::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntHarvest4a::FriendlyName#0",
+"source": "Splicer Ambush Again",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntHarvest5a::Entry#0",
+"source": "She stops again?! More splicers will attack for certain! ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntHarvest5a::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntHarvest5a::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntHarvest5a::FriendlyName#0",
+"source": "Splicers Coming!",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntHarvest6a::Entry#0",
+"source": "Splicers, here they come!",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntHarvest6a::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntHarvest6a::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntHarvest6a::FriendlyName#0",
+"source": "Splicers Still Coming!",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntHarvest7a::Entry#0",
+"source": "Splicers!",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntHarvest7a::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntHarvest7a::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntHarvest7a::FriendlyName#0",
+"source": "Splicers!",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntHurt1a::Entry#0",
+"source": "Watch out! The Little One is hurt!",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntHurt1a::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntHurt1a::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntHurt1a::FriendlyName#0",
+"source": "Watch Out!",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntHurt2a::Entry#0",
+"source": "Careful! The Little One is in trouble!",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntHurt2a::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntHurt2a::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntHurt2a::FriendlyName#0",
+"source": "Little One In Trouble",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntHurt3a::Entry#0",
+"source": "The Little One, watch out!",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntHurt3a::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntHurt3a::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntHurt3a::FriendlyName#0",
+"source": "Watch Out for Little One!",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntKilled1a::Entry#0",
+"source": "No! You have lost her!",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntKilled1a::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntKilled1a::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntKilled1a::FriendlyName#0",
+"source": "Lost her",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntKilled2a::Entry#0",
+"source": "What have you done? The Little One has fallen!",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntKilled2a::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntKilled2a::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntKilled2a::FriendlyName#0",
+"source": "The Little One Has Fallen",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntKilled3a::Entry#0",
+"source": "No! You have let them take the Little One!",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntKilled3a::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntKilled3a::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntKilled3a::FriendlyName#0",
+"source": "Taken Little One",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntLose::Entry#0",
+"source": "If a Little One falls, you can call for another at a vent. But to lose even one is a sin. ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntLose::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntLose::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntLose::FriendlyName#0",
+"source": "Call Another Little One",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntNewGath::Entry#0",
+"source": "Now you must find a vent and bring forth another Little One!",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntNewGath::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntNewGath::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntNewGath::FriendlyName#0",
+"source": "Find Another Little One",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntPresent::Entry#0",
+"source": "The Little Ones have prepared a present to thank you for your kindness to them. You will find it at any Gatherer's Garden machine.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntPresent::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntPresent::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntPresent::FriendlyName#0",
+"source": "A Present For You",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntProtect::Entry#0",
+"source": "The Little Ones will lead you to Fontaine...but you must protect them. ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntProtect::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntProtect::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntProtect::FriendlyName#0",
+"source": "Must Protect Little Ones",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntVent::Entry#0",
+"source": "Find a vent, and summon another Little One. ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntVent::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntVent::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GauntVent::FriendlyName#0",
+"source": "Summon Another Little One",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GetAGatherer::Entry#0",
+"source": "You need to bring them out of hiding, and then they'll let you in the door. Go on, hit the vent with your wrench.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GetAGatherer::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GetAGatherer::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GetAGatherer::FriendlyName#0",
+"source": "Get Gatherer From Vent",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GetAGatherer2a::Entry#0",
+"source": "Was ist this you wait for? Go on, hit the vent with your wrench.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GetAGatherer2a::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GetAGatherer2a::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_GetAGatherer2a::FriendlyName#0",
+"source": "Hit Vent With Wrench",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_HitNeedleDelay::Entry#0",
+"source": "What are you waiting for!? Hit him with the needle!",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_HitNeedleDelay::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_HitNeedleDelay::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_HitNeedleDelay::FriendlyName#0",
+"source": "What Are You Waiting For?",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_HitWithNeedle::Entry#0",
+"source": "Go! Go now! Hit him with the needle!",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_HitWithNeedle::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_HitWithNeedle::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_HitWithNeedle::FriendlyName#0",
+"source": "Use Needle On Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_IgnoreBoots::Entry#0",
+"source": "Ach. Forget these boots. Just find the bodysuit und the helmet.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_IgnoreBoots::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_IgnoreBoots::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_IgnoreBoots::FriendlyName#0",
+"source": "Forget The Boots",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_KeepAlive::Entry#0",
+"source": "You must protect the Little Ones! They're not longer infused with Adam. They are as vulnerable as any child!",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_KeepAlive::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_KeepAlive::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_KeepAlive::FriendlyName#0",
+"source": "Protect The Little Ones!",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_LockedGathererDoor::Entry#0",
+"source": "<fatalistic tone of voice> Scheisse! You let him get away! I need a moment for thinking. Ah! Ach, of course! This will be no problem. Find a Big Daddy and search his body. I would suggest you to be finding a dead one.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_LockedGathererDoor::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_LockedGathererDoor::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_LockedGathererDoor::FriendlyName#0",
+"source": "Find Dead Big Daddy",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_MoreThanEnoughSamples::Entry#0",
+"source": "You have enough of those now.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_MoreThanEnoughSamples::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_MoreThanEnoughSamples::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_MoreThanEnoughSamples::FriendlyName#0",
+"source": "More Than Enough Samples",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_MysteryBoots::Entry#0",
+"source": "Was ist los? Why are these boots here? They should be in Failsafe Armored Escorts. Ach, no matter. Take them, take them. ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_MysteryBoots::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_MysteryBoots::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_MysteryBoots::FriendlyName#0",
+"source": "Why Are The Boots Here?",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_NeedBoots::Entry#0",
+"source": "Ah, Look at you. You look just the same as those...Ah...What things we have done...what things... Now the boots...",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_NeedBoots::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_NeedBoots::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_NeedBoots::FriendlyName#0",
+"source": "Find Boots",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_NeedBootsAndSmell::Entry#0",
+"source": "Gut. Now it is time to locate some pheromones to change your smell...and you also will need to locate those boots.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_NeedBootsAndSmell::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_NeedBootsAndSmell::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_NeedBootsAndSmell::FriendlyName#0",
+"source": "Find Boots And Pheromones",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_NeedBootsAndVoice::Entry#0",
+"source": "Gut. Now you'll need to modify your voice and find a pair of boots for yourself.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_NeedBootsAndVoice::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_NeedBootsAndVoice::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_NeedBootsAndVoice::FriendlyName#0",
+"source": "Find Boots And Voicebox",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_NeedHelmet::Entry#0",
+"source": "<pleased> Wunderbar. All you need now is helmet.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_NeedHelmet::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_NeedHelmet::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_NeedHelmet::FriendlyName#0",
+"source": "Find Helmet",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_NeedHelmet2a::Entry#0",
+"source": "<approving> Boots and bodysuit. You must go back to Failsafe Armored Escorts und find helmet. Now. Schnell, there is no time to waste.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_NeedHelmet2a::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_NeedHelmet2a::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_NeedHelmet2a::FriendlyName#0",
+"source": "Find Helmet",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_NeedHelmetAndBoots::Entry#0",
+"source": "Das ist gut! We will make disgusting Frankenstein out of you yet. There is helmet and pair of boots and we will be, how you say, in business?",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_NeedHelmetAndBoots::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_NeedHelmetAndBoots::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_NeedHelmetAndBoots::FriendlyName#0",
+"source": "Find Helmet And Boots",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_NeedSmell::Entry#0",
+"source": "Look at you! We will make Big Daddy out of you yet, I think. There is only one piece missing: the pheromones. Go to the Little Wonders Educational Facility.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_NeedSmell::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_NeedSmell::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_NeedSmell::FriendlyName#0",
+"source": "Find Pheromones",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_NeedSmellAndVoice::Entry#0",
+"source": "<approving> We are getting somewhere. Now we will find some pheromones for you und a voicebox. Let us go now...we have got the work to do.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_NeedSmellAndVoice::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_NeedSmellAndVoice::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_NeedSmellAndVoice::FriendlyName#0",
+"source": "Pheromones And Voicebox",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_NeedSuit::Entry#0",
+"source": "Ah! Look at you! We will make Big Daddy out of you yet, I think. There is only one piece missing: the bodysuit. Go to Failsafe Armored Escorts.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_NeedSuit::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_NeedSuit::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_NeedSuit::FriendlyName#0",
+"source": "Find Bodysuit",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_NeedSuitAndSmell::Entry#0",
+"source": "One down, two steps to go. Now you need only to be finding the bodysuit and the pheromones from the other labs. What you wait for, engraved invitation?",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_NeedSuitAndSmell::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_NeedSuitAndSmell::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_NeedSuitAndSmell::FriendlyName#0",
+"source": "Find Suit And Pheromones",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_NeedSuitAndVoice::Entry#0",
+"source": "<approving> Is good start. Now you need only to find the bodysuit and the voicebox from the other labs and you will be a proper brute. Get moving.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_NeedSuitAndVoice::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_NeedSuitAndVoice::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_NeedSuitAndVoice::FriendlyName#0",
+"source": "Find Suit And Voicebox",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_NeedTorso::Entry#0",
+"source": "Und so, all we need now is bodysuit.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_NeedTorso::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_NeedTorso::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_NeedTorso::FriendlyName#0",
+"source": "Find Bodysuit",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_NeedTorso2a::Entry#0",
+"source": "<approving> Boots und helmet. You must go back to Failsafe Armored Escorts and find bodysuit now. Schnell. There is no time to waste.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_NeedTorso2a::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_NeedTorso2a::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_NeedTorso2a::FriendlyName#0",
+"source": "Find Bodysuit",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_NeedTorsoAndBoots::Entry#0",
+"source": "Ja. It makes a good start! Now you go to find a bodysuit und a pair of boots.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_NeedTorsoAndBoots::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_NeedTorsoAndBoots::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_NeedTorsoAndBoots::FriendlyName#0",
+"source": "Find Bodysuit And Boots",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_NeedTorsoAndHelmet::Entry#0",
+"source": "<admiring> Ach! You'll make terrible racket, but it's start... now you will have need of bodysuit und helmet.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_NeedTorsoAndHelmet::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_NeedTorsoAndHelmet::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_NeedTorsoAndHelmet::FriendlyName#0",
+"source": "Find Bodysuit And Helmet",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_NeedVoice::Entry#0",
+"source": "Look at you! We will make Big Daddy out of you yet, I think. There is only one piece missing: the Voicebox Modification Machine in Optimized Eugenics.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_NeedVoice::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_NeedVoice::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_NeedVoice::FriendlyName#0",
+"source": "Find Voicebox",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_QuestNotDone::Entry#0",
+"source": "Where do you think you're going? You need to become a Big Daddy before you are able to draw out the Little Ones...",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_QuestNotDone::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_QuestNotDone::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_QuestNotDone::FriendlyName#0",
+"source": "Where Are You Going?",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_ReturnToDoor::Entry#0",
+"source": "<approving> Yes, now this is a Big Daddy. Are you ready? Now go to the Little Sister vent by the Proving Grounds.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_ReturnToDoor::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_ReturnToDoor::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_ReturnToDoor::FriendlyName#0",
+"source": "Go To Gatherer Vent",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_SeekingBoots::Entry#0",
+"source": "Let us hope the boots are here!",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_SeekingBoots::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_SeekingBoots::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_SeekingBoots::FriendlyName#0",
+"source": "NEEDS FRIENDLY NAME!",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_StillGathering::Entry#0",
+"source": "Ach, look at them...even though they are physically free of the need to gather, Suchong's mental conditioning still holds them to their terrible task. For sins such as this, we can never atone...",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_StillGathering::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_StillGathering::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_StillGathering::FriendlyName#0",
+"source": "Lingering Conditioning",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_TorsosHere::Entry#0",
+"source": "This is where you find bodysuit...",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_TorsosHere::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_TorsosHere::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_TorsosHere::FriendlyName#0",
+"source": "Bodysuit Here",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_WaitsAbove::Entry#0",
+"source": "Fontaine waits above. There will no going back from here. Make sure you are ready to face him before moving on.   ",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_WaitsAbove::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_WaitsAbove::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_WaitsAbove::FriendlyName#0",
+"source": "Ready For Fontaine",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_WhyGirls::Entry#0",
+"source": "I know why it has to be children, but why just girls? This I cannot determine why, but I know it is so. Fontaine says 'ah, one less bathroom to build in the orphanage'. It is amazing to watch the effect of Adam on their small bodies. Their own cells, replaced by the new stems the instant they are damaged. These children are practically invulnerable. It is a shame you could not do the same thing to an adult. There would be quite a market for a man you could not kill.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_WhyGirls::RelevantLevel#0",
+"source": "Point Prometheus -- Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "RelevantLevel",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_WhyGirls::CreatorFriendlyName#0",
+"source": "Tenenbaum",
+"file": "ShockDesignerClasses.int",
+"name": "CreatorFriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sci_Tn_WhyGirls::FriendlyName#0",
+"source": "Why Just Girls?",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ScotchPickup::UseVerbText#0",
+"source": "Drink",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::SecurityBeaconNonBallisticAbility::FriendlyName#0",
+"source": "Security Bullseye",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::SecurityCrate_Safe::FriendlyName#0",
+"source": "Safe",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::SecurityCrate_WallSafe::FriendlyName#0",
+"source": "Safe",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::SecurityCrate_WallSafe::Container1.EmptyString#0",
+"source": "Empty",
+"file": "ShockDesignerClasses.int",
+"name": "Container1.EmptyString",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::SecurityCrate_WallSafe::Container1.SearchedString#0",
+"source": "Searched",
+"file": "ShockDesignerClasses.int",
+"name": "Container1.SearchedString",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::SelfDestructOverrideConsole::FriendlyName#0",
+"source": "Self Destruct Override",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::SewerWheelItem::FriendlyName#0",
+"source": "Gate Crank",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::SewerWheelItem::UseVerbText#0",
+"source": "PICK UP",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::SewerWheelSocket::FriendlyName#0",
+"source": "Gate Crank Socket",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::SewerWheelSocket::UseVerbText#0",
+"source": "REPAIR",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ShellCasingComponent::FriendlyName#0",
+"source": "Shell Casing",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ShorterAlarmTwo::FlavorDescription#0",
+"source": "Are frequent Security Alarms driving you deaf? Reduce the pain with new, improved Shorten Alarms Two.",
+"file": "ShockDesignerClasses.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ShorterAlarmTwo::Description#0",
+"source": "Greatly reduces DURATION of camera ALARMS.",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ShorterAlarmTwo::FriendlyName#0",
+"source": "Shorten Alarms 2",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ShotgunAnd00Buck::FriendlyName#0",
+"source": "Shotgun",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ShotgunPickup::FriendlyName#0",
+"source": "Shotgun",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ShotgunPickupItem::FriendlyName#0",
+"source": "Shotgun",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sink_HighRent::FriendlyName#0",
+"source": "Sink",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Sink_HighRent_Double::FriendlyName#0",
+"source": "Sink",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::SlotMachine::FriendlyName#0",
+"source": "Slot Machine",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::SlowFlowTwo::FlavorDescription#0",
+"source": "In our ever-accelerating world of progress, it's hard to find time to stop and think. But now you can buy yourself that time -- with new Speedy Hacker Two! Only from HackSmart.",
+"file": "ShockDesignerClasses.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::SlowFlowTwo::Description#0",
+"source": "Greatly reduces FLOW SPEED when HACKING.",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::SlowFlowTwo::FriendlyName#0",
+"source": "Speedy Hacker 2",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Smoking_Pipe::FriendlyName#0",
+"source": "Smoking Pipe",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Smoking_Pipe::UseVerbText#0",
+"source": "Smoke",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::SmugglersCrateClosed::FriendlyName#0",
+"source": "Smuggler's Crate",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::SmugglersCrateOpen::FriendlyName#0",
+"source": "Smuggler's Crate",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::SneakAttackTwo::FlavorDescription#0",
+"source": "Only a fool fights fair. When you want to take them down from behind, be smart, use Wrench Lurker Two!",
+"file": "ShockDesignerClasses.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::SneakAttackTwo::Description#0",
+"source": "Quiets your footsteps, and greatly increases DAMAGE from melee attacks on UNAWARE opponents.",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::SneakAttackTwo::FriendlyName#0",
+"source": "Wrench Lurker 2",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::SodaPickup::FriendlyName#0",
+"source": "Soda",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::SodaPickup::UseVerbText#0",
+"source": "Drink",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::SpringBoardTrapTwo::FlavorDescription#0",
+"source": "Cyclone Trap 2 sends your enemies even higher -- because Ryan Industries never stops improving. (Ryan Industries is not liable for damage done to ceiling fans, chandeliers, or other ceiling fixtures.)",
+"file": "ShockDesignerClasses.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::SpringBoardTrapTwo::Description#0",
+"source": "Launches Splicers HIGHER into the air when they walk over the swirling vortex.",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::SpringBoardTrapTwo::FriendlyName#0",
+"source": "Cyclone Trap 2",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::StationExpertTwo::FlavorDescription#0",
+"source": "Are your enemies trying to lock away what's rightfully yours? Don't let them keep your hard-earned goods! Get them back with new Safecracker Two. HackSmart wants you to get what's coming to you!",
+"file": "ShockDesignerClasses.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::StationExpertTwo::Description#0",
+"source": "Greatly reduces DIFFICULTY when HACKING SAFES and COMBO LOCKS.",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::StationExpertTwo::FriendlyName#0",
+"source": "Safecracker 2",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::SteamValve::FriendlyName#0",
+"source": "Valve",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::SteamerTrunk::FriendlyName#0",
+"source": "Steamer Trunk",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::SteelScrewComponent::FriendlyName#0",
+"source": "Steel Screw",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::SteinmanQuarantineKey::Description#0",
+"source": "A first aid kit contains a variety of healing agents designed to regenerate tissue at the genetic level.  ",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::SteinmanQuarantineKey::FriendlyName#0",
+"source": "Emergency Access Key",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::StorageCrate::FriendlyName#0",
+"source": "Storage Crate",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::SubbayControlPanel::FriendlyName#0",
+"source": "Control Panel",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::SummonProtectorNonBallisticAbility::FriendlyName#0",
+"source": "Guardian Summons",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::SummonProtectorTwo::FlavorDescription#0",
+"source": "Our newest Hypnotize plasmid lasts longer than ever! Make a Bid Daddy befriend YOU today!",
+"file": "ShockDesignerClasses.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::SummonProtectorTwo::Description#0",
+"source": "Causes a BIG DADDY to PROTECT YOU for a LONGER TIME.",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::SummonProtectorTwo::FriendlyName#0",
+"source": "Hypnotize Big Daddy 2",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::SuperHeatedBoltFormula::Entry#0",
+"source": "This is the formula for superheated crossbow bolts.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::SuperHeatedBoltFormula::FriendlyName#0",
+"source": "Superheated Crossbow Bolt Formula",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::SuperHeatedTwo::FlavorDescription#0",
+"source": "Human Inferno Two -- hotter than ever!",
+"file": "ShockDesignerClasses.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::SuperHeatedTwo::Description#0",
+"source": "You take much less DAMAGE from FIRE and inflict a lot more DAMAGE when you use FIRE.",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::SuperHeatedTwo::FriendlyName#0",
+"source": "Human Inferno 2",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::SuperheatedPlasmidFormula::Entry#0",
+"source": "This is the formula for the Superheated plasmid.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::SuperheatedPlasmidFormula::FriendlyName#0",
+"source": "Superheated Plasmid Formula",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::SurgeryTheaterOneKey::FriendlyName#0",
+"source": "Surgery Theater Key",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::SurgeryWingKey::FriendlyName#0",
+"source": "Surgery Wing Key",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Switch::FriendlyName#0",
+"source": "Switch",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::TelekinesisTwo::FlavorDescription#0",
+"source": "Mind over matter has never been better, with new, improved Telekinesis!",
+"file": "ShockDesignerClasses.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::TelekinesisTwo::Description#0",
+"source": "PULLS an object to you, then THROWS it with IMMENSE FORCE.",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::TelekinesisTwo::FriendlyName#0",
+"source": "Telekinesis 2",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::TempBerserk::FriendlyName#0",
+"source": "Temporary Berserk Hypo",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::TempElectricBolt::FriendlyName#0",
+"source": "Temporary Electric Bolt Hypo",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::TempIncineration::FriendlyName#0",
+"source": "Temporary Incineration Hypo",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::TenenbaumPresent::FriendlyName#0",
+"source": "A gift from the Little Ones",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::TennenbaumMailbox::Entry#0",
+"source": " Sorry to lock you out, Winston, but with Crichton snooping around, a girl can't take any chances. I left you a genie key in the R&D supply closet. It's dumped into the biohazard bin—don't worry, every since the hoovers have been modded to get fat on bio-waste, the bins have been standing empty.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::TennenbaumMailbox::FriendlyName#0",
+"source": "Mailbox",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::TennisTurret::FriendlyName#0",
+"source": "Makeshift Ball Launcher",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ToArcadiaDoor::FriendlyName#0",
+"source": "Bulkhead to Arcadia",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ToArcadiaDoor::UseVerbText#0",
+"source": "LOAD",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ToGauntDoor::FriendlyName#0",
+"source": "Bulkhead to Proving Grounds",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ToGauntDoor::UseVerbText#0",
+"source": "LOAD",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ToHephDoor::FriendlyName#0",
+"source": "Bulkhead to Hephaestus",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ToHephDoor::UseVerbText#0",
+"source": "LOAD",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ToMarketDoor::FriendlyName#0",
+"source": "Bulkhead to Market",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ToMarketDoor::UseVerbText#0",
+"source": "LOAD",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ToMedicalDoor::FriendlyName#0",
+"source": "Bulkhead to Medical Pavilion",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ToMedicalDoor::UseVerbText#0",
+"source": "LOAD",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ToResiDoor::FriendlyName#0",
+"source": "Bulkhead to Olympus Heights",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ToResiDoor::UseVerbText#0",
+"source": "LOAD",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ToRyanDoor::FriendlyName#0",
+"source": "Bulkhead to Rapture Control",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ToRyanDoor::UseVerbText#0",
+"source": "LOAD",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ToScienceDoor::FriendlyName#0",
+"source": "Bulkhead to Point Prometheus",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ToScienceDoor::UseVerbText#0",
+"source": "LOAD",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ToSlumsDoor::FriendlyName#0",
+"source": "Bulkhead to Apollo Square",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ToSlumsDoor::UseVerbText#0",
+"source": "LOAD",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ToSubBayDoor::FriendlyName#0",
+"source": "Bulkhead to Smugglers' Hideout",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ToSubBayDoor::UseVerbText#0",
+"source": "LOAD",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ToWelcomeDoor::FriendlyName#0",
+"source": "Bulkhead to Welcome",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ToWelcomeDoor::UseVerbText#0",
+"source": "LOAD",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Toaster::FriendlyName#0",
+"source": "Toaster",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Toaster::UseVerbText#0",
+"source": "Toast",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ToiletLidDown::FriendlyName#0",
+"source": "Toilet",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::TrapCrossbowBoltFormula::Entry#0",
+"source": "This is the formula for trap crossbow bolts.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::TrapCrossbowBoltFormula::FriendlyName#0",
+"source": "Trap Crossbow Bolt Formula",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::TrapCrossbowBoltFormulaDLC::Entry#0",
+"source": "This is the formula for trap crossbow bolts.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::TrapCrossbowBoltFormulaDLC::FriendlyName#0",
+"source": "Trap Crossbow Bolt Formula",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::TrapCrossbowBoltFormulaDLC2::Entry#0",
+"source": "This is the formula for trap crossbow bolts.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::TrapCrossbowBoltFormulaDLC2::FriendlyName#0",
+"source": "Trap Crossbow Bolt Formula",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::TrashCan::FriendlyName#0",
+"source": "Trash Can",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::TrueRecordQuestItem::FriendlyName#0",
+"source": "Culpepper's ",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::TurnstileCoinslot::FriendlyName#0",
+"source": "Coinslot",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::TurnstileCoinslot::UseVerbText#0",
+"source": "Insert 5 Dollars",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::TurretCorpse::FriendlyName#0",
+"source": "Detroyed Turret",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Tv_HighRent::FriendlyName#0",
+"source": "Television",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Tv_LowRent::FriendlyName#0",
+"source": "Television",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Twinkie::Description#0",
+"source": "This delicious creme-filled cake will give you a small amount of Health.",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Twinkie::FriendlyName#0",
+"source": "Creme-filled Cake",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::TwinkiePickup::UseVerbText#0",
+"source": "Eat",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::TwinkiePickup2::UseVerbText#0",
+"source": "Eat",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::UniversalCureHypo::FriendlyName#0",
+"source": "Universal Cure Hypo",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::VendingExpertTwo::FlavorDescription#0",
+"source": "Corporate conspiracies let the ",
+"file": "ShockDesignerClasses.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::VendingExpertTwo::FlavorDescription#1",
+"source": " people negotiate better prices for themselves at all of our vending machines. Is that fair? You know it isn't! Get a taste of how the better half lives, with Vending Expert Two.",
+"file": "ShockDesignerClasses.int",
+"name": "FlavorDescription",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::VendingExpertTwo::Description#0",
+"source": "Greatly reduces PRICES in VENDING machines.",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::VendingExpertTwo::FriendlyName#0",
+"source": "Vending Expert 2",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::VendingMachineBooby::FriendlyName#0",
+"source": "Vending Machine",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Vodka::Description#0",
+"source": "A bottle of Vodka will restore a small amount of Health, but drain a small amount of EVE.",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Vodka::FriendlyName#0",
+"source": "Chechnya Vodka",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::VodkaPickup::UseVerbText#0",
+"source": "Drink",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::VoiceboxModificationMachine::FriendlyName#0",
+"source": "Voicebox Modification Machine",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::VulnerabilityKnowledgePlasmidFormula::Entry#0",
+"source": "This is the formula for the Weakness Watcher plasmid.",
+"file": "ShockDesignerClasses.int",
+"name": "Entry",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::VulnerabilityKnowledgePlasmidFormula::FriendlyName#0",
+"source": "Weakness Watcher Plasmid Formula",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Wallsafe::FriendlyName#0",
+"source": "Safe",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::WeaponsPlasmidPickup::UseVerbText#0",
+"source": "Power Up",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::WheelchairSafehouse::FriendlyName#0",
+"source": "Wheelchair",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Whiskey::Description#0",
+"source": "A bottle of Old Tom Whiskey will restore a small amount of Health, but drain a small amount of EVE.",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Whiskey::FriendlyName#0",
+"source": "Old Tom Whiskey",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::WhiskyPickup::UseVerbText#0",
+"source": "Drink",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Wine::Description#0",
+"source": "A bottle of merlot will restore a small amount of Health, but drain a small amount of EVE.",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::Wine::FriendlyName#0",
+"source": "Arcadia Merlot",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::WinePickup::UseVerbText#0",
+"source": "Drink",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::WrenchPickup::FriendlyName#0",
+"source": "Wrench",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::WrenchPickupItem::FriendlyName#0",
+"source": "Wrench",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::ashtray::FriendlyName#0",
+"source": "Ashtray",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::bandages::Description#0",
+"source": "Applying a roll of bandages to your wounds will provide a modest boost in Health.",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::bandages::FriendlyName#0",
+"source": "Bandages",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::beehive::FriendlyName#0",
+"source": "Bee Hive",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::brandy::Description#0",
+"source": "A bottle of brandy will restore a small amount of Health, but drain a small amount of EVE.",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::brandy::FriendlyName#0",
+"source": "Red Ribbon Brandy",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::briefcase::FriendlyName#0",
+"source": "Briefcase",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::candle::FriendlyName#0",
+"source": "Candle",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::chips::Description#0",
+"source": "A bag of delicious potato chips will give you a small amount of Health.",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::chips::FriendlyName#0",
+"source": "Potato Chips",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::cigarettes::Description#0",
+"source": "A pack of cigarettes will give you a very small boost of EVE.  WARNING:  May cause health complications.",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::cigarettes::FriendlyName#0",
+"source": "Cigarettes",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::consoleSwitch::FriendlyName#0",
+"source": "Control Console",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::fishcrate::FriendlyName#0",
+"source": "Crate",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::fishcratestack::FriendlyName#0",
+"source": "Crates",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::fridge::FriendlyName#0",
+"source": "Refrigerator",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::fridge::Container1.EmptyString#0",
+"source": "Empty",
+"file": "ShockDesignerClasses.int",
+"name": "Container1.EmptyString",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::fridge::Container1.SearchedString#0",
+"source": "Searched",
+"file": "ShockDesignerClasses.int",
+"name": "Container1.SearchedString",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::generator::FriendlyName#0",
+"source": "Electromagnetic Lock Generator",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::jukebox::FriendlyName#0",
+"source": "Jukebox",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::locker_closed::FriendlyName#0",
+"source": "Locker",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::luggage::FriendlyName#0",
+"source": "Suitcase",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::medical_drawers::FriendlyName#0",
+"source": "Cabinet",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::pipe::Description#0",
+"source": "Smoking a pipe will give you a very small boost of EVE.  WARNING:  May cause health complications.",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::pipe::FriendlyName#0",
+"source": "Pipe",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::scotch::Description#0",
+"source": "A bottle of scotch will restore a small amount of Health, but drain a small amount of EVE.",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::scotch::FriendlyName#0",
+"source": "Lacas Scotch",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::shoebox::FriendlyName#0",
+"source": "Shoebox",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::sink::FriendlyName#0",
+"source": "Sink",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::soda::Description#0",
+"source": "The burst of caffeine from a cup of coffee will restore a small amount of EVE.",
+"file": "ShockDesignerClasses.int",
+"name": "Description",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::soda::FriendlyName#0",
+"source": "Coffee",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::stove::FriendlyName#0",
+"source": "Stove",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::stove::Container3.EmptyString#0",
+"source": "Empty",
+"file": "ShockDesignerClasses.int",
+"name": "Container3.EmptyString",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::stove::Container3.SearchedString#0",
+"source": "Searched",
+"file": "ShockDesignerClasses.int",
+"name": "Container3.SearchedString",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::toilet::FriendlyName#0",
+"source": "Toilet",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::DeveloperFilm::FriendlyName#0",
+"source": "Director's Commentary",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::DeveloperFilm::UseVerbText#0",
+"source": "PLAY FILM",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::0-Lighthouse::FriendlyName#0",
+"source": "Director Commentary",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::0-Lighthouse::UseVerbText#0",
+"source": "PLAY FILM",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::1-Medical::FriendlyName#0",
+"source": "Director's Commentary",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::1-Medical::UseVerbText#0",
+"source": "PLAY FILM",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::1-Welcome::FriendlyName#0",
+"source": "Director's Commentary",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::1-Welcome::UseVerbText#0",
+"source": "PLAY FILM",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::2-Fisheries::FriendlyName#0",
+"source": "Director's Commentary",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::2-Fisheries::UseVerbText#0",
+"source": "PLAY FILM",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::2-SubBay::FriendlyName#0",
+"source": "Director's Commentary",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::2-SubBay::UseVerbText#0",
+"source": "PLAY FILM",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::3-Arcadia::FriendlyName#0",
+"source": "Director Commentary",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::3-Arcadia::UseVerbText#0",
+"source": "PLAY FILM",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::3-Market::FriendlyName#0",
+"source": "Director's Commentary",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::3-Market::UseVerbText#0",
+"source": "PLAY FILM",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::4-Recreation::FriendlyName#0",
+"source": "Director's Commentary",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::4-Recreation::UseVerbText#0",
+"source": "PLAY FILM",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::5-Hephaestus::FriendlyName#0",
+"source": "Director's Commentary",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::5-Hephaestus::UseVerbText#0",
+"source": "PLAY FILM",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::5-Ryan::FriendlyName#0",
+"source": "Director's Commentary",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::5-Ryan::UseVerbText#0",
+"source": "PLAY FILM",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::6-Resi::FriendlyName#0",
+"source": "Director Commentary",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::6-Resi::UseVerbText#0",
+"source": "PLAY FILM",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::6-Slums::FriendlyName#0",
+"source": "Director's Commentary",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::6-Slums::UseVerbText#0",
+"source": "PLAY FILM",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::7-Bossfight::FriendlyName#0",
+"source": "Director Commentary",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::7-Bossfight::UseVerbText#0",
+"source": "PLAY FILM",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::7-Gauntlet::FriendlyName#0",
+"source": "Director's Commentary",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::7-Gauntlet::UseVerbText#0",
+"source": "PLAY FILM",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::7-Science::FriendlyName#0",
+"source": "Director's Commentary",
+"file": "ShockDesignerClasses.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockDesignerClasses.int::7-Science::UseVerbText#0",
+"source": "PLAY FILM",
+"file": "ShockDesignerClasses.int",
+"name": "UseVerbText",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ADAM::FriendlyName#0",
+"source": "ADAM",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::Ability::FriendlyName#0",
+"source": "The 'FriendlyName' field needs to be configured in Abilities.ini for this Ability",
+"file": "ShockGame.int",
+"name": "FriendlyName",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ActionFailQuest::FailQuestMessage#0",
+"source": "Goal Failed",
+"file": "ShockGame.int",
+"name": "FailQuestMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ActionInitiateQuest::NewQuestMessage#0",
+"source": "New Goal",
+"file": "ShockGame.int",
+"name": "NewQuestMessage",
+"kind": "quoted"
+},
+{
+"key": "ShockGame.int::ActionReplaceQuest::UpdatedMessage#0",
+"source": "Goal Updated",
+"file": "ShockGame.int",
+"name": "UpdatedMessage",
+"kind": "quoted"
+}
+]
