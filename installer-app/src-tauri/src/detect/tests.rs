@@ -60,7 +60,7 @@ fn probe_follows_libraryfolders_vdf() {
     let t = T::new();
     let g = t.game("Other/steamapps/common/BioShock Remastered");
     fs::create_dir_all(t.0.join("St/steamapps")).unwrap();
-    let vdf = format!("\"libraryfolders\"\n{{\n\"0\"\n{{\n\"path\"\t\"{}\"\n}}\n}}\n", t.0.join("Other").display());
+    let vdf = format!("\"libraryfolders\"\n{{\n\"0\"\n{{\n\"path\"\t\"{}\"\n}}\n}}\n", t.0.join("Other").display().to_string().replace('\\', "\\\\")); // كما يكتبها Steam: الشرطة المائلة مضاعفة
     fs::write(t.0.join("St/steamapps/libraryfolders.vdf"), vdf).unwrap();
     let mut f = Finder::default();
     f.probe(&t.0.join("St"), true);
