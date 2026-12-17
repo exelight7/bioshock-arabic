@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#05090f"/><stop offset="1" stop-color="#1b2a3a"/>
+    </linearGradient>
+    <clipPath id="clip"><rect width="512" height="512" rx="104"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="512" height="512" fill="url(#bg)"/>
+    <!-- beams: two plain wedges -->
+    <polygon points="256,150 0,90 0,210" fill="#ffcf86" opacity="0.3"/>
+    <polygon points="256,150 512,90 512,210" fill="#ffcf86" opacity="0.3"/>
+    <!-- tower: wide, one dark band -->
+    <polygon points="196,200 316,200 356,420 156,420" fill="#b9cad9"/>
+    <polygon points="186,290 326,290 337,344 175,344" fill="#2a3f54"/>
+    <!-- gallery -->
+    <rect x="170" y="188" width="172" height="22" fill="#2a3f54"/>
+    <!-- lantern: big amber block -->
+    <rect x="200" y="102" width="112" height="88" fill="#ffcf86"/>
+    <!-- roof -->
+    <polygon points="188,106 324,106 256,42" fill="#6f8ca6"/>
+    <!-- sea -->
+    <rect y="420" width="512" height="92" fill="#0b1520"/>
+    <rect y="420" width="512" height="18" fill="#5b7c9a"/>
+  </g>
+  <rect x="4" y="4" width="504" height="504" rx="100" fill="none" stroke="#5b7c9a" stroke-opacity="0.55" stroke-width="8"/>
+</svg>

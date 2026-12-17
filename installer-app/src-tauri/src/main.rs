@@ -1,6 +1,7 @@
 #![cfg_attr(not(debug_assertions), windows_subsystem = "windows")]
-use bs_core::detect::{find_games, game_build};
-use bs_core::patcher::{is_game_dir, Inspect, Patch, PatchError, Progress, ProgressData, APP_ID, SUPPORTED_BUILD};
+use bs_core::detect::{find_games, game_build, game_running, resolve_game_dir, Found};
+use bs_core::patcher::{is_game_dir, payload_dir, sources, Inspect, Patch, PatchError, Progress, ProgressData, APP_ID, SUPPORTED_BUILD};
+use bs_core::update;
 use serde::Serialize;
 use std::path::PathBuf;
 use std::sync::{Arc, Mutex};
@@ -15,60 +16,61 @@ struct Sel {
 struct App {
     sel: Mutex<Sel>,
     prog: Arc<Progress>,
+    /// نتيجة آخر اكتشاف: المسح قد يستغرق ثانيتين فلا يُكرَّر مع كل get_state
+    cands: Mutex<Option<Vec<Found>>>,
 }
 
 #[derive(Serialize)]
 struct Snapshot {
     version: String,
+    app_version: &'static str,
     supported_build: &'static str,
     game_dir: Option<String>,
     manual: bool,
     status: &'static str,
     mismatches: Vec<bs_core::patcher::Mismatch>,
+    can_force: bool,
     backup_exists: bool,
     patched: usize,
     total: usize,
     build: Option<String>,
-    candidates: Vec<String>,
+    candidates: Vec<Found>,
+    scanning: bool,
     can_launch: bool,
     patch_error: Option<String>,
-}
-
-/// مصدر ملفات الباتش: L10N_PATCH_DIR، ثم مجلد patch بجوار البرنامج، ثم إصدار 1.0.1 في مشروع التعريب.
-fn patch_dir() -> PathBuf {
-    if let Some(p) = std::env::var_os("L10N_PATCH_DIR") {
-        return PathBuf::from(p);
-    }
-    // بجانب الـexe: مجلد patch/، أو الـexe موضوع داخل مجلد الإصدار نفسه (فيه manifest.json وfiles/)
-    let exe_dir = std::env::current_exe().ok().and_then(|e| e.parent().map(PathBuf::from)).unwrap_or_default();
-    for c in [exe_dir.join("patch"), exe_dir.clone()] {
-        if c.join("manifest.json").is_file() {
-            return c;
-        }
-    }
-    // مسار التطوير: لا يُضمَّن في نسخة release حتى لا يتسرب مسار جهاز المطوّر
-    #[cfg(debug_assertions)]
-    return PathBuf::from(concat!(
-        env!("CARGO_MANIFEST_DIR"),
-        "/../../../BioShock_AR/09_release/v1.0.1/BioShock_Arabic_v1.0.1"
-    ));
-    #[cfg(not(debug_assertions))]
-    exe_dir.join("patch")
 }
 
 fn can_launch() -> bool {
     cfg!(windows) || std::env::var_os("PATH").map_or(false, |p| std::env::split_paths(&p).any(|d| d.join("xdg-open").is_file()))
 }
 
+fn candidates(app: &App, refresh: bool) -> Vec<Found> {
+    if !refresh {
+        if let Some(c) = app.cands.lock().unwrap().clone() {
+            return c;
+        }
+    }
+    let c = find_games();
+    *app.cands.lock().unwrap() = Some(c.clone());
+    c
+}
+
 /// المجلد الحالي: المختار يدوياً، أو أول لعبة مكتشفة. يُتحقق منه دائماً في Rust.
 fn current(app: &App, redetect: bool) -> Option<PathBuf> {
-    let mut s = app.sel.lock().unwrap();
-    if s.dir.as_deref().map_or(false, |d| !is_game_dir(d)) || (redetect && !s.manual) {
-        s.dir = None;
-        s.manual = false;
+    {
+        let mut s = app.sel.lock().unwrap();
+        if s.dir.as_deref().map_or(false, |d| !is_game_dir(d)) || (redetect && !s.manual) {
+            s.dir = None;
+            s.manual = false;
+        }
+        if s.dir.is_some() && !redetect {
+            return s.dir.clone();
+        }
     }
+    let c = candidates(app, redetect);
+    let mut s = app.sel.lock().unwrap();
     if s.dir.is_none() {
-        s.dir = find_games().into_iter().next();
+        s.dir = c.first().map(|f| PathBuf::from(&f.path));
     }
     s.dir.clone()
 }
@@ -76,13 +78,19 @@ fn current(app: &App, redetect: bool) -> Option<PathBuf> {
 fn snapshot(app: &App, redetect: bool) -> Snapshot {
     let game = current(app, redetect);
     let manual = app.sel.lock().unwrap().manual;
+    let mut cands = candidates(app, false);
+    if let Some(g) = game.as_ref().filter(|_| manual) {
+        let gs = g.to_string_lossy().into_owned();
+        if !cands.iter().any(|c| c.path == gs) {
+            cands.insert(0, Found { path: gs, label: "اختيار يدوي".into() });
+        }
+    }
     let mut s = Snapshot {
-        version: String::new(), supported_build: SUPPORTED_BUILD, game_dir: None, manual, status: "not_found",
-        mismatches: vec![], backup_exists: false, patched: 0, total: 0, build: None,
-        candidates: find_games().iter().map(|p| p.to_string_lossy().into_owned()).collect(),
-        can_launch: can_launch(), patch_error: None,
+        version: String::new(), app_version: env!("CARGO_PKG_VERSION"), supported_build: SUPPORTED_BUILD, game_dir: None, manual,
+        status: "not_found", mismatches: vec![], can_force: false, backup_exists: false, patched: 0, total: 0, build: None,
+        candidates: cands, scanning: false, can_launch: can_launch(), patch_error: None,
     };
-    let patch = match Patch::load(&patch_dir()) {
+    let patch = match Patch::load_all(&sources()) {
         Ok(p) => p,
         Err(e) => {
             s.status = "no_patch";
@@ -97,7 +105,8 @@ fn snapshot(app: &App, redetect: bool) -> Snapshot {
     s.build = game_build(&game);
     match patch.inspect(&game) {
         Ok(Inspect { status, mismatches, patched, backup_exists }) => {
-            (s.status, s.mismatches, s.patched, s.backup_exists) = (status, mismatches, patched, backup_exists)
+            (s.status, s.mismatches, s.patched, s.backup_exists) = (status, mismatches, patched, backup_exists);
+            s.can_force = status == "incompatible";
         }
         Err(e) => {
             s.status = "no_patch";
@@ -119,10 +128,7 @@ fn detect(app: State<App>) -> Snapshot {
 
 #[tauri::command(async)]
 fn set_dir(app: State<App>, path: String) -> Result<Snapshot, PatchError> {
-    let p = std::fs::canonicalize(path.trim()).ok().filter(|p| p.is_dir() && is_game_dir(p));
-    let Some(p) = p else {
-        return Err(PatchError::new("not_game", "ليس مجلد BioShock Remastered: لا نجد فيه ContentBaked/pc/Localizedint.lbf"));
-    };
+    let p = resolve_game_dir(&path)?;
     *app.sel.lock().unwrap() = Sel { dir: Some(p), manual: true };
     Ok(snapshot(&app, false))
 }
@@ -130,7 +136,11 @@ fn set_dir(app: State<App>, path: String) -> Result<Snapshot, PatchError> {
 /// يشغّل عملية طويلة في خيط خلفي. الواجهة تقرأ التقدم من get_progress.
 fn spawn_job(app: &App, op: &str, force: bool) -> Result<(), PatchError> {
     let game = current(app, false).ok_or_else(|| PatchError::new("not_found", "لم نجد مجلد اللعبة"))?;
-    let patch = Patch::load(&patch_dir())?;
+    let patch = Patch::load_all(&sources())?;
+    // اللعبة تقفل ملفاتها وهي تعمل: لا يُمس شيء قبل إغلاقها
+    if game_running() {
+        return Err(PatchError::new("game_running", "اللعبة تعمل الآن. أغلقها تماماً ثم أعد المحاولة.").with_fix("close_game"));
+    }
     if !app.prog.try_start(op, patch.files.len()) {
         return Err(PatchError::new("busy", "هناك عملية جارية الآن"));
     }
@@ -163,19 +173,51 @@ fn get_progress(app: State<App>) -> ProgressData {
     app.prog.snapshot()
 }
 
+fn open_url(url: &str) -> Result<(), PatchError> {
+    // الأمر الأول وحده يُمرَّر؛ الرابط ثابت من الكود لا من الواجهة
+    let mut c = std::process::Command::new(if cfg!(windows) { "explorer" } else { "xdg-open" });
+    c.arg(url);
+    c.spawn().map(|_| ()).map_err(|e| PatchError::new("launch", format!("تعذّر فتح الرابط: {e}")))
+}
+
 #[tauri::command(async)]
 fn launch_game() -> Result<(), PatchError> {
-    let url = format!("steam://run/{APP_ID}");
-    let mut c = if cfg!(windows) {
-        let mut c = std::process::Command::new("explorer");
-        c.arg(&url);
-        c
-    } else {
-        let mut c = std::process::Command::new("xdg-open");
-        c.arg(&url);
-        c
-    };
-    c.spawn().map(|_| ()).map_err(|e| PatchError::new("launch", format!("تعذّر فتح Steam: {e}")))
+    open_url(&format!("steam://run/{APP_ID}"))
+}
+
+/// «التحقق من سلامة الملفات» في Steam: الحل لأغلب حالات عدم التوافق.
+#[tauri::command(async)]
+fn validate_steam() -> Result<(), PatchError> {
+    open_url(&format!("steam://validate/{APP_ID}"))
+}
+
+#[tauri::command(async)]
+fn open_release_page() -> Result<(), PatchError> {
+    open_url(update::RELEASE_PAGE)
+}
+
+#[tauri::command(async)]
+fn check_update() -> update::CheckResult {
+    update::check(&update::manifest_url(), Patch::load_all(&sources()).ok().as_ref())
+}
+
+#[tauri::command(async)]
+fn apply_update(app: State<App>) -> Result<(), PatchError> {
+    if !app.prog.try_start("update", 0) {
+        return Err(PatchError::new("busy", "هناك عملية جارية الآن"));
+    }
+    let prog = app.prog.clone();
+    std::thread::spawn(move || {
+        let r = std::panic::catch_unwind(std::panic::AssertUnwindSafe(|| {
+            update::apply(&update::manifest_url(), Patch::load_all(&sources()).ok().as_ref(), &payload_dir(), &prog)
+        }));
+        match r {
+            Ok(Ok(())) => {}
+            Ok(Err(e)) => prog.fail(e),
+            Err(_) => prog.fail(PatchError::new("internal", "خطأ داخلي غير متوقع")),
+        }
+    });
+    Ok(())
 }
 
 /// اختبار دخان للنافذة الحقيقية: يعمل فقط إن ضُبط BS_SMOKE_OUT، ويكتب النتيجة ثم يغلق التطبيق.
@@ -205,7 +247,7 @@ fn main() {
             }
             Ok(())
         })
-        .invoke_handler(tauri::generate_handler![get_state, detect, set_dir, install, uninstall, get_progress, launch_game, smoke_report])
+        .invoke_handler(tauri::generate_handler![get_state, detect, set_dir, install, uninstall, get_progress, launch_game, validate_steam, open_release_page, check_update, apply_update, smoke_report])
         .run(tauri::generate_context!())
         .expect("تعذّر تشغيل النافذة");
 }

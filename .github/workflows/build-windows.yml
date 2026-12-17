@@ -45,3 +45,48 @@ jobs:
           path: installer-app/src-tauri/target/release/bioshock-arabic-installer.exe
           if-no-files-found: error
           retention-days: 14
+
+  build-linux:
+    runs-on: ubuntu-22.04   # glibc أقدم = توافق أوسع مع توزيعات لينكس
+    timeout-minutes: 45
+    defaults:
+      run:
+        shell: bash
+        working-directory: installer-app/src-tauri
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: System libraries for Tauri
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends libwebkit2gtk-4.1-dev libsoup-3.0-dev libjavascriptcoregtk-4.1-dev libgtk-3-dev build-essential pkg-config
+
+      - uses: dtolnay/rust-toolchain@stable
+
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: installer-app/src-tauri
+
+      - name: Test patcher
+        run: cargo test --lib --locked
+
+      - name: Build release binary
+        run: cargo build --release --locked --features custom-protocol
+
+      - name: Package
+        run: |
+          d=BioShock_Arabic_Installer_linux
+          mkdir -p "../$d"
+          cp target/release/bioshock-arabic-installer "../$d/"
+          cp ../branding/bioshock-arabic-installer.desktop ../branding/bioshock-arabic-installer.png ../branding/README.md "../$d/"
+          tar -C .. -czf "../$d.tar.gz" "$d"
+          sha256sum "../$d.tar.gz" target/release/bioshock-arabic-installer
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bioshock-arabic-installer-linux
+          path: installer-app/BioShock_Arabic_Installer_linux.tar.gz
+          if-no-files-found: error
+          retention-days: 14

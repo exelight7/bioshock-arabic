@@ -841,12 +841,14 @@
   })();
   const call = async (cmd, args) => (await ready)(cmd, args);
   const esc = s => String(s).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
-  const errText = e => e && e.msg ? e.msg + (e.detail && e.detail.length ? ' (' + e.detail.slice(0, 3).join('، ') + ')' : '') : String(e && e.message || e);
+  // الرسالة العربية تأتي من المحرك كما هي؛ لا نعرض نصاً تقنياً خاماً للمستخدم
+  const errText = e => e && typeof e.msg === 'string' && e.msg || 'حدث خطأ غير متوقع. أعد المحاولة.';
 
-  let S = null, cur = 'home', gen = 0, timers = [], pollT = 0, lastFocus = null, toastT;
+  let S = null, U = null, cur = 'home', gen = 0, timers = [], pollT = 0, lastFocus = null, toastT, job = null;
   const clearTimers = () => { timers.forEach(clearTimeout); timers = []; clearTimeout(pollT); };
   const later = (fn, ms) => timers.push(setTimeout(fn, ms));
   const found = () => !!S && ['ready', 'partial', 'upgrade', 'incompatible', 'installed'].includes(S.status);
+  const cands = () => ((S && S.candidates) || []).map(c => typeof c === 'string' ? {path: c, label: c} : c);
 
   function setScene(name, bad) { // يحدد وضع الكاميرا والعاصفة والمصباح لكل حالة
     const c = POSES[name]; let phi = c.phi; phi += 2 * Math.PI * Math.round((P.phi - phi) / (2 * Math.PI));
@@ -860,31 +862,38 @@
   function toast(msg) { const t = $('#toast'); t.textContent = msg; t.classList.add('show'); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove('show'), 3600); }
   const activate = name => $$('.screen').forEach(el => el.classList.toggle('on', el.dataset.screen === name));
   const renderPath = () => {
+    const c = S && S.game_dir && cands().find(x => x.path === S.game_dir);
     $('#gamePath').textContent = S && S.game_dir ? S.game_dir.replace(/\\/g, '\\​') : '—';
-    $('#badge').hidden = !(S && S.game_dir); $('#badgeText').textContent = S && S.manual ? 'حُدّد يدوياً' : 'اكتُشف في Steam';
+    $('#badge').hidden = !(S && S.game_dir); $('#badgeText').textContent = S && S.manual ? 'حُدّد يدوياً' : 'اكتُشفت: ' + (c ? c.label.split(' — ')[0] : 'تلقائياً');
+    $('#appVer').hidden = !(S && S.app_version); $('#appVer').textContent = 'الإصدار ' + (S && S.app_version || '');
   };
 
   /* التنقل بين الشاشات: كل انتقال يلغي الاستمرارات غير المتزامنة القديمة عبر gen */
-  const screenOf = {home: 'home', check: 'check', installing: 'installing', done: 'done', installed: 'installed', confirm: 'installed'};
+  const screenOf = {home: 'home', check: 'check', installing: 'installing', done: 'done', updated: 'updated', installed: 'installed', confirm: 'installed'};
   function show(name, focus = true) {
     gen++; clearTimers(); ins.on = false; closeOverlays(); cur = name;
-    activate(screenOf[name]); renderPath();
+    $('#pane').dataset.cur = screenOf[name]; activate(screenOf[name]); renderPath();
     $$('[data-act="launch"]').forEach(b => b.hidden = !(S && S.can_launch));
     if (name === 'home') { setScene('home'); setSteps(1); homeView(); }
     if (name === 'check') runCheck();
-    if (name === 'installing') startInstall();
+    if (name === 'installing') startJob();
     if (name === 'done') { setScene('done'); setSteps(6, 'all'); }
+    if (name === 'updated') { setScene('done'); setSteps(6, 'all', 'تحديث التعريب مكتمل'); updatedView(); }
     if (name === 'installed') { setScene('installed'); setSteps(6, 'all'); installedView(); }
     if (name === 'confirm') { setScene('confirm'); setSteps(6, 'all'); installedView(); openRemove(); return; }
     if (focus) { const h = $(`[data-screen="${screenOf[name]}"] h1,[data-screen="${screenOf[name]}"] h2`); h && h.focus({preventScroll: true}); }
   }
+  const startJobOf = j => { job = j; show('installing'); };
 
   function homeView() {
-    const ok = found(), np = S && S.status === 'no_patch';
-    $('#t-home').textContent = !S ? 'نبحث عن اللعبة' : ok ? 'وجدنا اللعبة على جهازك' : np ? 'ملفات التعريب غير موجودة' : 'لم نجد اللعبة على جهازك';
+    const ok = found(), np = S && S.status === 'no_patch', nf = !!S && !ok && !np, pe = S && S.patch_error;
+    $('[data-screen="home"]').dataset.state = nf || np ? 'nf' : '';
+    $('#t-home').textContent = !S ? 'نبحث عن اللعبة' : ok ? 'وجدنا اللعبة على جهازك' : np ? 'ملفات التعريب غير موجودة' : 'لم نجد اللعبة';
     $('#homeLead').innerHTML = ok || !S ? 'راجع المجلد ثم ثبّت التعريب. يُنسخ الأصل أولاً إلى <span class="ltr">_arabic_patch_backup</span>.'
-      : np ? esc(S.patch_error) : 'اختر مجلد BioShock Remastered بنفسك.';
-    $('#btnInstallHome').disabled = !ok;
+      : np ? esc(pe && pe.msg || (typeof pe === 'string' && pe) || 'لم نجد ملفات التعريب بجانب البرنامج. إن ظهر تحديث فاضغط «حدّث الآن»، أو نزّل البرنامج من جديد.')
+      : 'بحثنا في Steam وEpic وعلى الأقراص ولم نجد BioShock Remastered. اختر المجلد بنفسك: يقبل مجلد اللعبة، أو أي مجلد يحويها، أو ملف <span class="ltr">BioshockHD.exe</span>.';
+    $('#btnInstallHome').hidden = !ok; $('#btnChangeHome').classList.toggle('primary', !ok);
+    $('#btnRecheckHome').hidden = ok || !S;
   }
   function installedView() {
     if (!S) return;
@@ -904,22 +913,15 @@
     let st, err;
     try { st = await call('detect'); } catch (e) { err = e; }
     await wait; if (my !== gen) return;
-    if (err) return showError('تعذّر الفحص', errText(err), 2);
+    if (err) return showError('تعذّر الفحص', err, 2, {noJob: true});
     S = st; renderPath(); $('#vFound').textContent = S.build || '—';
     if (!found()) return show('home');
     if (S.status === 'installed') return show('installed');
     const bad = S.status === 'incompatible';
     set(0, 'ok'); set(1, 'ok'); set(2, bad ? 'fail' : 'ok'); $('#checkLead').textContent = '';
     if (bad) {
-      const known = S.build && S.build !== S.supported_build;
       setScene('bad', true); setSteps(2, 'bad', 'الخطوة 2 من 6: فحص النسخة، توقف الصعود');
-      $('#t-check').textContent = 'هذه النسخة غير مدعومة';
-      $('#checkResult').innerHTML = `<div class="note bad"><p class="t">${known ? `نسخة اللعبة <span class="ltr">${esc(S.build)}</span>، والتعريب مبني على <span class="ltr">${esc(S.supported_build)}</span> فقط.`
-        : `ملفات اللعبة تختلف عن النسخة <span class="ltr">${esc(S.supported_build)}</span> التي بُني عليها التعريب (${S.mismatches.length} من ${S.total} ملفاً).`}</p>
-        <p class="small">تثبيته على نسخة أخرى قد يكسر الملفات. حدّث اللعبة من Steam ثم أعد الفحص:</p>
-        <ol class="steps-fix"><li>انقر على اللعبة بزر الفأرة الأيمن ثم «خصائص».</li>
-        <li>اختر «الملفات المثبّتة» ثم «التحقق من سلامة الملفات».</li></ol></div>`;
-      $('#checkBtns').innerHTML = `<button class="btn primary" data-act="recheck">أعد الفحص</button><button class="btn" data-act="change">غيّر المجلد</button>`;
+      renderIncompat();
     } else {
       $('#t-check').textContent = 'النسخة مدعومة';
       $('#checkResult').innerHTML = `<div class="note"><p class="t">النسخة <span class="ltr">${esc(S.build || S.supported_build)}</span> تطابق التعريب.</p>
@@ -929,42 +931,106 @@
     $('#t-check').focus({preventScroll: true});
   }
 
-  /* خطأ حقيقي من الخادم الداخلي: تتوقف الكاميرا وتُعرض الرسالة كما هي */
-  function showError(title, msg, step) {
-    gen++; clearTimers(); ins.on = false; closeOverlays(); cur = 'check'; activate('check');
-    $('#checks').hidden = true; $('#checkLead').textContent = ''; $('#t-check').textContent = title;
-    $('#checkResult').innerHTML = `<div class="note bad"><p class="t">${esc(msg)}</p></div>`;
-    $('#checkBtns').innerHTML = `<button class="btn primary" data-act="recheck">أعد الفحص</button><button class="btn" data-act="change">غيّر المجلد</button>`;
-    setScene('bad', true); setSteps(step, 'bad', `الخطوة ${step} من 6: ${STEPS[step - 1]}، توقف الصعود`);
+  /* نسخة غير مطابقة: السبب بالعربية وحل بزر واحد، لا رفض صامت */
+  function renderIncompat() {
+    const mm = S.mismatches || [], li = m => `<li><span class="f">${esc(m.file)}</span>${m.explain ? `<span class="e">${esc(m.explain)}</span>` : ''}</li>`;
+    const rest = mm.slice(5);
+    $('#checks').hidden = true; $('#t-check').textContent = 'ملفات اللعبة تختلف عن المتوقع';
+    $('#checkResult').innerHTML = `<div class="note bad"><p class="t">لم نثبّت شيئاً حتى لا نكسر اللعبة. الأسهل أن يعيد Steam الملفات الأصلية ثم تعيد الفحص.</p></div>
+      ${mm.length ? `<ul class="mm">${mm.slice(0, 5).map(li).join('')}${rest.map(m => li(m).replace('<li>', '<li data-x hidden>')).join('')}${rest.length ? `<li><button class="lnk" data-act="more">+${rest.length} أخرى</button></li>` : ''}</ul>` : ''}
+      ${S.can_force ? '<p class="small">«ثبّت رغم ذلك» يحفظ الموجود نسخة احتياطية أولاً، وإزالة التعريب تعيده.</p>' : ''}`;
+    $('#checkBtns').innerHTML = `<button class="btn primary" data-act="steam">أصلح عبر Steam</button>${S.can_force ? '<button class="btn danger" data-act="force">ثبّت رغم ذلك</button>' : ''}<button class="btn" data-act="change">غيّر المجلد</button>`;
+  }
+  async function doSteam() {
+    try { await call('validate_steam'); } catch (e) { return toast(errText(e)); }
+    $('#checks').hidden = true; $('#checkLead').textContent = ''; $('#t-check').textContent = 'بانتظار Steam';
+    $('#checkResult').innerHTML = '<div class="note"><p class="t">فتحنا Steam للتحقق من ملفات اللعبة.</p><p class="small">انتظر حتى ينتهي من إعادة الملفات الأصلية، ثم اضغط «أعد الفحص».</p></div>';
+    $('#checkBtns').innerHTML = '<button class="btn primary" data-act="recheck">أعد الفحص</button><button class="btn" data-act="change">غيّر المجلد</button>';
     $('#t-check').focus({preventScroll: true});
   }
 
-  /* التثبيت: الكاميرا تتبع النسبة والمرحلة الفعلية من get_progress */
-  async function startInstall() {
-    const my = gen, PH = {check: 3, backup: 3, texts: 4, films: 5, verify: 6, done: 6};
-    setScene('check'); scene.classList.remove('bad'); Tg.y = 12; setSteps(3);
+  /* خطأ حقيقي من المحرك: تتوقف الكاميرا وتُعرض الرسالة كما هي مع زر الحل المقابل لـfix */
+  const FIX = { // fix: [نص الإرشاد، الإجراء، نص الزر]
+    validate_steam: ['Steam يتحقق من ملفات اللعبة ويعيد الأصلية منها، ثم تعيد الفحص.', 'steam', 'أصلح عبر Steam'],
+    force: ['يُحفظ الموجود نسخة احتياطية أولاً، وإزالة التعريب تعيده.', 'force', 'ثبّت رغم ذلك'],
+    close_game: ['أغلق اللعبة ثم أعد المحاولة.', 'retry', 'أعد المحاولة'],
+    run_admin: ['شغّل البرنامج كمسؤول (زر الفأرة الأيمن → Run as administrator).', 'retry', 'أعد المحاولة'],
+    free_space: ['أفرغ مساحة ثم أعد المحاولة.', 'retry', 'أعد المحاولة'],
+    retry: ['', 'retry', 'أعد المحاولة'],
+  };
+  function showError(title, e, step, o = {}) {
+    gen++; clearTimers(); ins.on = false; closeOverlays(); cur = 'check'; activate('check'); $('#pane').dataset.cur = 'check';
+    const fx0 = FIX[e && e.fix], det = e && e.detail || [], fx = fx0 && [fx0[0], fx0[1] === 'retry' && (o.noJob || !job) ? 'recheck' : fx0[1], fx0[2]];
+    $('#checks').hidden = true; $('#checkLead').textContent = ''; $('#t-check').textContent = title;
+    $('#checkResult').innerHTML = `<div class="note bad"><p class="t">${esc(errText(e))}</p>${fx && fx[0] ? `<p class="small">${esc(fx[0])}</p>` : ''}</div>
+      ${det.length ? `<details class="det"><summary>التفاصيل</summary><ul>${det.slice(0, 20).map(d => `<li>${esc(d)}</li>`).join('')}</ul></details>` : ''}`;
+    $('#checkBtns').innerHTML = (fx ? `<button class="btn primary" data-act="${fx[1]}">${fx[2]}</button>` : '')
+      + `<button class="btn${fx ? '' : ' primary'}" data-act="recheck">أعد الفحص</button>` + (o.noDir ? '' : '<button class="btn" data-act="change">غيّر المجلد</button>');
+    setScene('bad', true); setSteps(step, 'bad', o.stepText || `الخطوة ${step} من 6: ${STEPS[step - 1]}، توقف الصعود`);
+    $('#t-check').focus({preventScroll: true});
+  }
+
+  /* التثبيت والتحديث: الكاميرا تتبع النسبة والمرحلة الفعلية من get_progress */
+  async function startJob() {
+    const my = gen, upd = job.op === 'update', prev = S && S.status;
+    const PH = upd ? {download: 4, verify: 6, done: 6} : {check: 3, backup: 3, texts: 4, films: 5, verify: 6, done: 6};
+    const TT = upd ? ['', '', '', 'ننزّل ملفات التحديث', 'ننزّل ملفات التحديث', 'ننزّل ملفات التحديث', 'نتحقق من الملفات']
+      : ['', '', '', 'نحفظ ملفاتك الأصلية', 'نثبّت النصوص والخط', 'نثبّت الأفلام المترجمة', 'نتحقق من الملفات'];
+    const stepText = upd ? 'تحديث التعريب' : undefined, failT = upd ? 'تعذّر التحديث' : 'لم يكتمل التثبيت', eo = {noDir: upd, stepText: upd ? 'تحديث التعريب، توقف الصعود' : undefined};
+    setScene('check'); scene.classList.remove('bad'); Tg.y = 12; setSteps(upd ? 4 : 3, null, stepText);
     $('#fill').style.width = '0%'; $('#pct').innerHTML = '0<small>%</small>'; $('#tube').setAttribute('aria-valuenow', 0);
-    $('#t-inst').textContent = 'نحفظ ملفاتك الأصلية'; $('#curFile').textContent = '...'; $('#count').textContent = '';
-    try { await call('install', {force: false}); } catch (e) { return my === gen && showError('تعذّر التثبيت', errText(e), 3); }
+    $('#tube').setAttribute('aria-label', upd ? 'تقدم التحديث' : 'تقدم التثبيت');
+    $('#instLead').textContent = upd ? 'لا تغلق البرنامج حتى ينتهي التحديث.' : 'لا تغلق البرنامج ولا اللعبة حتى ينتهي التثبيت.';
+    $('#t-inst').textContent = TT[upd ? 4 : 3]; $('#curFile').textContent = '...'; $('#count').textContent = '';
+    try { await call(upd ? 'apply_update' : 'install', upd ? undefined : {force: !!job.force}); } catch (e) { return my === gen && showError(failT, e, upd ? 4 : 3, eo); }
     let lastPh = -1, lastPct = -1;
     const poll = async () => {
-      let p; try { p = await call('get_progress'); } catch (e) { return my === gen && showError('انقطع الاتصال بالبرنامج', errText(e), 3); }
+      let p; try { p = await call('get_progress'); } catch (e) { return my === gen && showError('انقطع الاتصال بالبرنامج', null, upd ? 4 : 3, {...eo, noJob: true}); }
       if (my !== gen) return;
-      if (p.error) return showError('تعذّر التثبيت', errText(p.error), PH[p.phase] || 3);
-      const ph = PH[p.phase] || 3, pct = p.percent;
+      if (p.error) return showError(failT, p.error, PH[p.phase] || (upd ? 4 : 3), eo);
+      const ph = PH[p.phase] || (upd ? 4 : 3), pct = p.percent;
       ins.on = true; ins.p = pct / 100; Tg.lamp = ph === 6 ? 1 : .14 + .45 * ins.p; Tg.storm = ph === 6 ? .7 : 1 - .25 * ins.p; audioLevels();
       if (SNAP) { Object.assign(P, installPose(ins.p)); P.lamp = Tg.lamp; P.storm = Tg.storm; }
       $('#fill').style.width = `${pct}%`;
-      if (ph !== lastPh) { lastPh = ph; setSteps(ph); $('#t-inst').textContent = ['', '', '', 'نحفظ ملفاتك الأصلية', 'نثبّت النصوص والخط', 'نثبّت الأفلام المترجمة', 'نتحقق من الملفات'][ph]; }
-      $('#curFile').textContent = ph === 6 ? `${p.total} / ${p.total}` : p.current_file || '...';
-      $('#count').textContent = ph === 6 ? `نتحقق من ${p.total} ملفاً` : ph === 3 ? `نسخة احتياطية: ملف ${p.done} من ${p.total}` : `ملف ${p.done} من ${p.total}`;
+      if (ph !== lastPh) { lastPh = ph; setSteps(ph, null, stepText); $('#t-inst').textContent = TT[ph]; }
+      $('#curFile').textContent = ph === 6 && !upd ? `${p.total} / ${p.total}` : p.current_file || '...';
+      $('#count').textContent = ph === 6 ? (p.total ? `نتحقق من ${p.total} ملفاً` : '') : upd ? (p.total ? `ملف ${p.done} من ${p.total}` : '') : ph === 3 ? `نسخة احتياطية: ملف ${p.done} من ${p.total}` : `ملف ${p.done} من ${p.total}`;
       if (pct !== lastPct) { lastPct = pct; $('#pct').innerHTML = `${pct}<small>%</small>`; $('#tube').setAttribute('aria-valuenow', pct); }
       if (p.phase === 'done') {
-        later(async () => { try { S = await call('get_state'); } catch (e) {} if (my !== gen) return; show('done'); toast('ثُبّت التعريب'); }, 700);
+        later(async () => {
+          try { S = await call('get_state'); } catch (e) {} if (my !== gen) return;
+          if (upd) { if (U && U.payload) U.payload.newer = false; renderUpd(); updWas = ['installed', 'upgrade', 'partial'].includes(prev); show('updated'); toast('حُدّث التعريب'); }
+          else { show('done'); toast('ثُبّت التعريب'); }
+        }, 700);
       } else pollT = setTimeout(poll, 250);
     };
     poll();
   }
+  let updWas = false;
+  function updatedView() {
+    const again = updWas || (S && S.status === 'upgrade'), ok = found();
+    $('#updLead').textContent = again ? 'نزّلنا ملفات التعريب الجديدة وتحققنا منها. ملفات اللعبة لم تتغير بعد: اضغط «حدّث اللعبة» لتثبيتها فوق الحالية.'
+      : ok ? 'نزّلنا ملفات التعريب الجديدة وتحققنا منها. ثبّتها حين تريد.' : 'نزّلنا ملفات التعريب الجديدة وتحققنا منها.';
+    $('#updBtns').innerHTML = (again ? '<button class="btn primary" data-act="install">حدّث اللعبة</button>' : ok ? '<button class="btn primary" data-act="install">ثبّت التعريب</button>' : '')
+      + `<button class="btn${again || ok ? '' : ' primary'}" data-act="settle">تم</button>`;
+  }
+
+  /* شريط التحديث: صامت إن فشلت الشبكة، ويُظهر الخطأ فقط عند الضغط اليدوي */
+  function renderUpd() {
+    const p = U && U.payload && U.payload.newer ? U.payload : null, a = !!(U && U.installer && U.installer.newer);
+    $('#updPay').hidden = !p; $('#updApp').hidden = !a; $('#upd').hidden = !(p || a);
+    if (!p) return;
+    const mb = (p.bytes || 0) / 1048576, mbT = mb < .1 ? 'أقل من 1' : mb < 10 ? mb.toFixed(1) : Math.round(mb);
+    $('#updTxt').textContent = 'تحديث متاح للتعريب' + (p.files ? `: نزّل ${p.files} ملفاً (${mbT} ميغابايت)` : '');
+  }
+  const fetchUpdate = async manual => {
+    let r; try { r = await call('check_update'); } catch (e) { r = null; }
+    if (!r || r.error || r.checked === false) { if (manual) toast('تعذّر الاتصال بالإنترنت. تحقق من اتصالك وحاول لاحقاً.'); return; }
+    U = r; renderUpd(); if (manual && !(r.payload && r.payload.newer) && !(r.installer && r.installer.newer)) toast('التعريب والبرنامج على آخر إصدار.');
+  };
+  $('#btnUpd').onclick = () => startJobOf({op: 'update'});
+  $('#btnRel').onclick = () => call('open_release_page').catch(e => toast(errText(e)));
+  $('#btnUpdCheck').onclick = async e => { const b = e.currentTarget; b.disabled = true; toast('نتحقق من التحديث...'); await fetchUpdate(true); b.disabled = false; };
 
   /* تأكيد الإزالة: تنزل الكاميرا، ثم تُستعاد الأصول فعلياً */
   const overlays = () => $$('.overlay');
@@ -984,6 +1050,8 @@
     }
   });
   $('#btnCancel').onclick = closeTop;
+  $('#btnForceCancel').onclick = closeTop;
+  $('#btnForceOk').onclick = () => startJobOf({op: 'install', force: true});
   $('#btnRemove').onclick = async () => {
     const my = gen, ov = $('#overlay'), btns = ['#btnRemove', '#btnCancel'].map($);
     const fail = m => { delete ov.dataset.busy; btns.forEach(b => b.disabled = false); $('#btnRemove').textContent = 'أزل التعريب'; $('#removeErr').textContent = m; };
@@ -1003,7 +1071,8 @@
   /* تغيير المجلد: يُتحقق منه في Rust، والواجهة لا تكتب شيئاً بنفسها */
   function openDir() {
     $('#dirInput').value = S && S.game_dir || ''; $('#dirErr').textContent = '';
-    $('#dirCands').innerHTML = S && S.candidates.length > 1 ? S.candidates.map(c => `<button class="btn ltr" data-path="${esc(c)}">${esc(c)}</button>`).join('') : '';
+    const cs = cands();
+    $('#dirCands').innerHTML = cs.length ? '<p class="small" style="margin:0">اللعبة المكتشفة، اختر واحدة:</p>' + cs.map(c => `<button class="btn" data-path="${esc(c.path)}"${S && c.path === S.game_dir ? ' aria-current="true"' : ''}><span class="cl">${esc(c.label)}</span><span class="cp">${esc(c.path)}</span></button>`).join('') : '';
     openOverlay('#overlayDir', '#dirInput');
   }
   async function applyDir() {
@@ -1022,13 +1091,19 @@
     switch (a.dataset.act) {
       case 'change': openDir(); break;
       case 'recheck': show('check'); break;
-      case 'install': case 'reinstall': show('installing'); break;
+      case 'install': case 'reinstall': startJobOf({op: 'install', force: false}); break;
+      case 'retry': job ? show('installing') : show('check'); break;
+      case 'steam': doSteam(); break;
+      case 'force': openOverlay('#overlayForce', '#btnForceCancel'); break;
+      case 'more': $$('.mm [data-x]').forEach(x => x.hidden = false); a.closest('li').remove(); break;
+      case 'settle': show(S && S.status === 'installed' ? 'installed' : 'home'); break;
       case 'askRemove': show('confirm'); break;
       case 'launch': call('launch_game').catch(e => toast(errText(e))); break;
     }
   });
 
   show('home', false);
+  fetchUpdate(false); // في الخلفية: لا ينتظره أحد ولا يعطّل الاكتشاف
   (async () => {
     try { S = await call('get_state'); } catch (e) { S = {status: 'no_patch', patch_error: errText(e), candidates: []}; }
     if (cur === 'home') show(S.status === 'installed' ? 'installed' : 'home', false);

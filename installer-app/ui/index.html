@@ -28,8 +28,23 @@ button{font:inherit;color:inherit}
 .ltr{direction:ltr;unicode-bidi:isolate;display:inline-block}
 [hidden]{display:none!important}
 .btn:disabled{opacity:.4;cursor:not-allowed}
+#checkBtns .btn{padding-inline:14px}
+.btn.sm{min-height:36px;padding:2px 16px;font-size:14px}
+.lnk{cursor:pointer;background:none;border:0;padding:6px 2px;color:var(--fog);font-size:13px;text-decoration:underline;text-underline-offset:3px}.lnk:hover{color:var(--paper)}
+.upd{margin:12px 30px 0;display:grid;gap:6px;font-size:14px;line-height:1.7}
+.upd .row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 14px;padding:6px 12px;border:1px solid rgba(255,207,134,.28);background:rgba(255,207,134,.06);border-radius:2px}
+.upd .row.app{border-color:rgba(169,188,203,.28);background:rgba(169,188,203,.06);color:var(--fog);font-size:13px}
+.pane[data-cur="installing"] .upd,.pane[data-cur="check"] .upd,.pane[data-cur="updated"] .upd{display:none}
+.screen[data-state="nf"] .path,.screen[data-state="nf"] .facts{display:none}
+.mm{list-style:none;margin:8px 0 6px;padding:0;border-block:1px solid rgba(169,188,203,.16)}
+.mm li{padding:7px 0;line-height:1.7}.mm li+li{border-top:1px solid rgba(169,188,203,.1)}
+.mm .f{display:block;font:400 13px ui-monospace,Consolas,monospace;color:var(--paper);overflow-wrap:anywhere;direction:ltr;text-align:left}
+.mm .e{display:block;font-size:14px;color:var(--fog)}
+.det{margin:8px 0 0;font-size:13px;color:var(--fog)}.det summary{cursor:pointer;padding:4px 0}.det ul{margin:4px 0 0;padding-inline-start:20px;font:400 12px/1.7 ui-monospace,Consolas,monospace;direction:ltr;text-align:left;overflow-wrap:anywhere}
 .field{width:100%;min-height:44px;margin:4px 0 10px;padding:6px 12px;color:var(--paper);background:rgba(3,7,12,.6);border:1px solid rgba(169,188,203,.5);border-radius:2px;font:400 14px ui-monospace,Consolas,monospace;direction:ltr;text-align:left}
-#dirCands{display:grid;gap:6px;margin-bottom:8px}#dirCands .btn{font-size:12px;text-align:left}
+#dirCands{display:grid;gap:6px;margin-bottom:8px;max-height:28vh;overflow-y:auto}#dirCands .btn{display:grid;gap:0;padding:6px 14px;text-align:start;line-height:1.6}
+#dirCands .cl{font-size:14px;unicode-bidi:plaintext}#dirCands .cp{direction:ltr;font:400 12px ui-monospace,Consolas,monospace;color:var(--fog);overflow-wrap:anywhere;text-align:left}
+#dirCands .btn[aria-current="true"]{border-color:var(--lamp)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 
 /* ================= المشهد ثلاثي الأبعاد (WebGL2) ================= */
@@ -144,6 +159,7 @@ h1,h2{font:600 clamp(28px,3vw,34px)/1.5 var(--serif);margin:6px 0 4px;outline:no
   .snd{inset-block-start:10px;inset-inline-end:10px;min-height:36px}.snd kbd{display:none}.snd.qual{inset-block-start:52px}
   .toast{inset-block:12px auto;inset-inline:12px}
   .pct{font-size:56px}
+  .upd{margin:8px 20px 0}.btn.sm{min-height:44px}
 }
 @media (max-height:640px) and (min-width:821px){.brand{padding-top:16px;font-size:26px}.track{padding-top:10px}h1,h2{font-size:28px}.foot{padding-block:6px}}
 html.snap *{transition:none!important}
@@ -174,6 +190,11 @@ html.snap *{transition:none!important}
       <p class="stepname" id="stepname" aria-live="polite"></p>
     </div>
 
+    <div class="upd" id="upd" hidden>
+      <div class="row" id="updPay" hidden><span id="updTxt"></span><button class="btn sm primary" id="btnUpd" type="button">حدّث الآن</button></div>
+      <div class="row app" id="updApp" hidden><span>إصدار جديد من البرنامج</span><button class="btn sm" id="btnRel" type="button">افتح صفحة التنزيل</button></div>
+    </div>
+
     <!-- 1 الرئيسية -->
     <section class="screen" data-screen="home" aria-labelledby="t-home">
       <div class="content">
@@ -191,7 +212,8 @@ html.snap *{transition:none!important}
       </div>
       <div class="btns">
         <button class="btn primary" id="btnInstallHome">ثبّت التعريب</button>
-        <button class="btn" data-act="change">غيّر المجلد</button>
+        <button class="btn" id="btnChangeHome" data-act="change">غيّر المجلد</button>
+        <button class="btn" id="btnRecheckHome" data-act="recheck" hidden>أعد الفحص</button>
       </div>
     </section>
 
@@ -214,7 +236,7 @@ html.snap *{transition:none!important}
     <section class="screen" data-screen="installing" aria-labelledby="t-inst">
       <div class="content">
         <h2 id="t-inst" tabindex="-1">نحفظ ملفاتك الأصلية</h2>
-        <p class="lead">لا تغلق البرنامج ولا اللعبة حتى ينتهي التثبيت.</p>
+        <p class="lead" id="instLead">لا تغلق البرنامج ولا اللعبة حتى ينتهي التثبيت.</p>
         <div class="pct" id="pct">0<small>%</small></div>
         <div class="line" role="progressbar" aria-label="تقدم التثبيت" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="tube"><i id="fill"></i></div>
         <div class="cur"><span id="count">ملف 1 من 19</span><span class="file" id="curFile">...</span></div>
@@ -239,6 +261,15 @@ html.snap *{transition:none!important}
       </div>
     </section>
 
+    <!-- تم تحديث التعريب -->
+    <section class="screen" data-screen="updated" aria-labelledby="t-upd">
+      <div class="content">
+        <h2 id="t-upd" tabindex="-1">حُدّث التعريب</h2>
+        <p class="lead" id="updLead"></p>
+      </div>
+      <div class="btns" id="updBtns"></div>
+    </section>
+
     <!-- 5 مثبّت مسبقاً -->
     <section class="screen" data-screen="installed" aria-labelledby="t-ins">
       <div class="content">
@@ -259,7 +290,8 @@ html.snap *{transition:none!important}
     </section>
 
     <footer class="foot">
-      <span>الإصدار 1.0.1</span>
+      <span id="appVer" hidden></span>
+      <button class="lnk" id="btnUpdCheck" type="button">تحقق من التحديث</button>
       <span>للعب الفردي فقط</span>
       <span>Steam <span class="ltr">409710</span></span>
     </footer>
@@ -276,13 +308,24 @@ html.snap *{transition:none!important}
         </div>
       </div>
     </div>
+    <!-- تثبيت رغم الاختلاف -->
+    <div class="overlay" id="overlayForce">
+      <div class="dialog" role="alertdialog" aria-modal="true" aria-labelledby="t-force" aria-describedby="d-force">
+        <h2 id="t-force">ثبّت رغم ذلك؟</h2>
+        <p id="d-force" class="lead">ملفات اللعبة تختلف عمّا بُني عليه التعريب، وقد لا تظهر بعض الترجمات كما يجب. يُحفظ الموجود نسخة احتياطية أولاً، وإزالة التعريب تعيده كما كان.</p>
+        <div class="btns" style="padding:0">
+          <button class="btn danger solid" id="btnForceOk">ثبّت رغم ذلك</button>
+          <button class="btn" id="btnForceCancel">ألغِ</button>
+        </div>
+      </div>
+    </div>
     <!-- تغيير المجلد -->
     <div class="overlay" id="overlayDir">
       <div class="dialog" role="dialog" aria-modal="true" aria-labelledby="t-dir">
         <h2 id="t-dir">مجلد اللعبة</h2>
-        <p class="lead">اكتب أو الصق مسار مجلد BioShock Remastered الذي يحوي <span class="ltr">ContentBaked</span>.</p>
+        <p class="lead">الصق مسار مجلد اللعبة، أو أي مجلد يحويها، أو ملف <span class="ltr">BioshockHD.exe</span>.</p>
         <input class="field" id="dirInput" type="text" dir="ltr" spellcheck="false" autocomplete="off" aria-label="مسار مجلد اللعبة">
-        <div id="dirCands"></div>
+        <div id="dirCands" aria-label="ألعاب مكتشفة"></div>
         <p class="small" id="dirErr" role="alert"></p>
         <div class="btns" style="padding:0">
           <button class="btn primary" id="btnDirOk">تم</button>

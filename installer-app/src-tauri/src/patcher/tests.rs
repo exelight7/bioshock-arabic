@@ -229,3 +229,128 @@ fn upgrade_without_backup_is_refused_untouched() {
     assert_eq!(p2.install(&f.game, &Progress::default(), false).unwrap_err().code, "no_backup");
     assert_eq!(read(&f.game, FONT), newb(FONT)); // لم يُمسّ
 }
+
+#[test]
+fn force_install_over_foreign_file_and_uninstall_restores_it() {
+    let f = fixture();
+    put(&f.game, FILM, b"a different game build");
+    put(&f.game, FONT, b"another foreign font");
+    let p = Patch::load(&f.patch).unwrap();
+    let i = p.inspect(&f.game).unwrap();
+    assert_eq!((i.status, i.mismatches.len()), ("incompatible", 2));
+    assert!(i.mismatches.iter().all(|m| m.reason == "different" && !m.explain.is_empty()));
+    let e = p.install(&f.game, &Progress::default(), false).unwrap_err();
+    assert_eq!((e.code, e.fix), ("incompatible", Some("validate_steam")));
+    p.install(&f.game, &Progress::default(), true).unwrap();
+    assert_eq!(p.inspect(&f.game).unwrap().status, "installed");
+    assert_eq!(read(&f.game, FILM), newb(FILM));
+    // الإزالة تعيد ما كان بالضبط: الغريب غريباً والأصلي أصلياً، دون "نسخة احتياطية تالفة"
+    p.uninstall(&f.game, &Progress::default()).unwrap();
+    assert_eq!(read(&f.game, FILM), b"a different game build");
+    assert_eq!(read(&f.game, FONT), b"another foreign font");
+    assert_eq!(read(&f.game, TEXT), orig(TEXT));
+    assert!(!f.game.join(BACKUP).exists());
+}
+
+#[test]
+fn force_works_when_a_file_is_missing() {
+    let f = fixture();
+    fs::remove_file(f.game.join(FONT)).unwrap();
+    let p = Patch::load(&f.patch).unwrap();
+    assert_eq!(p.inspect(&f.game).unwrap().mismatches[0].reason, "missing");
+    p.install(&f.game, &Progress::default(), true).unwrap();
+    assert_eq!(p.inspect(&f.game).unwrap().status, "installed");
+}
+
+#[test]
+fn steam_build_number_never_blocks() {
+    let f = fixture();
+    // تخطيط Steam حقيقي: appmanifest بجوار steamapps/common ورقم بناء غير المدعوم
+    let g = f.root.join("steamapps/common/BioShock Remastered");
+    fs::create_dir_all(g.parent().unwrap()).unwrap();
+    fs::rename(&f.game, &g).unwrap();
+    fs::write(f.root.join("steamapps/appmanifest_409710.acf"), "\"buildid\"\t\t\"1\"\n").unwrap();
+    assert_eq!(crate::detect::game_build(&g).as_deref(), Some("1"));
+    assert_ne!(SUPPORTED_BUILD, "1");
+    let p = Patch::load(&f.patch).unwrap();
+    assert_eq!(p.inspect(&g).unwrap().status, "ready");
+    p.install(&g, &Progress::default(), false).unwrap();
+    assert_eq!(p.inspect(&g).unwrap().status, "installed");
+}
+
+#[test]
+fn locked_is_retried_three_times_then_reported() {
+    let mut n = 0;
+    let r: R<()> = retry(Duration::from_millis(1), || {
+        n += 1;
+        Err(PatchError::new("locked", "x"))
+    });
+    assert_eq!((r.unwrap_err().code, n), ("locked", 4)); // المحاولة الأولى + 3 إعادات
+    let mut n = 0;
+    let r = retry(Duration::from_millis(1), || {
+        n += 1;
+        if n < 3 { Err(PatchError::new("locked", "x")) } else { Ok(n) }
+    });
+    assert_eq!(r.unwrap(), 3); // القفل المؤقت يزول
+    let mut n = 0;
+    let _: R<()> = retry(Duration::from_millis(1), || {
+        n += 1;
+        Err(PatchError::new("verify", "x"))
+    });
+    assert_eq!(n, 1); // غير القفل لا يُعاد
+}
+
+#[test]
+fn os_errors_map_to_contract_codes() {
+    let code = |raw| PatchError::from(io::Error::from_raw_os_error(raw));
+    #[cfg(unix)]
+    for (raw, c, fix) in [(26, "locked", "close_game"), (13, "permission", "run_admin"), (1, "permission", "run_admin"), (28, "no_space", "free_space")] {
+        let e = code(raw);
+        assert_eq!((e.code, e.fix), (c, Some(fix)), "{raw}");
+        assert!(!e.msg.is_empty() && !e.detail.is_empty());
+    }
+    #[cfg(windows)]
+    for (raw, c, fix) in [(32, "locked", "close_game"), (33, "locked", "close_game"), (5, "permission", "run_admin"), (112, "no_space", "free_space")] {
+        assert_eq!((code(raw).code, code(raw).fix), (c, Some(fix)), "{raw}");
+    }
+    assert_eq!(code(2).code, "io");
+    assert_eq!(code(2).fix, Some("retry"));
+}
+
+#[test]
+fn newest_manifest_wins_and_sources_are_ordered() {
+    let f = fixture();
+    // مجلد تحديث: إصدار أحدث لكن فيه ملف FONT المتغيّر وحده؛ الباقي يأتي من المجمَّع
+    let up = f.root.join("up");
+    let v2 = next_version(&f); // يكتب patch2 بإصدار 9.9.10 وملفاته الثلاثة
+    let _ = v2;
+    let src2 = f.root.join("patch2");
+    put(&up, &format!("files/{FONT}"), &fs::read(src2.join(format!("files/{FONT}"))).unwrap());
+    fs::copy(src2.join("manifest.json"), up.join("manifest.json")).unwrap();
+    let p = Patch::load_all(&[up.clone(), f.patch.clone()]).unwrap();
+    assert_eq!(p.version, "9.9.10");
+    p.install(&f.game, &Progress::default(), false).unwrap();
+    assert_eq!(read(&f.game, FONT), b"arabic v2 font"); // من مجلد التحديث
+    assert_eq!(read(&f.game, TEXT), newb(TEXT)); // من المجمَّع
+    // لو جاء المجمَّع أحدث، يُعتمد manifestه، وملف قديم متبقٍّ في مجلد التحديث لا يعطّل التثبيت
+    let f2 = fixture();
+    put(&f2.root.join("stale"), &format!("files/{TEXT}"), b"stale leftover");
+    let mut m = fs::read_to_string(f2.patch.join("manifest.json")).unwrap();
+    m = m.replace("9.9.9", "10.0.0");
+    fs::write(f2.patch.join("manifest.json"), m).unwrap();
+    fs::copy(src2.join("manifest.json"), f2.root.join("stale/manifest.json")).unwrap();
+    let p = Patch::load_all(&[f2.root.join("stale"), f2.patch.clone()]).unwrap();
+    assert_eq!(p.version, "10.0.0");
+    p.install(&f2.game, &Progress::default(), false).unwrap();
+    assert_eq!(read(&f2.game, TEXT), newb(TEXT));
+    // مصدر تالف يُتخطّى ما دام غيره سليماً، وإن لم يوجد سليم يُبلَّغ الخطأ
+    fs::write(f2.root.join("stale/manifest.json"), "{ not json").unwrap();
+    assert!(Patch::load_all(&[f2.root.join("stale"), f2.patch.clone()]).is_ok());
+    assert_eq!(Patch::load_all(&[f2.root.join("stale")]).err().unwrap().code, "no_patch");
+}
+
+#[test]
+fn version_compare_is_numeric() {
+    assert!(ver_gt("1.0.10", "1.0.9") && ver_gt("1.1", "1.0.9") && ver_gt("v2.0.0", "1.9.9") && ver_gt("1.0.2", "1.0.2-beta") == false);
+    assert!(!ver_gt("1.0.1", "1.0.1") && !ver_gt("1.0.1", "1.0.2") && !ver_gt("", "1.0.0"));
+}

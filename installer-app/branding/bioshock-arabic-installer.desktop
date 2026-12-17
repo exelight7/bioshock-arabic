@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=BioShock Arabic Installer
+Name[en]=BioShock Arabic Installer
+Name[ar]=مثبّت تعريب بايوشوك
+Comment=Install the Arabic localization for BioShock Remastered
+Comment[ar]=تثبيت تعريب لعبة BioShock Remastered
+Exec=bioshock-arabic-installer
+Icon=bioshock-arabic-installer
+Terminal=false
+Categories=Game;Utility;
+StartupWMClass=bioshock-arabic-installer
