@@ -39,14 +39,21 @@ fn patch_dir() -> PathBuf {
     if let Some(p) = std::env::var_os("L10N_PATCH_DIR") {
         return PathBuf::from(p);
     }
-    let beside = std::env::current_exe().ok().and_then(|e| e.parent().map(|d| d.join("patch")));
-    match beside {
-        Some(b) if b.join("manifest.json").is_file() => b,
-        _ => PathBuf::from(concat!(
-            env!("CARGO_MANIFEST_DIR"),
-            "/../../../BioShock_AR/09_release/v1.0.0/BioShock_Arabic_v1.0.0"
-        )),
+    // بجانب الـexe: مجلد patch/، أو الـexe موضوع داخل مجلد الإصدار نفسه (فيه manifest.json وfiles/)
+    let exe_dir = std::env::current_exe().ok().and_then(|e| e.parent().map(PathBuf::from)).unwrap_or_default();
+    for c in [exe_dir.join("patch"), exe_dir.clone()] {
+        if c.join("manifest.json").is_file() {
+            return c;
+        }
     }
+    // مسار التطوير: لا يُضمَّن في نسخة release حتى لا يتسرب مسار جهاز المطوّر
+    #[cfg(debug_assertions)]
+    return PathBuf::from(concat!(
+        env!("CARGO_MANIFEST_DIR"),
+        "/../../../BioShock_AR/09_release/v1.0.0/BioShock_Arabic_v1.0.0"
+    ));
+    #[cfg(not(debug_assertions))]
+    exe_dir.join("patch")
 }
 
 fn can_launch() -> bool {

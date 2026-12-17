@@ -1,0 +1,47 @@
+# يبني ملف exe لويندوز لبرنامج التثبيت. يُشغَّل يدوياً فقط. صلاحية القراءة فقط.
+name: Build Windows exe
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-latest
+    timeout-minutes: 45
+    defaults:
+      run:
+        shell: bash
+        working-directory: installer-app/src-tauri
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - uses: dtolnay/rust-toolchain@stable
+
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: installer-app/src-tauri
+
+      - name: Test patcher
+        run: cargo test --lib --locked
+
+      - name: Build release exe
+        run: cargo build --release --locked --features custom-protocol
+
+      - name: Inspect exe
+        run: |
+          f=target/release/bioshock-arabic-installer.exe
+          ls -l "$f"
+          sha256sum "$f"
+          head -c 2 "$f" | grep -q MZ && echo "PE header ok"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bioshock-arabic-installer-win64
+          path: installer-app/src-tauri/target/release/bioshock-arabic-installer.exe
+          if-no-files-found: error
+          retention-days: 14
