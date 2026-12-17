@@ -1,0 +1,32 @@
+[package]
+name = "bioshock-arabic-installer"
+version = "1.0.0"
+edition = "2021"
+description = "مثبّت تعريب BioShock Remastered"
+
+[lib]
+name = "bs_core"
+path = "src/lib.rs"
+
+[[bin]]
+name = "bioshock-arabic-installer"
+path = "src/main.rs"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+
+# sha256 على 200MB+ بطيء جداً في debug
+[profile.dev.package.sha2]
+opt-level = 3
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+strip = true

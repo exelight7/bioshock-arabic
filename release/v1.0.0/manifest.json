@@ -1,0 +1,101 @@
+{
+ "name": "تعريب BioShock Remastered",
+ "version": "1.0.0",
+ "files": {
+  "ContentBaked/pc/Localizedint.lbf": {
+   "original": "3d2d4aabc500a873d5986e952fd579c3e18e39034a6a5778e2081d3e823cf7d0",
+   "patched": "156864c12c3105ccb63f12e31759272e1f863b1b6339018d00c5b0327db8d895",
+   "size": 1320630
+  },
+  "ContentBaked/pc/BinkMovies/PlasmidVortexTrapTraining.bik": {
+   "original": "0791bba4d443139f3050646ab1848ec827d3b10df141a5886384639f21395ed3",
+   "patched": "04547f34c59e8def74708ca76a0282851416d2db2215da5c0e1dcc9e74f8e557",
+   "size": 12390368
+  },
+  "ContentBaked/pc/BinkMovies/PlasmidTelekinesisTraining.bik": {
+   "original": "477365e9b14283457a865b9785a3439fb026f432771d30f1663003c60c183c90",
+   "patched": "256101a0c640305910b1368607adb4d10c8466125ebe597b1c9ea18189efd82c",
+   "size": 12521968
+  },
+  "ContentBaked/pc/BinkMovies/PlasmidSonicBoomTraining.bik": {
+   "original": "8f2bd74316dffda8788633ff33d9eb6d93c6cc55f5c521285794787987be4cb1",
+   "patched": "01ae5f5c7cba56f0676df248a6599637b27a5d64827d0775827d4b64efd3795d",
+   "size": 12414328
+  },
+  "ContentBaked/pc/BinkMovies/PlasmidSecurityBeaconTraining.bik": {
+   "original": "297010f5a6d1252a807d6c351d8488f71dea3929e7012a5f6ef0029f5f1756b3",
+   "patched": "2ce31668aaf0669a3cfa4a56d8c108e2a3a7eb51a6f4dcd7efff44f4ed511881",
+   "size": 13411316
+  },
+  "ContentBaked/pc/BinkMovies/PlasmidInsectSwarmTraining.bik": {
+   "original": "8b100136b1a64d7b085d54dab00a7a4d3f7ac9f69cdfe9cb4a15a2680d1bbc86",
+   "patched": "df6ada36234f7cdba4273aadc309312cc7f1697f8d1b2df30b9dbf69e1b05651",
+   "size": 14702976
+  },
+  "ContentBaked/pc/BinkMovies/PlasmidIncinerateTraining.bik": {
+   "original": "6ee11fbb87b5594be06c81c24a3e1599e80b0c4a8abad0739db1b07862eb2ab0",
+   "patched": "ad4594dc891e6a84c155ad65cd98ade6da11173097fe9d846dbd80a0d0c4f976",
+   "size": 12125800
+  },
+  "ContentBaked/pc/BinkMovies/PlasmidEnrageTraining.bik": {
+   "original": "2711aacaa4da825247fd11c5632e1b272d73f100e445c1a505b4bb5244b65f39",
+   "patched": "85bfa9852633f505037c796c3c24f206571ef347a8e9c3c54cbdbbdb80ee2f28",
+   "size": 12874152
+  },
+  "ContentBaked/pc/BinkMovies/PlasmidElectroBoltTraining.bik": {
+   "original": "e8c820a54b1520637b3ebd993234f13a2e74e621f85f88cfcfc691754631f7af",
+   "patched": "35e6d701cf58e49f2be628b4a6ce9d691e74a271e95975ee9971f84cbb0056c0",
+   "size": 13241588
+  },
+  "ContentBaked/pc/BinkMovies/PlasmidDecoyTraining.bik": {
+   "original": "9dcd614c42f644a0580a08baaa611ea5ea1279176194e6234e4b2c1df7d944d6",
+   "patched": "813953091a2ebd80ad056b3551e5f8b27c293f09a3b7fc054b6b1d789802c87b",
+   "size": 12208676
+  },
+  "ContentBaked/pc/BinkMovies/PlasmidCryoShardTraining.bik": {
+   "original": "c6ce39c1e301bd8c9c86b1a827bee1fd460c0c14fb69270ee81b9c9d8b3337e8",
+   "patched": "b36fed0b87342f1ca70e75dfdd3cd0354e11f1de8117f9fa11af3ec755ed9b91",
+   "size": 12948308
+  },
+  "ContentBaked/pc/BinkMovies/PlasmidBefriendBigDaddyTraining.bik": {
+   "original": "647e3888858fe0205cc59f78e4ebf01846b69d6adeb80829c4c4d95e01dd0eb2",
+   "patched": "b53e9065ec9106166c7e6ed454d3fc389087752fa10e2742250ef6ef98bc4688",
+   "size": 14191492
+  },
+  "ContentBaked/pc/BinkMovies/PlaneSequence.bik": {
+   "original": "d1fb6a3144d201ee0f2e5b0733e71e8ae3938322271424b917b916dfb053d589",
+   "patched": "6f38b068276df1f9d77b7fd46eb4ed43fd32d8026564cda021c36dff3c24ac00",
+   "size": 73144028
+  },
+  "ContentBaked/pc/FlashMovies/fonts.swf": {
+   "original": "aa67e32b3add78b0a7c9bca0cb9b3aba6fcd2e5e4801e5b84caef518d969f2bb",
+   "patched": "2f812122ef73036080ccde19f3650be6e665e04c2206b676919c7cd283938d72",
+   "size": 417240
+  },
+  "ContentBaked/pc/BinkMovies/WouldYouKindly.bik": {
+   "original": "0ccf98b862696493f66607f4c892b5cf8bc2958e9edca092adf196ec445b2d4c",
+   "patched": "1c4c25cba38717a5d5e5dfedae15094c3ec9be4d2f344256e3d91fa4c9c70b07",
+   "size": 18259820
+  },
+  "ContentBaked/pc/BinkMovies/AddContent1.bik": {
+   "original": "e7e2c1347975f8d9ddc8678571af8ea2cde0cb5affbd2d6be2feb1616d2235f6",
+   "patched": "8987f22106cefdbcd318391fdf29b46c4e291733951bb266bb407f762fffc7c7",
+   "size": 182673876
+  },
+  "ContentBaked/pc/BinkMovies/AddContent2.bik": {
+   "original": "4e8d78528b198847c6ff11059ec204839d7150ee2abaf7d5aaa753374a18e2e2",
+   "patched": "dda710fedd5d98fc16556101e1dff4e12231d2a99b84ce93fdf1f8c045852622",
+   "size": 149128580
+  },
+  "ContentBaked/pc/BinkMovies/AddContent3.bik": {
+   "original": "691606b23d3de7a6f2661d27ac62d322fc99c5ba77dac3f5b40da455effbf325",
+   "patched": "26fd6fba4861e40ae9030aceefa8f5733a05d20de830a0cfcdac0fe53cb45c06",
+   "size": 114687944
+  },
+  "ContentBaked/pc/BinkMovies/AddContent4.bik": {
+   "original": "35dacfda2716ef4226e972276f858eb9d37fef4d8f6c16b6d34502a43b039510",
+   "patched": "fb113b78a7f622702b7b6aa897cbd568e7d596ada53a3c40a9b33cae4e1c7f5f",
+   "size": 216337032
+  }
+ }
+}

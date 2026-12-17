@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تعريب BioShock Remastered</title>
+<style>
+/* الخطوط مضمّنة محلياً (رخصة OFL، انظر fonts/): Noto Naskh Arabic للعناوين، Alexandria للنص واسم اللعبة */
+@font-face{font-family:"Naskh";src:url("fonts/NotoNaskhArabic-subset.woff") format("woff");font-weight:400 700;font-display:swap}
+@font-face{font-family:"Alexandria";src:url("fonts/Alexandria-subset.woff") format("woff");font-weight:100 900;font-display:swap}
+
+:root{
+  --ink:#05090f;        /* ليل العاصفة */
+  --steel:#1b2a3a;      /* فولاذ داكن */
+  --slate:#3b5167;      /* أزرق رمادي */
+  --fog:#a9bccb;        /* ضباب: نص ثانوي */
+  --paper:#e8eef3;      /* نص رئيسي */
+  --lamp:#ffcf86;       /* الضوء الدافئ الوحيد: المصباح والنوافذ والزر الرئيسي */
+  --alarm:#f0907f;      /* خطأ */
+  --serif:"Naskh","Alexandria",serif;
+  --sans:"Alexandria",system-ui,"Noto Sans Arabic",sans-serif;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:var(--ink);color:var(--paper);font:300 16px/1.9 var(--sans);display:grid;grid-template-rows:1fr;overflow:hidden}
+:focus-visible{outline:2px solid var(--lamp);outline-offset:3px;border-radius:2px}
+button{font:inherit;color:inherit}
+.ltr{direction:ltr;unicode-bidi:isolate;display:inline-block}
+[hidden]{display:none!important}
+.btn:disabled{opacity:.4;cursor:not-allowed}
+.field{width:100%;min-height:44px;margin:4px 0 10px;padding:6px 12px;color:var(--paper);background:rgba(3,7,12,.6);border:1px solid rgba(169,188,203,.5);border-radius:2px;font:400 14px ui-monospace,Consolas,monospace;direction:ltr;text-align:left}
+#dirCands{display:grid;gap:6px;margin-bottom:8px}#dirCands .btn{font-size:12px;text-align:left}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ================= المشهد ثلاثي الأبعاد (WebGL2) ================= */
+.stage{position:relative;min-height:0;overflow:hidden}
+.scene{position:absolute;inset:0;overflow:hidden;background:#04070c;opacity:0;animation:rise 2.4s ease-out .1s forwards}
+@keyframes rise{to{opacity:1}}
+#gl{position:absolute;inset:0;width:100%;height:100%;display:block}
+/* احتياطي مسطّح عند غياب WebGL2 */
+.flat{position:absolute;inset:0;display:none;background:linear-gradient(180deg,#060b13 0%,#13243a 45%,#2b445b 62%,#0b1620 63%,#05090e 100%)}
+.flat svg{position:absolute;left:4%;bottom:-6%;height:118%;width:auto}
+.scene.noGL .flat{display:block}.scene.noGL #gl{display:none}
+.scene.noGL.bad .flat{filter:brightness(.5) saturate(.6)}
+.vig{position:absolute;inset:0;pointer-events:none;background:radial-gradient(120% 100% at 30% 50%,transparent 60%,rgba(2,5,10,.5))}
+.hud{position:absolute;inset-inline-end:18px;inset-block-end:14px;z-index:3;font-size:12px;color:var(--fog);opacity:.0;pointer-events:none}
+
+/* ================= الواجهة: لوح زجاجي فوق المشهد ================= */
+.pane{position:absolute;z-index:5;inset-block:0;inset-inline-start:0;width:min(440px,46%);display:flex;flex-direction:column;
+  background:linear-gradient(90deg,rgba(6,11,18,.38),rgba(6,11,18,.64));backdrop-filter:blur(18px) saturate(1.15);-webkit-backdrop-filter:blur(18px) saturate(1.15);
+  border-inline-end:1px solid rgba(169,188,203,.16);opacity:0;animation:rise 1.2s ease-out 1.1s forwards}
+.brand{padding:24px 30px 0;margin:0;font:200 30px/1.25 var(--sans);letter-spacing:.14em;direction:ltr;text-align:start}
+.brand small{display:block;font:300 13px/1.6 var(--sans);letter-spacing:.32em;color:var(--fog);margin-top:2px}
+.track{padding:18px 30px 6px}
+.steps{display:flex;gap:5px;list-style:none;margin:0;padding:0}
+.steps li{flex:1;height:3px;background:rgba(169,188,203,.22);border-radius:2px;transition:background .6s,box-shadow .6s}
+.steps li[data-s="done"]{background:var(--fog)}
+.steps li[data-s="cur"]{background:var(--lamp);box-shadow:0 0 10px rgba(255,207,134,.55)}
+.steps li[data-s="bad"]{background:var(--alarm)}
+.stepname{margin:8px 0 0;font-size:14px;color:var(--fog);line-height:1.6}
+.screen{display:none;flex:1;min-height:0;flex-direction:column}
+.screen.on{display:flex}
+.content{flex:1;min-height:0;overflow-y:auto;padding:14px 30px 8px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;padding:12px 30px 18px}
+h1,h2{font:600 clamp(28px,3vw,34px)/1.5 var(--serif);margin:6px 0 4px;outline:none}
+.lead{margin:0 0 16px;color:var(--fog);font-size:15px;line-height:1.85}
+.small{font-size:14px;color:var(--fog);line-height:1.8}
+.foot{padding:10px 30px 14px;border-top:1px solid rgba(169,188,203,.13);display:flex;flex-wrap:wrap;gap:2px 20px;font-size:13px;color:var(--fog);line-height:1.6}
+
+.path{padding:10px 0;border-block:1px solid rgba(169,188,203,.16);margin:4px 0 6px}
+.path .lbl{display:flex;justify-content:space-between;gap:12px;font-size:14px;color:var(--fog)}
+.badge{display:inline-flex;align-items:center;gap:8px;color:var(--lamp)}
+.badge i{width:7px;height:7px;border-radius:50%;background:var(--lamp);box-shadow:0 0 8px var(--lamp)}
+.path .val{font:400 13px/1.6 ui-monospace,Consolas,monospace;overflow-wrap:anywhere;direction:ltr;text-align:left;display:block;margin-top:2px}
+.facts{margin:10px 0 0;display:grid;gap:8px}
+.facts div{display:grid;grid-template-columns:auto 1fr;gap:0 12px;align-items:baseline}
+.facts dt{font-weight:400;font-size:15px}
+.facts dd{margin:0;font-size:14px;color:var(--fog)}
+.facts .bar{grid-column:1/-1;height:2px;background:rgba(169,188,203,.22);position:relative;margin-top:2px}
+.facts .bar::after{content:"";position:absolute;inset-block:0;inset-inline-start:0;width:98.1%;background:var(--fog)}
+
+.btn{cursor:pointer;min-height:44px;padding:6px 22px;border-radius:2px;font-weight:400;font-size:15px;border:1px solid rgba(169,188,203,.5);background:transparent;transition:background .2s,border-color .2s,box-shadow .2s}
+.btn:hover{background:rgba(169,188,203,.12);border-color:var(--fog)}
+.btn.primary{background:var(--lamp);color:#1a1208;border-color:var(--lamp);font-weight:500;box-shadow:0 0 26px rgba(255,207,134,.22)}
+.btn.primary:hover{background:#ffdba3;box-shadow:0 0 34px rgba(255,207,134,.4)}
+.btn.danger{border-color:rgba(240,144,127,.6);color:var(--alarm)}
+.btn.danger:hover{background:rgba(240,144,127,.1)}
+.btn.danger.solid{background:var(--alarm);color:#2a0d08;border-color:var(--alarm)}
+
+.checks{list-style:none;margin:10px 0 14px;padding:0;border-block:1px solid rgba(169,188,203,.16)}
+.checks li{display:grid;grid-template-columns:24px 1fr auto;gap:12px;align-items:center;padding:7px 0}
+.checks li+li{border-top:1px solid rgba(169,188,203,.1)}
+.checks .v{font:400 13px ui-monospace,Consolas,monospace;color:var(--fog)}
+.mark{width:20px;height:20px;border-radius:50%;border:1.5px solid rgba(169,188,203,.45);position:relative}
+.checks li[data-s="run"] .mark{border-color:var(--lamp);border-top-color:transparent;animation:spin .9s linear infinite}
+.checks li[data-s="ok"] .mark{border-color:var(--lamp)}
+.checks li[data-s="ok"] .mark::after{content:"";position:absolute;inset-inline-start:5px;top:1px;width:5px;height:10px;border:solid var(--lamp);border-width:0 2px 2px 0;transform:rotate(45deg)}
+.checks li[data-s="fail"] .mark{border-color:var(--alarm)}
+.checks li[data-s="fail"] .mark::before,.checks li[data-s="fail"] .mark::after{content:"";position:absolute;left:50%;top:50%;width:10px;height:2px;background:var(--alarm);transform:translate(-50%,-50%) rotate(45deg)}
+.checks li[data-s="fail"] .mark::after{transform:translate(-50%,-50%) rotate(-45deg)}
+.checks li[data-s="pend"]{color:var(--fog)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.note{border-inline-start:2px solid var(--lamp);padding:2px 14px}
+.note.bad{border-color:var(--alarm)}
+.note p{margin:0}.note .t{font-weight:500}
+.steps-fix{margin:8px 0 0;padding-inline-start:20px;font-size:14px;line-height:1.8}
+.steps-fix li::marker{color:var(--alarm)}
+
+.pct{font:200 clamp(60px,8vw,84px)/1.15 var(--sans);direction:ltr;text-align:start;margin:2px 0 6px}
+.pct small{font-size:.38em;color:var(--fog);margin-inline-start:4px;font-weight:300}
+.line{height:2px;background:rgba(169,188,203,.22);position:relative;margin:8px 0 12px}
+.line i{position:absolute;inset-block:-1px;inset-inline-start:0;width:0;height:4px;background:var(--lamp);box-shadow:0 0 14px rgba(255,207,134,.7)}
+.cur{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:14px;color:var(--fog)}
+.cur .file{font:400 13px ui-monospace,Consolas,monospace;color:var(--paper);overflow-wrap:anywhere;direction:ltr}
+.dl{display:grid;grid-template-columns:auto 1fr;gap:4px 22px;margin:10px 0 0;padding:10px 0;border-block:1px solid rgba(169,188,203,.16)}
+.dl dt{color:var(--fog);font-size:14px}.dl dd{margin:0;font-size:15px}
+.next{margin:10px 0 0;padding:0;list-style:none;font-size:15px}
+.next li{display:grid;grid-template-columns:14px 1fr;gap:8px;margin:5px 0;align-items:baseline}
+.next li::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--lamp)}
+
+.overlay{position:absolute;inset:0;z-index:8;background:rgba(3,7,12,.72);backdrop-filter:blur(4px);display:none;align-items:center;padding:24px}
+.overlay.on{display:flex}
+.dialog{max-width:380px}
+.dialog h2{margin-top:0}
+
+.snd{position:absolute;z-index:6;inset-block-start:16px;inset-inline-end:18px;display:flex;align-items:center;gap:10px;min-height:40px;padding:4px 14px;background:rgba(6,11,18,.5);backdrop-filter:blur(10px);border:1px solid rgba(169,188,203,.3);border-radius:20px;cursor:pointer;font-size:14px}
+.snd:hover{border-color:var(--fog)}
+.snd[hidden]{display:none}
+.snd.qual{inset-block-start:64px;padding:4px 14px;font-size:13px;color:var(--fog)}.snd.qual b{font-weight:500;color:var(--paper)}
+.snd svg{width:20px;height:20px;stroke:var(--paper);fill:none;stroke-width:1.6;stroke-linecap:round}
+.snd kbd{font:400 12px var(--sans);color:var(--fog);border:1px solid rgba(169,188,203,.35);border-radius:3px;padding:0 6px;line-height:1.5}
+.snd .x{display:none}.snd[data-muted="1"] .x{display:inline}.snd[data-muted="1"] .w{display:none}
+.toast{position:absolute;z-index:9;inset-block-end:26px;inset-inline-end:26px;max-width:calc(100% - 52px);background:rgba(6,11,18,.78);backdrop-filter:blur(12px);border:1px solid rgba(255,207,134,.5);padding:8px 20px;font-weight:400;
+  transform:translateY(12px);opacity:0;pointer-events:none;transition:transform .3s,opacity .3s}
+.toast.show{transform:none;opacity:1}
+
+/* ---------- متجاوب ---------- */
+@media (max-width:820px){
+  .pane{inset-block:auto 0;inset-inline:0;width:auto;max-height:66%;border-inline-end:0;border-top:1px solid rgba(169,188,203,.2);background:linear-gradient(180deg,rgba(6,11,18,.55),rgba(6,11,18,.82))}
+  .brand{padding:14px 20px 0;font-size:22px}.brand small{display:inline;margin-inline-start:12px;font-size:12px}
+  .track{padding:10px 20px 2px}.content{padding:8px 20px 4px}.btns{padding:10px 20px 14px}.foot{padding:6px 20px 8px}
+  h1,h2{font-size:26px}
+  .btns .btn{flex:1 1 auto}
+  .snd{inset-block-start:10px;inset-inline-end:10px;min-height:36px}.snd kbd{display:none}.snd.qual{inset-block-start:52px}
+  .toast{inset-block:12px auto;inset-inline:12px}
+  .pct{font-size:56px}
+}
+@media (max-height:640px) and (min-width:821px){.brand{padding-top:16px;font-size:26px}.track{padding-top:10px}h1,h2{font-size:28px}.foot{padding-block:6px}}
+html.snap *{transition:none!important}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  .scene,.pane{opacity:1}
+}
+</style>
+</head>
+<body>
+
+<div class="stage">
+  <div class="scene" id="scene" aria-hidden="true">
+    <canvas id="gl"></canvas>
+    <div class="flat"></div>
+    <div class="vig"></div>
+  </div>
+  <button class="snd" id="snd" type="button" aria-keyshortcuts="M" data-muted="0">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><g class="w"><path d="M15.5 9a4 4 0 0 1 0 6"/><path d="M18 6.5a7.5 7.5 0 0 1 0 11"/></g><path class="x" d="M16 9.5l5 5M21 9.5l-5 5"/></svg>
+    <span id="sndLabel">تشغيل الصوت</span><kbd aria-hidden="true">M</kbd>
+  </button>
+  <button class="snd qual" id="qual" type="button" hidden>الجودة: <b id="qualLabel">عالية</b></button>
+
+  <main class="pane" id="pane">
+    <p class="brand" dir="ltr" lang="en">BioShock<small>Remastered</small></p>
+    <div class="track">
+      <ol class="steps" id="steps" aria-label="خطوات التثبيت"><li></li><li></li><li></li><li></li><li></li><li></li></ol>
+      <p class="stepname" id="stepname" aria-live="polite"></p>
+    </div>
+
+    <!-- 1 الرئيسية -->
+    <section class="screen" data-screen="home" aria-labelledby="t-home">
+      <div class="content">
+        <h1 id="t-home" tabindex="-1">وجدنا اللعبة على جهازك</h1>
+        <p class="lead" id="homeLead">راجع المجلد ثم ثبّت التعريب. يُنسخ الأصل أولاً إلى <span class="ltr">_arabic_patch_backup</span>.</p>
+        <div class="path">
+          <span class="lbl"><span>مجلد اللعبة</span><span class="badge" id="badge"><i></i><span id="badgeText">اكتُشف في Steam</span></span></span>
+          <span class="val" id="gamePath"></span>
+        </div>
+        <dl class="facts">
+          <div><dt>98.1% من النصوص</dt><dd>10,392 من 10,591 نصاً مترجماً</dd><span class="bar" aria-hidden="true"></span></div>
+          <div><dt>خط عربي</dt><dd>للقوائم والترجمة داخل اللعبة</dd></div>
+          <div><dt>17 فيلماً</dt><dd>تدريب البلازميد، Would You Kindly، مشهد الطائرة</dd></div>
+        </dl>
+      </div>
+      <div class="btns">
+        <button class="btn primary" id="btnInstallHome">ثبّت التعريب</button>
+        <button class="btn" data-act="change">غيّر المجلد</button>
+      </div>
+    </section>
+
+    <!-- 2 فحص النسخة -->
+    <section class="screen" data-screen="check" aria-labelledby="t-check">
+      <div class="content">
+        <h2 id="t-check" tabindex="-1">جارٍ فحص النسخة</h2>
+        <p class="lead" id="checkLead">نتأكد أن نسخة اللعبة هي التي بُني عليها التعريب.</p>
+        <ul class="checks" id="checks">
+          <li data-s="pend"><span class="mark"></span><span>ملف اللعبة</span><span class="v ltr">BioShock Remastered.exe</span></li>
+          <li data-s="pend"><span class="mark"></span><span>رقم نسخة اللعبة</span><span class="v ltr" id="vFound">...</span></li>
+          <li data-s="pend"><span class="mark"></span><span>النسخة المدعومة</span><span class="v ltr">27327739</span></li>
+        </ul>
+        <div id="checkResult" aria-live="polite"></div>
+      </div>
+      <div class="btns" id="checkBtns"></div>
+    </section>
+
+    <!-- 3 أثناء التثبيت -->
+    <section class="screen" data-screen="installing" aria-labelledby="t-inst">
+      <div class="content">
+        <h2 id="t-inst" tabindex="-1">نحفظ ملفاتك الأصلية</h2>
+        <p class="lead">لا تغلق البرنامج ولا اللعبة حتى ينتهي التثبيت.</p>
+        <div class="pct" id="pct">0<small>%</small></div>
+        <div class="line" role="progressbar" aria-label="تقدم التثبيت" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="tube"><i id="fill"></i></div>
+        <div class="cur"><span id="count">ملف 1 من 19</span><span class="file" id="curFile">...</span></div>
+      </div>
+    </section>
+
+    <!-- 4 تم التثبيت -->
+    <section class="screen" data-screen="done" aria-labelledby="t-done">
+      <div class="content">
+        <h2 id="t-done" tabindex="-1">ثُبّت التعريب</h2>
+        <p class="lead">نُسخت 19 ملفاً إلى مجلد اللعبة، وحُفظت الأصلية في <span class="ltr">_arabic_patch_backup</span>.</p>
+        <p style="margin:0;font-weight:400">وماذا بعد؟</p>
+        <ul class="next">
+          <li><span>شغّل اللعبة من هنا أو من Steam، وستجد القوائم والترجمة بالعربية.</span></li>
+          <li><span>الأفلام السبعة عشر مترجمة وتظهر في مواضعها المعتادة.</span></li>
+          <li><span>للعودة إلى الإنجليزية افتح البرنامج واختر «أزل التعريب».</span></li>
+        </ul>
+      </div>
+      <div class="btns">
+        <button class="btn primary" data-act="launch">شغّل اللعبة</button>
+        <button class="btn" data-go="installed">تم</button>
+      </div>
+    </section>
+
+    <!-- 5 مثبّت مسبقاً -->
+    <section class="screen" data-screen="installed" aria-labelledby="t-ins">
+      <div class="content">
+        <h2 id="t-ins" tabindex="-1">التعريب مثبّت على هذه اللعبة</h2>
+        <p class="lead">لا حاجة لأي خطوة الآن. أعد التثبيت إن تغيّرت ملفات اللعبة، أو أزل التعريب.</p>
+        <dl class="dl">
+          <dt>إصدار التعريب</dt><dd id="iVer">1.0.0</dd>
+          <dt>نسخة اللعبة</dt><dd><span class="ltr" id="iBuild">27327739</span></dd>
+          <dt>الملفات</dt><dd id="iFiles">19 ملفاً: النصوص والخط و17 فيلماً</dd>
+          <dt>النسخة الاحتياطية</dt><dd><span class="ltr">_arabic_patch_backup</span></dd>
+        </dl>
+      </div>
+      <div class="btns">
+        <button class="btn primary" data-act="launch">شغّل اللعبة</button>
+        <button class="btn" data-act="reinstall">أعد التثبيت</button>
+        <button class="btn danger" data-act="askRemove">أزل التعريب</button>
+      </div>
+    </section>
+
+    <footer class="foot">
+      <span>الإصدار 1.0.0</span>
+      <span>للعب الفردي فقط</span>
+      <span>Steam <span class="ltr">409710</span></span>
+    </footer>
+
+    <!-- 6 تأكيد الإزالة -->
+    <div class="overlay" id="overlay">
+      <div class="dialog" role="alertdialog" aria-modal="true" aria-labelledby="t-conf" aria-describedby="d-conf">
+        <h2 id="t-conf">أزل التعريب؟</h2>
+        <p id="d-conf" class="lead">ستعود اللعبة إلى الإنجليزية. نستعيد 19 ملفاً أصلياً من <span class="ltr">_arabic_patch_backup</span>. حفظ اللعب والإعدادات لا يتأثران.</p>
+        <p class="small" id="removeErr" role="alert"></p>
+        <div class="btns" style="padding:0">
+          <button class="btn danger solid" id="btnRemove">أزل التعريب</button>
+          <button class="btn" id="btnCancel">ألغِ</button>
+        </div>
+      </div>
+    </div>
+    <!-- تغيير المجلد -->
+    <div class="overlay" id="overlayDir">
+      <div class="dialog" role="dialog" aria-modal="true" aria-labelledby="t-dir">
+        <h2 id="t-dir">مجلد اللعبة</h2>
+        <p class="lead">اكتب أو الصق مسار مجلد BioShock Remastered الذي يحوي <span class="ltr">ContentBaked</span>.</p>
+        <input class="field" id="dirInput" type="text" dir="ltr" spellcheck="false" autocomplete="off" aria-label="مسار مجلد اللعبة">
+        <div id="dirCands"></div>
+        <p class="small" id="dirErr" role="alert"></p>
+        <div class="btns" style="padding:0">
+          <button class="btn primary" id="btnDirOk">تم</button>
+          <button class="btn" id="btnDirCancel">ألغِ</button>
+        </div>
+      </div>
+    </div>
+  </main>
+  
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <pre id="glLog" hidden></pre>
+</div>
+<script src="app.js" defer></script>
+</body>
+</html>
