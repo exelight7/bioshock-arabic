@@ -218,6 +218,9 @@ impl Progress {
 pub struct Entry {
     pub original: String, // فارغ إن كان الملف جديداً (لا أصل له)
     pub patched: String,
+    /// sha الملف في إصدارات تعريب سابقة: يُحدَّث مباشرة، وأصله في النسخة الاحتياطية
+    #[serde(default)]
+    pub previous: Vec<String>,
 }
 #[derive(Deserialize)]
 struct Manifest {
@@ -263,9 +266,9 @@ impl Patch {
         v
     }
 
-    /// يصنّف مجلد اللعبة من sha لكل ملف: ready, installed, partial, incompatible.
+    /// يصنّف مجلد اللعبة من sha لكل ملف: ready, installed, upgrade, partial, incompatible.
     pub fn inspect(&self, game: &Path) -> R<Inspect> {
-        let (mut mism, mut n_orig, mut n_patch) = (vec![], 0, 0);
+        let (mut mism, mut n_orig, mut n_patch, mut n_old) = (vec![], 0, 0, 0);
         for (rel, e) in &self.files {
             let p = safe_join(game, rel)?;
             if !p.is_file() {
@@ -279,13 +282,15 @@ impl Patch {
                 n_patch += 1;
             } else if h == e.original {
                 n_orig += 1;
+            } else if e.previous.contains(&h) {
+                n_old += 1;
             } else if !e.original.is_empty() {
                 mism.push(Mismatch { file: rel.clone(), reason: "different" });
             }
         }
         let n = self.files.len();
         let status = if !mism.is_empty() { "incompatible" } else if n_patch == n { "installed" }
-            else if n_orig == n { "ready" } else { "partial" };
+            else if n_orig == n { "ready" } else if n_old > 0 { "upgrade" } else { "partial" };
         Ok(Inspect { status, mismatches: mism, patched: n_patch, backup_exists: game.join(BACKUP).is_dir() })
     }
 
@@ -321,6 +326,15 @@ impl Patch {
                 continue;
             }
             let b = safe_join(&bk, r)?;
+            // ملف إصدار سابق: أصله يجب أن يكون في النسخة الاحتياطية، وإلا لا نحدّث كي لا يضيع الأصل
+            if e.previous.contains(&h) {
+                if !(b.is_file() && sha256_file(&b, &mut |_| {})? == e.original) {
+                    return Err(PatchError::new("no_backup",
+                        "النسخة الاحتياطية للإصدار السابق ناقصة، فلا يمكن التحديث دون أن يضيع الأصل. استعمل «التحقق من سلامة الملفات» في Steam ثم ثبّت من جديد.")
+                        .with(vec![r.clone()]));
+                }
+                continue;
+            }
             let b_ok = b.is_file() && sha256_file(&b, &mut |_| {})? == h;
             if (h == e.original && !b_ok) || (h != e.original && !b.is_file()) {
                 todo.push((r.clone(), d.clone(), b, h));

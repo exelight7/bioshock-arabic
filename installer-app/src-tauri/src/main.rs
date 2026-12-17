@@ -34,7 +34,7 @@ struct Snapshot {
     patch_error: Option<String>,
 }
 
-/// مصدر ملفات الباتش: L10N_PATCH_DIR، ثم مجلد patch بجوار البرنامج، ثم إصدار 1.0.0 في مشروع التعريب.
+/// مصدر ملفات الباتش: L10N_PATCH_DIR، ثم مجلد patch بجوار البرنامج، ثم إصدار 1.0.1 في مشروع التعريب.
 fn patch_dir() -> PathBuf {
     if let Some(p) = std::env::var_os("L10N_PATCH_DIR") {
         return PathBuf::from(p);
@@ -50,7 +50,7 @@ fn patch_dir() -> PathBuf {
     #[cfg(debug_assertions)]
     return PathBuf::from(concat!(
         env!("CARGO_MANIFEST_DIR"),
-        "/../../../BioShock_AR/09_release/v1.0.0/BioShock_Arabic_v1.0.0"
+        "/../../../BioShock_AR/09_release/v1.0.1/BioShock_Arabic_v1.0.1"
     ));
     #[cfg(not(debug_assertions))]
     exe_dir.join("patch")

@@ -189,3 +189,43 @@ fn bad_patch_payload_is_caught_by_verify() {
     assert_eq!(read(&f.game, FILM), orig(FILM)); // الأصل سليم، ولا ملف مؤقت
     assert!(!f.game.join(format!("{FILM}{TMP}")).exists());
 }
+
+/// إصدار تعريب أحدث يغيّر FONT وحده، ويذكر sha إصداره السابق في previous.
+fn next_version(f: &Fx) -> Patch {
+    let v2 = f.root.join("patch2");
+    let mut files = vec![];
+    for rel in [TEXT, FONT, FILM] {
+        let (data, prev) = if rel == FONT { (b"arabic v2 font".to_vec(), format!("[\"{}\"]", h(&newb(rel)))) } else { (newb(rel), "[]".into()) };
+        put(&v2, &format!("files/{rel}"), &data);
+        files.push(format!("\"{rel}\":{{\"original\":\"{}\",\"patched\":\"{}\",\"previous\":{prev},\"size\":1}}", h(&orig(rel)), h(&data)));
+    }
+    fs::write(v2.join("manifest.json"), format!("{{\"name\":\"t\",\"version\":\"9.9.10\",\"files\":{{{}}}}}", files.join(","))).unwrap();
+    Patch::load(&v2).unwrap()
+}
+
+#[test]
+fn upgrade_from_previous_version_keeps_originals() {
+    let f = fixture();
+    Patch::load(&f.patch).unwrap().install(&f.game, &Progress::default(), false).unwrap();
+    let p2 = next_version(&f);
+    let i = p2.inspect(&f.game).unwrap();
+    assert_eq!((i.status, i.mismatches.len()), ("upgrade", 0));
+    p2.install(&f.game, &Progress::default(), false).unwrap();
+    assert_eq!(read(&f.game, FONT), b"arabic v2 font");
+    assert_eq!(fs::read(f.game.join(BACKUP).join(FONT)).unwrap(), orig(FONT)); // الأصل لا الإصدار السابق
+    assert_eq!(p2.inspect(&f.game).unwrap().status, "installed");
+    p2.uninstall(&f.game, &Progress::default()).unwrap();
+    for rel in [TEXT, FONT, FILM] {
+        assert_eq!(read(&f.game, rel), orig(rel));
+    }
+}
+
+#[test]
+fn upgrade_without_backup_is_refused_untouched() {
+    let f = fixture();
+    Patch::load(&f.patch).unwrap().install(&f.game, &Progress::default(), false).unwrap();
+    fs::remove_dir_all(f.game.join(BACKUP)).unwrap();
+    let p2 = next_version(&f);
+    assert_eq!(p2.install(&f.game, &Progress::default(), false).unwrap_err().code, "no_backup");
+    assert_eq!(read(&f.game, FONT), newb(FONT)); // لم يُمسّ
+}

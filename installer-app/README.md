@@ -8,7 +8,7 @@
     ./target/debug/bioshock-arabic-installer
 
 ملفات التعريب تُقرأ من `L10N_PATCH_DIR`، وإلا من مجلد `patch/` بجوار البرنامج، وإلا من
-`BioShock_AR/09_release/v1.0.0/BioShock_Arabic_v1.0.0`.
+`BioShock_AR/09_release/v1.0.1/BioShock_Arabic_v1.0.1`.
 متغير اختياري `L10N_GAME_DIR` يحدّد مجلد اللعبة يدوياً (يُتحقق منه، للاختبار على لعبة وهمية).
 
 ## الاختبارات
@@ -24,7 +24,7 @@
   (وجود `ContentBaked/pc/Localizedint.lbf`)، وكل مسار في المانيفست يمرّ بـsafe_join (يمنع `..` والروابط الخارجة).
 
 ## اختبار الواجهة في المتصفح
-`dev/mock.js` بديل يعمل بـ`?mock` فقط (أو `?mock=bad|installed|none|fail`) ولا يُحمَّل داخل التطبيق ولا يلمس القرص:
+`dev/mock.js` بديل يعمل بـ`?mock` فقط (أو `?mock=bad|installed|upgrade|none|fail`) ولا يُحمَّل داخل التطبيق ولا يلمس القرص:
 
     python3 -m http.server 8000 --bind 127.0.0.1     # من مجلد app
     # ثم افتح http://127.0.0.1:8000/ui/index.html?mock

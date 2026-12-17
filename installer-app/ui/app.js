@@ -20,12 +20,14 @@
   precision highp float; precision highp sampler3D;
   in vec2 vUv; out vec4 oCol;
   uniform vec2 uRes; uniform float uTime, uTanF, uQ;
-  uniform vec3 uCam, uFwd, uRight, uUp;
+  uniform vec3 uCam, uFwd, uRight, uUp; uniform vec2 uShift;
   uniform float uLamp, uFlash, uStorm, uBad, uBeamA;
   uniform vec3 uFlashPos; uniform sampler3D uNoise;
   const float PI = 3.14159265;
-  const vec3 LAMP = vec3(0., 48.6, 0.);
+  const vec3 LAMP = vec3(0., 48.9, 0.);
   const vec3 MOON = vec3(-.50, .55, .67);
+  const vec3 WRECK = vec3(-4.,0.,-21.), FIRE = vec3(-4.4,1.3,-20.3);   // حطام الطائرة المشتعل
+  float fireI(){ return .78+.14*sin(uTime*9.1)+.09*sin(uTime*23.7+1.3)+.08*sin(uTime*5.3+2.); }
 
   float hash21(vec2 p){ p=fract(p*vec2(123.34,456.21)); p+=dot(p,p+45.32); return fract(p.x*p.y); }
   float Nr(vec3 p){ return texture(uNoise,p).r; }   // fBm مخبوزة (3 أوكتافات)
@@ -143,11 +145,15 @@
     col+=uLamp*vec3(1.,.74,.42)*pow(max(dot(n,h),0.),160.)*(9000./(dot(p-LAMP,p-LAMP)+3000.));
     vec3 Lf=normalize(uFlashPos-p), hf=normalize(Lf-rd);
     col+=uFlash*vec3(.6,.75,1.)*pow(max(dot(n,hf),0.),70.)*.55;
+    vec3 vw=FIRE-p; float dw2=dot(vw,vw); vec3 hw=normalize(normalize(vw)-rd);
+    col+=vec3(1.,.45,.14)*fireI()*(pow(max(dot(n,hw),0.),50.)*(700./(dw2+80.))+.55*(14./(dw2+14.))*(.4+.6*foam));
     return col;
   }
 
-  /* ---------- المنارة والصخور: SDF ---------- */
-  float towerR(float y){ return mix(4.35,2.55,clamp((y-1.5)/44.5,0.,1.)); }
+  /* ---------- منارة Rapture: برج آرت ديكو مثمّن بمصاطب متدرّجة، درج إلى الباب، وحطام طائرة يحترق ---------- */
+  float towerR(float y){ return y<15.?5.:(y<31.?4.:3.2); }   // نصف قطر الوجه (apothem) لكل مصطبة
+  float oct(vec2 q,float r){ q=abs(q); return max(max(q.x,q.y),(q.x+q.y)*.70710678)-r; }
+  float sdBox(vec3 p,vec3 b){ vec3 q=abs(p)-b; return length(max(q,0.))+min(max(q.x,max(q.y,q.z)),0.); }
   float torusXZ(vec3 p,float R,float r,float y){ return length(vec2(length(p.xz)-R,p.y-y))-r; }
   float rockD(vec3 p){
     float r=length(p.xz);
@@ -162,40 +168,78 @@
     d+=(texture(uNoise,p*.06).r-.5)*2.8+(texture(uNoise,p*.23).g-.5)*.5;
     return max(d,p.y-5.6);
   }
+  // عمود زاوية يعلو فوق مصطبته كقمة
+  float pier(vec2 q,float y,float R,float y0,float y1){ float c=R*1.0824; return max(max(abs(q.y)-.3,q.x-(c+.24)),max(max(y0-y,y-y1),(c-.7)-q.x)); }
   vec2 map(vec3 p){
     float y=p.y, r=length(p.xz);
     vec2 res=vec2(rockD(p),2.);
-    float R=towerR(y), g=.05*smoothstep(.84,1.,fract(y/1.5));
-    float dT=max(r-R+g,max(1.4-y,y-46.));
+    // حطام الطائرة: جسم نصف غارق وذيل قائم ولهب
+    vec3 wq=p-WRECK; float wb=length(wq)-7.5;
+    if(wb<.5){
+      vec3 a=vec3(-4.,-.7,2.4), b=vec3(4.4,.8,-1.4), pa=wq-a, ba=b-a; float h=clamp(dot(pa,ba)/dot(ba,ba),0.,1.);
+      float dw=length(pa-ba*h)-(1.05-.35*h);
+      vec3 fq=wq-b; float ca=.879, sa=-.476; fq.xz=vec2(ca*fq.x+sa*fq.z,-sa*fq.x+ca*fq.z); fq.x-=max(fq.y,0.)*.55;
+      dw=min(dw,sdBox(fq-vec3(-.6,1.5,0.),vec3(.9,1.5,.09)));
+      dw=min(dw,sdBox(fq-vec3(-.5,.2,0.),vec3(.6,.06,1.6)));
+      dw=max(dw,-.6-y);
+      if(dw<res.x) res=vec2(dw,6.);
+      vec3 f=p-FIRE; f.y=f.y>0.?f.y*.42:f.y*1.6;
+      float df=length(f)-1.15-(Nr(p*.32+vec3(0.,-uTime*.9,uTime*.1))-.5)*2.2;
+      vec3 f2=p-(FIRE+vec3(2.6,-.9,-1.8)); f2.y=f2.y>0.?f2.y*.5:f2.y*1.6;
+      df=min(df,length(f2)-.7-(Nr(p*.4+vec3(.3,-uTime*1.1,0.))-.5)*1.6);
+      df=max(df,-.3-y);
+      if(df<res.x) res=vec2(df,7.);
+    } else res.x=min(res.x,wb);
+    // البرج: ثلاث مصاطب مثمّنة بأفاريز
+    float dT=max(oct(p.xz,5.),max(1.4-y,y-15.));
+    dT=min(dT,max(oct(p.xz,4.),max(14.-y,y-31.)));
+    dT=min(dT,max(oct(p.xz,3.2),max(30.-y,y-45.9)));
+    dT=min(dT,max(oct(p.xz,5.4),abs(y-15.)-.35));
+    dT=min(dT,max(oct(p.xz,4.4),abs(y-31.)-.32));
+    dT=min(dT,max(oct(p.xz,3.55),abs(y-42.9)-.3));
+    dT=min(dT,max(oct(p.xz,5.7),max(2.4-y,y-4.1)));   // المنصة عند الباب
+    if(r<6.){
+      float s8=.78539816, a8=mod(atan(p.z,p.x)-.39269908+s8*.5,s8)-s8*.5; vec2 q8=vec2(cos(a8),sin(a8))*r;
+      dT=min(dT,pier(q8,y,5.,4.1,17.4)); dT=min(dT,pier(q8,y,4.,15.,33.2)); dT=min(dT,pier(q8,y,3.2,31.,45.9));
+    }
     if(dT<res.x) res=vec2(dT,1.);
-    float dPl=max(r-5.2,max(2.4-y,y-4.1)); if(dPl<res.x) res=vec2(dPl,1.);
+    // الدرج من الماء إلى الباب، وعمودا إنارة
+    float sb=sdBox(p-vec3(9.,1.8,0.),vec3(4.4,4.4,3.));
+    if(sb<.4){
+      float k=clamp(floor((p.x-5.6)/.55),0.,11.), hs=4.1-k*.37;
+      float st=max(max(abs(p.z)-1.75,y-hs),max(p.x-12.3,max(5.4-p.x,-1.4-y)));
+      float wl=max(max(abs(abs(p.z)-2.)-.2,y-(4.65-(p.x-5.6)*.66)),max(p.x-12.5,max(5.4-p.x,-1.4-y)));
+      vec2 lz=vec2(abs(p.z)-2.,p.x-12.25);
+      float post=max(length(lz)-.13,max(-1.-y,y-2.9));
+      float d=min(st,min(wl,post)); if(d<res.x) res=vec2(d,1.);
+      float gl=length(vec3(lz.y,y-3.15,lz.x))-.3; if(gl<res.x) res=vec2(gl,8.);
+    } else res.x=min(res.x,sb);
     // الشرفة السفلية (y=31) مع درابزين
     float bl=length(max(vec2(r-6.,abs(y-30.8)-1.6),0.));
     if(bl<.4){
-      float dS=max(r-(towerR(31.)+1.25),abs(y-30.3)-.22); if(dS<res.x) res=vec2(dS,1.);
+      float dS=max(r-(towerR(31.)+1.35),abs(y-31.45)-.18); if(dS<res.x) res=vec2(dS,1.);
       float a=atan(p.z,p.x), sec=6.2831853/22., an=mod(a+sec*.5,sec)-sec*.5; vec2 q=vec2(cos(an),sin(an))*r;
-      float rr=towerR(31.)+1.1;
-      float dI=min(max(length(vec2(q.x-rr,q.y))-.04,abs(y-30.95)-.65),min(torusXZ(p,rr,.045,31.6),torusXZ(p,rr,.03,30.7)));
+      float rr=towerR(31.)+1.2;
+      float dI=min(max(length(vec2(q.x-rr,q.y))-.04,abs(y-32.1)-.65),min(torusXZ(p,rr,.045,32.75),torusXZ(p,rr,.03,31.85)));
       if(dI<res.x) res=vec2(dI,3.);
     } else res.x=min(res.x,bl);
-    float b2=length(max(vec2(r-6.,abs(y-14.)-.5),0.));
-    if(b2<.4){ float dL=max(r-(towerR(14.)+.55),abs(y-14.)-.18); if(dL<res.x) res=vec2(dL,1.); } else res.x=min(res.x,b2);
-    // المجموعة العليا: شرفة الفانوس، الغرفة الزجاجية، القبة
-    float bu=length(max(vec2(r-6.,abs(y-52.)-5.),0.));
+    // المجموعة العليا كما في صورة Rapture: شرفة خشب واسعة بدرابزين خشبي، غرفة زجاج أسطوانية بقوائم، تاج مربّع متدرّج وسارية
+    float bu=length(max(vec2(r-6.,abs(y-51.5)-6.5),0.));
     if(bu<.5){
-      float dS=max(r-5.55,abs(y-46.35)-.35);
-      float rc=mix(2.7,5.4,clamp((y-44.6)/1.4,0.,1.)); dS=min(dS,max(r-rc,max(44.6-y,y-46.)));
-      if(dS<res.x) res=vec2(dS,1.);
+      float dS=max(r-5.,abs(y-46.3)-.4); if(dS<res.x) res=vec2(dS,5.);          // أرضية الشرفة (خشب)
       float a=atan(p.z,p.x), s28=6.2831853/28., an=mod(a+s28*.5,s28)-s28*.5; vec2 q=vec2(cos(an),sin(an))*r;
-      float dI=min(max(length(vec2(q.x-5.2,q.y))-.045,abs(y-47.25)-.55),min(torusXZ(p,5.2,.06,47.85),torusXZ(p,5.2,.035,47.3)));
-      float s8=6.2831853/8., an8=mod(a+s8*.5,s8)-s8*.5; vec2 q8=vec2(cos(an8),sin(an8))*r;
-      dI=min(dI,max(length(vec2(q8.x-1.95,q8.y))-.075,abs(y-48.7)-2.0));
-      dI=min(dI,max(r-2.3,abs(y-46.95)-.25));
-      dI=min(dI,max(r-.05,max(53.8-y,y-56.6)));
+      float dW=min(max(length(vec2(q.x-4.75,q.y))-.06,abs(y-47.47)-.78),min(torusXZ(p,4.75,.09,48.22),torusXZ(p,4.75,.05,47.45)));
+      dW=min(dW,max(r-.1,max(53.-y,y-57.5)));                                  // السارية
+      if(dW<res.x) res=vec2(dW,5.);
+      float s12=6.2831853/12., a12=mod(a+s12*.5,s12)-s12*.5; vec2 q12=vec2(cos(a12),sin(a12))*r;
+      float dI=min(max(length(vec2(q12.x-1.8,q12.y))-.07,abs(y-48.9)-1.7),max(r-2.15,abs(y-46.95)-.25));
       if(dI<res.x) res=vec2(dI,3.);
-      float dG=max(r-1.95,abs(y-48.7)-2.0); if(dG<res.x) res=vec2(dG,4.);
-      float dD=min(max(length(p-vec3(0.,51.,0.))-2.5,-(y-51.)),min(max(r-2.38,abs(y-50.78)-.24),length(p-vec3(0.,53.6,0.))-.3));
-      if(dD<res.x) res=vec2(dD,5.);
+      float dG=max(r-1.8,abs(y-48.9)-1.7); if(dG<res.x) res=vec2(dG,4.);
+      float dD=sdBox(p-vec3(0.,50.92,0.),vec3(1.85,.32,1.85));
+      dD=min(dD,sdBox(p-vec3(0.,51.54,0.),vec3(1.45,.3,1.45)));
+      dD=min(dD,sdBox(p-vec3(0.,52.14,0.),vec3(1.,.3,1.)));
+      dD=min(dD,sdBox(p-vec3(0.,52.72,0.),vec3(.55,.28,.55)));
+      if(dD<res.x) res=vec2(dD,1.);
     } else res.x=min(res.x,bu);
     return res;
   }
@@ -215,7 +259,7 @@
     base*=mix(.45,1.,mor);
     float streak=smoothstep(.5,.78,Nb(vec3(u*.55,v*.045,.37)));
     float rust=0.;
-    for(int i=0;i<3;i++){ float yl=i==0?14.5:(i==1?30.5:46.); float dd=yl-v; if(dd>0.) rust+=exp(-dd/(i==0?3.5:4.5))*smoothstep(.5,.7,Nb(vec3(u*1.3,v*.03,.5+float(i))))*step(0.,dd); }
+    for(int i=0;i<3;i++){ float yl=i==0?15.:(i==1?31.:44.6); float dd=yl-v; if(dd>0.) rust+=exp(-dd/(i==0?3.5:4.5))*smoothstep(.5,.7,Nb(vec3(u*1.3,v*.03,.5+float(i))))*step(0.,dd); }
     base=mix(base,vec3(.30,.14,.08)*(.6+.8*Na(p*4.)),clamp(rust*.9,0.,.75));
     base*=1.-.35*streak;
     wet=(1.-smoothstep(2.,16.,v))*.7+streak*.4;
@@ -224,6 +268,11 @@
   }
   vec3 shadeHit(vec3 p, vec3 rd, float mat, float t, out float emisAmt){
     emisAmt=0.;
+    if(mat>6.5){
+      if(mat<7.5){ float hh=clamp((p.y+.3)/4.5,0.,1.), nn=Nr(p*.55+vec3(0.,-uTime*1.4,0.));
+        emisAmt=1.; return mix(vec3(1.,.30,.05),vec3(1.,.82,.42),(1.-hh)*nn)*(1.4+2.2*nn)*fireI()*(1.-hh*.6); }
+      emisAmt=1.; return vec3(1.,.80,.50)*2.2*(1.-uBad*.85);
+    }
     vec3 n=calcN(p); float wet=.2; vec3 alb; float gloss=.15;
     if(mat<1.5){
       alb=stoneAlb(p,wet); gloss=.15+wet*.5;
@@ -234,12 +283,14 @@
       wet=.85; gloss=.55;
     } else if(mat<3.5){
       alb=vec3(.045,.042,.044); float rst=smoothstep(.5,.68,Na(p*3.2)); alb=mix(alb,vec3(.28,.12,.06),rst*.85); wet=.3; gloss=.2+(1.-rst)*.4;
-    } else { alb=vec3(.045,.06,.078); gloss=.6; wet=.2; }
+    } else if(mat>5.5){ alb=vec3(.05,.052,.055)*(.6+.8*Na(p*1.3)); alb=mix(alb,vec3(.02,.016,.014),smoothstep(.4,.7,Nb(p*.8))); gloss=.35; wet=.6;
+    } else { float sm=fract(atan(p.z,p.x)*7.6394); alb=vec3(.20,.135,.08)*(.6+.6*Na(p*vec3(1.5,9.,1.5)));   // خشب مبلول بفواصل ألواح
+      alb*=mix(.5,1.,smoothstep(0.,.07,min(sm,1.-sm))); gloss=.3; wet=.55; }
     // إضاءة: قمر خافت، برق، مصباح دافئ، سماء محيطة
     float ao=1.; for(int i=1;i<=3;i++){ float hh=.45*float(i); ao-=(hh-map(p+n*hh).x)*.5/float(i*i+1); } ao=clamp(ao,.25,1.);
     vec3 amb=mix(vec3(.012,.016,.021),vec3(.026,.036,.054),n.y*.5+.5)*(1.+uFlash*3.);
     vec3 col=alb*amb*ao*1.6;
-    vec3 Lm=normalize(MOON); col+=alb*vec3(.30,.42,.60)*.62*max(dot(n,Lm),0.)*ao;
+    vec3 Lm=normalize(MOON); col+=alb*vec3(.30,.42,.60)*.85*max(dot(n,Lm),0.)*ao; col+=alb*vec3(.22,.30,.42)*.35*pow(1.-max(dot(n,-rd),0.),3.)*ao; // حافة قمرية
     vec3 Lf=normalize(uFlashPos-p); col+=alb*vec3(.55,.70,1.)*uFlash*1.0*max(dot(n,Lf),0.)*ao;
     vec3 Ld=LAMP-p; float dl=length(Ld); col+=alb*vec3(1.,.70,.40)*uLamp*(70./(dl*dl+5.))*max(dot(n,Ld/dl)*.8+.2,0.)*ao*(1.-step(1.5,mat)*0.);
     // لمعان الأسطح الرطبة
@@ -248,20 +299,30 @@
     vec3 h=normalize(Lm-rd); col+=vec3(.5,.62,.85)*.08*pow(max(dot(n,h),0.),40.)*gloss;
     h=normalize(Lf-rd); col+=vec3(.6,.75,1.)*uFlash*.5*pow(max(dot(n,h),0.),50.)*gloss;
     h=normalize(Ld/dl-rd); col+=vec3(1.,.8,.5)*uLamp*pow(max(dot(n,h),0.),60.)*gloss*(60./(dl*dl+5.));
-    // نوافذ مضيئة وباب
+    // ضوء الحطام المشتعل
+    vec3 Lw=FIRE-p; float dw=length(Lw); col+=alb*vec3(1.,.42,.13)*fireI()*(110./(dw*dw+10.))*max(dot(n,Lw/dw)*.8+.2,0.)*ao;
+    // شقوق نوافذ رأسية طويلة على الأوجه بالتناوب، وباب مقوّس على الوجه الأمامي
     if(mat<1.5){
-      float a=atan(p.z,p.x), r=length(p.xz); vec3 em=vec3(0.); if(r<towerR(p.y)+.2) {
-      for(int i=0;i<5;i++){
-        float fy=10.+7.*float(i), fa=.9+float(i)*1.05;
-        float da=atan(sin(a-fa),cos(a-fa))*r, dv=p.y-fy;
-        float inW=step(abs(da),.46)*step(0.,dv)*step(dv,1.55)+step(length(vec2(da,dv-1.55)),.46)*step(1.55,dv);
-        if(inW>.5){ float cross_=step(abs(da),.035)+step(abs(dv-.95),.035); vec3 wc=mix(vec3(1.,.58,.25),vec3(1.,.86,.55),clamp(dv/2.,0.,1.)); em=wc*(1.-cross_*.85)*2.4; }
-        else if(abs(da)<.62&&dv>-.12&&dv<2.3) col*=.6;
-      }
+      float a=atan(p.z,p.x), s8=.78539816, fi=floor(a/s8+.5), fa=fi*s8;
+      vec2 nF=vec2(cos(fa),sin(fa)); float u=dot(p.xz,vec2(-nF.y,nF.x)), dn=dot(p.xz,nF), R=towerR(p.y);
+      vec3 em=vec3(0.);
+      if(dn<R+.06&&abs(u)<R*.414-.12&&p.y>4.1&&p.y<44.6){
+        float tier=p.y<15.?0.:(p.y<31.?1.:2.);
+        float y0=tier<.5?6.8:(tier<1.5?18.:33.5), y1=tier<.5?12.6:(tier<1.5?28.4:41.4);
+        float lit=step(.5,mod(fi+tier,2.)); if(abs(fi)<.5&&tier<.5) lit=0.;
+        if(abs(u)<.17&&p.y>y0&&p.y<y1){
+          if(lit>.5){ float fl=.86+.08*sin(uTime*(2.3+fi*.7+tier)+fi*7.1)+.06*sin(uTime*(7.9+fi)+tier*3.);
+            em=mix(vec3(1.,.42,.14),vec3(1.,.72,.38),smoothstep(y0,y1,p.y))*1.25*fl*(.7+.3*smoothstep(.17,0.,abs(u))); }
+          else col*=.3;
+        } else if(abs(u)<.34&&p.y>y0-.3&&p.y<y1+.3) col*=.55;
+        // الباب
+        float dv=p.y-4.1;
+        if(abs(fi)<.5&&abs(u)<1.05&&dv<3.2&&(dv<2.15||length(vec2(u,dv-2.15))<1.05)){
+          col=vec3(.012,.012,.014)+vec3(1.,.55,.22)*.85*(1.-smoothstep(0.,1.6,dv))*(1.-uBad);
+          if(abs(u)>.92||abs(u)<.05) col*=.4;
+        }
       }
       em*=1.-uBad*.95; col+=em; emisAmt=length(em);
-      float da=atan(sin(a),cos(a))*r, dv=p.y-3.6;
-      if(abs(da)<.8&&dv>-.2&&dv<2.2&&(dv<1.4||length(vec2(da,dv-1.4))<.8)&&p.y<7.){ col=vec3(.01,.012,.015)+vec3(1.,.55,.22)*.5*step(abs(da),.8)*(1.-smoothstep(0.,.35,dv+.05))*(1.-uBad); }
     }
     return col;
   }
@@ -301,13 +362,13 @@
   }
 
   void main(){
-    vec2 uv=(gl_FragCoord.xy/uRes)*2.-1.; uv.x*=uRes.x/uRes.y;
+    vec2 uv=(gl_FragCoord.xy/uRes)*2.-1.+uShift; uv.x*=uRes.x/uRes.y; // إزاحة العدسة: الخطوط الرأسية تبقى رأسية
     vec3 rd=normalize(uFwd+uRight*uv.x*uTanF+uUp*uv.y*uTanF);
     vec3 ro=uCam;
     float jit=hash21(gl_FragCoord.xy+fract(uTime*.37)*91.);
     float tHit=1e9; float mat=0.; vec3 col=vec3(0.); float emis=0.;
     // اختبار اسطوانة حدّية حول المنارة
-    float a2=dot(rd.xz,rd.xz), b2=dot(ro.xz,rd.xz), c2=dot(ro.xz,ro.xz)-19.*19.;
+    float a2=dot(rd.xz,rd.xz), b2=dot(ro.xz,rd.xz), c2=dot(ro.xz,ro.xz)-35.*35.;
     float disc=b2*b2-a2*c2; bool tower=false; float tn=0., tf=0.;
     if(disc>0.&&a2>1e-6){
       float s=sqrt(disc); float t1=(-b2-s)/a2, t2=(-b2+s)/a2;
@@ -341,7 +402,7 @@
       if(i>=NF) break;
       vec3 p=ro+rd*((float(i)+jit)*dtf);
       float dn=fogDens(p)*dtf; vec3 vL=p-LAMP;
-      vec3 li=fogC+uLamp*vec3(1.,.74,.44)*3.2/(1.+dot(vL,vL)*.05);
+      vec3 vF=p-FIRE; vec3 li=fogC+uLamp*vec3(1.,.74,.44)*3.2/(1.+dot(vL,vL)*.05)+vec3(1.,.42,.12)*fireI()*1.6/(1.+dot(vF,vF)*.07);
       ins+=T*(1.-exp(-dn))*li; T*=exp(-dn);
     }
     if(isSky) T=mix(T,T*.55+.0,0.);
@@ -385,9 +446,9 @@
   /* --- جسيمات: مطر ثلاثي الأبعاد، رذاذ، وصاعقة. رباعيات في فضاء الشاشة --- */
   const VS_STREAK_HEAD = `#version 300 es
   precision highp float;
-  uniform vec3 uCam, uFwd, uRight, uUp; uniform float uTanF, uTime, uStorm, uFlash, uLamp, uBeamA, uPx; uniform vec2 uRes;
+  uniform vec3 uCam, uFwd, uRight, uUp; uniform float uTanF, uTime, uStorm, uFlash, uLamp, uBeamA, uPx; uniform vec2 uRes, uShift;
   out vec2 vE; out float vA; out float vDist; out vec3 vTint;
-  vec4 proj(vec3 p){ vec3 d=p-uCam; return vec4(dot(d,uRight)/(uTanF*uRes.x/uRes.y), dot(d,uUp)/uTanF, 0., dot(d,uFwd)); }
+  vec4 proj(vec3 p){ vec3 d=p-uCam; float w=dot(d,uFwd); return vec4(dot(d,uRight)/(uTanF*uRes.x/uRes.y)-uShift.x*w, dot(d,uUp)/uTanF-uShift.y*w, 0., w); }
   float beamAt(vec3 p, vec3 dB){ vec3 v=p-vec3(0.,48.6,0.); float s=dot(v,dB); if(s<0.) return 0.; float d=length(v-dB*s), sg=.5+s*.05+.8; return exp(-.5*d*d/(sg*sg))*(1./(1.+s*s*.002)); }
   void emit(vec3 p0, vec3 p1, float wpx, float alpha, vec3 tint, float dist){
     vec4 a=proj(p0), b=proj(p1); int id=gl_VertexID; float side=float(id&1)*2.-1.; int end=id>>1;
@@ -401,7 +462,8 @@
   void main(){
     if(uMode<.5){
       vec3 S=vec3(46.,34.,46.); vec3 v=vec3(3.2,-11.,1.4)*(.8+.3*uStorm);
-      vec3 q=aSeed.xyz*S-v*uTime; vec3 pos=uCam+(mod(q-uCam+S*.5,S)-S*.5);
+      // المطر يتحرك مع سرعته v (كان بالعكس فيصعد)
+      vec3 q=aSeed.xyz*S+v*uTime; vec3 pos=uCam+(mod(q-uCam+S*.5,S)-S*.5);
       vec3 p1=pos-v*(.045+.03*aSeed.w);
       float dist=length(pos-uCam);
       float a=.34*(1.-smoothstep(16.,44.,dist))*smoothstep(.5,1.6,dist)*(.45+.55*aSeed.w);
@@ -454,7 +516,7 @@
   }
   const hasGL = !!gl;
   let glReady = false;
-  const cam = {pos: [0, 5, 27], fwd: [-1, 0, 0], right: [0, 0, 1], up: [0, 1, 0], tanF: Math.tan(24 * Math.PI / 180)};
+  const cam = {pos: [0, 5, 27], fwd: [-1, 0, 0], right: [0, 0, 1], up: [0, 1, 0], tanF: Math.tan(24 * Math.PI / 180), shift: [0, 0]};
   let bolt = null, flashEnv = 0, flashPos = [0, 95, 100], boltAmp = 0;
   let sceneTex, sceneFbo, bloomTex = [], bloomFbo = [], noiseTex, rainBuf, boltBuf, rainN = 0, emptyVao, rainVao, boltVao, scale = 1, fixedScale = Q.has('res') ? +Q.get('res') : null;
   // جودة الرسم: عالية (الافتراضي، تخفيض محدود)، تلقائي، منخفضة. تُحفظ في localStorage
@@ -571,15 +633,15 @@
   function installPose(p) {
     let y = KEYS[0][1];
     for (let i = 0; i < KEYS.length - 1; i++) { const [p0, y0] = KEYS[i], [p1, y1] = KEYS[i + 1]; if (p >= p0 && p <= p1) { y = mix(y0, y1, sstep(p0, p1, p)); break; } }
-    return {phi: .9 + p * 5.4, R: mix(40, 17, sstep(0, 1, p)), y, ty: y + mix(4, 1.5, p)};
+    return {phi: .9 + p * 5.4, R: mix(52, 17, sstep(0, 1, p)), y, ty: y + mix(6, 1.5, p)};
   }
-  const POSES = { // لكل حالة: زاوية، نصف قطر، ارتفاع، نقطة النظر
-    home: {phi: 0, R: 46, y: 5, ty: 17, storm: 1, lamp: 0, bad: 0, k: 1.2},
-    check: {phi: .7, R: 42, y: 10, ty: 22, storm: 1, lamp: 0, bad: 0, k: 1.5},
-    bad: {phi: .7, R: 42, y: 10, ty: 22, storm: 1.15, lamp: 0, bad: 1, k: 1.5},
+  const POSES = { // لكل حالة: زاوية، نصف قطر، ارتفاع، نقطة النظر. lamp الخافت = الفانوس ينتظر
+    home: {phi: 0, R: 64, y: 4, ty: 28.5, storm: 1, lamp: .14, bad: 0, k: 1.2},
+    check: {phi: .7, R: 56, y: 9, ty: 29, storm: 1, lamp: .14, bad: 0, k: 1.5},
+    bad: {phi: .7, R: 56, y: 9, ty: 29, storm: 1.15, lamp: 0, bad: 1, k: 1.5},
     done: {phi: 6.9, R: 25, y: 51.5, ty: 51, storm: .4, lamp: 1, bad: 0, k: .9},
     installed: {phi: 6.9, R: 25, y: 51.5, ty: 51, storm: .4, lamp: 1, bad: 0, k: .9},
-    confirm: {phi: 6.2, R: 36, y: 24, ty: 28, storm: .6, lamp: .5, bad: 0, k: 1}
+    confirm: {phi: 6.2, R: 44, y: 24, ty: 30, storm: .6, lamp: .5, bad: 0, k: 1}
   };
   let beamA = .6, simT = 0, ema = .016, lastAdj = 0, frames = 0, running = true, lastT = performance.now();
   const BASE_T = Q.has('t') ? +Q.get('t') : 14;
@@ -591,16 +653,18 @@
     P.storm += (Tg.storm - P.storm) * f(.8); P.lamp += (Tg.lamp - P.lamp) * f(.8); P.bad += (Tg.bad - P.bad) * f(1.6);
     const asp = cw / ch, mob = stageEl.clientWidth <= 820, shake = RM || snap ? 0 : P.storm;
     const sx = (Math.sin(simT * .7) * .06 + Math.sin(simT * 1.9 + 1) * .03) * shake, sy = (Math.sin(simT * .9 + 2) * .05 + Math.sin(simT * 2.3) * .02) * shake;
-    const R = P.R * (mob ? 1.22 : 1), phi = P.phi;
-    const pos = [R * Math.cos(phi) + sx, P.y + sy, R * Math.sin(phi) + sx * .5];
-    let tg = [0, P.ty, 0];
-    let fw = norm([tg[0] - pos[0], tg[1] - pos[1], tg[2] - pos[2]]), rt = norm(cross(fw, [0, 1, 0])), up = cross(rt, fw);
-    const dist = Math.hypot(tg[0] - pos[0], tg[1] - pos[1], tg[2] - pos[2]), th = Math.tan(27 * Math.PI / 180);
-    // نزيح نقطة النظر ليظهر البرج في ثلث الشاشة الأيسر (اللوح الزجاجي على اليمين)، أو في النصف العلوي على الجوال
+    // انجراف بطيء للكاميرا حين تكون ساكنة: المشهد حيّ دون أن يشتت
+    const idle = snap || RM || ins.on ? 0 : 1, dphi = idle * (Math.sin(simT * .045) * .16 + Math.sin(simT * .11 + 1.3) * .04), dy = idle * Math.sin(simT * .07 + .5) * .7;
+    const R = P.R * (mob ? 1.22 : 1), phi = P.phi + dphi;
+    const pos = [R * Math.cos(phi) + sx, P.y + sy + dy, R * Math.sin(phi) + sx * .5];
+    // كاميرا مستوية تنظر إلى محور البرج، والإطار يُزاح بالعدسة (لا بدوران الكاميرا) فلا يميل البرج
+    const th = Math.tan(27 * Math.PI / 180), fw = norm([-pos[0], 0, -pos[2]]), rt = norm(cross(fw, [0, 1, 0])), up = [0, 1, 0];
+    const dist = Math.hypot(pos[0], pos[2]);
+    // البرج في ثلث الشاشة الأيسر (اللوح الزجاجي على اليمين)، أو في النصف العلوي على الجوال
     const nx = mob ? 0 : .34, ny = mob ? .6 : 0;
-    tg = [tg[0] + rt[0] * nx * dist * th * asp - up[0] * ny * dist * th, tg[1] + rt[1] * nx * dist * th * asp - up[1] * ny * dist * th, tg[2] + rt[2] * nx * dist * th * asp - up[2] * ny * dist * th];
-    fw = norm([tg[0] - pos[0], tg[1] - pos[1], tg[2] - pos[2]]); rt = norm(cross(fw, [0, 1, 0])); up = cross(rt, fw);
+    cam.shift = [nx, clamp((P.ty - pos[1]) / (dist * th), -1.6, 1.6) - ny];
     cam.pos = pos; cam.fwd = fw; cam.right = rt; cam.up = up; cam.tanF = th;
+    window.__bsGL.cam = {pos: pos.map(v => +v.toFixed(1)), shift: cam.shift.map(v => +v.toFixed(2)), P: {R: +P.R.toFixed(1), y: +P.y.toFixed(1), ty: +P.ty.toFixed(1), lamp: +P.lamp.toFixed(2)}};
   }
   function norm(v) { const l = Math.hypot(v[0], v[1], v[2]) || 1; return [v[0] / l, v[1] / l, v[2] / l]; }
   function cross(a, b) { return [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]]; }
@@ -611,7 +675,7 @@
     uniforms && uniforms(prog.u); gl.drawArrays(gl.TRIANGLES, 0, 3);
   }
   function setCam(u) {
-    gl.uniform3fv(u.uCam, cam.pos); gl.uniform3fv(u.uFwd, cam.fwd); gl.uniform3fv(u.uRight, cam.right); gl.uniform3fv(u.uUp, cam.up); gl.uniform1f(u.uTanF, cam.tanF);
+    gl.uniform3fv(u.uCam, cam.pos); gl.uniform3fv(u.uFwd, cam.fwd); gl.uniform3fv(u.uRight, cam.right); gl.uniform3fv(u.uUp, cam.up); gl.uniform1f(u.uTanF, cam.tanF); gl.uniform2fv(u.uShift, cam.shift);
   }
   function drawGL(now) {
     const dt = Math.min(.05, (now - lastT) / 1000); lastT = now;
@@ -782,7 +846,7 @@
   let S = null, cur = 'home', gen = 0, timers = [], pollT = 0, lastFocus = null, toastT;
   const clearTimers = () => { timers.forEach(clearTimeout); timers = []; clearTimeout(pollT); };
   const later = (fn, ms) => timers.push(setTimeout(fn, ms));
-  const found = () => !!S && ['ready', 'partial', 'incompatible', 'installed'].includes(S.status);
+  const found = () => !!S && ['ready', 'partial', 'upgrade', 'incompatible', 'installed'].includes(S.status);
 
   function setScene(name, bad) { // يحدد وضع الكاميرا والعاصفة والمصباح لكل حالة
     const c = POSES[name]; let phi = c.phi; phi += 2 * Math.PI * Math.round((P.phi - phi) / (2 * Math.PI));
@@ -859,7 +923,7 @@
     } else {
       $('#t-check').textContent = 'النسخة مدعومة';
       $('#checkResult').innerHTML = `<div class="note"><p class="t">النسخة <span class="ltr">${esc(S.build || S.supported_build)}</span> تطابق التعريب.</p>
-        <p class="small">${S.status === 'partial' ? 'وجدنا تثبيتاً سابقاً لم يكتمل، وسنكمله. ' : ''}تُنسخ الملفات الأصلية أولاً إلى <span class="ltr">_arabic_patch_backup</span>، ثم يُكتب التعريب فوقها.</p></div>`;
+        <p class="small">${S.status === 'partial' ? 'وجدنا تثبيتاً سابقاً لم يكتمل، وسنكمله. ' : S.status === 'upgrade' ? 'وجدنا إصداراً سابقاً من التعريب، وسنحدّثه دون إزالة. أصل اللعبة محفوظ من التثبيت السابق. ' : ''}تُنسخ الملفات الأصلية أولاً إلى <span class="ltr">_arabic_patch_backup</span>، ثم يُكتب التعريب فوقها.</p></div>`;
       $('#checkBtns').innerHTML = `<button class="btn primary" data-act="install">ثبّت التعريب</button><button class="btn" data-act="change">غيّر المجلد</button>`;
     }
     $('#t-check').focus({preventScroll: true});
@@ -888,7 +952,7 @@
       if (my !== gen) return;
       if (p.error) return showError('تعذّر التثبيت', errText(p.error), PH[p.phase] || 3);
       const ph = PH[p.phase] || 3, pct = p.percent;
-      ins.on = true; ins.p = pct / 100; Tg.lamp = ph === 6 ? 1 : 0; Tg.storm = ph === 6 ? .7 : 1; audioLevels();
+      ins.on = true; ins.p = pct / 100; Tg.lamp = ph === 6 ? 1 : .14 + .45 * ins.p; Tg.storm = ph === 6 ? .7 : 1 - .25 * ins.p; audioLevels();
       if (SNAP) { Object.assign(P, installPose(ins.p)); P.lamp = Tg.lamp; P.storm = Tg.storm; }
       $('#fill').style.width = `${pct}%`;
       if (ph !== lastPh) { lastPh = ph; setSteps(ph); $('#t-inst').textContent = ['', '', '', 'نحفظ ملفاتك الأصلية', 'نثبّت النصوص والخط', 'نثبّت الأفلام المترجمة', 'نتحقق من الملفات'][ph]; }

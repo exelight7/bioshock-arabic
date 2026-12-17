@@ -1,10 +1,10 @@
 // اختبار الواجهة في المتصفح فقط (?mock أو ?mock=bad|installed|none|fail). لا يُشحن مع التطبيق ولا يلمس القرص.
 const mode = new URLSearchParams(location.search).get('mock') || 'ok';
 const FILES = ['Localizedint.lbf', 'fonts.swf', 'PlasmidVortexTrapTraining.bik', 'PlasmidTelekinesisTraining.bik', 'PlaneSequence.bik', 'WouldYouKindly.bik', 'AddContent1.bik'];
-let status = mode === 'installed' ? 'installed' : mode === 'bad' ? 'incompatible' : mode === 'none' ? 'not_found' : 'ready';
+let status = mode === 'installed' ? 'installed' : mode === 'bad' ? 'incompatible' : mode === 'none' ? 'not_found' : mode === 'upgrade' ? 'upgrade' : 'ready';
 let job = null;
 const state = () => ({
-  version: '1.0.0', supported_build: '27327739', manual: false, can_launch: true, patch_error: null, total: 19,
+  version: '1.0.1', supported_build: '27327739', manual: false, can_launch: true, patch_error: null, total: 19,
   game_dir: status === 'not_found' ? null : '/home/user/.local/share/Steam/steamapps/common/BioShock Remastered',
   candidates: ['/home/user/.local/share/Steam/steamapps/common/BioShock Remastered'],
   status, mismatches: status === 'incompatible' ? [{file: 'ContentBaked/pc/Localizedint.lbf', reason: 'different'}] : [],
