@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 420" width="1280" height="420">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#05090f"/><stop offset="1" stop-color="#1b2a3a"/>
+    </linearGradient>
+    <linearGradient id="beamL" gradientUnits="userSpaceOnUse" x1="250" y1="0" x2="0" y2="0">
+      <stop offset="0" stop-color="#ffcf86" stop-opacity="0.45"/><stop offset="1" stop-color="#ffcf86" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="beamR" gradientUnits="userSpaceOnUse" x1="250" y1="0" x2="1280" y2="0">
+      <stop offset="0" stop-color="#ffcf86" stop-opacity="0.34"/><stop offset="1" stop-color="#ffcf86" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="halo" gradientUnits="userSpaceOnUse" cx="250" cy="112" r="110">
+      <stop offset="0" stop-color="#ffcf86" stop-opacity="0.45"/><stop offset="1" stop-color="#ffcf86" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="tower" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6f879f"/><stop offset="0.55" stop-color="#c3d2df"/><stop offset="1" stop-color="#7d95ab"/>
+    </linearGradient>
+    <pattern id="rain" width="46" height="70" patternUnits="userSpaceOnUse" patternTransform="rotate(14)">
+      <path d="M8 6v20M31 40v16" stroke="#9fb9d1" stroke-opacity="0.16" stroke-width="1.5" stroke-linecap="round"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="420" fill="url(#sky)"/>
+  <polygon points="250,112 0,40 0,190" fill="url(#beamL)"/>
+  <polygon points="250,112 1280,0 1280,232" fill="url(#beamR)"/>
+  <rect width="1280" height="420" fill="url(#rain)"/>
+  <circle cx="250" cy="112" r="110" fill="url(#halo)"/>
+  <polygon points="224,150 276,150 296,348 204,348" fill="url(#tower)"/>
+  <polygon points="220,208 280,208 283,240 217,240" fill="#25384b"/>
+  <polygon points="212,284 288,284 291,318 209,318" fill="#25384b"/>
+  <rect x="206" y="140" width="88" height="13" rx="3" fill="#2a3f54"/>
+  <rect x="206" y="137" width="88" height="4" fill="#9fb3c6"/>
+  <rect x="226" y="94" width="48" height="45" fill="#ffcf86"/>
+  <rect x="248" y="94" width="4" height="45" fill="#b9823f"/>
+  <rect x="221" y="87" width="58" height="8" fill="#2a3f54"/>
+  <polygon points="217,89 283,89 250,56" fill="#3a5670"/>
+  <rect x="248" y="44" width="4" height="14" fill="#9fb3c6"/>
+  <polygon points="128,378 196,338 310,338 392,378" fill="#070d14"/>
+  <path d="M0 370 Q80 352 160 370 T320 370 T480 370 T640 370 T800 370 T960 370 T1120 370 T1280 370 V420 H0Z" fill="#0b1520"/>
+  <path d="M0 370 Q80 352 160 370 T320 370 T480 370 T640 370 T800 370 T960 370 T1120 370 T1280 370" fill="none" stroke="#5b7c9a" stroke-width="4"/>
+  <path d="M0 398 Q80 383 160 398 T320 398 T480 398 T640 398 T800 398 T960 398 T1120 398 T1280 398" fill="none" stroke="#2f4b66" stroke-width="4"/>
+  <g text-anchor="middle" font-family="Alexandria, sans-serif">
+    <text x="820" y="178" font-size="66" font-weight="600" fill="#f2f6fa">BioShock Remastered</text>
+    <text x="820" y="252" font-size="42" font-weight="500" fill="#ffcf86">بالعربية</text>
+    <text x="820" y="312" font-size="27" font-weight="400" fill="#b8c9d9">النصوص والخط و17 فيلماً مترجماً</text>
+  </g>
+</svg>

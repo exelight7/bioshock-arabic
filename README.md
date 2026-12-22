@@ -1,123 +1,190 @@
-# تعريب BioShock Remastered (Steam 409710)
+<div dir="rtl">
 
-تعريب عربي غير رسمي للعبة BioShock Remastered: النصوص والخط و17 فيلماً مترجماً، مع مثبّت يكتشف اللعبة تلقائياً، ويثبّت التعريب ويزيله، ويحفظ نسخة احتياطية من ملفات اللعبة الأصلية.
+<p align="center">
+  <img src="docs/banner.png" alt="BioShock Remastered بالعربية" width="100%">
+</p>
 
-> **التحميل:** [صفحة الإصدار v1.0.2](https://github.com/exelight7/bioshock-arabic/releases/tag/v1.0.2) تحوي المثبّت لويندوز ولينكس، وملفات التعريب.
+<p align="center">
+  <a href="https://github.com/exelight7/bioshock-arabic/releases/tag/v1.0.2"><img src="https://img.shields.io/badge/installer-v1.0.2-ffcf86?style=for-the-badge&labelColor=0b1520" alt="installer v1.0.2"></a>
+  <img src="https://img.shields.io/badge/platform-Windows%20%7C%20Linux-5b7c9a?style=for-the-badge&labelColor=0b1520" alt="Windows and Linux">
+  <img src="https://img.shields.io/badge/text-98.1%25-5b7c9a?style=for-the-badge&labelColor=0b1520" alt="text 98.1%">
+  <img src="https://img.shields.io/badge/films-17-5b7c9a?style=for-the-badge&labelColor=0b1520" alt="17 films">
+</p>
+
+<p align="center">
+تعريب عربي غير رسمي للعبة BioShock Remastered، مع مثبّت يجد اللعبة وحده،<br>
+ويثبّت التعريب ويزيله، ويحفظ نسخة من ملفات اللعبة الأصلية.
+</p>
+
+<p align="center">
+  <a href="#التثبيت"><b>التثبيت</b></a> ·
+  <a href="#الحالة"><b>الحالة</b></a> ·
+  <a href="#لقطات-التطوير"><b>لقطات التطوير</b></a> ·
+  <a href="#للمطوّرين"><b>للمطوّرين</b></a>
+</p>
+
+---
+
+## التثبيت
+
+<table>
+<tr>
+<td align="center" width="50%">
+
+### ويندوز
+
+**[تنزيل المثبّت](https://github.com/exelight7/bioshock-arabic/releases/download/v1.0.2/BioShock_Arabic_Installer_win64.exe)**<br>
+<sub>ملف exe بحجم 8 ميغابايت</sub>
+
+</td>
+<td align="center" width="50%">
+
+### لينكس
+
+**[تنزيل المثبّت](https://github.com/exelight7/bioshock-arabic/releases/download/v1.0.2/BioShock_Arabic_Installer_linux.tar.gz)**<br>
+<sub>ملف tar.gz بحجم 3 ميغابايت</sub>
+
+</td>
+</tr>
+</table>
+
+1. **شغّل المثبّت.** على لينكس فكّ الضغط أولاً، ثم شغّل `bioshock-arabic-installer`.
+2. **تأكد من مجلد اللعبة.** يبحث المثبّت في Steam وEpic وGOG وعلى الأقراص، ويمكنك اختيار المجلد بنفسك.
+3. **اضغط «ثبّت التعريب».** أول تثبيت ينزّل نحو 857 ميغابايت ويتحقق من كل ملف. التحديثات بعده تنزّل ما تغيّر فقط.
+
+> [!WARNING]
+> ملف ويندوز غير موقّع، فيظهر تحذير SmartScreen: اضغط **More info** ثم **Run anyway**. يمكنك مطابقة بصمة الملف مع `SHA256SUMS.txt` في صفحة الإصدار.
+
+<details>
+<summary><b>التثبيت اليدوي بدون المثبّت</b></summary>
+
+<br>
+
+نزّل <span dir="ltr"><code>BioShock_Arabic_v1.0.1.zip</code></span> من [صفحة الإصدار v1.0.1](https://github.com/exelight7/bioshock-arabic/releases/tag/v1.0.1). فيه ملفات التعريب وسكربتا التثبيت `install.py` و`install.ps1`، والتعليمات في <span dir="ltr"><code>README_AR.txt</code></span>. سكربت `install.ps1` لم يُجرَّب بعد.
+
+</details>
+
+---
 
 ## الحالة
 
 | البند | القيمة |
 |---|---|
-| أحدث مثبّت | **v1.0.2** |
-| محتوى التعريب | **v1.0.1** (النصوص والخط و17 فيلماً) |
-| نسبة الترجمة | 98.1% (10392 من 10591 صفاً) |
 | اللعبة المدعومة | Steam 409710، build 27327739، للعب الفردي فقط |
-| المثبّت على لينكس | مجرَّب |
-| المثبّت على ويندوز | المحرك اجتاز اختباراته على ويندوز في GitHub Actions، والواجهة لم تُجرَّب على جهاز ويندوز بعد |
-| `install.ps1` | لم يُجرَّب بعد |
-| مفتوح | تأكيد نصوص T16 ومشهد الطائرة وأفلام البلازميد داخل اللعبة (انظر `STATUS.md`) |
+| المثبّت | **v1.0.2** |
+| محتوى التعريب | **v1.0.1**: النصوص والخط و17 فيلماً |
+| نسبة الترجمة | **98.1%**: 10392 من 10591 صفاً |
+| لينكس | ✅ مجرَّب |
+| ويندوز | ⚠️ اختبارات المحرك (29) نجحت في GitHub Actions، والواجهة لم تُجرَّب على جهاز فعلي |
+| مفتوح | 🔸 تأكيد نصوص T16 ومشهد الطائرة وأفلام البلازميد داخل اللعبة (انظر `STATUS.md`) |
 
-## مراحل تطوير المثبّت
+---
 
-كل لقطة هنا من مرحلة فعلية من التطوير، مرتبة زمنياً.
+## لقطات التطوير
 
-### 1. النموذج الأولي ثلاثي الأبعاد
+المثبّت عبارة عن منارة: كلما تقدّم التثبيت صعدت الكاميرا، وسط المطر والبرق.
 
-الكاميرا ترتفع مع خطوات التثبيت الست فوق منارة، والمطر والبرق يعملان بصوت مولّد داخل المتصفح.
+### النموذج الأولي
 
-![النموذج الأولي: تثبيت الأفلام](docs/progress/01-prototype-install.png)
-![النموذج الأولي: برق وعاصفة](docs/progress/02-prototype-lightning.png)
+<table>
+<tr>
+<td width="50%"><img src="docs/progress/01-prototype-install.png" alt="النموذج الأولي أثناء التثبيت"><br><sub>تثبيت الأفلام</sub></td>
+<td width="50%"><img src="docs/progress/02-prototype-lightning.png" alt="النموذج الأولي مع البرق"><br><sub>البرق والعاصفة</sub></td>
+</tr>
+</table>
 
-### 2. أول نسخة Tauri (الإصدار 1.0.0)
+### الإصدار 1.0.0
 
-شاشات الواجهة في مرحلة 1.0.0، وتعرض نسبة النصوص والأفلام. لقطاتها ببيانات تجريبية، لا من لعبة مثبّتة.
+<table>
+<tr>
+<td width="50%"><img src="docs/progress/03-app-home.png" alt="الشاشة الرئيسية"><br><sub>الشاشة الرئيسية</sub></td>
+<td width="50%"><img src="docs/progress/04-app-installing.png" alt="أثناء التثبيت"><br><sub>أثناء التثبيت</sub></td>
+</tr>
+</table>
 
-![الإصدار 1.0.0: الشاشة الرئيسية](docs/progress/03-app-home.png)
-![الإصدار 1.0.0: أثناء التثبيت](docs/progress/04-app-installing.png)
+### الإصدار 1.0.2
 
-### 3. الإصدار 1.0.2: اكتشاف وتثبيت متسامح وتحديث
+<table>
+<tr>
+<td width="50%"><img src="docs/progress/06-v102-not-found.jpg" alt="لم نجد اللعبة"><br><sub>لم نجد اللعبة: تختار المجلد بنفسك</sub></td>
+<td width="50%"><img src="docs/progress/07-v102-incompatible.jpg" alt="ملفات تختلف"><br><sub>ملفات تختلف: السبب وطريقة الإصلاح</sub></td>
+</tr>
+<tr>
+<td width="50%"><img src="docs/progress/08-v102-candidates.jpg" alt="أكثر من مجلد"><br><sub>أكثر من نسخة للعبة</sub></td>
+<td width="50%"><img src="docs/progress/09-v102-update.jpg" alt="تحديث متاح"><br><sub>تحديث متاح</sub></td>
+</tr>
+<tr>
+<td width="50%"><img src="docs/progress/10-v102-updated.jpg" alt="اكتمل التحديث"><br><sub>اكتمل التحديث</sub></td>
+<td width="50%" align="center"><img src="installer-app/branding/bioshock-arabic-installer.png" alt="أيقونة المنارة" width="160"><br><sub>أيقونة التطبيق</sub></td>
+</tr>
+</table>
 
-| الحالة | اللقطة |
+<sub>كل اللقطات ببيانات تجريبية، لا من لعبة مثبّتة.</sub>
+
+---
+
+## للمطوّرين
+
+<details>
+<summary><b>محتويات المستودع</b></summary>
+
+<br>
+
+| المجلد | المحتوى |
 |---|---|
-| لم نجد اللعبة: يختار المستخدم المجلد بنفسه | ![لم نجد اللعبة](docs/progress/06-v102-not-found.jpg) |
-| ملفات تختلف: سبب كل ملف، و«أصلح عبر Steam» و«ثبّت رغم ذلك» | ![ملفات تختلف](docs/progress/07-v102-incompatible.jpg) |
-| أكثر من مجلد للعبة مكتشف | ![أكثر من مرشح](docs/progress/08-v102-candidates.jpg) |
-| تحديث متاح للتعريب | ![تحديث متاح](docs/progress/09-v102-update.jpg) |
-| اكتمل التحديث | ![اكتمل التحديث](docs/progress/10-v102-updated.jpg) |
+| <span dir="ltr"><code>installer-app</code></span> | المثبّت: Tauri (Rust) بواجهة HTML وWebGL، [تفاصيله هنا](installer-app/README.md) |
+| <span dir="ltr"><code>03_translation</code></span> | جداول الترجمة (الإنجليزي `source` والعربي `target`)، والمسرد (121 مصطلحاً)، والمراجعات |
+| <span dir="ltr"><code>04_fonts</code></span> | الخطوط المصدرية وتراخيصها، وأبحاث اختيار الخط |
+| <span dir="ltr"><code>tools</code></span> | أدوات الاستخراج والبناء |
+| <span dir="ltr"><code>00_admin</code></span> | القرارات والسجل ويوميات العمل |
+| <span dir="ltr"><code>release/v1.0.0</code></span> | `Localizedint.lbf` و`fonts.swf` المعدّلان (الأفلام في صفحة الإصدار لأنها أكبر من حد git) |
 
-> لقطات الإصدار 1.0.2 من بديل اختبار داخل المتصفح، لا من لعبة حقيقية، وبياناتها وهمية. لقطات النموذج الأولي والإصدار 1.0.0 أيضاً ببيانات تجريبية.
+ملف ويندوز يُبنى يدوياً بمسار [Build Windows exe](.github/workflows/build-windows.yml). وإعادة بناء الباتش من المصدر تحتاج نسختك الأصلية من اللعبة.
 
-### 4. الأيقونة
+</details>
 
-![أيقونة المنارة بأحجام مختلفة](docs/progress/05-icon-preview.png)
+<details>
+<summary><b>كيف تعمل النصوص داخل اللعبة</b></summary>
 
-منارة بثلاثة أحجام، على خلفية فاتحة وداكنة. عند 16 بكسل تتلاشى التفاصيل، وهذا قيد معروف.
+<br>
 
-### أين وصلنا
+- **المحرك:** Unreal 2.5 معدّل (`BioshockHD.exe`)، والواجهة Scaleform Flash.
+- **مكان النص:** <span dir="ltr"><code>ContentBaked/pc/Localizedint.lbf</code></span>، ويضم 35 ملف `int`.
+- **العرض:** تشكيل مسبق للحروف وقلب ترتيبها، مع لفّ السطر قبل القلب. والخط يُلحق بـ`Fonts.swf`.
 
-- محرك المثبّت اجتاز 29 اختباراً على لينكس وويندوز (GitHub Actions).
-- الإصدار 1.0.2 منشور على [صفحة الإصدار](https://github.com/exelight7/bioshock-arabic/releases/tag/v1.0.2).
-- لم يُجرَّب بعد: الواجهة على جهاز ويندوز فعلي، والتنزيل الحقيقي من GitHub عبر TLS.
+</details>
 
-## التثبيت
+<details>
+<summary><b>أوامر المشروع</b></summary>
 
-### ويندوز (الأسهل)
+<br>
 
-1. من [صفحة v1.0.2](https://github.com/exelight7/bioshock-arabic/releases/tag/v1.0.2) نزّل `BioShock_Arabic_Installer_win64.exe`.
-2. شغّله. يبحث عن اللعبة في Steam وEpic وGOG وعلى الأقراص، ويمكنك اختيار المجلد بنفسك.
-3. اضغط **ثبّت التعريب**. أول تثبيت ينزّل ملفات التعريب (نحو 857 ميغابايت) ويتحقق من كل ملف بـ SHA-256. التحديثات اللاحقة تنزّل الملفات المتغيرة فقط.
+أغلبها يحتاج النسخة الكاملة من المشروع، لأن مجلدات اللعبة خارج git.
 
-> **تنبيه:** الملف غير موقّع، لذلك سيعرض ويندوز تحذير SmartScreen. اختر **More info** ثم **Run anyway**. قبل التشغيل تأكد من بصمة الملف في `SHA256SUMS.txt`.
+<div dir="ltr">
 
-### لينكس
+```bash
+python tools/l10n_ws.py status                 # عرض التقدم
+python tools/l10n_ws.py check                  # فحص التنظيم
+python tools/l10n_ws.py build                  # بناء كل شيء من الأصل
+python tools/l10n_ws.py owner <path> --role <role>
+python tools/l10n_ws.py snapshot --from "<game>" --version <ver> <files>
+python tools/l10n_ws.py backup <files> --step <name>
+python tools/l10n_ws.py decision "..." --why "..."
+```
 
-نزّل `BioShock_Arabic_Installer_linux.tar.gz` من الصفحة نفسها، ثم فكّ ضغطه وشغّل الملف `bioshock-arabic-installer`.
+</div>
 
-### يدوياً بدون المثبّت
+ابدأ بقراءة `STATUS.md`، ثم <span dir="ltr"><code>00_admin/DECISIONS.md</code></span>، ثم <span dir="ltr"><code>03_translation/glossary.csv</code></span>.
 
-الباتش الكامل بصيغة الإصدار v1.0.1 في ملف `BioShock_Arabic_v1.0.1.zip` بصفحة [v1.0.1](https://github.com/exelight7/bioshock-arabic/releases/tag/v1.0.1). الملف يحوي سكربتات التثبيت `install.py` و`install.ps1` وملفات التعريب، والتعليمات في `README_AR.txt` داخله.
+</details>
 
-## ما الذي يحويه المستودع
-
-- **الشيفرة والأدوات:** المثبّت (`installer-app/`)، وأدوات الاستخراج والبناء (`tools/`)، والتوثيق والقرارات (`00_admin/`).
-- **الترجمة:** جداول الترجمة في `03_translation/tables/`، والمسرد (121 مصطلحاً)، ومراجعات الحوار. كل صف يحوي النص الإنجليزي الأصلي (عمود `source`) بجانب العربي (عمود `target`).
-- **الخطوط:** المصادر مع تراخيصها في `04_fonts/src/`، وأبحاث اختيار الخط في `04_fonts/research/`.
-- **ملفات معدّلة من اللعبة:** `release/v1.0.0/` فيه `Localizedint.lbf` و`fonts.swf` المعدّلين فقط. الأفلام المعدّلة لا تُخزَّن في git لأنها تتجاوز حده، وتُنشر في ملفات الإصدار.
-
-> BioShock وحقوقها لأصحابها. المشروع غير رسمي ولا يرتبط بهم. نشر الملفات المعدّلة من اللعبة قرار المالك وعلى مسؤوليته، وإن طلب أصحاب الحقوق إزالتها فستُزال.
-
-## إعادة البناء من المصدر
-
-تحتاج نسختك الأصلية من اللعبة، وتوضع في `01_original/` محلياً، وهو خارج git.
-
-## المثبّت (تطبيق Tauri)
-
-`installer-app/` تطبيق Rust مع واجهة HTML وWebGL. التفاصيل والتشغيل والاختبار في [`installer-app/README.md`](installer-app/README.md). الملف الجاهز لويندوز يُبنى بمسار [Build Windows exe](.github/workflows/build-windows.yml) يدوياً.
-
-## خريطة النصوص
-
-- المحرك: Unreal 2.5 معدّل (`BioshockHD.exe`)، والواجهة Scaleform Flash (`FlashMovies/*.swf`).
-- مكان النص: `ContentBaked/pc/Localizedint.lbf` (35 ملف `.int`).
-- قرار العرض: `visual` (تشكيل مسبق وقلب، واللف قبل القلب)، والخط يُلحق بـ`Fonts.swf`.
-
-## أوامر المشروع
-
-أغلب الأوامر تحتاج مجلدات مستبعدة من هذا المستودع (`01_original/`، `09_release/`)، وتعمل داخل نسخة المشروع الكاملة.
-
-| الغرض | الأمر |
-|---|---|
-| عرض التقدم | `python tools/l10n_ws.py status` |
-| فحص التنظيم | `python tools/l10n_ws.py check` |
-| بناء كل شيء من الأصل | `python tools/l10n_ws.py build` |
-| معرفة مالك مسار | `python tools/l10n_ws.py owner <path> --role <role>` |
-| أخذ نسخة أصلية من اللعبة | `python tools/l10n_ws.py snapshot --from "<game>" --version <ver> <files>` |
-| نسخة أمان قبل تعديل | `python tools/l10n_ws.py backup <files> --step <name>` |
-| تسجيل قرار | `python tools/l10n_ws.py decision "..." --why "..."` |
-
-ابدأ بقراءة `STATUS.md` ثم `00_admin/DECISIONS.md` ثم `03_translation/glossary.csv`.
+---
 
 ## التراخيص
 
-- **الخطوط:** Alexandria وFirjar تحت SIL OFL 1.1، وDroid Kufi تحت Apache 2.0. النصوص في `licenses/`، وبجانب كل خط في `04_fonts/src/`.
+- **الخطوط:** Alexandria وFirjar تحت SIL OFL 1.1، وDroid Kufi تحت Apache 2.0. النصوص في <span dir="ltr"><code>licenses</code></span> وبجانب كل خط.
 - **الشيفرة والترجمة:** لم يُحدَّد ترخيص بعد.
-- **BioShock:** علامة تجارية وملكية لأصحابها.
+- **اللعبة:** BioShock علامة وملكية لأصحابها، والمشروع غير رسمي ولا يرتبط بهم. نشر الملفات المعدّلة قرار المالك وعلى مسؤوليته، وتُزال إن طلب أصحاب الحقوق ذلك.
+
+</div>
